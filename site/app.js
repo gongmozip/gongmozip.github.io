@@ -36,7 +36,8 @@ ${none?'<p class="unk">대상·상금은 공고에서 확인</p>':`<p class="${w
 <p class="per">${c.start?dot(c.start)+' ~ '+dot(c.end):dot(c.end)+'까지'}</p></div>
 <button class="fav" data-fav="${c.id}" aria-pressed="${fav.has(c.id)}" aria-label="${esc(c.title)} 즐겨찾기"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.7 6.500 7 .5-5.400 4.500 1.700 6.800L12 17.200l-6 3.700 1.700-6.800L2.300 9.600l7-.5z"/></svg></button></article>`;
 };
-const pool=()=>tab==='favorites'?all.filter(c=>fav.has(c.id)):all;
+const inField=c=>field==='전체'||c.field.includes(field);
+const pool=()=>all.filter(tab==='favorites'?c=>fav.has(c.id):inField);   // 즐겨찾기는 분야와 상관없이 전부 보여 준다
 const group=L=>{const by={};L.forEach(c=>(by[c.end]??=[]).push(c));return by};
 const span=s=>{const [y,m]=s.split('-').map(Number);return [y,m,new Date(Date.UTC(y,m-1,1)).getUTCDay(),new Date(Date.UTC(y,m,0)).getUTCDate()]};
 
@@ -54,17 +55,17 @@ function drawList(){
   else if(day){L=L.filter(c=>c.end===day);t=`${kday(day)} 마감 ${L.length}건`}
   else if(f)t=`즐겨찾기 ${L.length}건`;
   else{L=L.filter(c=>c.end.startsWith(ym));t=`${+ym.slice(5)}월 마감 ${L.length}건`}
-  $('#clear').hidden=!day||!!q;
+  $('#clear').hidden=!day||!!q;$('#lfields').hidden=f;
   if(!ready){$('#lt').textContent=failed?'':'불러오는 중';$('#rows').innerHTML=failed?'<p class="none">목록을 불러오지 못했어요.<br>새로고침해 주세요.</p>':'';return}
   $('#lt').textContent=t;
-  $('#rows').innerHTML=L.map(row).join('')||`<p class="none">${q?'찾는 공모전이 없어요.<br>다른 단어로 검색해 보세요.':f?'아직 담아 둔 공모전이 없어요.<br>목록에서 별을 누르면 여기에 모여요.':'이 달에 마감하는 공모전이 아직 없어요.'}</p>`;
+  $('#rows').innerHTML=L.map(row).join('')||`<p class="none">${q?'찾는 공모전이 없어요.<br>다른 단어로 검색해 보세요.':f?'아직 담아 둔 공모전이 없어요.<br>목록에서 별을 누르면 여기에 모여요.':`이 달에 마감하는 ${field==='전체'?'':field==='기타'?'기타 분야 ':field+' '}공모전이 아직 없어요.`}</p>`;
 }
 
 // 한눈에 보기: 주 단위로 빈칸 없이 이어서 채운다. 이번 달은 이번 주부터 시작하고, 남은 주가 적으면 다음 달 끝까지 보여 준다
 const DAY=864e5,iso=t=>new Date(t).toISOString().slice(0,10);
 let wide='';
 function drawWall(){
-  const by=group(all.filter(c=>field==='전체'||c.field.includes(field))),[y,m]=span(ym);
+  const by=group(all.filter(inField)),[y,m]=span(ym);
   let a=Date.UTC(y,m-1,1),z=Date.UTC(y,m,0);wide='';
   if(ym===thisM)a=Math.max(a,Date.parse(today));
   a-=new Date(a).getUTCDay()*DAY;
@@ -127,8 +128,13 @@ $('#mini').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;const k
   $(`#mini [data-d="${k}"]`)?.focus({preventScroll:true});
   if(day&&matchMedia('(max-width:859px)').matches)$('.find').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 $('#wall').onclick=e=>{const b=e.target.closest('[data-d]');if(b)openDay(b.dataset.d)};
-$('#fields').innerHTML=FIELDS.map(f=>`<button class="btn" data-f="${f}" aria-pressed="${f===field}">${f}</button>`).join('');
-$('#fields').onclick=e=>{const b=e.target.closest('button');if(!b)return;field=b.dataset.f;$$('#fields button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawWall()};
+// 분야 버튼은 목록과 한눈에 보기에 똑같이 있고, 한쪽에서 고르면 다른 쪽에도 이어진다
+$$('.fields').forEach(e=>e.innerHTML=FIELDS.map(f=>`<button class="btn" data-f="${f}" aria-pressed="${f===field}">${f}</button>`).join(''));
+$$('.fields').forEach(e=>e.onclick=v=>{const b=v.target.closest('button');if(!b)return;field=b.dataset.f;
+  $$('.fields button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.f===field));
+  if(day&&!pool().some(c=>c.end===day))day='';   // 고른 날짜에 그 분야가 없으면 달 전체로
+  draw();$('#rows').scrollTop=0;
+  $$('.fields').forEach(r=>{const x=r.querySelector('[aria-pressed=true]');r.scrollLeft=x.offsetLeft-r.offsetLeft-(r.clientWidth-x.offsetWidth)/2})});
 document.addEventListener('click',e=>{
   const s=e.target.closest('[data-fav]');
   if(s){const id=s.dataset.fav;fav.has(id)?fav.delete(id):fav.add(id);keep();$$(`[data-fav="${CSS.escape(id)}"]`).forEach(x=>x.setAttribute('aria-pressed',fav.has(id)));if(tab==='favorites'&&view==='cal'){if(day&&!pool().some(c=>c.end===day))day='';draw()}return}
