@@ -60,24 +60,24 @@ function drawList(){
   $('#rows').innerHTML=L.map(row).join('')||`<p class="none">${q?'찾는 공모전이 없어요.<br>다른 단어로 검색해 보세요.':f?'아직 담아 둔 공모전이 없어요.<br>목록에서 별을 누르면 여기에 모여요.':'이 달에 마감하는 공모전이 아직 없어요.'}</p>`;
 }
 
-// 한눈에 보기: 이번 달은 지난 주를 접고, 남은 주가 두 줄 이하면 다음 달까지 이어서 보여 준다
-function wall(s,by){
-  const [,m,first,n]=span(s);let from=1;
-  if(s===thisM){const t=+today.slice(8);from=Math.max(1,t-(first+t-1)%7)}
-  const gap=(first+from-1)%7;let h='<i></i>'.repeat(gap);
-  for(let d=from;d<=n;d++){
-    const k=`${s}-${pad(d)}`,L=(by[k]||[]).slice().sort((a,b)=>b.img-a.img||b.pop-a.pop),w=(first+d-1)%7;
-    const cls=[w===0&&'sun',w===6&&'sat',k===today&&'now',k<today&&'past'].filter(Boolean).join(' ');
-    h+=L.length?`<button class="${cls}" data-d="${k}" aria-label="${m}월 ${d}일 마감 ${L.length}건"><span>${d}</span><span class="ps">${L.filter(c=>c.img).slice(0,3).map(c=>`<img src="posters/${c.id}.webp" alt="" loading="lazy">`).join('')}</span><b>${L.length}건</b></button>`:`<span class="${cls}"><span>${d}</span></span>`;
-  }
-  h+='<i></i>'.repeat((7-(gap+n-from+1)%7)%7);
-  return [`<div class="days">${h}</div>`,Math.ceil((gap+n-from+1)/7)];
-}
+// 한눈에 보기: 주 단위로 빈칸 없이 이어서 채운다. 이번 달은 이번 주부터 시작하고, 남은 주가 적으면 다음 달 끝까지 보여 준다
+const DAY=864e5,iso=t=>new Date(t).toISOString().slice(0,10);
+let wide='';
 function drawWall(){
-  const by=group(all.filter(c=>field==='전체'||c.field.includes(field)));
-  let [h,rows]=wall(ym,by);
-  if(rows<3&&ym<last){const x=shift(ym,1),[y,m]=span(x);h+=`<h3>${y}년 ${m}월</h3>`+wall(x,by)[0]}
-  $('#wall').innerHTML=h;
+  const by=group(all.filter(c=>field==='전체'||c.field.includes(field))),[y,m]=span(ym);
+  let a=Date.UTC(y,m-1,1),z=Date.UTC(y,m,0);wide='';
+  if(ym===thisM)a=Math.max(a,Date.parse(today));
+  a-=new Date(a).getUTCDay()*DAY;
+  if((z-a)/DAY<21&&ym<last){z=Date.UTC(y,m+1,0);wide=shift(ym,1)}
+  z+=(6-new Date(z).getUTCDay())*DAY;
+  let h='';
+  for(let t=a;t<=z;t+=DAY){
+    const k=iso(t),d=+k.slice(8),mm=+k.slice(5,7),L=(by[k]||[]).slice().sort((p,q)=>q.img-p.img||q.pop-p.pop),w=new Date(t).getUTCDay();
+    const cls=[w===0&&'sun',w===6&&'sat',k===today&&'now',k<today&&'past'].filter(Boolean).join(' '),n=`<span>${d===1?mm+'/':t===a?`<i>${mm}/</i>`:''}${d}</span>`;
+    h+=L.length?`<button class="${cls}" data-d="${k}" aria-label="${mm}월 ${d}일 마감 ${L.length}건">${n}<b>${L.length}건</b><span class="ps">${L.filter(c=>c.img).slice(0,4).map(c=>`<img src="posters/${c.id}.webp" alt="" loading="lazy">`).join('')}</span></button>`:`<span class="${cls}">${n}</span>`;
+  }
+  $('#wall').innerHTML=`<div class="days">${h}</div>`;
+  $('#big .ymt').innerHTML=wide?`<i>${y}년 </i>${m}월 · ${+wide.slice(5)}월`:`${y}년 ${m}월`;
 }
 function draw(){
   const [y,m]=span(ym);

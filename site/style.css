@@ -116,16 +116,16 @@ h1,h2,h3,h4{font-size:inherit;line-height:inherit}
 .fields [aria-pressed=true]{background:var(--navy);color:#fff}
 .wall{margin:0 3px}
 .wall .days{gap:1px;background:#d8d8cc;border-block:1px solid #d8d8cc}
-.wall .days>*{background:#fff;border:0;min-height:128px;padding:6px 5px 7px;display:flex;flex-direction:column;align-items:stretch;gap:5px;text-align:left;font-weight:700;font-size:16px;line-height:1.2;min-width:0}
+.wall .days>*{background:#fff;border:0;min-height:112px;padding:6px 5px 7px;display:grid;grid-template-columns:auto 1fr;align-content:start;align-items:center;gap:6px 4px;text-align:left;font-weight:700;font-size:16px;line-height:1.2;min-width:0}
 .wall .days button{cursor:pointer}
 .wall .days button:hover{background:#eef2ff}
-.wall .days>i,.wall .past{background:#f3f3ec}
+.wall .days>*>span:first-child{white-space:nowrap}
+.wall .past{background:#f3f3ec;color:#a3a396}
 .wall .days>span{font-weight:400}
-.wall .now>span:first-child{align-self:flex-start;background:var(--red);color:#fff;padding:1px 6px;margin:-1px 0 0 -2px}
-.ps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
+.wall .now>span:first-child{background:var(--red);color:#fff;padding:1px 6px;margin:-1px 0 -1px -2px}
+.ps{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
 .ps img{width:100%;aspect-ratio:3/4.4;object-fit:cover;object-position:top;background:#eee}
-.wall .days b{font-size:14px;color:#1b3a9c;margin-top:auto}
-.wall h3{padding:16px 10px 9px;font-size:19px}
+.wall .days b{font-size:14px;color:#1b3a9c;text-align:right}
 
 /* 작은 창, 시작 메뉴, 작업 표시줄 */
 dialog.win{margin:auto;width:min(560px,100vw - 20px);max-height:min(720px,100dvh - 40px);overflow:hidden}
@@ -168,9 +168,12 @@ body[data-view=home] .app,body[data-view=cal] :is(.home,.big),body[data-view=big
   .task:is([data-n="2"],[data-n="3"]) [data-task]{flex:1 1 0;justify-content:center;padding-inline:4px;font-size:13px}.task:is([data-n="2"],[data-n="3"]) [data-task] img,.task[data-n="3"] time{display:none}
   .task .btn{gap:6px}#start{font-size:16px;padding-inline:9px}.task time{font-size:14px;padding:0 9px}
   .big>.ym{padding-top:9px;gap:4px}.big .ymt{min-width:0;flex:1;font-size:19px}.big .ym .end{padding-inline:10px;min-height:39px;font-size:14px;gap:5px}.big .ym .end img{width:20px;height:18px}
-  .wall .days>*{min-height:92px;padding:4px 3px 5px;gap:3px;font-size:14px;align-items:center}
-  .wall .days b{font-size:12.500px}.wall .now>span:first-child{align-self:center;margin:0;padding:0 5px}
-  .ps{grid-template-columns:1fr;width:100%}.ps img:nth-child(n+2){display:none}.ps img{aspect-ratio:3/4}
+  .wall .days>*{min-height:86px;padding:4px 3px 4px;gap:4px 2px;font-size:14px}
+  .wall .days b{font-size:11.500px;letter-spacing:-.04em}.wall .now>span:first-child{margin:0 0 0 -1px;padding:0 3px}
+  /* 폰: 칸마다 포스터 네 개까지 모자이크로 채운다 */
+  .wall i i,.wall span>i,.big .ymt i{display:none}
+  .ps{aspect-ratio:1/1.150;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,1fr);gap:2px}.ps img{aspect-ratio:auto;height:100%;min-height:0}
+  .ps img:only-child,.ps img:first-child:nth-last-child(2),.ps img:first-child:nth-last-child(2)~img,.ps img:first-child:nth-last-child(3){grid-column:1/-1}
 }
 @media(max-width:374px){.tabs .btn img{display:none}.big .ym .end img{display:none}.home h1{font-size:40px}.folders img{width:92px}.glance{font-size:18px;gap:10px}}
 /* 컴퓨터: 바탕화면 위에 창이 떠 있고, 왼쪽 여백에 마감 창 두 개 */
@@ -190,6 +193,7 @@ body[data-view=home] .app,body[data-view=cal] :is(.home,.big),body[data-view=big
   .left .ym,.find{margin-bottom:12px}
   .right{display:flex;flex-direction:column;min-height:0}
   .right .rows{flex:1;overflow-y:scroll;scrollbar-color:#c9c9bc #f1f1ea}
+  .ps img:nth-child(4){display:none}
   .wall{flex:1;min-height:0;overflow-y:auto;scrollbar-color:#c9c9bc #f1f1ea}
   .wall .week{position:sticky;top:-3px;z-index:1;background:#fff}
 }
