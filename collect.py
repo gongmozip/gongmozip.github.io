@@ -89,6 +89,13 @@ def won_parse(s):
     return int(float(m[1] or 0) * 10000 + int(m[2] or 0) * 1000 + int(m[3] or 0) * 100 + int(m[4] or 0))
 
 
+def marks(body):
+    """본문은 저장하지 않고 표시만 남긴다. '공': 스스로 공모전이나 대회라고 적음, '상': 시상이나 심사가 있음"""
+    t = re.sub(r'<[^>]+>', ' ', html.unescape(body or ''))
+    return ('공' if re.search(r'공모전\s*(입니다|을\s*(개최|진행)|에\s*참)|경연\s*대회|경진\s*대회', t) else '') + \
+           ('상' if re.search(r'시상|상금|수상|심사', t) else '')
+
+
 def day(ms):
     return datetime.fromtimestamp(ms / 1000, KST).strftime('%Y-%m-%d') if ms else None
 
@@ -138,7 +145,8 @@ def linkareer(old):
         return dict(id='lk' + a['id'], src='링커리어', url=f"{LK}/activity/{a['id']}", title=clean(a['title']),
                     host=clean(a['organizationName']), who=who, man=man, prize=won_text(man) if man else '',
                     start=datetime.fromtimestamp(start / 1000, KST).strftime('%Y-%m-%d') if start else '',
-                    end=end, field=fields_of(names('categories')), pop=a['scrapCount'], poster_src=poster)
+                    end=end, field=fields_of(names('categories')), pop=a['scrapCount'], poster_src=poster,
+                    sig=marks((st.get((d.get('detailText') or {}).get('__ref')) or {}).get('text')))
 
     # 새 공고만 한 번에 하나씩, 쉬어 가며 연다. 잇달아 막히면 그날은 그만두고 나머지는 다음 날 이어서 받는다.
     # 마감이 가까운 것부터 읽고, 읽는 대로 cache.json 에 저장한다.
@@ -199,7 +207,7 @@ def thinkgood(old):
                 who=who, man=man, prize=won_text(man) if man else TC_SIZE.get(r['award_size'], ''),
                 start=(r['accept_dt'] or '')[:10], end=r['finish_dt'][:10],
                 field=fields_of([TC_FIELD.get(c, '') for c in (r['contest_field'] or '').split(',')]),
-                pop=(r['hit'] or 0) // 40,
+                pop=(r['hit'] or 0) // 40, sig=marks(r['competition_syllabus']),
                 poster_src=f"{TC}/thinkgood/common/display.do?filepath={r['poster_path']}&filename={r['poster_name']}&filegubun=poster"
                 if r['poster_name'] else None)
         if done or not rows:
@@ -214,8 +222,8 @@ def key(title):
 
 
 def same_host(a, b):
-    a, b = (re.sub(r'\(주\)|㈜|주식회사|재단법인|\(LH\)|\s', '', x) for x in (a, b))
-    return len(a) > 1 and a == b
+    a, b = (re.sub(r'\([^)]*\)|㈜|주식회사|재단법인|사단법인|\s', '', x).lower() for x in (a, b))
+    return len(a) > 1 and a == b or min(len(a), len(b)) > 2 and (a in b or b in a)
 
 
 def same(a, b):
@@ -228,17 +236,63 @@ def same(a, b):
             or bool(other and host and a['man'] and a['man'] == b['man'] and a['start'] == b['start']))
 
 
+def days(a, b):
+    return (datetime.strptime(b, '%Y-%m-%d') - datetime.strptime(a, '%Y-%m-%d')).days
+
+
+def relisted(a, b):
+    """마감일이 다르게 적힌 채 두 번 올라온 같은 공모전. 주최가 같고, 제목이 똑같거나 접수 시작일까지 같을 때만"""
+    if not same_host(a['host'], b['host']):
+        return False
+    x, y, gap = key(a['title']), key(b['title']), abs(days(a['end'], b['end']))
+    return (len(x) > 7 and x == y and gap <= 60
+            or bool(a['start']) and a['start'] == b['start'] and gap <= 3
+            and (SequenceMatcher(None, x, y).ratio() > .75 or bool(a['man']) and a['man'] == b['man']))
+
+
 def merge(items):
-    """같은 공모전이 두 사이트에 다 있으면 하나로. 정보가 빈 칸은 서로 채운다."""
+    """같은 공모전이 두 번 있으면 하나로. 정보가 빈 칸은 서로 채운다.
+    마감일이 다르면 많이 적힌 날짜를, 수가 같으면 놓치지 않게 빠른 날짜를 쓴다."""
     kept = []
     for c in sorted(items, key=lambda c: c['src'] != '링커리어'):
-        twin = next((o for o in kept if o['end'] == c['end'] and same(o, c)), None)
+        twin = next((o for o in kept if o['end'] == c['end'] and same(o, c) or relisted(o, c)), None)
         if twin:
             for f in ('prize', 'man', 'who', 'start', 'poster_src'):
                 twin[f] = twin[f] or c[f]
+            twin['ends'].append(c['end'])
         else:
-            kept.append(dict(c))
+            kept.append({**c, 'ends': [c['end']]})
+    for o in kept:
+        ends = o.pop('ends')
+        o['end'] = max(sorted(set(ends)), key=ends.count)
     return kept
+
+
+# ── 공모전과 상시·기타 나누기 ─────────────────────────────
+# 달력에는 작품이나 아이디어를 내고 겨루는 것만 남긴다. 나머지는 지우지 않고 '상시·기타'에 모은다
+CONTEST = r'공모전|경진대회|콘테스트|contest|해커톤'
+STAGE = (r'콩쿠르|콩쿨|piano competition|마라톤|러닝|audition|가요제|가수|싱어송라이터|시낭송|말하기 대회|퍼레이드'
+         r'|(댄스|무용|합창|밴드|노래|가창|치어리딩|태권도|바둑) ?(경연|대회|페스티벌)')
+JOIN = (r'장학생|입주기업|수강생|교육생|서포터즈|기자단|체험단|탐정단|발표자|유튜버|크리에이터 모집|내일배움카드|연구과제|지원사업|지원 ?프로젝트'
+        r'|전시 지원|전시회|초대전|개인전|국제전(?!자)|open call|작가 모집|작가 공모|작가 \d+명|출간 작가|이벤트|설문|매주')
+WORK = r'공모|챌린지|challenge|competition|대회|메이커톤|아이디어톤|게임잼|신춘문예|문학상|신인상|award|어워드|어워즈|영화제|영상제|사진전|등단'
+
+
+def is_etc(c):
+    has = lambda pat: re.search(pat, c['title'], re.I)
+    if 'etc' in c:                                       # fix.json 에 손으로 정해 둔 것
+        return bool(c['etc'])
+    if has(r'상시|수시 ?(접수|모집)') or c['start'] and days(c['start'], c['end']) > 200:
+        return True                                      # 반년 넘게 열어 두는 것
+    if has(CONTEST):
+        return False
+    if has(STAGE):
+        return not has('작곡|작사')                         # 곡이나 가사를 내는 건 공모전
+    if has(JOIN):
+        return True
+    if has('참가자|참여자'):                                # 사람을 뽑는 모집. 본문에 공모전이라고 적혀 있으면 공모전
+        return '공' not in c.get('sig', '')
+    return not (has(WORK) or c['man'] or '상' in c.get('sig', ''))
 
 
 def poster(c):
@@ -309,7 +363,13 @@ def main():
         sys.exit('두 사이트 모두 실패해서 아무것도 바꾸지 않았습니다.')
     CACHE.write_text(json.dumps(items, ensure_ascii=False, indent=0), 'utf8')
 
-    live = [c for c in merge(items) if TODAY <= c['end'] <= HORIZON and not re.search('오디션|슈퍼스타K', c['title'])]
+    # 공고를 직접 열어 보고 바로잡은 값(마감일, 같은 공모전, 나누기)을 덧씌운다
+    fix = json.loads((ROOT / 'fix.json').read_text('utf8'))
+    items = [{**c, **{k: v for k, v in fix.get(c['id'], {}).items() if k in ('end', 'etc')}} for c in items]
+    ids = {c['id'] for c in items if c['end'] >= TODAY}
+    items = [c for c in items if fix.get(c['id'], {}).get('same') not in ids]
+    # 끝난 옛 공고는 먼저 뺀다(합치면 접수를 연장한 공모전이 사라진다). 기획사 오디션은 싣지 않는다
+    live = merge([c for c in items if TODAY <= c['end'] <= HORIZON and not re.search('오디션|슈퍼스타K', c['title'])])
     # 대학생이 낼 수 있는 것만. 대상이 비어 있으면 남긴다
     ok = {'누구나', '대학생', '대학원생', '일반인'}
     live = [c for c in live if not c['who'] or ok & set(c['who']) or any('대학' in w for w in c['who'])]
@@ -319,6 +379,10 @@ def main():
     for c in live:             # 주최 칸에 모은 사이트 이름만 적힌 공고는 비워 둔다
         if c['man'] > 100000:      # 10억 원이 넘으면 잘못 적힌 금액으로 보고 비운다(65억 원으로 적힌 작곡 공모전이 있었다)
             c['man'], c['prize'] = 0, ''
+        if is_etc(c):
+            c['etc'] = 1
+        else:
+            c.pop('etc', None)
         c['host'] = '' if c['host'].strip() in ('링커리어', '씽굿') else c['host']
     live.sort(key=lambda c: (c['end'], -c['pop']))
     names = {c['id'] for c in live}
@@ -328,8 +392,8 @@ def main():
     # 새로 받지 않았으면 화면의 확인 시각도 그대로 둔다
     when = json.loads(DATA.read_text('utf8'))['updated'] if '--다시정리' in sys.argv and DATA.exists() else NOW.strftime('%Y-%m-%d %H:%M')
     DATA.write_text(json.dumps(dict(updated=when, stale=failed,
-        items=[{k: v for k, v in c.items() if k not in ('poster_src', 'thin')} for c in live]), ensure_ascii=False, separators=(',', ':')), 'utf8')
-    print('화면에 올릴 공모전', len(live), '포스터 없음', sum(not c['img'] for c in live), '상금 모름', sum(not c['prize'] for c in live))
+        items=[{k: v for k, v in c.items() if k not in ('poster_src', 'thin', 'sig')} for c in live]), ensure_ascii=False, separators=(',', ':')), 'utf8')
+    print('공모전', sum('etc' not in c for c in live), '상시·기타', sum('etc' in c for c in live), '포스터 없음', sum(not c['img'] for c in live), '상금 모름', sum(not c['prize'] for c in live))
 
 
 if __name__ == '__main__':

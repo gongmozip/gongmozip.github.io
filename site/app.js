@@ -19,8 +19,9 @@ const who=c=>{
   return r.join(' · ');
 };
 
+// all은 작품이나 아이디어를 내는 공모전, etc는 상시·기타. 달력, 한눈에 보기, 마감 알림은 all만 쓴다
 const FIELDS=['전체','영상·사진','디자인','기획·마케팅','글·논문','IT·과학','기타'];
-let all=[],ym=thisM,last=thisM,day='',field='전체',view='home',tab='calendar',ready=false,failed=false;
+let all=[],etc=[],ym=thisM,last=thisM,day='',field='전체',view='home',tab='calendar',ready=false,failed=false;
 
 // 즐겨찾기는 이 기기에만 저장한다. 저장이 막힌 브라우저에서도 화면은 그대로 돈다
 let fav=new Set();
@@ -37,7 +38,9 @@ ${none?'<p class="unk">대상·상금은 공고에서 확인</p>':`<p class="${w
 <button class="fav" data-fav="${c.id}" aria-pressed="${fav.has(c.id)}" aria-label="${esc(c.title)} 즐겨찾기"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.7 6.500 7 .5-5.400 4.500 1.700 6.800L12 17.200l-6 3.700 1.700-6.800L2.300 9.600l7-.5z"/></svg></button></article>`;
 };
 const inField=c=>field==='전체'||c.field.includes(field);
-const pool=()=>all.filter(tab==='favorites'?c=>fav.has(c.id):inField);   // 즐겨찾기는 분야와 상관없이 전부 보여 준다
+const byEnd=(a,b)=>a.end<b.end?-1:a.end>b.end?1:b.pop-a.pop;
+const src=()=>tab==='etc'?etc:tab==='favorites'?[...all,...etc].sort(byEnd):all;
+const pool=()=>src().filter(tab==='calendar'?inField:c=>tab==='etc'||fav.has(c.id));   // 분야는 공모전에서만 고른다
 const group=L=>{const by={};L.forEach(c=>(by[c.end]??=[]).push(c));return by};
 const span=s=>{const [y,m]=s.split('-').map(Number);return [y,m,new Date(Date.UTC(y,m-1,1)).getUTCDay(),new Date(Date.UTC(y,m,0)).getUTCDate()]};
 
@@ -50,15 +53,15 @@ function drawMini(){
   $('#mini').innerHTML=h;
 }
 function drawList(){
-  const q=$('#q').value.trim().toLowerCase(),f=tab==='favorites';let L=pool(),t;
-  if(q){L=L.filter(c=>q.split(/\s+/).every(w=>(c.title+' '+c.host).toLowerCase().includes(w)));t=`검색 결과 ${L.length}건`}
+  const q=$('#q').value.trim().toLowerCase(),f=tab==='favorites',o=tab==='etc',hit=c=>q.split(/\s+/).every(w=>(c.title+' '+c.host).toLowerCase().includes(w));let L=pool(),t,more='';
+  if(q){L=L.filter(hit);t=`검색 결과 ${L.length}건`;const n=!f&&!o&&etc.filter(hit).length;if(n)more=`<p class="more"><a class="btn" href="#etc">상시·기타에서 ${n}건 보기</a></p>`}
   else if(day){L=L.filter(c=>c.end===day);t=`${kday(day)} 마감 ${L.length}건`}
-  else if(f)t=`즐겨찾기 ${L.length}건`;
+  else if(f||o)t=`${f?'즐겨찾기':'상시·기타'} ${L.length}건`;
   else{L=L.filter(c=>c.end.startsWith(ym));t=`${+ym.slice(5)}월 마감 ${L.length}건`}
-  $('#clear').hidden=!day||!!q;$('#lfields').hidden=f;
+  $('#clear').hidden=!day||!!q;$('#lfields').hidden=f||o;$('#hint').hidden=!o;$('#q').placeholder=o?'상시·기타 검색':'공모전 검색';
   if(!ready){$('#lt').textContent=failed?'':'불러오는 중';$('#rows').innerHTML=failed?'<p class="none">목록을 불러오지 못했어요.<br>새로고침해 주세요.</p>':'';return}
   $('#lt').textContent=t;
-  $('#rows').innerHTML=L.map(row).join('')||`<p class="none">${q?'찾는 공모전이 없어요.<br>다른 단어로 검색해 보세요.':f?'아직 담아 둔 공모전이 없어요.<br>목록에서 별을 누르면 여기에 모여요.':`이 달에 마감하는 ${field==='전체'?'':field==='기타'?'기타 분야 ':field+' '}공모전이 아직 없어요.`}</p>`;
+  $('#rows').innerHTML=(L.map(row).join('')||`<p class="none">${q?`찾는 ${o?'공고가':'공모전이'} 없어요.<br>다른 단어로 검색해 보세요.`:o?'지금은 모아 둔 공고가 없어요.':f?'아직 담아 둔 공모전이 없어요.<br>목록에서 별을 누르면 여기에 모여요.':`이 달에 마감하는 ${field==='전체'?'':field==='기타'?'기타 분야 ':field+' '}공모전이 아직 없어요.`}</p>`)+more;
 }
 
 // 한눈에 보기: 주 단위로 빈칸 없이 이어서 채운다. 이번 달은 이번 주부터 시작하고, 남은 주가 적으면 다음 달 끝까지 보여 준다
@@ -81,6 +84,7 @@ function drawWall(){
   $('#big .ymt').innerHTML=wide?`<i>${y}년 </i>${m}월 · ${+wide.slice(5)}월`:`${y}년 ${m}월`;
 }
 function draw(){
+  const S=view==='big'?all:src();last=S.length?S[S.length-1].end.slice(0,7):thisM;if(ym>last)ym=last;
   const [y,m]=span(ym);
   $$('.ymt').forEach(e=>e.textContent=`${y}년 ${m}월`);
   $$('[data-go="-1"]').forEach(b=>b.disabled=ym<=thisM);$$('[data-go="1"]').forEach(b=>b.disabled=ym>=last);
@@ -89,12 +93,12 @@ function draw(){
 }
 
 // 창 열고 닫기는 주소의 # 뒤로 정해서, 폰의 뒤로 가기로도 닫힌다
-const seen=new Set();
+const seen=new Set();let carry=false;   // carry: 검색어를 들고 다른 칸으로 넘어간다
 function route(){
   const h=location.hash.slice(1),was=view+tab;
-  view=h==='all'?'big':h==='calendar'||h==='favorites'?'cal':'home';
-  if(view==='cal'&&tab!==h){tab=h;day='';$('#q').value=''}
-  document.body.dataset.view=view;seen.add(view);
+  view=h==='all'?'big':['calendar','etc','favorites'].includes(h)?'cal':'home';
+  if(view==='cal'&&tab!==h){tab=h;day='';if(!carry)$('#q').value=''}carry=false;
+  document.body.dataset.view=view;document.body.dataset.tab=tab;seen.add(view);
   $$('dialog[open]').forEach(d=>d.close());menu(false);
   $$('[data-tab]').forEach(a=>a.toggleAttribute('aria-current',a.dataset.tab===tab));
   tasks();
@@ -138,6 +142,7 @@ $$('.fields').forEach(e=>e.onclick=v=>{const b=v.target.closest('button');if(!b)
 document.addEventListener('click',e=>{
   const s=e.target.closest('[data-fav]');
   if(s){const id=s.dataset.fav;fav.has(id)?fav.delete(id):fav.add(id);keep();$$(`[data-fav="${CSS.escape(id)}"]`).forEach(x=>x.setAttribute('aria-pressed',fav.has(id)));if(tab==='favorites'&&view==='cal'){if(day&&!pool().some(c=>c.end===day))day='';draw()}return}
+  if(e.target.closest('.more a'))carry=true;
   if(e.target.closest('#start'))return menu($('#menu').hidden);
   if(e.target.closest('#menu a')||!e.target.closest('#menu'))menu(false);
   if(e.target.closest('[data-close]')||e.target.matches('dialog'))e.target.closest('dialog').close();
@@ -153,8 +158,7 @@ const tick=()=>$('#clock').textContent=kst({hour:'numeric',minute:'2-digit',hour
 route();
 
 fetch('data/contests.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
-  all=d.items.filter(c=>c.end>=today).sort((a,b)=>a.end<b.end?-1:a.end>b.end?1:b.pop-a.pop);ready=true;
-  last=all.length?all[all.length-1].end.slice(0,7):thisM;
+  const live=d.items.filter(c=>c.end>=today).sort(byEnd);all=live.filter(c=>!c.etc);etc=live.filter(c=>c.etc);ready=true;
   const [dd,tt]=d.updated.split(' ');$$('.when').forEach(e=>e.textContent=`${dd.replaceAll('-','.')} ${tt} 확인`);
   const wk=all.filter(c=>left(c.end)<=7).length;
   if(wk)$('#alert-t').innerHTML=`일주일 안에 마감하는<br>공모전이 <b>${wk}개</b> 있어요.`;else $('#alert')?.remove();
