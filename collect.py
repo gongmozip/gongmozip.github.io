@@ -1,0 +1,334 @@
+# 링커리어, 씽굿에서 접수 중인 공모전을 모아 site/data/contests.json 과 작은 포스터를 만든다.
+# 매일 한 번 실행. 이미 아는 공고의 상세 화면과 포스터는 다시 받지 않는다.
+# 한쪽 사이트가 실패하면 그쪽은 어제 자료를 그대로 쓴다. 둘 다 실패하면 파일을 건드리지 않고 오류로 끝낸다.
+import html, io, json, re, sys, time, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from difflib import SequenceMatcher
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent
+SITE = ROOT / 'site'
+DATA = SITE / 'data' / 'contests.json'
+POSTERS = SITE / 'posters'
+KST = timezone(timedelta(hours=9))
+NOW = datetime.now(KST)
+TODAY = NOW.strftime('%Y-%m-%d')
+HORIZON = (NOW + timedelta(days=200)).strftime('%Y-%m-%d')  # 이보다 먼 상시 모집은 달력에 넣지 않는다
+UA = {'User-Agent': 'Mozilla/5.0 (compatible; contest-calendar/1.0)'}
+CACHE = ROOT / 'cache.json'                        # 합치기 전 원자료
+LK_MAX, LK_WAIT = 400, 1.2                          # 하루에 새로 열 공고 수, 사이 쉬는 초
+LK = 'https://linkareer.com'
+TC = 'https://www.thinkcontest.com'
+
+# 화면에 보일 분야 여섯 개로 묶는다
+FIELDS = [
+    ('영상·사진', r'영상|사진|UCC|숏폼'),
+    ('디자인', r'디자인|미술|공예|캐릭터|만화|웹툰|건축'),
+    ('기획·마케팅', r'기획|아이디어|광고|마케팅|네이밍|슬로건|창업'),
+    ('글·논문', r'문학|수기|논문|학술|시나리오|리포트'),
+    ('IT·과학', r'게임|소프트웨어|과학|공학|IT|데이터'),
+]
+TC_FIELD = dict(zip([f'CCFD{i:03}' for i in range(1, 19)],
+    '건축 게임/소프트웨어 과학 광고/마케팅 기획/아이디어 네이밍/슬로건 논문 대회 디자인 만화/캐릭터 문학/수기 미술 사진 영상/UCC 음악 이벤트 취업/창업 해외'.split()))
+TC_TARGET = {1: '어린이', 2: '초등학생', 3: '중학생', 4: '고등학생', 5: '청소년', 6: '대학생', 7: '대학원생',
+             8: '일반인', 9: '기업', 10: '누구나', 11: '지역 제한'}
+TC_SIZE = {'AWSZ001': '1억 원 이상', 'AWSZ002': '5천만 원 이상', 'AWSZ003': '3천만 원 이상',
+           'AWSZ004': '1천만 원 이상', 'AWSZ005': '1천만 원 미만'}
+
+
+def get(url, body=None, tries=3):
+    head = dict(UA)
+    if body is not None:
+        body = json.dumps(body).encode()
+        head.update({'Content-Type': 'application/json; charset=utf-8', 'X-Requested-With': 'XMLHttpRequest'})
+    for n in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, body, head), timeout=25) as r:
+                return r.read()
+        except Exception:
+            if n == tries - 1:
+                raise
+            time.sleep(1.5 * (n + 1))
+
+
+def clean(s):
+    s = re.sub(r'[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200D\uFEFF]', '', html.unescape(s or ''))   # 제목 앞 그림 문자는 뺀다
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def fields_of(names):
+    joined = ' '.join(names)
+    return [f for f, pat in FIELDS if re.search(pat, joined)] or ['기타']
+
+
+def won_text(man):
+    if man >= 10000:
+        rest = man % 10000
+        return f'{man // 10000}억' + (f' {rest:,}만' if rest else '') + ' 원'
+    return f'{man:,}만 원'
+
+
+def won_parse(s):
+    """'1억 2천만원', '1,000만원', '40만원 상당', '5000000원' → 만 원 단위 숫자. 모르면 0"""
+    s = re.sub(r'[,\s]', '', s or '')
+    if re.search(r'달러|크레딧|포인트|\$', s) and '만원' not in s:
+        return 0
+    if m := re.match(r'(\d{5,})$', s):                    # 숫자만 적힌 경우는 원 단위
+        return int(m[1]) // 10000
+    s = re.sub(r'(^|[^0-9])(일?)천만', r'\g<1>1천만', s)
+    m = re.search(r'(?:(\d+(?:\.\d+)?)억)?(?:(\d+)천)?(?:(\d+)백)?(\d+)?만원?|(\d+(?:\.\d+)?)억|(\d{5,})원', s)
+    if not m:
+        return 0
+    if m[6]:
+        return int(m[6]) // 10000
+    if m[5]:
+        return int(float(m[5]) * 10000)
+    return int(float(m[1] or 0) * 10000 + int(m[2] or 0) * 1000 + int(m[3] or 0) * 100 + int(m[4] or 0))
+
+
+def day(ms):
+    return datetime.fromtimestamp(ms / 1000, KST).strftime('%Y-%m-%d') if ms else None
+
+
+def next_data(page):
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page.decode('utf8'), re.S)
+    return json.loads(m[1])['props']['pageProps']['__APOLLO_STATE__']
+
+
+# ── 링커리어 ─────────────────────────────────────────────
+def linkareer(old):
+    listed = {}
+    for page in range(1, 40):
+        st = next_data(get(f'{LK}/list/contest?filterBy_activityTypeID=3&filterBy_status=OPEN'
+                           f'&orderBy_direction=DESC&orderBy_field=CREATED_AT&page={page}'))
+        root = next(v for k, v in st['ROOT_QUERY'].items() if k.startswith('activities('))
+        nodes = [st[n['__ref']] for n in root['nodes']]
+        listed.update({n['id']: {**n, 'thumb': (st.get((n.get('thumbnailImage') or {}).get('__ref')) or {}).get('url')} for n in nodes})
+        if len(nodes) < 20 or len(listed) >= root['totalCount']:
+            break
+        time.sleep(.3)
+
+    def basic(a):          # 상세를 못 열었을 때: 목록에 있는 것만. thin 표시가 있으면 다음에 다시 연다
+        if not a['recruitCloseAt']:
+            return None
+        return dict(id='lk' + a['id'], src='링커리어', url=f"{LK}/activity/{a['id']}", title=clean(a['title']),
+                    host=clean(a['organizationName']), who=[], man=0, prize='', start='', end=day(a['recruitCloseAt']),
+                    field=fields_of([a['title']]), pop=a['scrapCount'], poster_src=a.get('thumb'), thin=True)
+
+    def detail(a):
+        prev = old.get('lk' + a['id'])
+        end = datetime.fromtimestamp(a['recruitCloseAt'] / 1000, KST).strftime('%Y-%m-%d') if a['recruitCloseAt'] else None
+        if not end:
+            return None
+        if prev and not prev.get('thin') and prev['end'] == end and prev['title'] == clean(a['title']):
+            return {**prev, 'pop': a['scrapCount']}
+        st = next_data(get(f"{LK}/activity/{a['id']}"))
+        d = st['Activity:' + a['id']]
+        names = lambda key: [clean(st[r['__ref']]['name']) for r in d.get(key) or []]
+        who = [{'대상 제한 없음': '누구나'}.get(t, t) for t in names('targets')]
+        man = int(d.get('tenThousandUnitOfReward') or 0)
+        start = d.get('recruitStartAt')
+        poster = next((st[f['__ref']]['url'] for f in d.get('files') or []
+                       if st[st[f['__ref']]['type']['__ref']]['name'] == '포스터'), None)
+        if not poster and d.get('thumbnailImage'):
+            poster = st[d['thumbnailImage']['__ref']]['url']
+        return dict(id='lk' + a['id'], src='링커리어', url=f"{LK}/activity/{a['id']}", title=clean(a['title']),
+                    host=clean(a['organizationName']), who=who, man=man, prize=won_text(man) if man else '',
+                    start=datetime.fromtimestamp(start / 1000, KST).strftime('%Y-%m-%d') if start else '',
+                    end=end, field=fields_of(names('categories')), pop=a['scrapCount'], poster_src=poster)
+
+    # 새 공고만 한 번에 하나씩, 쉬어 가며 연다. 잇달아 막히면 그날은 그만두고 나머지는 다음 날 이어서 받는다.
+    # 마감이 가까운 것부터 읽고, 읽는 대로 cache.json 에 저장한다.
+    out, blocked, opened = [], 0, 0
+    for a in sorted(listed.values(), key=lambda a: a['recruitCloseAt'] or 9e15):
+        prev = old.get('lk' + a['id'])
+        fresh = prev and not prev.get('thin') and prev['title'] == clean(a['title']) and prev['end'] == day(a['recruitCloseAt'])
+        if not fresh and (blocked >= 3 or opened >= LK_MAX):
+            if c := prev or basic(a):
+                out.append(c)
+            continue
+        try:
+            c = detail(a)
+            blocked = 0
+        except Exception as e:
+            print('상세 실패', a['id'], type(e).__name__, e)
+            blocked += 1
+            c = prev or basic(a)
+            time.sleep(4)
+        if c:
+            out.append(c)
+        if not fresh:
+            opened += 1
+            time.sleep(LK_WAIT)
+            if c and c is not prev:
+                old[c['id']] = c
+                CACHE.write_text(json.dumps(list(old.values()), ensure_ascii=False, indent=0), 'utf8')
+    print('링커리어 새로 연 공고', opened, '목록', len(listed), '막힘' if blocked >= 3 else '')
+    return out
+
+
+# ── 씽굿 ────────────────────────────────────────────────
+def thinkgood(old):
+    out = {}
+
+    def page(n):
+        return json.loads(get(TC + '/thinkgood/user/contest/subList.do', dict(
+            currentPageNo=n, recordsPerPage=10, searchStatus='Y', sidx='d_day', sord='DESC',
+            contest_field='', host_organ='', enter_qualified='', award_size='')))['listJsonData'] or []
+
+    done = False
+    for first in range(1, 100, 3):
+        with ThreadPoolExecutor(3) as ex:
+            rows = [r for p in ex.map(page, range(first, first + 3)) for r in p]
+        for r in rows:
+            if r['process'] == 'END':
+                done = True
+                continue
+            if r['reg_type'] != 'contest' or not r['finish_dt']:
+                continue
+            codes = [int(c[-3:]) for c in (r['enter_qualified'] or '').split(',') if c]
+            who = ['누구나'] if 10 in codes or set(range(1, 9)) <= set(codes) else [TC_TARGET[c] for c in codes if c in TC_TARGET]
+            raw = clean(r['prize_money'])
+            man = won_parse(raw)
+            out[r['contest_pk']] = dict(
+                id=f"tc{r['contest_pk']}", src='씽굿', title=clean(r['program_nm']), host=clean(r['host_company']),
+                url=f"{TC}/thinkgood/user/contest/view.do?contest_pk={r['contest_pk']}",
+                who=who, man=man, prize=won_text(man) if man else TC_SIZE.get(r['award_size'], ''),
+                start=(r['accept_dt'] or '')[:10], end=r['finish_dt'][:10],
+                field=fields_of([TC_FIELD.get(c, '') for c in (r['contest_field'] or '').split(',')]),
+                pop=(r['hit'] or 0) // 40,
+                poster_src=f"{TC}/thinkgood/common/display.do?filepath={r['poster_path']}&filename={r['poster_name']}&filegubun=poster"
+                if r['poster_name'] else None)
+        if done or not rows:
+            break
+    return list(out.values())
+
+
+# ── 정리 ────────────────────────────────────────────────
+def key(title):
+    t = re.sub(r'\[[^\]]*\]|\([^)]*\)|〈|〉|20\d\d년?|제?\s*\d+\s*회|공모전|작품\s*공모|공모$', '', title)
+    return re.sub(r'[^0-9a-z가-힣]', '', t.lower())
+
+
+def same_host(a, b):
+    a, b = (re.sub(r'\(주\)|㈜|주식회사|재단법인|\(LH\)|\s', '', x) for x in (a, b))
+    return len(a) > 1 and a == b
+
+
+def same(a, b):
+    x, y = key(a['title']), key(b['title'])
+    if min(len(x), len(y)) < 4:
+        return x == y
+    alike, other = SequenceMatcher(None, x, y).ratio(), a['src'] != b['src']
+    host = same_host(a['host'], b['host'])
+    return (alike > .84 or other and (x in y or y in x) or other and host and alike > .62
+            or bool(other and host and a['man'] and a['man'] == b['man'] and a['start'] == b['start']))
+
+
+def merge(items):
+    """같은 공모전이 두 사이트에 다 있으면 하나로. 정보가 빈 칸은 서로 채운다."""
+    kept = []
+    for c in sorted(items, key=lambda c: c['src'] != '링커리어'):
+        twin = next((o for o in kept if o['end'] == c['end'] and same(o, c)), None)
+        if twin:
+            for f in ('prize', 'man', 'who', 'start', 'poster_src'):
+                twin[f] = twin[f] or c[f]
+        else:
+            kept.append(dict(c))
+    return kept
+
+
+def poster(c):
+    """세로 480px 안쪽의 작은 webp. 실패하면 포스터 없이 보여 준다."""
+    path = POSTERS / f"{c['id']}.webp"
+    if not path.exists() and c['poster_src']:
+        try:
+            im = Image.open(io.BytesIO(get(c['poster_src'], tries=2)))
+            im = im.convert('RGBA')
+            bg = Image.new('RGB', im.size, 'white')
+            bg.paste(im, mask=im.split()[3])
+            if bg.height > bg.width * 1.6:         # 아주 긴 안내 그림은 윗부분만
+                bg = bg.crop((0, 0, bg.width, int(bg.width * 1.414)))
+            bg.thumbnail((340, 480), Image.LANCZOS)
+            bg.save(path, 'WEBP', quality=72, method=5)
+        except Exception as e:
+            print('포스터 실패', c['id'], type(e).__name__)
+    c['img'] = path.exists()
+
+
+def shape(c):
+    """포스터 윗부분의 밝기 모양을 256칸 0과 1로. 같은 포스터인지 견줄 때 쓴다."""
+    im = Image.open(POSTERS / f"{c['id']}.webp").convert('L')
+    im = im.crop((0, 0, im.width, min(im.height, int(im.width * 1.2)))).resize((17, 16), Image.LANCZOS)
+    px = im.tobytes()
+    return [px[y * 17 + x + 1] > px[y * 17 + x] for y in range(16) for x in range(16)]
+
+
+def merge_posters(live):
+    """제목은 다르게 적혔어도 포스터와 마감일이 같으면 같은 공모전이다."""
+    kept, marks = [], {}
+    for c in live:
+        m = shape(c) if c['img'] else []
+        # 거의 빈 그림(40칸 미만)은 서로 닮아 보이므로 견주지 않는다
+        twin = next((o for o in kept if sum(m) > 40 and o['end'] == c['end'] and marks[o['id']]
+                     and sum(x != y for x, y in zip(m, marks[o['id']])) <= 12), None)
+        if twin:
+            for f in ('prize', 'man', 'who', 'start'):
+                twin[f] = twin[f] or c[f]
+        else:
+            kept.append(c)
+            marks[c['id']] = m if sum(m) > 40 else []
+    return kept
+
+
+def main():
+    POSTERS.mkdir(parents=True, exist_ok=True)
+    DATA.parent.mkdir(parents=True, exist_ok=True)
+    old = {c['id']: c for c in json.loads(CACHE.read_text('utf8'))} if CACHE.exists() else {}
+    items, failed = [], []
+    for name, fn, pre in (('링커리어', linkareer, 'lk'), ('씽굿', thinkgood, 'tc')):
+        before = [c for i, c in old.items() if i.startswith(pre)]
+        if '--다시정리' in sys.argv:       # 새로 받지 않고 지난 자료로 화면 자료만 다시 만든다
+            items += before
+            continue
+        try:
+            got = fn(old)
+            # 갑자기 반의반으로 줄면 사이트 모양이 바뀐 것으로 보고 어제 자료를 지킨다
+            if len(got) < max(1, len(before) // 4):
+                raise RuntimeError(f'{len(got)}개뿐')
+        except Exception as e:
+            print(f'{name} 실패: {type(e).__name__} {e} → 지난 자료 {len(before)}개 사용')
+            failed.append(name)
+            got = before
+        print(name, len(got))
+        items += got
+    if len(failed) == 2:
+        sys.exit('두 사이트 모두 실패해서 아무것도 바꾸지 않았습니다.')
+    CACHE.write_text(json.dumps(items, ensure_ascii=False, indent=0), 'utf8')
+
+    live = [c for c in merge(items) if TODAY <= c['end'] <= HORIZON and '오디션' not in c['title']]
+    # 대학생이 낼 수 있는 것만. 대상이 비어 있으면 남긴다
+    ok = {'누구나', '대학생', '대학원생', '일반인'}
+    live = [c for c in live if not c['who'] or ok & set(c['who']) or any('대학' in w for w in c['who'])]
+    with ThreadPoolExecutor(6) as ex:
+        list(ex.map(poster, live))
+    live = merge_posters(live)
+    for c in live:             # 주최 칸에 모은 사이트 이름만 적힌 공고는 비워 둔다
+        c['host'] = '' if c['host'].strip() in ('링커리어', '씽굿') else c['host']
+    live.sort(key=lambda c: (c['end'], -c['pop']))
+    names = {c['id'] for c in live}
+    for f in POSTERS.glob('*.webp'):
+        if f.stem not in names:
+            f.unlink()
+    # 새로 받지 않았으면 화면의 확인 시각도 그대로 둔다
+    when = json.loads(DATA.read_text('utf8'))['updated'] if '--다시정리' in sys.argv and DATA.exists() else NOW.strftime('%Y-%m-%d %H:%M')
+    DATA.write_text(json.dumps(dict(updated=when, stale=failed,
+        items=[{k: v for k, v in c.items() if k not in ('poster_src', 'thin')} for c in live]), ensure_ascii=False, separators=(',', ':')), 'utf8')
+    print('화면에 올릴 공모전', len(live), '포스터 없음', sum(not c['img'] for c in live), '상금 모름', sum(not c['prize'] for c in live))
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>석사탕.zip | 공모전 달력과 청년 혜택</title>
+<meta name="description" content="공고는 제가 읽어볼게요 :) 접수 중인 공모전을 마감일 달력으로 모았어요.">
+<meta name="theme-color" content="#1560c4">
+<meta property="og:title" content="석사탕.zip">
+<meta property="og:description" content="공고는 제가 읽어볼게요 :) 공모전 달력과 12월 청년 혜택">
+<meta property="og:image" content="https://gongmozip.github.io/a/share.jpg">
+<meta property="og:url" content="https://gongmozip.github.io/">
+<link rel="icon" href="a/icon.png">
+<link rel="apple-touch-icon" href="a/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-view="home">
+<div class="sky" aria-hidden="true"></div>
+<main class="desk">
+
+  <section class="win home" aria-labelledby="t-home">
+    <header class="bar"><img src="a/pc.svg" alt=""><h2 id="t-home">석사탕.zip</h2><button class="cap" id="help" aria-label="이 사이트 안내">?</button></header>
+    <div class="paper">
+      <h1><img src="a/candy.svg" alt="">석사탕<img class="spark" src="a/spark.svg" alt=""></h1>
+      <p>공고는 제가 읽어볼게요 :)</p>
+      <div class="folders">
+        <a href="#calendar"><img src="a/folder-calendar.svg" alt="">공모전 달력</a>
+        <a href="https://gongmozip-benefits.blondescarf258.chatgpt.site/"><img src="a/folder-coin.svg" alt="">12월 청년 혜택</a>
+      </div>
+    </div>
+    <div class="pair">
+      <a class="btn" href="#favorites"><img src="a/star.svg" alt="">즐겨찾기</a>
+      <a class="btn" href="https://www.instagram.com/gongmo.zip.daily/"><img src="a/camera.svg" alt="">Instagram</a>
+    </div>
+  </section>
+
+  <aside class="side" aria-label="마감 소식">
+    <section class="win alert" id="alert">
+      <header class="bar"><h2>마감 알림</h2><button class="cap x" id="alert-x" aria-label="닫기"></button></header>
+      <p id="alert-t">마감을 세는 중이에요.</p>
+      <div class="pair"><button class="btn" id="later">나중에</button><a class="btn go" href="#calendar">달력 열기</a></div>
+    </section>
+    <section class="win soon" id="soon">
+      <header class="bar"><h2>곧 마감</h2><a href="#all">전부 보기</a></header>
+      <div class="paper two" id="soon-l"></div>
+    </section>
+  </aside>
+
+  <section class="win app cal" id="cal" aria-labelledby="t-cal">
+    <header class="bar"><img src="a/calendar.svg" alt=""><h2 id="t-cal">공모전 달력.exe</h2><a class="cap min" href="#" aria-label="최소화"></a><button class="cap max" aria-label="크게 보기" aria-pressed="false"></button><a class="cap x" href="#" aria-label="닫기"></a></header>
+    <nav class="tabs">
+      <a class="btn" href="#calendar" data-tab="calendar"><img src="a/calendar.svg" alt="">공모전</a>
+      <a class="btn" href="#favorites" data-tab="favorites"><img src="a/star.svg" alt="">즐겨찾기</a>
+      <a class="btn end" href="https://gongmozip-benefits.blondescarf258.chatgpt.site/"><img src="a/folder.svg" alt="">12월 청년 지원금</a>
+    </nav>
+    <div class="cols">
+      <div class="left">
+        <div class="ym"><button class="btn sq" data-go="-1" aria-label="이전 달">‹</button><h3 class="ymt" aria-live="polite"></h3><button class="btn sq" data-go="1" aria-label="다음 달">›</button></div>
+        <div class="paper mini"><div class="week" aria-hidden="true"><i>일</i><i>월</i><i>화</i><i>수</i><i>목</i><i>금</i><i>토</i></div><div class="days" id="mini"></div></div>
+        <div class="under"><span>마감 공고 수</span><button class="btn" id="now">오늘</button></div>
+        <a class="btn glance" href="#all"><span class="fan" id="fan" aria-hidden="true"></span><span>공모전 한눈에 보기</span></a>
+      </div>
+      <div class="right">
+        <div class="find"><h3 id="lt" aria-live="polite"></h3><button class="btn" id="clear" hidden>전체 보기</button><input type="search" id="q" placeholder="공모전 검색" aria-label="공모전 검색" enterkeyhint="search" autocomplete="off"></div>
+        <div class="paper rows" id="rows" tabindex="-1"></div>
+      </div>
+    </div>
+    <footer class="status"><span class="when"></span></footer>
+  </section>
+
+  <section class="win app big" id="big" aria-labelledby="t-big">
+    <header class="bar"><img src="a/calendar.svg" alt=""><h2 id="t-big">공모전 한눈에 보기.exe</h2><a class="cap min" href="#" aria-label="최소화"></a><button class="cap max" aria-label="크게 보기" aria-pressed="false"></button><a class="cap x" href="#calendar" aria-label="닫기"></a></header>
+    <div class="ym"><button class="btn sq" data-go="-1" aria-label="이전 달">‹</button><h3 class="ymt"></h3><button class="btn sq" data-go="1" aria-label="다음 달">›</button><a class="btn end" href="#calendar"><img src="a/calendar.svg" alt="">목록으로 보기</a></div>
+    <div class="fields" id="fields" role="group" aria-label="분야"></div>
+    <div class="paper wall"><div class="week" aria-hidden="true"><i>일</i><i>월</i><i>화</i><i>수</i><i>목</i><i>금</i><i>토</i></div><div id="wall"></div></div>
+    <footer class="status"><span class="when"></span></footer>
+  </section>
+</main>
+
+<nav class="task" aria-label="작업 표시줄">
+  <button class="btn" id="start" aria-expanded="false" aria-controls="menu"><img src="a/pc.svg" alt="">시작</button>
+  <a class="btn" href="#calendar" data-task="cal"><img src="a/calendar.svg" alt=""><span>공모전 달력</span></a>
+  <a class="btn" href="#all" data-task="big" hidden><img src="a/calendar.svg" alt=""><span>한눈에 보기</span></a>
+  <button class="btn" data-task="day" hidden><img src="a/calendar.svg" alt=""><span></span></button>
+  <time id="clock"></time>
+</nav>
+<div class="win menu" id="menu" hidden>
+  <a href="#"><img src="a/pc.svg" alt="">첫 화면</a>
+  <a href="#calendar"><img src="a/calendar.svg" alt="">공모전 달력</a>
+  <a href="#all"><img src="a/calendar.svg" alt="">공모전 한눈에 보기</a>
+  <a href="#favorites"><img src="a/star.svg" alt="">즐겨찾기</a>
+  <a href="https://gongmozip-benefits.blondescarf258.chatgpt.site/"><img src="a/folder.svg" alt="">12월 청년 혜택</a>
+  <a href="https://www.instagram.com/gongmo.zip.daily/"><img src="a/camera.svg" alt="">Instagram</a>
+</div>
+
+<dialog class="win" id="dayd" aria-labelledby="dayt"><header class="bar"><h2 id="dayt"></h2><button class="cap min" id="daymin" aria-label="최소화"></button><button class="cap x" data-close aria-label="닫기"></button></header><div class="paper rows" id="dayl" tabindex="-1"></div></dialog>
+<dialog class="win" id="helpd" aria-labelledby="helpt"><header class="bar"><h2 id="helpt">안내</h2><button class="cap x" data-close aria-label="닫기"></button></header>
+  <div class="note"><p>접수 중인 공모전을 매일 오전에 새로 모아요. 제목을 누르면 원래 공고로 이동해요.</p><p>지원하기 전에 주최 측 공고를 꼭 한 번 더 확인해 주세요.</p><p>즐겨찾기는 지금 쓰는 기기에만 저장돼요.</p></div>
+  <div class="pair one"><button class="btn" data-close>확인</button></div></dialog>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+// 날짜는 보는 사람의 위치와 상관없이 한국 시간 기준
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const kst=o=>new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',...o}).format(new Date());
+const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(new Date()),thisM=today.slice(0,7);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const pad=n=>String(n).padStart(2,'0');
+const left=d=>Math.round((Date.parse(d)-Date.parse(today))/864e5);
+const dl=d=>left(d)?'D-'+left(d):'오늘 마감';
+const dot=d=>d.slice(5).replace('-','.');
+const kday=d=>{const [,m,a]=d.split('-').map(Number);return `${m}월 ${a}일`};
+const shift=(s,n)=>{const [y,m]=s.split('-').map(Number),t=new Date(Date.UTC(y,m-1+n,1));return t.getUTCFullYear()+'-'+pad(t.getUTCMonth()+1)};
+const who=c=>{
+  if(!c.who.length)return '';
+  if(c.who.includes('누구나'))return '전 국민';
+  const has=x=>c.who.some(w=>w.includes(x)),r=[];
+  if(has('대학생')&&has('대학원생'))r.push('대학(원)생');else if(has('대학생'))r.push('대학생');else if(has('대학원생'))r.push('대학원생');
+  c.who.forEach(w=>{if(!w.includes('대학')&&!['어린이','초등학생','중학생','고등학생','청소년'].includes(w))r.push(w)});
+  if(['중학생','고등학생','청소년'].some(has))r.push('청소년');
+  return r.join(' · ');
+};
+
+const FIELDS=['전체','영상·사진','디자인','기획·마케팅','글·논문','IT·과학','기타'];
+let all=[],ym=thisM,last=thisM,day='',field='전체',view='home',tab='calendar',ready=false,failed=false;
+
+// 즐겨찾기는 이 기기에만 저장한다. 저장이 막힌 브라우저에서도 화면은 그대로 돈다
+let fav=new Set();
+try{fav=new Set(JSON.parse(localStorage.getItem('fav')||'[]'))}catch{}
+const keep=()=>{try{localStorage.setItem('fav',JSON.stringify([...fav]))}catch{}};
+
+const row=c=>{
+  const w=who(c),none=!w&&!c.prize;
+  return `<article class="row"><span class="pic">${c.img?`<img src="posters/${c.id}.webp" alt="" loading="lazy">`:''}</span><div>
+<p class="top"><b class="dd">${dl(c.end)}</b>${esc(c.host)}</p>
+<h4><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a></h4>
+${none?'<p class="unk">대상·상금은 공고에서 확인</p>':`<p class="${w?'':'unk'}">${w?esc(w):'대상은 공고에서 확인'}</p><p class="${c.prize?'won':'unk'}">${c.prize?'상금 '+esc(c.prize):'상금은 공고에서 확인'}</p>`}
+<p class="per">${c.start?dot(c.start)+' ~ '+dot(c.end):dot(c.end)+'까지'}</p></div>
+<button class="fav" data-fav="${c.id}" aria-pressed="${fav.has(c.id)}" aria-label="${esc(c.title)} 즐겨찾기"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.7 6.500 7 .5-5.400 4.500 1.700 6.800L12 17.200l-6 3.700 1.700-6.800L2.300 9.600l7-.5z"/></svg></button></article>`;
+};
+const pool=()=>tab==='favorites'?all.filter(c=>fav.has(c.id)):all;
+const group=L=>{const by={};L.forEach(c=>(by[c.end]??=[]).push(c));return by};
+const span=s=>{const [y,m]=s.split('-').map(Number);return [y,m,new Date(Date.UTC(y,m-1,1)).getUTCDay(),new Date(Date.UTC(y,m,0)).getUTCDate()]};
+
+function drawMini(){
+  const by=group(pool()),[,m,first,n]=span(ym);let h='<i></i>'.repeat(first);
+  for(let d=1;d<=n;d++){
+    const k=`${ym}-${pad(d)}`,c=(by[k]||[]).length,w=(first+d-1)%7,cls=[w===0&&'sun',w===6&&'sat',k===today&&'now'].filter(Boolean).join(' ');
+    h+=c?`<button class="${cls}" data-d="${k}" aria-pressed="${k===day}" aria-label="${m}월 ${d}일 마감 ${c}건"><span>${d}</span><b>${c}</b></button>`:`<span class="${cls}"><span>${d}</span></span>`;
+  }
+  $('#mini').innerHTML=h;
+}
+function drawList(){
+  const q=$('#q').value.trim().toLowerCase(),f=tab==='favorites';let L=pool(),t;
+  if(q){L=L.filter(c=>q.split(/\s+/).every(w=>(c.title+' '+c.host).toLowerCase().includes(w)));t=`검색 결과 ${L.length}건`}
+  else if(day){L=L.filter(c=>c.end===day);t=`${kday(day)} 마감 ${L.length}건`}
+  else if(f)t=`즐겨찾기 ${L.length}건`;
+  else{L=L.filter(c=>c.end.startsWith(ym));t=`${+ym.slice(5)}월 마감 ${L.length}건`}
+  $('#clear').hidden=!day||!!q;
+  if(!ready){$('#lt').textContent=failed?'':'불러오는 중';$('#rows').innerHTML=failed?'<p class="none">목록을 불러오지 못했어요.<br>새로고침해 주세요.</p>':'';return}
+  $('#lt').textContent=t;
+  $('#rows').innerHTML=L.map(row).join('')||`<p class="none">${q?'찾는 공모전이 없어요.<br>다른 단어로 검색해 보세요.':f?'아직 담아 둔 공모전이 없어요.<br>목록에서 별을 누르면 여기에 모여요.':'이 달에 마감하는 공모전이 아직 없어요.'}</p>`;
+}
+
+// 한눈에 보기: 이번 달은 지난 주를 접고, 남은 주가 두 줄 이하면 다음 달까지 이어서 보여 준다
+function wall(s,by){
+  const [,m,first,n]=span(s);let from=1;
+  if(s===thisM){const t=+today.slice(8);from=Math.max(1,t-(first+t-1)%7)}
+  const gap=(first+from-1)%7;let h='<i></i>'.repeat(gap);
+  for(let d=from;d<=n;d++){
+    const k=`${s}-${pad(d)}`,L=(by[k]||[]).slice().sort((a,b)=>b.img-a.img||b.pop-a.pop),w=(first+d-1)%7;
+    const cls=[w===0&&'sun',w===6&&'sat',k===today&&'now',k<today&&'past'].filter(Boolean).join(' ');
+    h+=L.length?`<button class="${cls}" data-d="${k}" aria-label="${m}월 ${d}일 마감 ${L.length}건"><span>${d}</span><span class="ps">${L.filter(c=>c.img).slice(0,3).map(c=>`<img src="posters/${c.id}.webp" alt="" loading="lazy">`).join('')}</span><b>${L.length}건</b></button>`:`<span class="${cls}"><span>${d}</span></span>`;
+  }
+  h+='<i></i>'.repeat((7-(gap+n-from+1)%7)%7);
+  return [`<div class="days">${h}</div>`,Math.ceil((gap+n-from+1)/7)];
+}
+function drawWall(){
+  const by=group(all.filter(c=>field==='전체'||c.field.includes(field)));
+  let [h,rows]=wall(ym,by);
+  if(rows<3&&ym<last){const x=shift(ym,1),[y,m]=span(x);h+=`<h3>${y}년 ${m}월</h3>`+wall(x,by)[0]}
+  $('#wall').innerHTML=h;
+}
+function draw(){
+  const [y,m]=span(ym);
+  $$('.ymt').forEach(e=>e.textContent=`${y}년 ${m}월`);
+  $$('[data-go="-1"]').forEach(b=>b.disabled=ym<=thisM);$$('[data-go="1"]').forEach(b=>b.disabled=ym>=last);
+  if(view==='cal'){drawMini();drawList()}
+  if(view==='big')drawWall();
+}
+
+// 창 열고 닫기는 주소의 # 뒤로 정해서, 폰의 뒤로 가기로도 닫힌다
+const seen=new Set();
+function route(){
+  const h=location.hash.slice(1),was=view+tab;
+  view=h==='all'?'big':h==='calendar'||h==='favorites'?'cal':'home';
+  if(view==='cal'&&tab!==h){tab=h;day='';$('#q').value=''}
+  document.body.dataset.view=view;seen.add(view);
+  $$('dialog[open]').forEach(d=>d.close());menu(false);
+  $$('[data-tab]').forEach(a=>a.toggleAttribute('aria-current',a.dataset.tab===tab));
+  tasks();
+  draw();if(was!==view+tab){scrollTo(0,0);$('#rows').scrollTop=0}
+}
+function menu(on){$('#menu').hidden=!on;$('#start').setAttribute('aria-expanded',on)}
+// 날짜 창은 최소화하면 작업 표시줄에 남고, 거기서 누르면 보던 자리 그대로 다시 열린다
+let dayw=null;   // {k:날짜, f:분야, top:보던 자리, min:최소화}
+function openDay(k){dayw={k,f:field,top:0};showDay()}
+function showDay(){
+  const {k,f,top}=dayw,L=all.filter(c=>c.end===k&&(f==='전체'||c.field.includes(f)));dayw.min=false;
+  $('#dayt').textContent=`${kday(k)} 마감 ${L.length}건`;$('#dayl').innerHTML=L.map(row).join('');
+  if(!$('#dayd').open)$('#dayd').showModal();$('#dayl').scrollTop=top;tasks();
+}
+function tasks(){
+  $$('[data-task]').forEach(a=>{const t=a.dataset.task;a.toggleAttribute('aria-current',t==='day'?!!dayw&&!dayw.min:t===view);
+    if(t==='big')a.hidden=!seen.has('big');
+    if(t==='day'){a.hidden=!dayw;if(dayw)a.querySelector('span').textContent=kday(dayw.k)+' 마감'}});
+  $('.task').dataset.n=$$('[data-task]:not([hidden])').length;
+}
+$('#daymin').onclick=()=>{dayw.top=$('#dayl').scrollTop;dayw.min=true;$('#dayd').close();tasks();$('[data-task=day]').focus()};
+$('[data-task=day]').onclick=()=>dayw&&showDay();
+$('#dayd').addEventListener('close',()=>{if(dayw&&!dayw.min&&!$('#dayd').open)dayw=null;tasks()});
+$('#big .cap.x').addEventListener('click',()=>seen.delete('big'));
+
+$$('[data-go]').forEach(b=>b.onclick=()=>{ym=shift(ym,+b.dataset.go);day='';draw();$('#rows').scrollTop=0});
+$('#now').onclick=()=>{ym=thisM;day='';$('#q').value='';draw();$('#rows').scrollTop=0};
+$('#clear').onclick=()=>{day='';draw()};
+$('#q').oninput=drawList;
+$('#mini').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;const k=b.dataset.d;day=day===k?'':k;$('#q').value='';draw();$('#rows').scrollTop=0;
+  $(`#mini [data-d="${k}"]`)?.focus({preventScroll:true});
+  if(day&&matchMedia('(max-width:859px)').matches)$('.find').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('#wall').onclick=e=>{const b=e.target.closest('[data-d]');if(b)openDay(b.dataset.d)};
+$('#fields').innerHTML=FIELDS.map(f=>`<button class="btn" data-f="${f}" aria-pressed="${f===field}">${f}</button>`).join('');
+$('#fields').onclick=e=>{const b=e.target.closest('button');if(!b)return;field=b.dataset.f;$$('#fields button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawWall()};
+document.addEventListener('click',e=>{
+  const s=e.target.closest('[data-fav]');
+  if(s){const id=s.dataset.fav;fav.has(id)?fav.delete(id):fav.add(id);keep();$$(`[data-fav="${CSS.escape(id)}"]`).forEach(x=>x.setAttribute('aria-pressed',fav.has(id)));if(tab==='favorites'&&view==='cal'){if(day&&!pool().some(c=>c.end===day))day='';draw()}return}
+  if(e.target.closest('#start'))return menu($('#menu').hidden);
+  if(e.target.closest('#menu a')||!e.target.closest('#menu'))menu(false);
+  if(e.target.closest('[data-close]')||e.target.matches('dialog'))e.target.closest('dialog').close();
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+$$('.cap.max').forEach(b=>b.onclick=()=>b.setAttribute('aria-pressed',b.closest('.win').classList.toggle('full')));
+$('#help').onclick=()=>$('#helpd').showModal();
+let put=0;
+$('#later').onclick=()=>{if(put++)$('#alert').remove();else{$('#alert-t').innerHTML='나중에 보면<br>마감이던데요..';$('#later').textContent='그래도 나중에'}};
+$('#alert-x').onclick=()=>$('#alert').remove();
+addEventListener('hashchange',route);
+const tick=()=>$('#clock').textContent=kst({hour:'numeric',minute:'2-digit',hour12:true});tick();setInterval(tick,5000);
+route();
+
+fetch('data/contests.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+  all=d.items.filter(c=>c.end>=today).sort((a,b)=>a.end<b.end?-1:a.end>b.end?1:b.pop-a.pop);ready=true;
+  last=all.length?all[all.length-1].end.slice(0,7):thisM;
+  const [dd,tt]=d.updated.split(' ');$$('.when').forEach(e=>e.textContent=`${dd.replaceAll('-','.')} ${tt} 확인`);
+  const wk=all.filter(c=>left(c.end)<=7).length;
+  if(wk)$('#alert-t').innerHTML=`일주일 안에 마감하는<br>공모전이 <b>${wk}개</b> 있어요.`;else $('#alert')?.remove();
+  // 곧 마감: 내일부터 사흘 안에 닫히는 것 중 관심이 많은 두 개
+  const near=all.filter(c=>c.img&&left(c.end)>0),top=near.filter(c=>left(c.end)<=3).sort((a,b)=>b.pop-a.pop);
+  const two=[...top,...near.filter(c=>!top.includes(c))].slice(0,2).sort((a,b)=>a.end<b.end?-1:1);
+  if(two.length)$('#soon-l').innerHTML=two.map(c=>`<a href="${esc(c.url)}" target="_blank" rel="noopener"><img src="posters/${c.id}.webp" alt=""><b class="dd">${dl(c.end)}</b><span>${esc(c.title)}</span></a>`).join('');else $('#soon').remove();
+  $('#fan').innerHTML=near.slice().sort((a,b)=>b.pop-a.pop).slice(0,3).map(c=>`<img src="posters/${c.id}.webp" alt="">`).join('');
+  draw();
+}).catch(()=>{failed=true;$('#alert')?.remove();$('#soon')?.remove();draw()});
