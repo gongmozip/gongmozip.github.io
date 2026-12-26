@@ -309,7 +309,7 @@ def main():
         sys.exit('두 사이트 모두 실패해서 아무것도 바꾸지 않았습니다.')
     CACHE.write_text(json.dumps(items, ensure_ascii=False, indent=0), 'utf8')
 
-    live = [c for c in merge(items) if TODAY <= c['end'] <= HORIZON and '오디션' not in c['title']]
+    live = [c for c in merge(items) if TODAY <= c['end'] <= HORIZON and not re.search('오디션|슈퍼스타K', c['title'])]
     # 대학생이 낼 수 있는 것만. 대상이 비어 있으면 남긴다
     ok = {'누구나', '대학생', '대학원생', '일반인'}
     live = [c for c in live if not c['who'] or ok & set(c['who']) or any('대학' in w for w in c['who'])]
@@ -317,6 +317,8 @@ def main():
         list(ex.map(poster, live))
     live = merge_posters(live)
     for c in live:             # 주최 칸에 모은 사이트 이름만 적힌 공고는 비워 둔다
+        if c['man'] > 100000:      # 10억 원이 넘으면 잘못 적힌 금액으로 보고 비운다(65억 원으로 적힌 작곡 공모전이 있었다)
+            c['man'], c['prize'] = 0, ''
         c['host'] = '' if c['host'].strip() in ('링커리어', '씽굿') else c['host']
     live.sort(key=lambda c: (c['end'], -c['pop']))
     names = {c['id'] for c in live}
