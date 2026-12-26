@@ -62,8 +62,15 @@ h1,h2,h3,h4{font-size:inherit;line-height:inherit}
 .tabs .btn{font-size:17px}
 .end{margin-left:auto}
 .ym{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.ymt{font-size:22px;font-weight:700}
-.sq{width:45px;height:39px;min-height:0;padding:0 2px 5px 0;font-size:25px;line-height:1}
+.ymt{font-size:22px;font-weight:700;white-space:nowrap}
+.sq{width:45px;height:44px;min-height:0;padding:0 2px 5px 0;font-size:25px;line-height:1}
+/* 포스터로 보기와 달력으로 보기를 오가는 노란 버튼. 위로 솟아 있다가 누르면 들어간다 */
+.head{display:flex;align-items:center;gap:10px}
+.head .ym{flex:1;min-width:0}
+.swap{flex:none;width:142px;padding:4px 6px 7px;gap:7px;font-size:15px;background:#ffd93b;box-shadow:0 0 0 1px #3a2810,inset 2px 2px #fffbd6,inset -2px -2px #7a4d0b,inset -4px -4px #e6a21a,3px 4px rgba(40,28,8,.34)}
+@media(hover:hover){.swap:hover{background:#ffe666}}
+.swap:active{translate:2px 3px;background:#f7c92c;box-shadow:0 0 0 1px #3a2810,inset 3px 3px #b67a10}
+.swap img{width:23px;height:21px}
 .week,.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center}
 .week i{padding:9px 0 3px;font-weight:700;font-size:17px}
 .week i:first-child,.sun>span:first-child{color:var(--red)}
@@ -77,10 +84,6 @@ h1,h2,h3,h4{font-size:inherit;line-height:inherit}
 .under{display:flex;align-items:center;justify-content:space-between;margin-top:8px;color:var(--dim)}
 .under span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--navy);margin-right:7px;vertical-align:2px}
 .under .btn{min-height:38px;padding:4px 12px 6px;color:var(--ink)}
-.glance{width:100%;margin-top:14px;padding:14px 16px 16px;gap:16px;background:#ffdf46;font-size:20px;box-shadow:inset 2px 2px #fff8c4,inset -2px -2px #46301b,inset -4px -4px #d99a17}
-.glance:active{box-shadow:inset 2px 2px #a8730d,inset -2px -2px #fff8c4}
-.fan{display:flex;gap:4px}
-.glance .fan img{width:40px;height:56px;object-fit:cover;object-position:top;border:1px solid #46301b;background:#fff}
 .find{display:flex;align-items:center;gap:8px;min-height:39px}
 .find h3{font-size:17px;font-weight:700;white-space:nowrap}
 .find .btn{min-height:36px;padding:3px 11px 5px;font-size:14px}
@@ -112,18 +115,15 @@ h1,h2,h3,h4{font-size:inherit;line-height:inherit}
 .status span:first-child{flex:1}
 
 /* 한눈에 보기 */
-.big>.ym{padding:12px 4px 0;justify-content:flex-start}
-.big .ymt{min-width:150px;text-align:center}
-.fields{display:flex;gap:4px;padding:10px 4px;overflow-x:auto;scrollbar-width:none}
+.fields{display:flex;gap:4px;padding:0 0 10px;overflow-x:auto;scrollbar-width:none}
 .fields::-webkit-scrollbar{display:none}
 .fields .btn{min-height:40px;padding:5px 13px 7px;flex:none}
 .fields [aria-pressed=true]{background:var(--navy);color:#fff}
 .fields[hidden]{display:none}
-.right .fields{padding:0 0 10px;flex:none}
+.right .fields{flex:none}
 .hint{color:var(--dim);font-size:14px;padding:0 2px 10px}
 .more{padding:16px 12px 20px;text-align:center}
 .none+.more{padding-top:0;margin-top:-30px}
-.wall{margin:0 3px}
 .wall .days{gap:1px;background:#d8d8cc;border-block:1px solid #d8d8cc}
 .wall .days>*{background:#fff;border:0;min-height:112px;padding:6px 5px 7px;display:grid;grid-template-columns:auto 1fr;align-content:start;align-items:center;gap:6px 4px;text-align:left;font-weight:700;font-size:16px;line-height:1.2;min-width:0}
 .wall .days button{cursor:pointer}
@@ -156,7 +156,7 @@ dialog .rows{margin:6px 3px 3px;overflow-y:auto;overscroll-behavior:contain;min-
 .menu a:hover,.menu a:focus-visible{background:var(--navy);color:#fff}
 .menu img{width:26px;height:24px;object-fit:contain}
 
-body[data-view=home] .app,body[data-view=cal] :is(.home,.big),body[data-view=big] :is(.home,.cal){display:none}
+body[data-view=home] .app,body:not([data-view=home]) .home,body[data-view=cal] :is(#fields,.wall),body[data-view=big] :is(.left,.find,.right),body:not([data-tab=calendar]) .swap{display:none}
 
 /* 폰: 창이 위에서 아래로 쌓인다 */
 @media(max-width:859px){
@@ -170,25 +170,25 @@ body[data-view=home] .app,body[data-view=cal] :is(.home,.big),body[data-view=big
   .folders{margin-top:20px}.folders img{width:104px;margin-bottom:7px}.folders a{font-size:18px}
   .tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;padding-inline:1px}.tabs .btn{flex-direction:column;gap:3px;min-height:56px;padding:6px 0 7px;font-size:14px;line-height:1.25}.tabs .btn img{width:25px;height:22px}.tabs .end{margin:0}.tabs i{display:none}
   /* 상시·기타는 달을 고를 일이 없어서 폰에서는 목록부터 보인다 */
-  body[data-tab=etc] .left{display:none}
-  .cols{padding:10px 2px 0;display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
-  .left{display:flex;flex-direction:column}.glance{order:-1;margin:0 0 12px;padding-block:9px 11px}.left .ym{margin-bottom:8px}
+  body[data-tab=etc] :is(.head,.left){display:none}
+  .cols{padding:9px 2px 0}
+  .head{margin-bottom:10px;gap:8px}.ymt{font-size:19px}.left{margin-bottom:16px}
   .mini .days>*{height:50px;padding-top:4px;gap:2px}
   .find{margin-bottom:7px;scroll-margin-top:8px}.find input{width:auto;flex:1;max-width:190px}
   .row{grid-template-columns:84px minmax(0,1fr) 44px;gap:10px;padding:14px 2px 15px 9px}.pic{height:117px}.row h4{font-size:17px}
   .task [data-task]{width:auto;flex:0 1 150px;padding-inline:9px;font-size:14px}
-  .task:is([data-n="2"],[data-n="3"]) [data-task]{flex:1 1 0;justify-content:center;padding-inline:4px;font-size:13px}.task:is([data-n="2"],[data-n="3"]) [data-task] img,.task[data-n="3"] time{display:none}
+  .task[data-n="2"] [data-task]{flex:1 1 0;justify-content:center;padding-inline:4px;font-size:13px}.task[data-n="2"] [data-task] img{display:none}
   .task .btn{gap:6px}#start{font-size:16px;padding-inline:9px}.task time{font-size:14px;padding:0 9px}
-  .big>.ym{padding-top:9px;gap:4px}.big .ymt{min-width:0;flex:1;font-size:19px}.big .ym .end{padding-inline:10px;min-height:39px;font-size:14px;gap:5px}.big .ym .end img{width:20px;height:18px}
   .wall .days>*{min-height:86px;padding:4px 3px 4px;gap:4px 2px;font-size:14px}
   .wall .days b{font-size:11.500px;letter-spacing:-.04em}.wall .now>span:first-child{margin:0 0 0 -1px;padding:0 3px}
   /* 폰: 칸마다 포스터 네 개까지 모자이크로 채운다 */
-  .wall i i,.wall span>i,.big .ymt i{display:none}
+  .wall i i,.wall span>i{display:none}
   .has .ps::before{left:-2px;top:-3px;padding:1px 3px;font-size:9px}
   .ps{aspect-ratio:1/1.150;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,1fr);gap:2px}.ps img{aspect-ratio:auto;height:100%;min-height:0}
   .ps img:only-child,.ps img:first-child:nth-last-child(2),.ps img:first-child:nth-last-child(2)~img,.ps img:first-child:nth-last-child(3){grid-column:1/-1}
 }
-@media(max-width:374px){.tabs .btn{font-size:13px}.big .ym .end img{display:none}.home h1{font-size:40px}.folders img{width:92px}.glance{font-size:18px;gap:10px}}
+@media(max-width:374px){.tabs .btn{font-size:13px}.home h1{font-size:40px}.folders img{width:92px}.ymt{font-size:17px}.ymt i{display:none}.sq{width:40px}.swap{width:124px;font-size:14px;gap:5px}}
+@media(max-width:340px){.ymt{font-size:16px}.sq{width:36px}.wall .days>*{font-size:12px}.wall .days b{font-size:10px;white-space:nowrap}}
 /* 컴퓨터: 바탕화면 위에 창이 떠 있고, 왼쪽 여백에 마감 창 두 개 */
 @media(min-width:860px){
   body{overflow:hidden}
@@ -203,27 +203,27 @@ body[data-view=home] .app,body[data-view=cal] :is(.home,.big),body[data-view=big
   .home{width:541px;left:max(var(--sr),calc(50% - 270px));top:50%;transform:translateY(-50%)}
   .app{--w:min(1040px,100vw - var(--sr) - 18px);width:var(--w);left:max(var(--sr),calc(50% - 520px));top:50%;height:min(836px,100% - 28px);transform:translateY(-50%);display:flex;flex-direction:column}
   .app.full{translate:none!important;inset:0;width:auto;height:auto;transform:none}
-  .cols{flex:1;min-height:0;display:grid;grid-template-columns:383px minmax(0,1fr);gap:16px;padding:20px 10px 0}
-  .left{overflow-y:auto;scrollbar-width:none}
-  .glance{position:sticky;bottom:0}
-  .left .ym,.find{margin-bottom:12px}
+  .cols{flex:1;min-height:0;display:grid;grid-template:auto minmax(0,1fr)/383px minmax(0,1fr);gap:14px 16px;padding:16px 10px 0}
+  .head{grid-area:1/1;align-self:start}.find,#fields{grid-area:1/2}.left{grid-area:2/1}.right{grid-area:2/2}.wall{grid-area:2/1/3/3}
+  /* 숫자 달력은 창 높이에 맞춰 칸이 늘어난다 */
+  .left{display:flex;flex-direction:column;overflow-y:auto;scrollbar-width:none}.mini{flex:0 1 480px;min-height:292px;display:flex;flex-direction:column}.mini .days{flex:1;grid-auto-rows:minmax(0,1fr)}.mini .days>*{height:auto;min-height:0}
   .right{display:flex;flex-direction:column;min-height:0}
-  .right .fields{flex-wrap:wrap;overflow:visible}.right .fields .btn{padding-inline:9px}
+  .fields{flex-wrap:wrap;overflow:visible}.fields .btn{padding-inline:9px}#fields{padding:0;align-self:center}
   .right .rows{flex:1;overflow-y:scroll;scrollbar-color:#c9c9bc #f1f1ea}
   .ps img:nth-child(4){display:none}
-  .wall{flex:1;min-height:0;overflow-y:auto;scrollbar-color:#c9c9bc #f1f1ea}
+  .wall{min-height:0;overflow-y:auto;scrollbar-color:#c9c9bc #f1f1ea}
   .wall .week{position:sticky;top:-3px;z-index:1;background:#fff}
 }
 @media(min-width:860px) and (max-width:1219px){
   body:not([data-view=home]) .side{display:none}
   .app{--w:min(1040px,100vw - 36px);left:calc(50% - var(--w)/2)}
 }
-@media(min-width:860px) and (max-width:1420px){.cols{grid-template-columns:340px minmax(0,1fr)}}
+@media(min-width:860px) and (max-width:1420px){.cols{grid-template-columns:340px minmax(0,1fr)}.ymt{font-size:18px}.sq{width:40px}.swap{width:136px}}
 @media(min-width:860px) and (max-height:760px){
   .alert p{font-size:17px;padding-top:11px}.two img{aspect-ratio:1/1.05}.soon{margin-top:12px}
-  .mini .days>*{height:47px;padding-top:4px;gap:1px}.cols{padding-top:12px}.glance{margin-top:9px;padding-block:9px 11px}.glance .fan img{width:32px;height:44px}
+  .mini .days>*{padding-top:4px;gap:1px}.cols{padding-top:12px;row-gap:10px}
 }
-@media(min-width:860px) and (max-height:690px){.mini .days>*{height:41px;padding-top:2px;gap:0}.mini .days b{height:18px;line-height:18px}.week i{padding:5px 0 0}.under{margin-top:5px}}
+@media(min-width:860px) and (max-height:690px){.mini .days>*{padding-top:2px;gap:0}.mini .days b{height:18px;line-height:18px}.week i{padding:5px 0 0}.under{margin-top:5px}}
 @media(prefers-reduced-motion:no-preference){
   .side .win,.home{animation:pop .16s steps(3) backwards}
   .alert.win{animation-delay:.3s}.soon.win{animation-delay:.45s}

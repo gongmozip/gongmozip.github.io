@@ -46,6 +46,7 @@ const pool=()=>src().filter(tab==='calendar'?inField:c=>tab==='etc'||fav.has(c.i
 const group=L=>{const by={};L.forEach(c=>(by[c.end]??=[]).push(c));return by};
 const span=s=>{const [y,m]=s.split('-').map(Number);return [y,m,new Date(Date.UTC(y,m-1,1)).getUTCDay(),new Date(Date.UTC(y,m,0)).getUTCDate()]};
 
+const FAIL='<p class="none">목록을 불러오지 못했어요.<br>새로고침해 주세요.</p>';
 function drawMini(){
   const by=group(pool()),[,m,first,n]=span(ym);let h='<i></i>'.repeat(first);
   for(let d=1;d<=n;d++){
@@ -62,7 +63,7 @@ function drawList(){
   else if(field==='NEW'){L.sort((a,b)=>a.born<b.born?1:a.born>b.born?-1:0);t=`새로 올라온 공모전 ${L.length}건`}   // 새것은 달과 상관없이 전부
   else{L=L.filter(c=>c.end.startsWith(ym));t=`${+ym.slice(5)}월 마감 ${L.length}건`}
   $('#clear').hidden=!day||!!q;$('#lfields').hidden=f||o;$('#hint').hidden=!o;$('#q').placeholder=o?'상시·기타 검색':'공모전 검색';
-  if(!ready){$('#lt').textContent=failed?'':'불러오는 중';$('#rows').innerHTML=failed?'<p class="none">목록을 불러오지 못했어요.<br>새로고침해 주세요.</p>':'';return}
+  if(!ready){$('#lt').textContent=failed?'':'불러오는 중';$('#rows').innerHTML=failed?FAIL:'';return}
   $('#lt').textContent=t;
   $('#rows').innerHTML=(L.map(row).join('')||`<p class="none">${q?`찾는 ${o?'공고가':'공모전이'} 없어요.<br>다른 단어로 검색해 보세요.`:o?'지금은 모아 둔 공고가 없어요.':f?'아직 담아 둔 공모전이 없어요.<br>목록에서 별을 누르면 여기에 모여요.':`이 달에 마감하는 ${field==='전체'?'':field==='기타'?'기타 분야 ':field+' '}공모전이 아직 없어요.`}</p>`)+more;
 }
@@ -71,6 +72,7 @@ function drawList(){
 const DAY=864e5,iso=t=>new Date(t).toISOString().slice(0,10);
 let wide='';
 function drawWall(){
+  if(failed){$('#wall').innerHTML=FAIL;return}
   const by=group(all.filter(inField)),[y,m]=span(ym);
   let a=Date.UTC(y,m-1,1),z=Date.UTC(y,m,0);wide='';
   if(ym===thisM)a=Math.max(a,Date.parse(today));
@@ -84,12 +86,12 @@ function drawWall(){
     h+=L.length?`<button class="${cls}" data-d="${k}" aria-label="${mm}월 ${d}일 마감 ${L.length}건">${n}<b>${L.length}건</b><span class="ps">${L.filter(c=>c.img).slice(0,4).map(c=>`<img src="posters/${c.id}.webp" alt="" loading="lazy">`).join('')}</span></button>`:`<span class="${cls}">${n}</span>`;
   }
   $('#wall').innerHTML=`<div class="days">${h}</div>`;
-  $('#big .ymt').innerHTML=wide?`<i>${y}년 </i>${m}월 · ${+wide.slice(5)}월`:`${y}년 ${m}월`;
+  if(wide)$('.ymt').textContent=`${m}월 · ${+wide.slice(5)}월`;
 }
 function draw(){
-  const S=view==='big'?all:src();last=S.length?S[S.length-1].end.slice(0,7):thisM;if(ym>last)ym=last;
+  const S=src();last=S.length?S[S.length-1].end.slice(0,7):thisM;if(ym>last)ym=last;
   const [y,m]=span(ym);
-  $$('.ymt').forEach(e=>e.textContent=`${y}년 ${m}월`);
+  $('.ymt').innerHTML=`<i>${y}년 </i>${m}월`;
   $$('[data-go="-1"]').forEach(b=>b.disabled=ym<=thisM);$$('[data-go="1"]').forEach(b=>b.disabled=ym>=last);
   if(view==='cal'){drawMini();drawList()}
   if(view==='big')drawWall();
@@ -119,17 +121,23 @@ document.addEventListener('pointerdown',e=>{
 });
 
 // 창 열고 닫기는 주소의 # 뒤로 정해서, 폰의 뒤로 가기로도 닫힌다
-const seen=new Set();let carry=false;   // carry: 검색어를 들고 다른 칸으로 넘어간다
+// #all은 포스터로 채운 한눈에 보기(기본), #calendar는 숫자 달력과 목록. 같은 창 안에서 노란 버튼으로 오간다
+let carry=false;   // carry: 검색어를 들고 다른 칸으로 넘어간다
 function route(){
-  const h=location.hash.slice(1),was=view+tab;
+  const h=location.hash.slice(1),was=view+tab,t=h==='all'?'calendar':h;
   view=h==='all'?'big':['calendar','etc','favorites'].includes(h)?'cal':'home';
-  if(view==='cal'&&tab!==h){tab=h;day='';if(!carry)$('#q').value=''}carry=false;
-  document.body.dataset.view=view;document.body.dataset.tab=tab;seen.add(view);
+  if(view!=='home'&&tab!==t){tab=t;day='';if(!carry)$('#q').value=''}carry=false;
+  document.body.dataset.view=view;document.body.dataset.tab=tab;
   $$('dialog[open]').forEach(d=>d.close());menu(false);
-  $$('[data-tab]').forEach(a=>a.toggleAttribute('aria-current',a.dataset.tab===tab));
+  $$('.tabs a[data-tab]').forEach(a=>a.toggleAttribute('aria-current',a.dataset.tab===tab));
+  if(view!=='home'){
+    const big=view==='big',s=$('#swap');
+    s.href=big?'#calendar':'#all';s.firstElementChild.src=`a/${big?'calendar':'posters'}.svg`;s.lastElementChild.textContent=big?'달력으로 보기':'한눈에 보기';
+    $('[data-task=cal]').href='#'+h;if(tab==='calendar')$('.tabs [data-tab=calendar]').href='#'+h;   // 내렸다 열거나 다른 칸에 다녀와도 보던 화면 그대로
+  }
   tasks();
   draw();if(was!==view+tab){scrollTo(0,0);$('#rows').scrollTop=0}
-  front($({home:'.home',cal:'#cal',big:'#big'}[view]));fit();
+  front($(view==='home'?'.home':'#cal'));fit();
 }
 function menu(on){$('#menu').hidden=!on;$('#start').setAttribute('aria-expanded',on)}
 // 날짜 창은 최소화하면 작업 표시줄에 남고, 거기서 누르면 보던 자리 그대로 다시 열린다
@@ -141,17 +149,15 @@ function showDay(){
   if(!$('#dayd').open)$('#dayd').showModal();$('#dayl').scrollTop=top;tasks();fit();
 }
 function tasks(){
-  $$('[data-task]').forEach(a=>{const t=a.dataset.task;a.toggleAttribute('aria-current',t==='day'?!!dayw&&!dayw.min:t===view);
-    if(t==='big')a.hidden=!seen.has('big');
+  $$('[data-task]').forEach(a=>{const t=a.dataset.task;a.toggleAttribute('aria-current',t==='day'?!!dayw&&!dayw.min:view!=='home');
     if(t==='day'){a.hidden=!dayw;if(dayw)a.querySelector('span').textContent=kday(dayw.k)+' 마감'}});
   $('.task').dataset.n=$$('[data-task]:not([hidden])').length;
 }
 $('#daymin').onclick=()=>{dayw.top=$('#dayl').scrollTop;dayw.min=true;$('#dayd').close();tasks();$('[data-task=day]').focus()};
 $('[data-task=day]').onclick=()=>dayw&&showDay();
 $('#dayd').addEventListener('close',()=>{if(dayw&&!dayw.min&&!$('#dayd').open)dayw=null;tasks()});
-$('#big .cap.x').addEventListener('click',()=>seen.delete('big'));
 
-$$('[data-go]').forEach(b=>b.onclick=()=>{ym=shift(ym,+b.dataset.go);day='';draw();$('#rows').scrollTop=0});
+$$('[data-go]').forEach(b=>b.onclick=()=>{ym=shift(ym,+b.dataset.go);day='';draw();$('#rows').scrollTop=$('.wall').scrollTop=0});
 $('#now').onclick=()=>{ym=thisM;day='';$('#q').value='';draw();$('#rows').scrollTop=0};
 $('#clear').onclick=()=>{day='';draw()};
 $('#q').oninput=drawList;
@@ -176,6 +182,7 @@ document.addEventListener('click',e=>{
   if(e.target.closest('[data-close]')||e.target.matches('dialog'))e.target.closest('dialog').close();
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+document.addEventListener('touchstart',()=>{},{passive:true});   // 이게 있어야 아이폰에서도 버튼이 눌려 들어가 보인다
 $$('.cap.max').forEach(b=>b.onclick=()=>b.setAttribute('aria-pressed',b.closest('.win').classList.toggle('full')));
 $('#help').onclick=()=>$('#helpd').showModal();
 let put=0;
@@ -194,6 +201,5 @@ fetch('data/contests.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;
   const near=all.filter(c=>c.img&&left(c.end)>0),top=near.filter(c=>left(c.end)<=3).sort((a,b)=>b.pop-a.pop);
   const two=[...top,...near.filter(c=>!top.includes(c))].slice(0,2).sort((a,b)=>a.end<b.end?-1:1);
   if(two.length)$('#soon-l').innerHTML=two.map(c=>`<a href="${esc(c.url)}" target="_blank" rel="noopener"><img src="posters/${c.id}.webp" alt=""><b class="dd">${dl(c.end)}</b><span>${esc(c.title)}</span></a>`).join('');else $('#soon').remove();
-  $('#fan').innerHTML=near.slice().sort((a,b)=>b.pop-a.pop).slice(0,3).map(c=>`<img src="posters/${c.id}.webp" alt="">`).join('');
   draw();
 }).catch(()=>{failed=true;$('#alert')?.remove();$('#soon')?.remove();draw()});
