@@ -92,6 +92,29 @@ function draw(){
   if(view==='big')drawWall();
 }
 
+// 컴퓨터에서는 창 위쪽 바를 잡고 끌 수 있고, 누른 창이 맨 앞으로 온다. 폰은 창이 위아래로 쌓여 있어서 움직이지 않는다
+const pc=matchMedia('(min-width:860px)'),at=new Map();let z=1;
+function front(w){w.style.zIndex=++z;if(w.closest('.side'))$('.side').style.zIndex=z}
+function move(w,x,y){   // 바가 화면 밖이나 작업 표시줄 아래로 사라지지 않게. 왼쪽으로는 버튼 옆에 다시 잡을 자리까지 남긴다
+  const [a,b]=at.get(w)||[0,0],r=w.getBoundingClientRect(),l=r.left-a,t=r.top-b,low=innerHeight-$('.task').offsetHeight-46;
+  x=Math.round(Math.min(innerWidth-120-l,Math.max(220-r.width-l,x)));y=Math.round(Math.max(-t,Math.min(low-t,y)));
+  at.set(w,[x,y]);w.style.translate=`${x}px ${y}px`;
+}
+function fit(){if(pc.matches)at.forEach(([x,y],w)=>{if(w.offsetWidth&&!w.classList.contains('full'))move(w,x,y)})}
+addEventListener('resize',fit);
+document.addEventListener('pointerdown',e=>{
+  const w=e.target.closest('.win:not(.menu)'),bar=e.target.closest('.bar');
+  if(!w||!pc.matches)return;
+  front(w);
+  if(!bar||e.button||e.target.closest('a,button')||w.classList.contains('full'))return;
+  const [a,b]=at.get(w)||[0,0],off=new AbortController(),o={signal:off.signal};let far=false;
+  bar.setPointerCapture(e.pointerId);w.classList.add('drag');
+  bar.addEventListener('pointermove',v=>{const x=v.clientX-e.clientX,y=v.clientY-e.clientY;if(far||Math.hypot(x,y)>3){far=true;move(w,a+x,b+y)}},o);
+  const end=()=>{off.abort();w.classList.remove('drag');
+    if(far){const no=v=>v.stopPropagation();addEventListener('click',no,true);setTimeout(()=>removeEventListener('click',no,true))}};   // 끌고 놓은 것을 누른 것으로 치지 않는다
+  bar.addEventListener('pointerup',end,o);bar.addEventListener('pointercancel',end,o);
+});
+
 // 창 열고 닫기는 주소의 # 뒤로 정해서, 폰의 뒤로 가기로도 닫힌다
 const seen=new Set();let carry=false;   // carry: 검색어를 들고 다른 칸으로 넘어간다
 function route(){
@@ -103,6 +126,7 @@ function route(){
   $$('[data-tab]').forEach(a=>a.toggleAttribute('aria-current',a.dataset.tab===tab));
   tasks();
   draw();if(was!==view+tab){scrollTo(0,0);$('#rows').scrollTop=0}
+  front($({home:'.home',cal:'#cal',big:'#big'}[view]));fit();
 }
 function menu(on){$('#menu').hidden=!on;$('#start').setAttribute('aria-expanded',on)}
 // 날짜 창은 최소화하면 작업 표시줄에 남고, 거기서 누르면 보던 자리 그대로 다시 열린다
@@ -111,7 +135,7 @@ function openDay(k){dayw={k,f:field,top:0};showDay()}
 function showDay(){
   const {k,f,top}=dayw,L=all.filter(c=>c.end===k&&(f==='전체'||c.field.includes(f)));dayw.min=false;
   $('#dayt').textContent=`${kday(k)} 마감 ${L.length}건`;$('#dayl').innerHTML=L.map(row).join('');
-  if(!$('#dayd').open)$('#dayd').showModal();$('#dayl').scrollTop=top;tasks();
+  if(!$('#dayd').open)$('#dayd').showModal();$('#dayl').scrollTop=top;tasks();fit();
 }
 function tasks(){
   $$('[data-task]').forEach(a=>{const t=a.dataset.task;a.toggleAttribute('aria-current',t==='day'?!!dayw&&!dayw.min:t===view);
