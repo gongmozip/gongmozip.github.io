@@ -1,11 +1,12 @@
 # 링커리어, 씽굿에서 접수 중인 공모전을 모아 site/data/contests.json 과 작은 포스터를 만든다.
 # 매일 한 번 실행. 이미 아는 공고의 상세 화면과 포스터는 다시 받지 않는다.
 # 한쪽 사이트가 실패하면 그쪽은 어제 자료를 그대로 쓴다. 둘 다 실패하면 파일을 건드리지 않고 오류로 끝낸다.
-import html, io, json, re, sys, time, urllib.request
+import html, io, json, re, socket, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from difflib import SequenceMatcher
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import quote, urlsplit
 
 from PIL import Image
 
@@ -96,6 +97,93 @@ def marks(body):
            ('상' if re.search(r'시상|상금|수상|심사', t) else '')
 
 
+# ── 제목을 누르면 열리는 주소 ───────────────────────────────
+# 공고에 적힌 접수 주소와 홈페이지를 한 번씩 열어 보고, 공모전을 연 곳의 화면 중 가장 알맞은 것을 고른다
+LISTS = r'linkareer\.com|thinkcontest\.com|wevity\.com|all-con\.co\.kr|allforyoung\.com|campuspick\.com|contestkorea\.com'
+FORMS = r'forms\.gle|docs\.google\.com|form\.naver\.com|naver\.me|walla\.my|moaform\.com|tally\.so|onoffmix\.com'
+CLOSED = r'accounts\.google\.com|nid\.naver\.com|band\.us|open\.kakao\.com'       # 로그인이나 가입을 해야 보이는 곳
+FRONT = r'[^/]+(/|/(main|index|home|kr|ko)(/|\.\w+)?)?|(www\.)?(instagram|facebook|blog\.naver|cafe\.naver|cafe\.daum)\.(com|net)/[^/]+/?'
+
+
+def urls_in(*texts):
+    """글에서 홈페이지 주소만 뽑는다. 메일 주소, 전화번호, 공고를 모아 둔 사이트는 버린다"""
+    out = []
+    for t in texts:
+        for u in re.findall(r'https?://[^\s<>"\'()\[\]]+|(?<![@\w./])www\.[^\s<>"\'()\[\]]+', html.unescape(t or '')):
+            u = (u if u.startswith('http') else 'http://' + u).rstrip('.,;')
+            u = re.sub(r'(?<=[?&])(utm_\w+|igshid?|fbclid|__pwa)=[^&#]*&?', '', u)      # 어디서 눌렀는지 적힌 꼬리표
+            u = re.sub(r'[?&]+(?=#|$)', '', u)
+            if u not in out and not re.search(LISTS, u):
+                out.append(u)
+    return out
+
+
+def get_once(u):
+    return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=12)
+
+
+def links_of(body, *texts):
+    """접수 칸과 홈페이지 칸의 주소(links), 본문에만 적힌 주소(more)"""
+    links = urls_in(*texts)
+    return dict(links=links, more=[u for u in urls_in(re.sub(r'<[^>]+>', ' ', html.unescape(body or '')))
+                                   if u not in links and 'drive.google' not in u][:5])
+
+
+def look(u, title):
+    """화면을 열어 공모전 이름이 얼마나 나오는지 본다(0~1).
+    막혀서 못 읽으면 0. 없어졌거나, 로그인해야 보이거나, 파일이 바로 받아지는 주소면 None"""
+    try:
+        host = urlsplit(u).hostname
+        u = quote(u.replace(host, host.encode('idna').decode(), 1), safe=":/?#[]@!$&'()*+,;=%~")
+        with get_once(u) as r:
+            if re.search(CLOSED, r.geturl()) or 'html' not in r.headers.get('Content-Type', 'html'):
+                return None
+            if m := re.search(r'form\.naver\.com/response/([\w-]+)', r.geturl()):       # 네이버 양식은 로그인해야 보이면 여기서 401을 준다
+                get_once(f'https://survey-api.naver.com/api/form/surveys/{m[1]}/access?ignoreCount=true')
+            b = r.read(600000)
+    except urllib.error.HTTPError as e:
+        return None if e.code in (401, 404, 410) or e.code >= 500 else 0
+    except urllib.error.URLError as e:
+        return None if isinstance(e.reason, socket.gaierror) else 0
+    except (AttributeError, UnicodeError):
+        return None
+    except Exception:
+        return 0
+    t = min((b.decode(e, 'replace') for e in ('utf8', 'cp949')), key=lambda t: t.count('\ufffd')).lower()     # 글자가 덜 깨지는 쪽
+    if len(t) < 3000 and re.search(r'alert\([^)]*(존재하지|없는|없습니다|삭제|잘못)', t):       # 지워진 글
+        return None
+    w = re.findall(r'[0-9a-z가-힣]{2,}', re.sub(r'20\d\d년?|제?\s*\d+\s*회|공모전?', '', title.lower()))
+    return sum(x in t for x in w) / max(1, len(w))
+
+
+def official(title, links, more=()):
+    """(주소, 순위). 공모전 이름이 나오는 화면 0, 접수 양식 1, 그 밖의 안쪽 화면 2, 홈페이지나 계정 첫 화면 3, 없으면 9.
+    첫 화면밖에 없으면 공고 본문에 적힌 주소(more) 가운데 공모전 이름이 나오는 화면을 쓴다"""
+    best = ('', 9)
+    for u in links:
+        s, p = look(u, title), urlsplit(u)
+        if s is None:
+            continue
+        front = re.fullmatch(FRONT, p.netloc + p.path) and not p.query
+        rank = 1 if re.search(FORMS, u) else 0 if s >= .6 else 3 if front else 2
+        best = min(best, (u, rank), key=lambda b: b[1])
+    if best[1] >= 3:
+        best = next(((u, 1) for u in more if (look(u, title) or 0) >= .6), best)
+    safe = best[0].replace('http://', 'https://', 1)         # https 로도 똑같이 열리면 그쪽을 쓴다
+    if safe != best[0] and (look(safe, title) or 0) >= (look(best[0], title) or .01):
+        best = (safe, best[1])
+    return best
+
+
+def choose_links(items):
+    """아직 못 고른 공고만 열어 본다. 하나도 안 열리면 비워 두고(원래 공고로 감) 다음 갱신 때 다시 해 본다"""
+    todo = [c for c in items if (c.get('links') or c.get('more')) and not c.get('link') and c['end'] >= TODAY]
+    with ThreadPoolExecutor(12) as ex:
+        for c, (link, rank) in zip(todo, ex.map(lambda c: official(c['title'], c['links'], c.get('more', ())), todo)):
+            c['link'], c['rank'] = link, rank
+    print('공식 주소 새로 확인', len(todo), '못 찾음', sum(not c['link'] for c in todo))
+
+
 def day(ms):
     return datetime.fromtimestamp(ms / 1000, KST).strftime('%Y-%m-%d') if ms else None
 
@@ -146,7 +234,8 @@ def linkareer(old):
                     host=clean(a['organizationName']), who=who, man=man, prize=won_text(man) if man else '',
                     start=datetime.fromtimestamp(start / 1000, KST).strftime('%Y-%m-%d') if start else '',
                     end=end, field=fields_of(names('categories')), pop=a['scrapCount'], poster_src=poster,
-                    sig=marks((st.get((d.get('detailText') or {}).get('__ref')) or {}).get('text')))
+                    sig=marks((st.get((d.get('detailText') or {}).get('__ref')) or {}).get('text')),
+                    **links_of((st.get((d.get('detailText') or {}).get('__ref')) or {}).get('text'), d.get('applyDetail'), d.get('homepageURL')))
 
     # 새 공고만 한 번에 하나씩, 쉬어 가며 연다. 잇달아 막히면 그날은 그만두고 나머지는 다음 날 이어서 받는다.
     # 마감이 가까운 것부터 읽고, 읽는 대로 cache.json 에 저장한다.
@@ -209,7 +298,10 @@ def thinkgood(old):
                 field=fields_of([TC_FIELD.get(c, '') for c in (r['contest_field'] or '').split(',')]),
                 pop=(r['hit'] or 0) // 40, sig=marks(r['competition_syllabus']),
                 poster_src=f"{TC}/thinkgood/common/display.do?filepath={r['poster_path']}&filename={r['poster_name']}&filegubun=poster"
-                if r['poster_name'] else None)
+                if r['poster_name'] else None, **links_of(r['competition_syllabus'], r.get('hompage_url')))
+            new, prev = out[r['contest_pk']], old.get(f"tc{r['contest_pk']}", {})
+            if prev.get('links') == new['links'] and prev.get('link'):        # 어제 고른 주소를 그대로
+                new['link'], new['rank'] = prev['link'], prev['rank']
         if done or not rows:
             break
     return list(out.values())
@@ -250,6 +342,12 @@ def relisted(a, b):
             and (SequenceMatcher(None, x, y).ratio() > .75 or bool(a['man']) and a['man'] == b['man']))
 
 
+def better_link(twin, c):
+    """두 곳에 올라온 공모전이면 더 알맞은 주소를 쓴다. fix.json 의 rank -1 은 원래 공고로 두라는 뜻"""
+    if c.get('rank', 9) < twin.get('rank', 9):
+        twin['link'], twin['rank'] = c['link'], c['rank']
+
+
 def merge(items):
     """같은 공모전이 두 번 있으면 하나로. 정보가 빈 칸은 서로 채운다.
     마감일이 다르면 많이 적힌 날짜를, 수가 같으면 놓치지 않게 빠른 날짜를 쓴다."""
@@ -259,6 +357,7 @@ def merge(items):
         if twin:
             for f in ('prize', 'man', 'who', 'start', 'poster_src'):
                 twin[f] = twin[f] or c[f]
+            better_link(twin, c)
             twin['ends'].append(c['end'])
         else:
             kept.append({**c, 'ends': [c['end']]})
@@ -332,6 +431,7 @@ def merge_posters(live):
         if twin:
             for f in ('prize', 'man', 'who', 'start'):
                 twin[f] = twin[f] or c[f]
+            better_link(twin, c)
         else:
             kept.append(c)
             marks[c['id']] = m if sum(m) > 40 else []
@@ -361,11 +461,12 @@ def main():
         items += got
     if len(failed) == 2:
         sys.exit('두 사이트 모두 실패해서 아무것도 바꾸지 않았습니다.')
+    choose_links(items)
     CACHE.write_text(json.dumps(items, ensure_ascii=False, indent=0), 'utf8')
 
-    # 공고를 직접 열어 보고 바로잡은 값(마감일, 같은 공모전, 나누기)을 덧씌운다
+    # 공고를 직접 열어 보고 바로잡은 값(마감일, 같은 공모전, 나누기, 누르면 열릴 주소)을 덧씌운다
     fix = json.loads((ROOT / 'fix.json').read_text('utf8'))
-    items = [{**c, **{k: v for k, v in fix.get(c['id'], {}).items() if k in ('end', 'etc')}} for c in items]
+    items = [{**c, **{k: v for k, v in fix.get(c['id'], {}).items() if k in ('end', 'etc', 'link', 'rank')}} for c in items]
     ids = {c['id'] for c in items if c['end'] >= TODAY}
     items = [c for c in items if fix.get(c['id'], {}).get('same') not in ids]
     # 끝난 옛 공고는 먼저 뺀다(합치면 접수를 연장한 공모전이 사라진다). 기획사 오디션은 싣지 않는다
@@ -383,6 +484,7 @@ def main():
             c['etc'] = 1
         else:
             c.pop('etc', None)
+        c['url'] = c.get('link') or c['url']         # 공식 주소가 없으면 원래 공고
         c['host'] = '' if c['host'].strip() in ('링커리어', '씽굿') else c['host']
     live.sort(key=lambda c: (c['end'], -c['pop']))
     names = {c['id'] for c in live}
@@ -392,7 +494,7 @@ def main():
     # 새로 받지 않았으면 화면의 확인 시각도 그대로 둔다
     when = json.loads(DATA.read_text('utf8'))['updated'] if '--다시정리' in sys.argv and DATA.exists() else NOW.strftime('%Y-%m-%d %H:%M')
     DATA.write_text(json.dumps(dict(updated=when, stale=failed,
-        items=[{k: v for k, v in c.items() if k not in ('poster_src', 'thin', 'sig')} for c in live]), ensure_ascii=False, separators=(',', ':')), 'utf8')
+        items=[{k: v for k, v in c.items() if k not in ('poster_src', 'thin', 'sig', 'links', 'more', 'link', 'rank')} for c in live]), ensure_ascii=False, separators=(',', ':')), 'utf8')
     print('공모전', sum('etc' not in c for c in live), '상시·기타', sum('etc' in c for c in live), '포스터 없음', sum(not c['img'] for c in live), '상금 모름', sum(not c['prize'] for c in live))
 
 

@@ -11,5 +11,17 @@
  "lk373143": {"etc": 1, "why": "예술가 지원 프로젝트"},
  "lk369273": {"etc": 0, "why": "제목은 참가자 모집이지만 AI 신약 설계 공모전"},
  "lk371932": {"etc": 0, "why": "이름은 이벤트지만 이어질 웹소설을 써서 내고 심사받음"},
- "lk371963": {"etc": 0, "why": "제목은 참가자 모집이지만 사업계획 경연대회"}
+ "lk371963": {"etc": 0, "why": "제목은 참가자 모집이지만 사업계획 경연대회"},
+ "lk371583": {"link": "http://wittybanner.com/", "rank": 0, "why": "https로는 안 열리고 http로만 열림"},
+ "lk358648": {"link": "http://www.modernhanok.org/default/", "rank": 0, "why": "적힌 글은 지워짐. 학회 홈페이지에 한옥디자인국제공모전 칸이 있음"},
+ "lk370824": {"link": "https://institute.nps.or.kr/main.do", "rank": 0, "why": "적힌 주소는 서버 오류"},
+ "lk361690": {"link": "https://www.knu39.org/bbs/board.php?bo_table=notice&wr_id=615", "rank": 0, "why": "본문에 적힌 공식 공지"},
+ "lk368790": {"link": "https://bit.ly/OneKoreaYouthChallenge", "rank": 0, "why": "본문에 적힌 참가 신청서"},
+ "lk360877": {"link": "https://www.tunein.kr/", "rank": 0, "why": "본문에 적힌 튠인 홈페이지"},
+ "lk364821": {"link": "https://studiosine.babamstar.kr", "rank": 0, "why": "본문에 적힌 회사 홈페이지. 적힌 접수 주소는 카카오톡 채팅"},
+ "lk369708": {"link": "", "rank": -1, "why": "적힌 인스타그램 글이 지워짐"},
+ "lk369625": {"link": "", "rank": -1, "why": "적힌 행사 화면이 비어 있음"},
+ "lk356960": {"link": "", "rank": -1, "why": "적힌 카페가 다른 문학지 카페라 확실하지 않음"},
+ "tc110128": {"link": "", "rank": -1, "why": "연구원 홈페이지가 열리는 데 20초 넘게 걸림"},
+ "lk366459": {"link": "https://artpiez.com/bbs/board.php?bo_table=journal&wr_id=9", "rank": 0, "why": "홈페이지 첫 화면 말고 공모전 글"}
 }
