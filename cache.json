@@ -5,17 +5,18 @@
 "url": "https://linkareer.com/activity/373223",
 "title": "[또봉이통닭] AI 굿즈 인스타그램 공모전",
 "host": "(주)애드플래닛커뮤니케이션",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 10,
+"prize": "10만 원",
+"start": "2026-12-21",
 "end": "2026-12-27",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 38,
-"poster_src": "https://api.linkareer.com/attachments/1021874",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1021872"
 },
 {
 "id": "lk372275",
@@ -23,17 +24,18 @@
 "url": "https://linkareer.com/activity/372275",
 "title": "2026 Winter | 제4회 ICANEWS 국제 논문대회",
 "host": "ICANEWS Global Research",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-14",
 "end": "2026-12-27",
 "field": [
 "글·논문"
 ],
 "pop": 61,
-"poster_src": "https://api.linkareer.com/attachments/1018084",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1018083"
 },
 {
 "id": "lk372071",
@@ -41,17 +43,18 @@
 "url": "https://linkareer.com/activity/372071",
 "title": "[부산국제단편영화제] 오퍼레이션 키노 16기 참가자 모집",
 "host": "부산국제단편영화제",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 250,
+"prize": "250만 원",
+"start": "2026-12-18",
 "end": "2026-12-27",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/1017398",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017397"
 },
 {
 "id": "lk371391",
@@ -59,17 +62,18 @@
 "url": "https://linkareer.com/activity/371391",
 "title": "2026 JST공유대학(원) 드림업(Dream Up) 기업분석 & 창업아이디어 경진대회",
 "host": "스마트크리에이터",
-"who": [],
+"who": [
+"대학생"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-14",
 "end": "2026-12-27",
 "field": [
 "기획·마케팅"
 ],
 "pop": 11,
-"poster_src": "https://api.linkareer.com/attachments/1013898",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1013897"
 },
 {
 "id": "lk370824",
@@ -77,17 +81,18 @@
 "url": "https://linkareer.com/activity/370824",
 "title": "「제11회 국민노후보장패널조사 학술대회」 연구계획서 공모",
 "host": "국민연금공단 국민연금연구원",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 350,
+"prize": "350만 원",
+"start": "2026-12-11",
 "end": "2026-12-27",
 "field": [
 "글·논문"
 ],
 "pop": 17,
-"poster_src": "https://api.linkareer.com/attachments/1011232",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1011231"
 },
 {
 "id": "lk370690",
@@ -95,17 +100,20 @@
 "url": "https://linkareer.com/activity/370690",
 "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
 "host": "베이글코드",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 1100,
+"prize": "1,100만 원",
+"start": "2026-12-07",
 "end": "2026-12-27",
 "field": [
+"디자인",
 "IT·과학"
 ],
 "pop": 3,
-"poster_src": "https://api.linkareer.com/attachments/1018061",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1018060"
 },
 {
 "id": "lk369499",
@@ -113,17 +121,19 @@
 "url": "https://linkareer.com/activity/369499",
 "title": "[자뎅] 2026 까페모리 대학생 말차 숏폼 영상 공모전 (대상 아이폰 듀오·총 33명 시상)",
 "host": "주식회사 쟈뎅",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 600,
+"prize": "600만 원",
+"start": "2026-12-01",
 "end": "2026-12-27",
 "field": [
-"영상·사진"
+"영상·사진",
+"기획·마케팅"
 ],
 "pop": 44,
-"poster_src": "https://api.linkareer.com/attachments/1006226",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1006225"
 },
 {
 "id": "lk367190",
@@ -131,17 +141,18 @@
 "url": "https://linkareer.com/activity/367190",
 "title": "[CICA Museum] CICA 2027 상반기 현대 미술 작가 개인전 시리즈 작가 공모",
 "host": "CICA Museum",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-25",
 "end": "2026-12-27",
 "field": [
 "디자인"
 ],
 "pop": 3,
-"poster_src": "https://api.linkareer.com/attachments/998015",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/998013"
 },
 {
 "id": "lk366955",
@@ -149,17 +160,18 @@
 "url": "https://linkareer.com/activity/366955",
 "title": "「2026 지역밀착형 사회문제 해결지원 프로젝트」",
 "host": "더컴퍼니씨 협동조합(The Company C)",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 300,
+"prize": "300만 원",
+"start": "2026-11-25",
 "end": "2026-12-27",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 38,
-"poster_src": "https://api.linkareer.com/attachments/999296",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/999295"
 },
 {
 "id": "lk361690",
@@ -167,17 +179,18 @@
 "url": "https://linkareer.com/activity/361690",
 "title": "제7회 국립대학육성사업 영상콘텐츠 공모전",
 "host": "국립대학육성사업 발전협의회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 800,
+"prize": "800만 원",
+"start": "2026-11-02",
 "end": "2026-12-27",
 "field": [
 "영상·사진"
 ],
 "pop": 49,
-"poster_src": "https://api.linkareer.com/attachments/978955",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/978953"
 },
 {
 "id": "lk353346",
@@ -185,17 +198,18 @@
 "url": "https://linkareer.com/activity/353346",
 "title": "2026 레트로 퓨처 페스티벌 「G1 멘토 스테이지」 G1 엔지니어 오픈마이크 발표자 모집 안내",
 "host": "과학기술정보통신부 국립과천과학관",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-09-28",
 "end": "2026-12-27",
 "field": [
-"기타"
+"IT·과학"
 ],
 "pop": 5,
-"poster_src": "https://api.linkareer.com/attachments/949517",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/949516"
 },
 {
 "id": "lk372699",
@@ -203,17 +217,18 @@
 "url": "https://linkareer.com/activity/372699",
 "title": "2027 제주들불축제 전국 아이디어 공모",
 "host": "제주들불축제사무국",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 200,
+"prize": "200만 원",
+"start": "2026-12-21",
 "end": "2026-12-28",
 "field": [
 "기획·마케팅"
 ],
 "pop": 38,
-"poster_src": "https://api.linkareer.com/attachments/1019800",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1019799"
 },
 {
 "id": "lk372075",
@@ -221,17 +236,19 @@
 "url": "https://linkareer.com/activity/372075",
 "title": "TH ENM 걸그룹 오디션",
 "host": "TH ENM",
-"who": [],
+"who": [
+"청소년",
+"대학생"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-18",
 "end": "2026-12-28",
 "field": [
 "기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1017407",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017406"
 },
 {
 "id": "lk371581",
@@ -239,17 +256,18 @@
 "url": "https://linkareer.com/activity/371581",
 "title": "27년 문학고을 계간지 상반기 등단 신인 문학상 공모 <제 92회 1차 공모> (엘리트 문학의 산실 / 등단의 길잡이)",
 "host": "문학고을/문학고을출판사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 150,
+"prize": "150만 원",
+"start": "2026-12-14",
 "end": "2026-12-28",
 "field": [
 "글·논문"
 ],
 "pop": 3,
-"poster_src": "https://api.linkareer.com/attachments/1014599",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1014598"
 },
 {
 "id": "lk370820",
@@ -257,17 +275,18 @@
 "url": "https://linkareer.com/activity/370820",
 "title": "BANDAI NAMCO X Mnet 글로벌 버추얼 보이그룹 서바이벌 오디션",
 "host": "반다이 남코 엔터테인먼트",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-11",
 "end": "2026-12-28",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1011219",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1011217"
 },
 {
 "id": "lk369897",
@@ -275,17 +294,18 @@
 "url": "https://linkareer.com/activity/369897",
 "title": "[원광대학교 앵커사업단] 곤충요리 숏폼 공모전",
 "host": "원광대학교 앵커사업단",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 170,
+"prize": "170만 원",
+"start": "2026-12-08",
 "end": "2026-12-28",
 "field": [
 "영상·사진"
 ],
 "pop": 23,
-"poster_src": "https://api.linkareer.com/attachments/1007627",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1007626"
 },
 {
 "id": "lk368655",
@@ -293,17 +313,18 @@
 "url": "https://linkareer.com/activity/368655",
 "title": "대구 평화시장 닭똥집명물거리 SNS 숏폼 공모전",
 "host": "디즈마케팅",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 385,
+"prize": "385만 원",
+"start": "2026-12-02",
 "end": "2026-12-28",
 "field": [
 "영상·사진"
 ],
 "pop": 10,
-"poster_src": "https://api.linkareer.com/attachments/1003355",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1003354"
 },
 {
 "id": "lk367508",
@@ -311,17 +332,18 @@
 "url": "https://linkareer.com/activity/367508",
 "title": "2027년 메카이브 Y.Class 신규 청년작가 모집 안내",
 "host": "한국잡월드",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-27",
 "end": "2026-12-28",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 7,
-"poster_src": "https://api.linkareer.com/attachments/999202",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/999201"
 },
 {
 "id": "lk366552",
@@ -329,17 +351,19 @@
 "url": "https://linkareer.com/activity/366552",
 "title": "[국가유산청] 2027 국가유산 재난안전 공모전",
 "host": "국가유산청",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-11-23",
 "end": "2026-12-28",
 "field": [
-"기타"
+"영상·사진",
+"디자인"
 ],
 "pop": 193,
-"poster_src": "https://api.linkareer.com/attachments/995863",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/995862"
 },
 {
 "id": "lk364654",
@@ -347,17 +371,18 @@
 "url": "https://linkareer.com/activity/364654",
 "title": "2026년 홍천군 지역 홍보 유튜브 공모전",
 "host": "한림성심대학교 앵커사업단",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 250,
+"prize": "250만 원",
+"start": "2026-10-26",
 "end": "2026-12-28",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 8,
-"poster_src": "https://api.linkareer.com/attachments/989045",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/989044"
 },
 {
 "id": "lk358648",
@@ -365,17 +390,19 @@
 "url": "https://linkareer.com/activity/358648",
 "title": "[한옥건축학회] 2026 제14회 한옥 디자인 국제 공모전",
 "host": "한옥건축학회",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-10-01",
 "end": "2026-12-28",
 "field": [
 "디자인"
 ],
 "pop": 50,
-"poster_src": "https://api.linkareer.com/attachments/967870",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/967869"
 },
 {
 "id": "lk371143",
@@ -383,17 +410,18 @@
 "url": "https://linkareer.com/activity/371143",
 "title": "2026년 12월 KESEL 다 함께 Christmas 영어 말하기 대회 with Compass Publishing & e-future",
 "host": "한국영어말하기평가연구소 KESEL",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-14",
 "end": "2026-12-29",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 4,
-"poster_src": "https://api.linkareer.com/attachments/1013041",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1013039"
 },
 {
 "id": "lk370684",
@@ -401,17 +429,19 @@
 "url": "https://linkareer.com/activity/370684",
 "title": "종로구의회 홍보용 캐릭터 공모전",
 "host": "종로구의회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 250,
+"prize": "250만 원",
+"start": "2026-12-02",
 "end": "2026-12-29",
 "field": [
-"디자인"
+"디자인",
+"IT·과학"
 ],
 "pop": 75,
-"poster_src": "https://api.linkareer.com/attachments/1010592",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1010591"
 },
 {
 "id": "lk370548",
@@ -419,17 +449,21 @@
 "url": "https://linkareer.com/activity/370548",
 "title": "비전공자도 가능한 3D 콘텐츠 제작 과정, 내일배움카드로 시작하세요",
 "host": "주식회사 라이즈러닝",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-01",
 "end": "2026-12-29",
 "field": [
-"기타"
+"영상·사진",
+"디자인",
+"IT·과학"
 ],
 "pop": 17,
-"poster_src": "https://api.linkareer.com/attachments/1010019",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1010018"
 },
 {
 "id": "lk370288",
@@ -437,17 +471,18 @@
 "url": "https://linkareer.com/activity/370288",
 "title": "‘코로나 피해 소상공인 특별채무조정 프로그램’ 명칭 공모전",
 "host": "캠코(한국자산관리공사)",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 260,
+"prize": "260만 원",
+"start": "2026-12-09",
 "end": "2026-12-29",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 102,
-"poster_src": "https://api.linkareer.com/attachments/1009089",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1009088"
 },
 {
 "id": "lk370186",
@@ -455,17 +490,18 @@
 "url": "https://linkareer.com/activity/370186",
 "title": "소상공인 지식배움터 신규 수강생을 찾아라 이벤트",
 "host": "소상공인 지식배움터",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-09",
 "end": "2026-12-29",
 "field": [
 "기타"
 ],
 "pop": 14,
-"poster_src": "https://api.linkareer.com/attachments/1008706",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1008705"
 },
 {
 "id": "lk368502",
@@ -473,17 +509,19 @@
 "url": "https://linkareer.com/activity/368502",
 "title": "한국벤처투자 '스타트업에 날개를!' 대국민 AI 영상 공모전",
 "host": "한국벤처투자",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 500,
+"prize": "500만 원",
+"start": "2026-12-02",
 "end": "2026-12-29",
 "field": [
-"영상·사진"
+"영상·사진",
+"IT·과학"
 ],
-"pop": 110,
-"poster_src": "https://api.linkareer.com/attachments/1002841",
-"thin": true
+"pop": 109,
+"poster_src": "https://api.linkareer.com/attachments/1002840"
 },
 {
 "id": "lk373438",
@@ -491,17 +529,18 @@
 "url": "https://linkareer.com/activity/373438",
 "title": "2027 성주참외 마라톤 대회",
 "host": "주식회사 새힘",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-12-28",
 "end": "2026-12-30",
 "field": [
 "기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1022539",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022538"
 },
 {
 "id": "lk372689",
@@ -509,17 +548,18 @@
 "url": "https://linkareer.com/activity/372689",
 "title": "2027년 하반기 개관 예정 소사도서관 명칭 공모",
 "host": "부천시",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-21",
 "end": "2026-12-30",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 33,
-"poster_src": "https://api.linkareer.com/attachments/1019766",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1019765"
 },
 {
 "id": "lk371962",
@@ -527,17 +567,18 @@
 "url": "https://linkareer.com/activity/371962",
 "title": "파워그래핀동전패치 단상자 디자인 공모전",
 "host": "주식회사 금산패드",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 290,
+"prize": "290만 원",
+"start": "2026-12-15",
 "end": "2026-12-30",
 "field": [
-"디자인"
+"기획·마케팅"
 ],
 "pop": 9,
-"poster_src": "https://api.linkareer.com/attachments/1016544",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1016543"
 },
 {
 "id": "lk371712",
@@ -545,17 +586,19 @@
 "url": "https://linkareer.com/activity/371712",
 "title": "AI 영상 공모전 - 도보고 드라마 어워즈 2027 (총상금 3만 달러)",
 "host": "Dobogo (Fana AI)",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 4000,
+"prize": "4,000만 원",
+"start": "2026-12-16",
 "end": "2026-12-30",
 "field": [
 "영상·사진"
 ],
 "pop": 28,
-"poster_src": "https://api.linkareer.com/attachments/1015262",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1015261"
 },
 {
 "id": "lk371697",
@@ -563,17 +606,19 @@
 "url": "https://linkareer.com/activity/371697",
 "title": "AI 영상 공모전 - 도보고 드라마 어워즈 2027 (총상금 3만 달러)",
 "host": "Fanaai",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 4000,
+"prize": "4,000만 원",
+"start": "2026-12-04",
 "end": "2026-12-30",
 "field": [
 "영상·사진"
 ],
 "pop": 11,
-"poster_src": "https://api.linkareer.com/attachments/1015152",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1015135"
 },
 {
 "id": "lk371579",
@@ -581,17 +626,18 @@
 "url": "https://linkareer.com/activity/371579",
 "title": "2028년 신설 공립 초등학교 교명 공모",
 "host": "제주시교육지원청",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-14",
 "end": "2026-12-30",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 12,
-"poster_src": "https://api.linkareer.com/attachments/1014593",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1014592"
 },
 {
 "id": "lk369904",
@@ -599,17 +645,18 @@
 "url": "https://linkareer.com/activity/369904",
 "title": "2026년 디지털새싹 수기 공모전",
 "host": "한국과학창의재단",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 400,
+"prize": "400만 원",
+"start": "2026-12-02",
 "end": "2026-12-30",
 "field": [
-"글·논문"
+"기획·마케팅"
 ],
 "pop": 4,
-"poster_src": "https://api.linkareer.com/attachments/1007639",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1007638"
 },
 {
 "id": "lk367088",
@@ -617,17 +664,18 @@
 "url": "https://linkareer.com/activity/367088",
 "title": "2027 K-디카시저널 디카시 신춘문예",
 "host": "K-디카시저널",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 300,
+"prize": "300만 원",
+"start": "2026-12-01",
 "end": "2026-12-30",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 12,
-"poster_src": "https://api.linkareer.com/attachments/997694",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/997692"
 },
 {
 "id": "lk365091",
@@ -635,17 +683,18 @@
 "url": "https://linkareer.com/activity/365091",
 "title": "2027 창작지원 전시작가 공모",
 "host": "갤러리 소요",
-"who": [],
+"who": [
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-09",
 "end": "2026-12-30",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 9,
-"poster_src": "https://api.linkareer.com/attachments/990583",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/990582"
 },
 {
 "id": "lk365034",
@@ -653,17 +702,19 @@
 "url": "https://linkareer.com/activity/365034",
 "title": "[주한EU대표부] 2026년 슈만 챌린지: 한-EU 파트너십 강화를 위한 정책아이디어 공모",
 "host": "(주)이디엔 에서 공모전 행사 대행",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 2500,
+"prize": "2,500만 원",
+"start": "2026-11-17",
 "end": "2026-12-30",
 "field": [
-"기획·마케팅"
+"기획·마케팅",
+"글·논문"
 ],
 "pop": 38,
-"poster_src": "https://api.linkareer.com/attachments/990510",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/990549"
 },
 {
 "id": "lk359223",
@@ -671,17 +722,18 @@
 "url": "https://linkareer.com/activity/359223",
 "title": "제5회 한국여성작가 회화공모전 & K-WOMEN IN PARIS",
 "host": "(주)소화소",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"직장인/일반인"
+],
+"man": 950,
+"prize": "950만 원",
+"start": "2026-10-14",
 "end": "2026-12-30",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 14,
-"poster_src": "https://api.linkareer.com/attachments/970081",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/970080"
 },
 {
 "id": "lk373398",
@@ -689,17 +741,18 @@
 "url": "https://linkareer.com/activity/373398",
 "title": "[상하이일보] 상하이 영상 공모전",
 "host": "상하이일보",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 600,
+"prize": "600만 원",
+"start": "2026-12-24",
 "end": "2026-12-31",
 "field": [
 "영상·사진"
 ],
 "pop": 8,
-"poster_src": "https://api.linkareer.com/attachments/1022437",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022436"
 },
 {
 "id": "lk373310",
@@ -707,17 +760,18 @@
 "url": "https://linkareer.com/activity/373310",
 "title": "이머시브 뮤지컬 < Dear. > 배우 모집",
 "host": "(주)스테이지랩코리아",
-"who": [],
+"who": [
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-23",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1022152",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022151"
 },
 {
 "id": "lk373309",
@@ -725,17 +779,18 @@
 "url": "https://linkareer.com/activity/373309",
 "title": "대경문화예술협회 실버가요제",
 "host": "대경문화예술협회",
-"who": [],
+"who": [
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-23",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1022149",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022148"
 },
 {
 "id": "lk373293",
@@ -743,17 +798,18 @@
 "url": "https://linkareer.com/activity/373293",
 "title": "청담불로 시즌2 신규 멤버 오디션 모집 (만 40세 이상)",
 "host": "파파나나 에이전시",
-"who": [],
+"who": [
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-23",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1022097",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022096"
 },
 {
 "id": "lk373174",
@@ -761,17 +817,19 @@
 "url": "https://linkareer.com/activity/373174",
 "title": "[남서울대학교] AI로 그리는 ODA 홍보 포스터 공모전",
 "host": "남서울대학교 교양대학",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 90,
+"prize": "90만 원",
+"start": "2026-12-08",
 "end": "2026-12-31",
 "field": [
-"기타"
+"디자인",
+"기획·마케팅"
 ],
 "pop": 4,
-"poster_src": "https://api.linkareer.com/attachments/1021674",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1021673"
 },
 {
 "id": "lk372864",
@@ -779,17 +837,18 @@
 "url": "https://linkareer.com/activity/372864",
 "title": "[주캄보디아 대한민국대사관] 한-캄보디아 재수교 30주년 기념 로고 공모전",
 "host": "주캄보디아 대한민국대사관",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-22",
 "end": "2026-12-31",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 16,
-"poster_src": "https://api.linkareer.com/attachments/1020285",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1020284"
 },
 {
 "id": "lk372771",
@@ -797,17 +856,18 @@
 "url": "https://linkareer.com/activity/372771",
 "title": "2027 상주곶감축제 상주곶감 디저트 다식 경연대회",
 "host": "상주시곶감축제추진위원회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 560,
+"prize": "560만 원",
+"start": "2026-12-09",
 "end": "2026-12-31",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 11,
-"poster_src": "https://api.linkareer.com/attachments/1020025",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1020017"
 },
 {
 "id": "lk372681",
@@ -815,17 +875,18 @@
 "url": "https://linkareer.com/activity/372681",
 "title": "2027 상주곶감축제 상주 곶감 디저트 다식 경연대회",
 "host": "상주시",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 560,
+"prize": "560만 원",
+"start": "2026-12-21",
 "end": "2026-12-31",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 12,
-"poster_src": "https://api.linkareer.com/attachments/1019727",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1019726"
 },
 {
 "id": "lk372082",
@@ -833,17 +894,18 @@
 "url": "https://linkareer.com/activity/372082",
 "title": "2026학년도 나는 이렇게 공부했다! 회계·세법 비밀 노트 공모전",
 "host": "세종사이버대학교",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"직장인/일반인"
+],
+"man": 150,
+"prize": "150만 원",
+"start": "2026-12-18",
 "end": "2026-12-31",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 21,
-"poster_src": "https://api.linkareer.com/attachments/1017433",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017432"
 },
 {
 "id": "lk371973",
@@ -851,17 +913,18 @@
 "url": "https://linkareer.com/activity/371973",
 "title": "2026학년도 나는 이렇게 공부했다! 회계·세법 비밀 노트 공모전",
 "host": "세종사이버대학교",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 150,
+"prize": "150만 원",
+"start": "2026-11-01",
 "end": "2026-12-31",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 9,
-"poster_src": "https://api.linkareer.com/attachments/1016605",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1016600"
 },
 {
 "id": "lk371932",
@@ -869,17 +932,19 @@
 "url": "https://linkareer.com/activity/371932",
 "title": "[환경재단] 함께 쓰는 기후 웹소설 이벤트",
 "host": "환경재단",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 20,
+"prize": "20만 원",
+"start": "2026-12-15",
 "end": "2026-12-31",
 "field": [
-"기타"
+"디자인",
+"글·논문"
 ],
 "pop": 19,
-"poster_src": "https://api.linkareer.com/attachments/1016412",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1016411"
 },
 {
 "id": "lk371829",
@@ -887,17 +952,18 @@
 "url": "https://linkareer.com/activity/371829",
 "title": "제 2회 화이트샌즈 우양산 패턴 디자인 공모",
 "host": "화이트샌즈",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 150,
+"prize": "150만 원",
+"start": "2026-12-17",
 "end": "2026-12-31",
 "field": [
 "디자인"
 ],
 "pop": 47,
-"poster_src": "https://api.linkareer.com/attachments/1015949",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1015948"
 },
 {
 "id": "lk371726",
@@ -905,17 +971,18 @@
 "url": "https://linkareer.com/activity/371726",
 "title": "2026 브랜뉴뮤직 온라인 오디션",
 "host": "브랜뉴뮤직",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-16",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1015316",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1015314"
 },
 {
 "id": "lk371722",
@@ -923,17 +990,19 @@
 "url": "https://linkareer.com/activity/371722",
 "title": "메타비치 해변 초대전",
 "host": "메타비치 양양",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-16",
 "end": "2026-12-31",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1015301",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1015300"
 },
 {
 "id": "lk371669",
@@ -941,17 +1010,18 @@
 "url": "https://linkareer.com/activity/371669",
 "title": "워홀메이트 홍보영상 공모전",
 "host": "워홀메이트",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 75,
+"prize": "75만 원",
+"start": "2026-12-13",
 "end": "2026-12-31",
 "field": [
-"영상·사진"
+"기획·마케팅"
 ],
 "pop": 24,
-"poster_src": "https://api.linkareer.com/attachments/1015012",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1015010"
 },
 {
 "id": "lk371583",
@@ -959,17 +1029,18 @@
 "url": "https://linkareer.com/activity/371583",
 "title": "[예그린애드 주식회사] 위티배너 현수막 디자인 공모전",
 "host": "예그린",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 180,
+"prize": "180만 원",
+"start": "2026-12-10",
 "end": "2026-12-31",
 "field": [
 "디자인"
 ],
 "pop": 25,
-"poster_src": "https://api.linkareer.com/attachments/1014602",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1014601"
 },
 {
 "id": "lk371377",
@@ -977,17 +1048,19 @@
 "url": "https://linkareer.com/activity/371377",
 "title": "2026 예원예술대 인권 공모전",
 "host": "예원예술대학",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 170,
+"prize": "170만 원",
+"start": "2026-11-09",
 "end": "2026-12-31",
 "field": [
-"기타"
+"디자인",
+"IT·과학"
 ],
 "pop": 3,
-"poster_src": "https://api.linkareer.com/attachments/1013822",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1013821"
 },
 {
 "id": "lk371007",
@@ -995,17 +1068,18 @@
 "url": "https://linkareer.com/activity/371007",
 "title": "[교육부] AI 온이음 DREAM 챌린지 - AI 경진대회",
 "host": "교육부",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"청소년"
+],
+"man": 3000,
+"prize": "3,000만 원",
+"start": "2026-11-24",
 "end": "2026-12-31",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 8,
-"poster_src": "https://api.linkareer.com/attachments/1012396",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1012395"
 },
 {
 "id": "lk370826",
@@ -1013,17 +1087,18 @@
 "url": "https://linkareer.com/activity/370826",
 "title": "2027 문학동아 신인상 공모",
 "host": "문학동아",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-11",
 "end": "2026-12-31",
 "field": [
 "글·논문"
 ],
 "pop": 23,
-"poster_src": "https://api.linkareer.com/attachments/1011240",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1011238"
 },
 {
 "id": "lk370293",
@@ -1031,17 +1106,18 @@
 "url": "https://linkareer.com/activity/370293",
 "title": "2027 빈국제음악콩쿠르",
 "host": "소리아트공연기획",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-09",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1009103",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1009102"
 },
 {
 "id": "lk370290",
@@ -1049,17 +1125,18 @@
 "url": "https://linkareer.com/activity/370290",
 "title": "스노우 트레일 런 태백 2027",
 "host": "태백철인3종협회",
-"who": [],
+"who": [
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-09",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1009095",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1009094"
 },
 {
 "id": "lk370289",
@@ -1067,17 +1144,18 @@
 "url": "https://linkareer.com/activity/370289",
 "title": "2027 갤러리「사계」전시 공모",
 "host": "인천광역시교육청신트리도서관",
-"who": [],
+"who": [
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-09",
 "end": "2026-12-31",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1009092",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1009091"
 },
 {
 "id": "lk370102",
@@ -1085,17 +1163,18 @@
 "url": "https://linkareer.com/activity/370102",
 "title": "봄날엔 [봄날엔, Ai런 맛 어때?] 공모전",
 "host": "봄날엔",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 400,
+"prize": "400만 원",
+"start": "2026-12-07",
 "end": "2026-12-31",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 422,
-"poster_src": "https://api.linkareer.com/attachments/1008407",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1008406"
 },
 {
 "id": "lk369708",
@@ -1103,17 +1182,18 @@
 "url": "https://linkareer.com/activity/369708",
 "title": "싱어송라이터 오은영 가요제",
 "host": "싱어송라이터 오은영",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-07",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1006970",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1006969"
 },
 {
 "id": "lk369625",
@@ -1121,17 +1201,19 @@
 "url": "https://linkareer.com/activity/369625",
 "title": "통합 진에어 항공기 디자인 & 음원 공모전",
 "host": "진에어",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 800,
+"prize": "800만 원",
+"start": "2026-12-02",
 "end": "2026-12-31",
 "field": [
+"영상·사진",
 "디자인"
 ],
 "pop": 39,
-"poster_src": "https://api.linkareer.com/attachments/1006633",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1006632"
 },
 {
 "id": "lk369278",
@@ -1139,17 +1221,19 @@
 "url": "https://linkareer.com/activity/369278",
 "title": "제2회 달리 그림책&동화책 공모전",
 "host": "도서출판달리",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-12-04",
 "end": "2026-12-31",
 "field": [
-"기타"
+"디자인",
+"글·논문"
 ],
 "pop": 45,
-"poster_src": "https://api.linkareer.com/attachments/1005332",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1005331"
 },
 {
 "id": "lk369273",
@@ -1157,17 +1241,18 @@
 "url": "https://linkareer.com/activity/369273",
 "title": "Curieus Biosimulation Exercise 2027 (CUBE 2027) 참가자 모집",
 "host": "커넥츠",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 800,
+"prize": "800만 원",
+"start": "2026-12-04",
 "end": "2026-12-31",
 "field": [
-"기타"
+"IT·과학"
 ],
 "pop": 52,
-"poster_src": "https://api.linkareer.com/attachments/1005316",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1005315"
 },
 {
 "id": "lk369200",
@@ -1175,17 +1260,19 @@
 "url": "https://linkareer.com/activity/369200",
 "title": "통합 진에어 항공기 디자인 & 음원 공모전",
 "host": "진에어",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 800,
+"prize": "800만 원",
+"start": "2026-12-02",
 "end": "2026-12-31",
 "field": [
+"영상·사진",
 "디자인"
 ],
 "pop": 44,
-"poster_src": "https://api.linkareer.com/attachments/1005102",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1005101"
 },
 {
 "id": "lk369186",
@@ -1193,17 +1280,18 @@
 "url": "https://linkareer.com/activity/369186",
 "title": "제3회 더블하트 백일장 공모전",
 "host": "더블하트",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 360,
+"prize": "360만 원",
+"start": "2026-12-03",
 "end": "2026-12-31",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 5,
-"poster_src": "https://api.linkareer.com/attachments/1005043",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1005042"
 },
 {
 "id": "lk369088",
@@ -1211,17 +1299,18 @@
 "url": "https://linkareer.com/activity/369088",
 "title": "제2회 달리 그림책&동화책 공모전",
 "host": "달리출판사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 500,
+"prize": "500만 원",
+"start": "2026-12-04",
 "end": "2026-12-31",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 29,
-"poster_src": "https://api.linkareer.com/attachments/1004796",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1004792"
 },
 {
 "id": "lk369051",
@@ -1229,17 +1318,19 @@
 "url": "https://linkareer.com/activity/369051",
 "title": "2027 빛의소리 영아티스트 오디션 장학생 모집 (~12/31)",
 "host": "사회복지법인 함께걷는아이들",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"청소년",
+"대학생"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-12-01",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 3,
-"poster_src": "https://api.linkareer.com/attachments/1004687",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1004685"
 },
 {
 "id": "lk368916",
@@ -1247,17 +1338,18 @@
 "url": "https://linkareer.com/activity/368916",
 "title": "닭도리탕은 도리당, 사진리뷰 공모전",
 "host": "주식회사 도리당",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 500,
+"prize": "500만 원",
+"start": "2026-12-01",
 "end": "2026-12-31",
 "field": [
 "영상·사진"
 ],
 "pop": 16,
-"poster_src": "https://api.linkareer.com/attachments/1004171",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1004168"
 },
 {
 "id": "lk368880",
@@ -1265,17 +1357,18 @@
 "url": "https://linkareer.com/activity/368880",
 "title": "2026 AMT 크리스마스 AI 음악 챌린지 – 신나는 크리스마스",
 "host": "프롬프트뱅크",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 30,
+"prize": "30만 원",
+"start": "2026-12-14",
 "end": "2026-12-31",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 18,
-"poster_src": "https://api.linkareer.com/attachments/1004030",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1004029"
 },
 {
 "id": "lk368873",
@@ -1283,17 +1376,19 @@
 "url": "https://linkareer.com/activity/368873",
 "title": "[루프웍스] 그날, 무슨 일이 있었냐면 창작 스토리 공모전",
 "host": "루프웍스",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 60,
+"prize": "60만 원",
+"start": "2026-12-01",
 "end": "2026-12-31",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 56,
-"poster_src": "https://api.linkareer.com/attachments/1004012",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1004011"
 },
 {
 "id": "lk368661",
@@ -1301,17 +1396,18 @@
 "url": "https://linkareer.com/activity/368661",
 "title": "2026 초등 국어 교과서 단원 설계 콘테스트",
 "host": "(주)미래엔",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"직장인/일반인"
+],
+"man": 2200,
+"prize": "2,200만 원",
+"start": "2026-12-02",
 "end": "2026-12-31",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 12,
-"poster_src": "https://api.linkareer.com/attachments/1003377",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1003376"
 },
 {
 "id": "lk368659",
@@ -1319,17 +1415,19 @@
 "url": "https://linkareer.com/activity/368659",
 "title": "2027년 1월 어린이가 펴낸 그림책 공모전",
 "host": "시시한출판",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-02",
 "end": "2026-12-31",
 "field": [
-"기타"
+"디자인",
+"글·논문"
 ],
 "pop": 3,
-"poster_src": "https://api.linkareer.com/attachments/1003371",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1003370"
 },
 {
 "id": "lk368657",
@@ -1337,17 +1435,19 @@
 "url": "https://linkareer.com/activity/368657",
 "title": "2027년 1월 시시한창작그림책 공모전",
 "host": "시시한출판",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-02",
 "end": "2026-12-31",
 "field": [
-"기타"
+"디자인",
+"글·논문"
 ],
 "pop": 34,
-"poster_src": "https://api.linkareer.com/attachments/1003363",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1003362"
 },
 {
 "id": "lk368183",
@@ -1355,17 +1455,18 @@
 "url": "https://linkareer.com/activity/368183",
 "title": "2027년도 제8회 미니픽션 신인상 공모",
 "host": "한국미니픽션작가회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 50,
+"prize": "50만 원",
+"start": "2026-12-01",
 "end": "2026-12-31",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 18,
-"poster_src": "https://api.linkareer.com/attachments/1001828",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1001827"
 },
 {
 "id": "lk368182",
@@ -1373,17 +1474,18 @@
 "url": "https://linkareer.com/activity/368182",
 "title": "어구는 돌아오는거야! 영상·사진 공모전",
 "host": "한국수산자원공단",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1230,
+"prize": "1,230만 원",
+"start": "2026-10-06",
 "end": "2026-12-31",
 "field": [
-"영상·사진"
+"기획·마케팅"
 ],
-"pop": 31,
-"poster_src": "https://api.linkareer.com/attachments/1001823",
-"thin": true
+"pop": 30,
+"poster_src": "https://api.linkareer.com/attachments/1001822"
 },
 {
 "id": "lk368121",
@@ -1391,17 +1493,18 @@
 "url": "https://linkareer.com/activity/368121",
 "title": "제23회 속뜻사전 꽃잎달기 사진 콘테스트",
 "host": "(주)속뜻사전교육출판사",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-25",
 "end": "2026-12-31",
 "field": [
 "영상·사진"
 ],
 "pop": 3,
-"poster_src": "https://api.linkareer.com/attachments/1001602",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1001601"
 },
 {
 "id": "lk368093",
@@ -1409,17 +1512,18 @@
 "url": "https://linkareer.com/activity/368093",
 "title": "2026 여성정책 숏폼 공모전",
 "host": "국민의힘",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 2300,
+"prize": "2,300만 원",
+"start": "2026-12-01",
 "end": "2026-12-31",
 "field": [
 "영상·사진"
 ],
 "pop": 57,
-"poster_src": "https://api.linkareer.com/attachments/1001516",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1001515"
 },
 {
 "id": "lk368080",
@@ -1427,17 +1531,19 @@
 "url": "https://linkareer.com/activity/368080",
 "title": "내가 다녀온 핫플 영상 공모전 (2차)",
 "host": "주식회사 엠코스",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 100,
+"prize": "100만 원",
+"start": "2026-12-01",
 "end": "2026-12-31",
 "field": [
 "영상·사진"
 ],
 "pop": 16,
-"poster_src": "https://api.linkareer.com/attachments/1001466",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1001465"
 },
 {
 "id": "lk368005",
@@ -1445,17 +1551,18 @@
 "url": "https://linkareer.com/activity/368005",
 "title": "'나만의 순간, 나만의 시선' 사진 공모전",
 "host": "샤오미코리아",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-01",
 "end": "2026-12-31",
 "field": [
 "영상·사진"
 ],
 "pop": 33,
-"poster_src": "https://api.linkareer.com/attachments/1001150",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1001149"
 },
 {
 "id": "lk368002",
@@ -1463,17 +1570,18 @@
 "url": "https://linkareer.com/activity/368002",
 "title": "제1회 푸슐랭 짧은 글 공모전",
 "host": "푸슐랭",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 100,
+"prize": "100만 원",
+"start": "2026-12-01",
 "end": "2026-12-31",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 100,
-"poster_src": "https://api.linkareer.com/attachments/1001141",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1001140"
 },
 {
 "id": "lk367986",
@@ -1481,17 +1589,18 @@
 "url": "https://linkareer.com/activity/367986",
 "title": "제2회 어린이 킥보드&자전거 안전 그림그리기 대회",
 "host": "주식회사 아른",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"청소년"
+],
+"man": 650,
+"prize": "650만 원",
+"start": "2026-12-01",
 "end": "2026-12-31",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1001089",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1001088"
 },
 {
 "id": "lk367823",
@@ -1499,17 +1608,18 @@
 "url": "https://linkareer.com/activity/367823",
 "title": "도서출판 득수 소소한설 공모전",
 "host": "도서출판 득수",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-05-04",
 "end": "2026-12-31",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 27,
-"poster_src": "https://api.linkareer.com/attachments/1000534",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1000533"
 },
 {
 "id": "lk367763",
@@ -1517,17 +1627,19 @@
 "url": "https://linkareer.com/activity/367763",
 "title": "[할아버지] 제2회 가장 4적인 공모전",
 "host": "할아버지",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 100,
+"prize": "100만 원",
+"start": "2026-12-01",
 "end": "2026-12-31",
 "field": [
-"기타"
+"디자인",
+"IT·과학"
 ],
 "pop": 26,
-"poster_src": "https://api.linkareer.com/attachments/1000328",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1000327"
 },
 {
 "id": "lk367609",
@@ -1535,17 +1647,18 @@
 "url": "https://linkareer.com/activity/367609",
 "title": "제1회 기프트하다 슬로건 공모전",
 "host": "기프트하다",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 5,
+"prize": "5만 원",
+"start": "2026-12-01",
 "end": "2026-12-31",
 "field": [
 "기획·마케팅"
 ],
 "pop": 47,
-"poster_src": "https://api.linkareer.com/attachments/999569",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/999568"
 },
 {
 "id": "lk367475",
@@ -1553,17 +1666,19 @@
 "url": "https://linkareer.com/activity/367475",
 "title": "2027 BATCH 공개 오디션 예비 창업자 모집",
 "host": "창업천재단 주식회사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"청소년",
+"대학생"
+],
+"man": 30000,
+"prize": "3억 원",
+"start": "2026-12-01",
 "end": "2026-12-31",
 "field": [
 "기획·마케팅"
 ],
 "pop": 26,
-"poster_src": "https://api.linkareer.com/attachments/999101",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/999099"
 },
 {
 "id": "lk367108",
@@ -1571,17 +1686,18 @@
 "url": "https://linkareer.com/activity/367108",
 "title": "팬엔터테인먼트 오디션",
 "host": "(주)팬엔터테인먼트",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-25",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/997749",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/997748"
 },
 {
 "id": "lk367107",
@@ -1589,17 +1705,18 @@
 "url": "https://linkareer.com/activity/367107",
 "title": "SOURCE MUSIC DAILY AUDITION",
 "host": "쏘스뮤직",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-25",
 "end": "2026-12-31",
 "field": [
-"IT·과학"
+"기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/997746",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/997745"
 },
 {
 "id": "lk367096",
@@ -1607,17 +1724,19 @@
 "url": "https://linkareer.com/activity/367096",
 "title": "STUN-X : 우주 아이돌 선발 비공개 오디션",
 "host": "STUNX",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-25",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/997715",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/997714"
 },
 {
 "id": "lk367090",
@@ -1625,17 +1744,19 @@
 "url": "https://linkareer.com/activity/367090",
 "title": "HJC 헬멧 그래픽 디자인 공모전 2026",
 "host": "(주) 에이치제이씨 (HJC Corporation)",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 600,
+"prize": "600만 원",
+"start": "2026-12-01",
 "end": "2026-12-31",
 "field": [
 "디자인"
 ],
 "pop": 33,
-"poster_src": "https://api.linkareer.com/attachments/997698",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/997697"
 },
 {
 "id": "lk366457",
@@ -1643,17 +1764,19 @@
 "url": "https://linkareer.com/activity/366457",
 "title": "스타크루이엔티 아티스트 오디션",
 "host": "스타크루이엔티",
-"who": [],
+"who": [
+"청소년",
+"대학생"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-23",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/995541",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/995540"
 },
 {
 "id": "lk366456",
@@ -1661,17 +1784,18 @@
 "url": "https://linkareer.com/activity/366456",
 "title": "2026 더모자이크엔터테인먼트 신인 오디션",
 "host": "더모자이크엔터테인먼트",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-23",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/995537",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/995536"
 },
 {
 "id": "lk366455",
@@ -1679,17 +1803,18 @@
 "url": "https://linkareer.com/activity/366455",
 "title": "2026 누아엔터테인먼트 오디션",
 "host": "누아엔터테인먼트",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-23",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/995533",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/995532"
 },
 {
 "id": "lk366375",
@@ -1697,18 +1822,19 @@
 "url": "https://linkareer.com/activity/366375",
 "title": "2026 청년 전세사기 피해예방, 예방 아이디어 수기 공모전 「전세사기 ZERO 챌린지」 (~12/31)",
 "host": "사피엔스4.0",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 1200,
+"prize": "1,200만 원",
+"start": "2026-11-23",
 "end": "2026-12-31",
 "field": [
-"기획·마케팅",
-"글·논문"
+"기타"
 ],
 "pop": 110,
-"poster_src": "https://api.linkareer.com/attachments/995224",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/995222"
 },
 {
 "id": "lk366316",
@@ -1716,17 +1842,19 @@
 "url": "https://linkareer.com/activity/366316",
 "title": "'울산항 해상 벙커링 솔루션' 아이디어 공모전 개최",
 "host": "울산항만공사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-11-23",
 "end": "2026-12-31",
 "field": [
-"기획·마케팅"
+"기획·마케팅",
+"IT·과학"
 ],
 "pop": 87,
-"poster_src": "https://api.linkareer.com/attachments/995013",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1005861"
 },
 {
 "id": "lk366215",
@@ -1734,17 +1862,18 @@
 "url": "https://linkareer.com/activity/366215",
 "title": "제3.5회 올해의 미술 수업 공모전",
 "host": "(주)해냄에듀",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"직장인/일반인"
+],
+"man": 1100,
+"prize": "1,100만 원",
+"start": "2026-12-01",
 "end": "2026-12-31",
 "field": [
-"디자인"
+"기획·마케팅"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/994661",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/994659"
 },
 {
 "id": "lk366104",
@@ -1752,17 +1881,18 @@
 "url": "https://linkareer.com/activity/366104",
 "title": "2026 비웨이브 엔터테인먼트 오디션",
 "host": "비웨이브 엔터테인먼트",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-21",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/994096",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/994095"
 },
 {
 "id": "lk366103",
@@ -1770,17 +1900,18 @@
 "url": "https://linkareer.com/activity/366103",
 "title": "2026 바인엔터테인먼트 오디션",
 "host": "바인엔터테인먼트",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-21",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/994093",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/994092"
 },
 {
 "id": "lk366100",
@@ -1788,17 +1919,18 @@
 "url": "https://linkareer.com/activity/366100",
 "title": "2026 울림엔터테인먼트 온라인 오디션",
 "host": "울림엔터테인먼트",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-21",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/994086",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/994085"
 },
 {
 "id": "lk366099",
@@ -1806,17 +1938,19 @@
 "url": "https://linkareer.com/activity/366099",
 "title": "국제 관광 시간제한 영상 창작 공모전",
 "host": "교통부 관광서 화둥종곡 국가풍경구 관리처",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-21",
 "end": "2026-12-31",
 "field": [
 "영상·사진"
 ],
 "pop": 10,
-"poster_src": "https://api.linkareer.com/attachments/994082",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/994081"
 },
 {
 "id": "lk366084",
@@ -1824,17 +1958,19 @@
 "url": "https://linkareer.com/activity/366084",
 "title": "제3.5회 올해의 미술 수업 공모전",
 "host": "(주)해냄에듀",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"직장인/일반인"
+],
+"man": 1100,
+"prize": "1,100만 원",
+"start": "2026-12-01",
 "end": "2026-12-31",
 "field": [
-"디자인"
+"기획·마케팅",
+"글·논문"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/994033",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/994032"
 },
 {
 "id": "lk365519",
@@ -1842,17 +1978,18 @@
 "url": "https://linkareer.com/activity/365519",
 "title": "2026 타이탄콘텐츠 릴스 챌린지 오디션",
 "host": "타이탄콘텐츠",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-19",
 "end": "2026-12-31",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/992057",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/992056"
 },
 {
 "id": "lk365517",
@@ -1860,17 +1997,19 @@
 "url": "https://linkareer.com/activity/365517",
 "title": "2026 위드어스엔터테인먼트 GIRL GROUP PROJECT 오디션",
 "host": "위드어스엔터테인먼트",
-"who": [],
+"who": [
+"청소년",
+"대학생"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-19",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/992051",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/992050"
 },
 {
 "id": "lk365515",
@@ -1878,17 +2017,18 @@
 "url": "https://linkareer.com/activity/365515",
 "title": "2026 빌리프랩(BE:LIFT LAB) 온라인 오디션",
 "host": "빌리프랩(BE:LIFT LAB)",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-19",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 4,
-"poster_src": "https://api.linkareer.com/attachments/992045",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/992044"
 },
 {
 "id": "lk365129",
@@ -1896,17 +2036,18 @@
 "url": "https://linkareer.com/activity/365129",
 "title": "[티앤씨재단] 2027년 공감인재 장학생 모집",
 "host": "T&C재단",
-"who": [],
+"who": [
+"대학생"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-16",
 "end": "2026-12-31",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 96,
-"poster_src": "https://api.linkareer.com/attachments/990736",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/990735"
 },
 {
 "id": "lk364821",
@@ -1914,17 +2055,19 @@
 "url": "https://linkareer.com/activity/364821",
 "title": "SINE WAVE 여성 트로트 가수 공개 모집",
 "host": "SINE WAVE Entertainment 스튜디오사인",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-16",
 "end": "2026-12-31",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/989648",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/989647"
 },
 {
 "id": "lk363354",
@@ -1932,17 +2075,18 @@
 "url": "https://linkareer.com/activity/363354",
 "title": "[SCENE] 2026 SCENE AI·실사 웹드라마 공모전",
 "host": "SCENE",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 300,
+"prize": "300만 원",
+"start": "2026-11-01",
 "end": "2026-12-31",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 62,
-"poster_src": "https://api.linkareer.com/attachments/984620",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/984619"
 },
 {
 "id": "lk361174",
@@ -1950,17 +2094,18 @@
 "url": "https://linkareer.com/activity/361174",
 "title": "제47회 《문명 그 화려한 역설》 69개의 표지비밀 풀기 프로젝트 공모 (1억고료 문학상 수상작)",
 "host": "도서출판 글여울",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 5000,
+"prize": "5,000만 원",
+"start": "2026-11-01",
 "end": "2026-12-31",
 "field": [
 "글·논문"
 ],
 "pop": 21,
-"poster_src": "https://api.linkareer.com/attachments/977176",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/977175"
 },
 {
 "id": "lk360877",
@@ -1968,17 +2113,18 @@
 "url": "https://linkareer.com/activity/360877",
 "title": "문화예술 후원 단체 ‘튠인’ 해시태그 공모전",
 "host": "튠인",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 90,
+"prize": "90만 원",
+"start": "2026-10-30",
 "end": "2026-12-31",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 35,
-"poster_src": "https://api.linkareer.com/attachments/975953",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/975952"
 },
 {
 "id": "lk358358",
@@ -1986,17 +2132,18 @@
 "url": "https://linkareer.com/activity/358358",
 "title": "2026 AI 플레이 콘텐츠 제작 공모전 공모전",
 "host": "중앙대학교",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 100,
+"prize": "100만 원",
+"start": "2026-10-20",
 "end": "2026-12-31",
 "field": [
-"기타"
+"IT·과학"
 ],
 "pop": 30,
-"poster_src": "https://api.linkareer.com/attachments/966862",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/966861"
 },
 {
 "id": "lk358190",
@@ -2004,17 +2151,18 @@
 "url": "https://linkareer.com/activity/358190",
 "title": "문익환 목사 창작희곡 공모전",
 "host": "문익환 공연작품 기획모임",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 10000,
+"prize": "1억 원",
+"start": "2026-10-12",
 "end": "2026-12-31",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 20,
-"poster_src": "https://api.linkareer.com/attachments/966425",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/966424"
 },
 {
 "id": "lk356979",
@@ -2022,17 +2170,18 @@
 "url": "https://linkareer.com/activity/356979",
 "title": "2027 ART602 전시 지원 공모",
 "host": "ART602",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-10-14",
 "end": "2026-12-31",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 11,
-"poster_src": "https://api.linkareer.com/attachments/962042",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/962041"
 },
 {
 "id": "lk356960",
@@ -2040,17 +2189,19 @@
 "url": "https://linkareer.com/activity/356960",
 "title": "실상문학 신인문학상 작품 모집",
 "host": "(사)부산불교문인협회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 30,
+"prize": "30만 원",
+"start": "2026-10-14",
 "end": "2026-12-31",
 "field": [
 "글·논문"
 ],
 "pop": 19,
-"poster_src": "https://api.linkareer.com/attachments/961987",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/961986"
 },
 {
 "id": "lk350009",
@@ -2058,17 +2209,20 @@
 "url": "https://linkareer.com/activity/350009",
 "title": "제5회 책읽는곰 어린이책 공모전",
 "host": "책읽는곰",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 1500,
+"prize": "1,500만 원",
+"start": "2026-09-11",
 "end": "2026-12-31",
 "field": [
-"기타"
+"디자인",
+"글·논문"
 ],
 "pop": 147,
-"poster_src": "https://api.linkareer.com/attachments/937510",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/937506"
 },
 {
 "id": "lk349309",
@@ -2076,17 +2230,18 @@
 "url": "https://linkareer.com/activity/349309",
 "title": "2026 제1회 KIBE 융합디자인 공모전",
 "host": "(사)한국녹색플랜연구원",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 1300,
+"prize": "1,300만 원",
+"start": "2026-12-28",
 "end": "2026-12-31",
 "field": [
 "디자인"
 ],
 "pop": 91,
-"poster_src": "https://api.linkareer.com/attachments/935221",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/935222"
 },
 {
 "id": "lk338415",
@@ -2094,17 +2249,19 @@
 "url": "https://linkareer.com/activity/338415",
 "title": "세종사이버대학교 정보보호학과 '나를 지키는 1분, 디지털 호신술 챌린지' 공모전",
 "host": "세종사이버대학교 정보보호학과",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 120,
+"prize": "120만 원",
+"start": "2026-07-28",
 "end": "2026-12-31",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 17,
-"poster_src": "https://api.linkareer.com/attachments/896723",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/896722"
 },
 {
 "id": "lk328241",
@@ -2112,17 +2269,18 @@
 "url": "https://linkareer.com/activity/328241",
 "title": "제2회 영남대학교 LAW REVIEW 전국 논문 공모전",
 "host": "영남대학교 법학전문대학원",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 50,
+"prize": "50만 원",
+"start": "2026-08-01",
 "end": "2026-12-31",
 "field": [
 "글·논문"
 ],
 "pop": 24,
-"poster_src": "https://api.linkareer.com/attachments/859859",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/859858"
 },
 {
 "id": "lk306951",
@@ -2130,17 +2288,18 @@
 "url": "https://linkareer.com/activity/306951",
 "title": "제2회 생활 속 숨은 수학찾기 (사진 공모전)",
 "host": "노원수학문화관",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-03-03",
 "end": "2026-12-31",
 "field": [
-"영상·사진"
+"글·논문"
 ],
 "pop": 41,
-"poster_src": "https://api.linkareer.com/attachments/783240",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/783239"
 },
 {
 "id": "lk304006",
@@ -2148,17 +2307,18 @@
 "url": "https://linkareer.com/activity/304006",
 "title": "현북스 2026년 1회 어린이·청소년 책 공모전",
 "host": "현북스",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1100,
+"prize": "1,100만 원",
+"start": "2026-02-23",
 "end": "2026-12-31",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 66,
-"poster_src": "https://api.linkareer.com/attachments/772241",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/772240"
 },
 {
 "id": "lk373444",
@@ -2166,17 +2326,18 @@
 "url": "https://linkareer.com/activity/373444",
 "title": "FHFP 2027 메인 포스터 디자인 공모전",
 "host": "fhfp",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-10-01",
 "end": "2027-01-01",
 "field": [
 "디자인"
 ],
 "pop": 15,
-"poster_src": "https://api.linkareer.com/attachments/1022553",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022552"
 },
 {
 "id": "lk370697",
@@ -2184,17 +2345,20 @@
 "url": "https://linkareer.com/activity/370697",
 "title": "[총상금 140만원!] AI 실무 역량도 쌓고 수상경력도 얻자! 2027년 AI 직무 실무 과제 경진대회",
 "host": "우석대학교",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 140,
+"prize": "140만 원",
+"start": "2026-12-14",
 "end": "2027-01-01",
 "field": [
-"기타"
+"기획·마케팅",
+"IT·과학"
 ],
 "pop": 83,
-"poster_src": "https://api.linkareer.com/attachments/1010665",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1010664"
 },
 {
 "id": "lk370190",
@@ -2202,17 +2366,19 @@
 "url": "https://linkareer.com/activity/370190",
 "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
 "host": "한국기술교육대학교 앵커사업단",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 300,
+"prize": "300만 원",
+"start": "2026-12-08",
 "end": "2027-01-02",
 "field": [
-"기획·마케팅"
+"기획·마케팅",
+"IT·과학"
 ],
 "pop": 168,
-"poster_src": "https://api.linkareer.com/attachments/1008721",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1008720"
 },
 {
 "id": "lk369260",
@@ -2220,17 +2386,19 @@
 "url": "https://linkareer.com/activity/369260",
 "title": "ZENprep Global AI Marketing Challenge",
 "host": "Zentryx",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"청소년",
+"대학생"
+],
+"man": 200,
+"prize": "200만 원",
+"start": "2026-12-04",
 "end": "2027-01-02",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 51,
-"poster_src": "https://api.linkareer.com/attachments/1005276",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1005275"
 },
 {
 "id": "lk372944",
@@ -2238,17 +2406,19 @@
 "url": "https://linkareer.com/activity/372944",
 "title": "[참가자 모집] CAU AI 창업 해커톤",
 "host": "(주)스타트런",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-22",
 "end": "2027-01-03",
 "field": [
 "기획·마케팅"
 ],
 "pop": 39,
-"poster_src": "https://api.linkareer.com/attachments/1020657",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1020653"
 },
 {
 "id": "lk372231",
@@ -2256,17 +2426,18 @@
 "url": "https://linkareer.com/activity/372231",
 "title": "2027년 서귀포시 스타트업타운 입주기업 3기 모집 (~01/03)",
 "host": "재단법인 넥스트챌린지",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-18",
 "end": "2027-01-03",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1017916",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017914"
 },
 {
 "id": "lk372076",
@@ -2274,17 +2445,18 @@
 "url": "https://linkareer.com/activity/372076",
 "title": "프뢰벨 창립 50주년 기념 가족사랑 공모전",
 "host": "프뢰벨",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-18",
 "end": "2027-01-03",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/1017411",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017410"
 },
 {
 "id": "lk371963",
@@ -2292,17 +2464,18 @@
 "url": "https://linkareer.com/activity/371963",
 "title": "EY한영-JA Growth to Professional 2027 대학생 참가자 모집",
 "host": "사단법인제이에이코리아",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 240,
+"prize": "240만 원",
+"start": "2026-12-21",
 "end": "2027-01-03",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 40,
-"poster_src": "https://api.linkareer.com/attachments/1016555",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1018667"
 },
 {
 "id": "lk371943",
@@ -2310,17 +2483,18 @@
 "url": "https://linkareer.com/activity/371943",
 "title": "프뢰벨 가족사랑 공모전",
 "host": "프뢰벨",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 450,
+"prize": "450만 원",
+"start": "2026-12-14",
 "end": "2027-01-03",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1016456",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1016455"
 },
 {
 "id": "lk371152",
@@ -2328,17 +2502,18 @@
 "url": "https://linkareer.com/activity/371152",
 "title": "제22회 서울국제음악콩쿠르",
 "host": "동아일보사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 6600,
+"prize": "6,600만 원",
+"start": "2026-12-14",
 "end": "2027-01-03",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1013066",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1013065"
 },
 {
 "id": "lk370522",
@@ -2346,17 +2521,18 @@
 "url": "https://linkareer.com/activity/370522",
 "title": "UC_Whales 캐릭터 이름 공모전 안내",
 "host": "울산과학대학교",
-"who": [],
+"who": [
+"대학생"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-30",
 "end": "2027-01-03",
 "field": [
-"디자인"
+"기획·마케팅"
 ],
 "pop": 10,
-"poster_src": "https://api.linkareer.com/attachments/1009915",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1009914"
 },
 {
 "id": "lk369866",
@@ -2364,17 +2540,18 @@
 "url": "https://linkareer.com/activity/369866",
 "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!",
 "host": "모두출판",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-08",
 "end": "2027-01-04",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 13,
-"poster_src": "https://api.linkareer.com/attachments/1007513",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1007512"
 },
 {
 "id": "lk368834",
@@ -2382,17 +2559,18 @@
 "url": "https://linkareer.com/activity/368834",
 "title": "2027년 부동산경매 낙찰가 맞추기 전국경연대회",
 "host": "태인경매",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 472,
+"prize": "472만 원",
+"start": "2026-11-27",
 "end": "2027-01-04",
 "field": [
 "기타"
 ],
 "pop": 29,
-"poster_src": "https://api.linkareer.com/attachments/1003911",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1003905"
 },
 {
 "id": "lk368430",
@@ -2400,17 +2578,18 @@
 "url": "https://linkareer.com/activity/368430",
 "title": "[데이콘] 월간 해커톤: HUMAN IN THE LOOP(~01/04)",
 "host": "데이콘 주식회사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 100,
+"prize": "100만 원",
+"start": "2026-12-02",
 "end": "2027-01-04",
 "field": [
-"기타"
+"IT·과학"
 ],
 "pop": 121,
-"poster_src": "https://api.linkareer.com/attachments/1002609",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1002608"
 },
 {
 "id": "lk367252",
@@ -2418,17 +2597,19 @@
 "url": "https://linkareer.com/activity/367252",
 "title": "[한중일3국협력사무국] 한중일 사진 공모전",
 "host": "한중일3국협력사무국 (TCS)",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 220,
+"prize": "220만 원",
+"start": "2026-11-25",
 "end": "2027-01-04",
 "field": [
 "영상·사진"
 ],
 "pop": 69,
-"poster_src": "https://api.linkareer.com/attachments/998231",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/998230"
 },
 {
 "id": "lk373303",
@@ -2436,17 +2617,19 @@
 "url": "https://linkareer.com/activity/373303",
 "title": "2027 STARSHIP AUDITION in KOREA",
 "host": "스타쉽엔터테인먼트",
-"who": [],
+"who": [
+"청소년",
+"대학생"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-23",
 "end": "2027-01-05",
 "field": [
-"IT·과학"
+"기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1022133",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022132"
 },
 {
 "id": "lk372531",
@@ -2454,17 +2637,18 @@
 "url": "https://linkareer.com/activity/372531",
 "title": "제5회 서울예술상 스팍 포커스상 후보작 공모",
 "host": "서울문화재단",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 6000,
+"prize": "6,000만 원",
+"start": "2026-08-31",
 "end": "2027-01-05",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 4,
-"poster_src": "https://api.linkareer.com/attachments/1019170",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1019169"
 },
 {
 "id": "lk371980",
@@ -2472,17 +2656,18 @@
 "url": "https://linkareer.com/activity/371980",
 "title": "제21회 쿨투라 신인상 모집",
 "host": "쿨투라",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-01",
 "end": "2027-01-05",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 8,
-"poster_src": "https://api.linkareer.com/attachments/1016636",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1016635"
 },
 {
 "id": "lk367347",
@@ -2490,17 +2675,19 @@
 "url": "https://linkareer.com/activity/367347",
 "title": "[Newtake x AI-Kive] 뉴테이크 AI 영상 공모전 ― NEW TAKE ON AI",
 "host": "(주)스튜디오프리윌루전",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 5024,
+"prize": "5,024만 원",
+"start": "2026-12-07",
 "end": "2027-01-05",
 "field": [
-"영상·사진"
+"영상·사진",
+"기획·마케팅"
 ],
 "pop": 140,
-"poster_src": "https://api.linkareer.com/attachments/998738",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/998737"
 },
 {
 "id": "lk367286",
@@ -2508,17 +2695,18 @@
 "url": "https://linkareer.com/activity/367286",
 "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
 "host": "뉴테이크",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 5000,
+"prize": "5,000만 원",
+"start": "2026-12-07",
 "end": "2027-01-05",
 "field": [
 "영상·사진"
 ],
 "pop": 69,
-"poster_src": "https://api.linkareer.com/attachments/998371",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/998370"
 },
 {
 "id": "lk366459",
@@ -2526,17 +2714,18 @@
 "url": "https://linkareer.com/activity/366459",
 "title": "제1회 아트파이트 아트토이 공모전",
 "host": "아트파이즈",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 2000,
+"prize": "2,000만 원",
+"start": "2026-11-23",
 "end": "2027-01-05",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 52,
-"poster_src": "https://api.linkareer.com/attachments/995547",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/995546"
 },
 {
 "id": "lk366317",
@@ -2544,17 +2733,18 @@
 "url": "https://linkareer.com/activity/366317",
 "title": "제1회 아트파이즈 아트토이 공모전",
 "host": "아트파이즈 / (주)숨코리아",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1600,
+"prize": "1,600만 원",
+"start": "2026-11-20",
 "end": "2027-01-05",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 17,
-"poster_src": "https://api.linkareer.com/attachments/994991",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/994989"
 },
 {
 "id": "lk366284",
@@ -2562,17 +2752,18 @@
 "url": "https://linkareer.com/activity/366284",
 "title": "제1회 아트파이즈 아트토이 공모전",
 "host": "(주)숨코리아",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-11-20",
 "end": "2027-01-05",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 11,
-"poster_src": "https://api.linkareer.com/attachments/994896",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/994894"
 },
 {
 "id": "lk364250",
@@ -2580,17 +2771,18 @@
 "url": "https://linkareer.com/activity/364250",
 "title": "[KPR] 제24회 KPR 대학생 PR 아이디어 공모전",
 "host": "KPR",
-"who": [],
+"who": [
+"대학생"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-09",
 "end": "2027-01-05",
 "field": [
 "기획·마케팅"
 ],
 "pop": 1105,
-"poster_src": "https://api.linkareer.com/attachments/987496",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/987495"
 },
 {
 "id": "lk314746",
@@ -2598,17 +2790,18 @@
 "url": "https://linkareer.com/activity/314746",
 "title": "2027년 상상인 신춘문예 공모",
 "host": "상상인",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 400,
+"prize": "400만 원",
+"start": "2026-12-01",
 "end": "2027-01-05",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 150,
-"poster_src": "https://api.linkareer.com/attachments/812048",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/812047"
 },
 {
 "id": "lk371149",
@@ -2616,17 +2809,18 @@
 "url": "https://linkareer.com/activity/371149",
 "title": "2027 제2회 유스스타뮤지컬콩쿠르",
 "host": "예술사회적협동조합그린나래",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-14",
 "end": "2027-01-06",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1013057",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1013056"
 },
 {
 "id": "lk370295",
@@ -2634,17 +2828,18 @@
 "url": "https://linkareer.com/activity/370295",
 "title": "제4회 디오오케스트라 전국 동요 콩쿠르 모집",
 "host": "사단법인 디오오케스트라",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-09",
 "end": "2027-01-06",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1009109",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1009108"
 },
 {
 "id": "lk371415",
@@ -2652,17 +2847,19 @@
 "url": "https://linkareer.com/activity/371415",
 "title": "AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
 "host": "(주)인공지능팩토리",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 3200,
+"prize": "3,200만 원",
+"start": "2026-12-11",
 "end": "2027-01-07",
 "field": [
-"기타"
+"글·논문",
+"IT·과학"
 ],
 "pop": 109,
-"poster_src": "https://api.linkareer.com/attachments/1013981",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1013972"
 },
 {
 "id": "lk371146",
@@ -2670,17 +2867,19 @@
 "url": "https://linkareer.com/activity/371146",
 "title": "CICA 미술관 국제전 “Text-ure 2027” 공모",
 "host": "CICA Museum",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-14",
 "end": "2027-01-07",
 "field": [
 "디자인"
 ],
 "pop": 11,
-"poster_src": "https://api.linkareer.com/attachments/1013050",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1013049"
 },
 {
 "id": "lk370965",
@@ -2688,17 +2887,18 @@
 "url": "https://linkareer.com/activity/370965",
 "title": "「AI Co-Scientist Challenge Korea 2027」 대회",
 "host": "과학기술정보통신부",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1400,
+"prize": "1,400만 원",
+"start": "2026-12-11",
 "end": "2027-01-07",
 "field": [
-"기타"
+"IT·과학"
 ],
 "pop": 107,
-"poster_src": "https://api.linkareer.com/attachments/1012248",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1012247"
 },
 {
 "id": "lk366445",
@@ -2706,18 +2906,19 @@
 "url": "https://linkareer.com/activity/366445",
 "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
 "host": "(주)케이미디어진흥원",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 160,
+"prize": "160만 원",
+"start": "2026-11-23",
 "end": "2027-01-07",
 "field": [
 "영상·사진",
 "기획·마케팅"
 ],
 "pop": 106,
-"poster_src": "https://api.linkareer.com/attachments/995502",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/995501"
 },
 {
 "id": "lk373090",
@@ -2725,17 +2926,20 @@
 "url": "https://linkareer.com/activity/373090",
 "title": "[시흥시] 2027년 봄편 「쓰담글판」 문안 공모",
 "host": "시흥시",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 50,
+"prize": "50만 원",
+"start": "2026-12-21",
 "end": "2027-01-08",
 "field": [
-"기타"
+"기획·마케팅",
+"글·논문"
 ],
 "pop": 12,
-"poster_src": "https://api.linkareer.com/attachments/1021148",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1021147"
 },
 {
 "id": "lk372797",
@@ -2743,17 +2947,18 @@
 "url": "https://linkareer.com/activity/372797",
 "title": "[예술경영지원센터] 2027 지역전시 유통지원 <유형1 전시콘텐츠-공간매칭 지원> 전시콘텐츠 모집",
 "host": "예술경영지원센터",
-"who": [],
+"who": [
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-15",
 "end": "2027-01-08",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1020098",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1020097"
 },
 {
 "id": "lk372277",
@@ -2761,17 +2966,19 @@
 "url": "https://linkareer.com/activity/372277",
 "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
 "host": "과학기술정보통신부, NC AI, KTNF, 메가존, AiMX, 스카이칩스, 스마트인재개발원",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 4000,
+"prize": "4,000만 원",
+"start": "2026-12-28",
 "end": "2027-01-08",
 "field": [
-"기타"
+"기획·마케팅",
+"글·논문"
 ],
 "pop": 62,
-"poster_src": "https://api.linkareer.com/attachments/1018107",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1018106"
 },
 {
 "id": "lk372187",
@@ -2779,17 +2986,18 @@
 "url": "https://linkareer.com/activity/372187",
 "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
 "host": "(주)딥엑스",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 4000,
+"prize": "4,000만 원",
+"start": "2026-12-28",
 "end": "2027-01-08",
 "field": [
-"기타"
+"IT·과학"
 ],
 "pop": 57,
-"poster_src": "https://api.linkareer.com/attachments/1017784",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017783"
 },
 {
 "id": "lk366054",
@@ -2797,17 +3005,18 @@
 "url": "https://linkareer.com/activity/366054",
 "title": "2027 에몬스 장학생 [19기] 모집",
 "host": "주식회사 에몬스가구",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 500,
+"prize": "500만 원",
+"start": "2026-12-14",
 "end": "2027-01-08",
 "field": [
 "기타"
 ],
 "pop": 103,
-"poster_src": "https://api.linkareer.com/attachments/993886",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/993885"
 },
 {
 "id": "lk352463",
@@ -2815,17 +3024,18 @@
 "url": "https://linkareer.com/activity/352463",
 "title": "제4회 국제청소년동화쓰기대회",
 "host": "사단법인 희망도서관",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"청소년"
+],
+"man": 60,
+"prize": "60만 원",
+"start": "2026-09-22",
 "end": "2027-01-08",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 26,
-"poster_src": "https://api.linkareer.com/attachments/945952",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/945951"
 },
 {
 "id": "lk373563",
@@ -2833,17 +3043,20 @@
 "url": "https://linkareer.com/activity/373563",
 "title": "[중원대학교 지역발전연구소] 2027 괴산축제 상징물 디자인 공모전",
 "host": "중원대학교 지역발전연구소",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-24",
 "end": "2027-01-10",
 "field": [
-"디자인"
+"디자인",
+"IT·과학"
 ],
 "pop": 14,
-"poster_src": "https://api.linkareer.com/attachments/1022937",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022936"
 },
 {
 "id": "lk373390",
@@ -2851,17 +3064,19 @@
 "url": "https://linkareer.com/activity/373390",
 "title": "NEXT PRODUCT : 피지컬 AI 메이커톤",
 "host": "makeitall",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 450,
+"prize": "450만 원",
+"start": "2026-12-22",
 "end": "2027-01-10",
 "field": [
-"기타"
+"기획·마케팅",
+"IT·과학"
 ],
 "pop": 12,
-"poster_src": "https://api.linkareer.com/attachments/1022416",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022415"
 },
 {
 "id": "lk373314",
@@ -2869,17 +3084,18 @@
 "url": "https://linkareer.com/activity/373314",
 "title": "Sh수협보험 블로그 12월 이벤트 <2026 올해의 콘텐츠 시상식>",
 "host": "마제스타지",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-23",
 "end": "2027-01-10",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1022165",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022164"
 },
 {
 "id": "lk372636",
@@ -2887,17 +3103,18 @@
 "url": "https://linkareer.com/activity/372636",
 "title": "[사단법인 한국학교발명협회] 2027 제11회 ACO 아시아창의력올림피아드 참가자 모집 (말레이시아 쿠알라룸푸르)",
 "host": "사단법인 한국학교발명협회",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-16",
 "end": "2027-01-10",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1019561",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1019560"
 },
 {
 "id": "lk372070",
@@ -2905,17 +3122,19 @@
 "url": "https://linkareer.com/activity/372070",
 "title": "제25회 시작신인상 공모전",
 "host": "(주)천년의시작",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 100,
+"prize": "100만 원",
+"start": "2026-12-18",
 "end": "2027-01-10",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 12,
-"poster_src": "https://api.linkareer.com/attachments/1017395",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017394"
 },
 {
 "id": "lk371832",
@@ -2923,17 +3142,19 @@
 "url": "https://linkareer.com/activity/371832",
 "title": "2027 RE:SSO 스토리 공모전 – 할래 말래? 고민보다 GO!",
 "host": "RESSO",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 180,
+"prize": "180만 원",
+"start": "2026-12-28",
 "end": "2027-01-10",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 34,
-"poster_src": "https://api.linkareer.com/attachments/1015940",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1015939"
 },
 {
 "id": "lk371727",
@@ -2941,17 +3162,20 @@
 "url": "https://linkareer.com/activity/371727",
 "title": "제 1회 에임무비 AI 영화 공모전",
 "host": "에임무비",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 730,
+"prize": "730만 원",
+"start": "2026-12-16",
 "end": "2027-01-10",
 "field": [
-"기타"
+"영상·사진",
+"IT·과학"
 ],
 "pop": 63,
-"poster_src": "https://api.linkareer.com/attachments/1015321",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1015320"
 },
 {
 "id": "lk371582",
@@ -2959,17 +3183,18 @@
 "url": "https://linkareer.com/activity/371582",
 "title": "모찌가드 제1회 전국 딴짓 변명대회",
 "host": "프랙탈 인터랙트",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 5,
+"prize": "5만 원",
+"start": "2026-12-15",
 "end": "2027-01-10",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 8,
-"poster_src": "https://api.linkareer.com/attachments/1014607",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1014606"
 },
 {
 "id": "lk371504",
@@ -2977,17 +3202,19 @@
 "url": "https://linkareer.com/activity/371504",
 "title": "모찌가드 제1회 전국 딴짓 변명대회",
 "host": "프랙탈 인터랙트",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 7,
+"prize": "7만 원",
+"start": "2026-12-15",
 "end": "2027-01-10",
 "field": [
-"기타"
+"영상·사진",
+"기획·마케팅"
 ],
 "pop": 4,
-"poster_src": "https://api.linkareer.com/attachments/1014396",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1014395"
 },
 {
 "id": "lk371069",
@@ -2995,17 +3222,18 @@
 "url": "https://linkareer.com/activity/371069",
 "title": "제6회 전국 장애-비장애 대학(원)생 창업경진대회",
 "host": "청년장애인 창업공유대학(12개 대학) / 한경국립대학교, 충북대학교, 부산대학교",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1080,
+"prize": "1,080만 원",
+"start": "2026-12-14",
 "end": "2027-01-10",
 "field": [
 "기획·마케팅"
 ],
 "pop": 25,
-"poster_src": "https://api.linkareer.com/attachments/1012678",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1012677"
 },
 {
 "id": "lk371062",
@@ -3013,17 +3241,18 @@
 "url": "https://linkareer.com/activity/371062",
 "title": "제7회 계간 파란 신인상 공모",
 "host": "계간 파란",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 600,
+"prize": "600만 원",
+"start": "2026-11-29",
 "end": "2027-01-10",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 19,
-"poster_src": "https://api.linkareer.com/attachments/1012644",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1012643"
 },
 {
 "id": "lk369646",
@@ -3031,17 +3260,19 @@
 "url": "https://linkareer.com/activity/369646",
 "title": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
 "host": "아도바 주식회사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 450,
+"prize": "450만 원",
+"start": "2026-12-09",
 "end": "2027-01-10",
 "field": [
 "영상·사진"
 ],
 "pop": 47,
-"poster_src": "https://api.linkareer.com/attachments/1006716",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1006713"
 },
 {
 "id": "lk369449",
@@ -3049,17 +3280,19 @@
 "url": "https://linkareer.com/activity/369449",
 "title": "제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전",
 "host": "꽃사자",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 100,
+"prize": "100만 원",
+"start": "2026-12-10",
 "end": "2027-01-10",
 "field": [
-"기타"
+"영상·사진",
+"기획·마케팅"
 ],
 "pop": 20,
-"poster_src": "https://api.linkareer.com/attachments/1006068",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1006063"
 },
 {
 "id": "lk366624",
@@ -3067,17 +3300,19 @@
 "url": "https://linkareer.com/activity/366624",
 "title": "2027 서울공예박물관 시민소통 공예프로그램 〈공예동행@박물관〉 전시 작가 공모",
 "host": "서울공예박물관",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-20",
 "end": "2027-01-10",
 "field": [
 "디자인"
 ],
 "pop": 16,
-"poster_src": "https://api.linkareer.com/attachments/996077",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/996076"
 },
 {
 "id": "lk366078",
@@ -3085,17 +3320,19 @@
 "url": "https://linkareer.com/activity/366078",
 "title": "제1회 멜로이 대학생 AI 채팅 콘텐츠 공모전",
 "host": "네오사피엔스 주식회사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 150,
+"prize": "150만 원",
+"start": "2026-12-01",
 "end": "2027-01-10",
 "field": [
-"기타"
+"기획·마케팅",
+"글·논문"
 ],
 "pop": 53,
-"poster_src": "https://api.linkareer.com/attachments/993961",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/993962"
 },
 {
 "id": "lk365180",
@@ -3103,17 +3340,19 @@
 "url": "https://linkareer.com/activity/365180",
 "title": "전국 스마트폰 건강문화 실천 공모전",
 "host": "게임.스마트폰중독예방시민연대",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1,
+"prize": "1만 원",
+"start": "2026-11-01",
 "end": "2027-01-10",
 "field": [
-"기타"
+"영상·사진",
+"글·논문"
 ],
 "pop": 22,
-"poster_src": "https://api.linkareer.com/attachments/990862",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/990861"
 },
 {
 "id": "lk365114",
@@ -3121,17 +3360,18 @@
 "url": "https://linkareer.com/activity/365114",
 "title": "AI 역사 콘텐츠 공모전",
 "host": "이오고대사연구소",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 350,
+"prize": "350만 원",
+"start": "2026-11-04",
 "end": "2027-01-10",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 105,
-"poster_src": "https://api.linkareer.com/attachments/990666",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/990665"
 },
 {
 "id": "lk364653",
@@ -3139,17 +3379,19 @@
 "url": "https://linkareer.com/activity/364653",
 "title": "제 6회 (전국)스마트폰 건강문화 실천 공모전",
 "host": "게임.스마트폰 중독예방 시민연대",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-01",
 "end": "2027-01-10",
 "field": [
-"기타"
+"영상·사진",
+"기획·마케팅"
 ],
 "pop": 42,
-"poster_src": "https://api.linkareer.com/attachments/989042",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/989041"
 },
 {
 "id": "lk362930",
@@ -3157,17 +3399,19 @@
 "url": "https://linkareer.com/activity/362930",
 "title": "제1회 ALONA 웹소설 공모전",
 "host": "알로나",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 150,
+"prize": "150만 원",
+"start": "2026-11-16",
 "end": "2027-01-10",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 57,
-"poster_src": "https://api.linkareer.com/attachments/983216",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/983215"
 },
 {
 "id": "lk356521",
@@ -3175,17 +3419,19 @@
 "url": "https://linkareer.com/activity/356521",
 "title": "포스텍 2027 SF 어워드",
 "host": "소통과공론연구소 / 포스텍",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1100,
+"prize": "1,100만 원",
+"start": "2026-11-02",
 "end": "2027-01-10",
 "field": [
-"기타"
+"글·논문",
+"IT·과학"
 ],
 "pop": 118,
-"poster_src": "https://api.linkareer.com/attachments/960542",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/960541"
 },
 {
 "id": "lk355997",
@@ -3193,17 +3439,18 @@
 "url": "https://linkareer.com/activity/355997",
 "title": "[청년 콘텐츠 공모전] 《인간인 줄 알았는데, AI였습니다.》",
 "host": "루프웍스",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 80,
+"prize": "80만 원",
+"start": "2026-10-10",
 "end": "2027-01-10",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 66,
-"poster_src": "https://api.linkareer.com/attachments/958606",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/958604"
 },
 {
 "id": "lk372238",
@@ -3211,17 +3458,19 @@
 "url": "https://linkareer.com/activity/372238",
 "title": "[VIVID] AI 영상 창작 공모전 RE:PLAY 2.5 (총상금 800만원)",
 "host": "ARKaiN(아캐인)",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 800,
+"prize": "800만 원",
+"start": "2026-12-21",
 "end": "2027-01-11",
 "field": [
-"영상·사진"
+"영상·사진",
+"기획·마케팅"
 ],
 "pop": 43,
-"poster_src": "https://api.linkareer.com/attachments/1018018",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1018016"
 },
 {
 "id": "lk372069",
@@ -3229,17 +3478,20 @@
 "url": "https://linkareer.com/activity/372069",
 "title": "GenRank.com 개발·영상 공모전 2027",
 "host": "주식회사 어크로스",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-12-18",
 "end": "2027-01-11",
 "field": [
-"영상·사진"
+"영상·사진",
+"디자인",
+"IT·과학"
 ],
 "pop": 34,
-"poster_src": "https://api.linkareer.com/attachments/1017392",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017391"
 },
 {
 "id": "lk371996",
@@ -3247,17 +3499,19 @@
 "url": "https://linkareer.com/activity/371996",
 "title": "[총상금 1,000만원] GenRank.com 개발·영상 공모전 2027",
 "host": "주식회사 어크로스",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-12-21",
 "end": "2027-01-11",
 "field": [
-"영상·사진"
+"영상·사진",
+"IT·과학"
 ],
 "pop": 28,
-"poster_src": "https://api.linkareer.com/attachments/1016717",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1016715"
 },
 {
 "id": "lk371109",
@@ -3265,17 +3519,19 @@
 "url": "https://linkareer.com/activity/371109",
 "title": "[왕건카레] 전국 AI 숏폼 공모전",
 "host": "수라메이커즈",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 200,
+"prize": "200만 원",
+"start": "2026-12-15",
 "end": "2027-01-11",
 "field": [
-"영상·사진"
+"영상·사진",
+"기획·마케팅"
 ],
 "pop": 89,
-"poster_src": "https://api.linkareer.com/attachments/1014460",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1014459"
 },
 {
 "id": "lk372183",
@@ -3283,17 +3539,18 @@
 "url": "https://linkareer.com/activity/372183",
 "title": "영월문화관광재단 CI 로고 디자인 공모전",
 "host": "링커리어",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 300,
+"prize": "300만 원",
+"start": "2026-12-14",
 "end": "2027-01-12",
 "field": [
 "디자인"
 ],
 "pop": 107,
-"poster_src": "https://api.linkareer.com/attachments/1017772",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017771"
 },
 {
 "id": "lk373522",
@@ -3301,17 +3558,18 @@
 "url": "https://linkareer.com/activity/373522",
 "title": "2027년 서귀포시 스타트업베이 입주기업 9기 추가 모집(~1/13)",
 "host": "재단법인 넥스트챌린지",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-24",
 "end": "2027-01-13",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1022823",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022822"
 },
 {
 "id": "lk373308",
@@ -3319,17 +3577,18 @@
 "url": "https://linkareer.com/activity/373308",
 "title": "'학교야, 반가워!' 우리 아이 초등학교 첫걸음 수기 공모전",
 "host": "아이누리",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"직장인/일반인"
+],
+"man": 140,
+"prize": "140만 원",
+"start": "2026-12-23",
 "end": "2027-01-13",
 "field": [
 "글·논문"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1022145",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022144"
 },
 {
 "id": "lk373043",
@@ -3337,17 +3596,18 @@
 "url": "https://linkareer.com/activity/373043",
 "title": "2027 창작뮤지컬 <청산> 배역·아역·앙상블 공개 오디션",
 "host": "씨프렌즈",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-23",
 "end": "2027-01-13",
 "field": [
 "기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1021045",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1021047"
 },
 {
 "id": "lk371713",
@@ -3355,17 +3615,18 @@
 "url": "https://linkareer.com/activity/371713",
 "title": "제 20회 토요타 드림 카 아트 콘테스트",
 "host": "한국토요타자동차",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-16",
 "end": "2027-01-13",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 3,
-"poster_src": "https://api.linkareer.com/attachments/1015265",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1015264"
 },
 {
 "id": "lk373195",
@@ -3373,17 +3634,18 @@
 "url": "https://linkareer.com/activity/373195",
 "title": "2027 플레디스엔터테인먼트(PLEDIS) 아이돌 공개 오디션",
 "host": "플레디스엔터테인먼트 / 데프실용음악학원",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-23",
 "end": "2027-01-14",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1021782",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1021781"
 },
 {
 "id": "lk372857",
@@ -3391,17 +3653,18 @@
 "url": "https://linkareer.com/activity/372857",
 "title": "[한국증권금융 꿈나눔재단] 희망 Dream Next 2027 음악영재 선발 오디션 (SEED 2기 장학생 모집)",
 "host": "한국증권금융 꿈나눔재단",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-22",
 "end": "2027-01-14",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1020271",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1020270"
 },
 {
 "id": "lk367526",
@@ -3409,17 +3672,19 @@
 "url": "https://linkareer.com/activity/367526",
 "title": "제6회 WONDERCHILD 창의발명대회",
 "host": "MBN",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"청소년"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-11-16",
 "end": "2027-01-14",
 "field": [
-"기타"
+"기획·마케팅",
+"IT·과학"
 ],
 "pop": 5,
-"poster_src": "https://api.linkareer.com/attachments/999258",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1008915"
 },
 {
 "id": "lk373313",
@@ -3427,17 +3692,19 @@
 "url": "https://linkareer.com/activity/373313",
 "title": "디스코걸즈",
 "host": "좋은공연사",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-23",
 "end": "2027-01-15",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1022162",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022161"
 },
 {
 "id": "lk373311",
@@ -3445,17 +3712,19 @@
 "url": "https://linkareer.com/activity/373311",
 "title": "내 친구 미호",
 "host": "좋은공연사",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-23",
 "end": "2027-01-15",
 "field": [
 "기타"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/1022156",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022155"
 },
 {
 "id": "lk372700",
@@ -3463,17 +3732,18 @@
 "url": "https://linkareer.com/activity/372700",
 "title": "제1회 포천백운계곡 동장군축제 전국어린이 그림대회 공모전",
 "host": "희망싹협동조합",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-27",
 "end": "2027-01-15",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1019803",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1019802"
 },
 {
 "id": "lk372691",
@@ -3481,17 +3751,18 @@
 "url": "https://linkareer.com/activity/372691",
 "title": "제15회 디아스포라영화제 출품작 공모",
 "host": "인천광역시",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 600,
+"prize": "600만 원",
+"start": "2026-12-21",
 "end": "2027-01-15",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 7,
-"poster_src": "https://api.linkareer.com/attachments/1019773",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1019772"
 },
 {
 "id": "lk372551",
@@ -3499,17 +3770,18 @@
 "url": "https://linkareer.com/activity/372551",
 "title": "2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전",
 "host": "부산앵커센터",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 840,
+"prize": "840만 원",
+"start": "2026-12-21",
 "end": "2027-01-15",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 22,
-"poster_src": "https://api.linkareer.com/attachments/1019225",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1019224"
 },
 {
 "id": "lk372184",
@@ -3517,17 +3789,19 @@
 "url": "https://linkareer.com/activity/372184",
 "title": "2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전",
 "host": "부산앵커센터",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 840,
+"prize": "840만 원",
+"start": "2026-12-10",
 "end": "2027-01-15",
 "field": [
-"기타"
+"영상·사진",
+"기획·마케팅"
 ],
 "pop": 20,
-"poster_src": "https://api.linkareer.com/attachments/1017775",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017774"
 },
 {
 "id": "lk372178",
@@ -3535,17 +3809,18 @@
 "url": "https://linkareer.com/activity/372178",
 "title": "[주한 네덜란드 대사관] 네덜란드인 박연 조선 도착 400주년 기념 로고 디자인 공모전",
 "host": "주한 네덜란드 대사관",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 30,
+"prize": "30만 원",
+"start": "2026-12-14",
 "end": "2027-01-15",
 "field": [
 "디자인"
 ],
 "pop": 85,
-"poster_src": "https://api.linkareer.com/attachments/1017757",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017756"
 },
 {
 "id": "lk372177",
@@ -3553,17 +3828,19 @@
 "url": "https://linkareer.com/activity/372177",
 "title": "[주한이스라엘대사관] 마스코트 캐릭터 공모전",
 "host": "주한이스라엘대사관",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 100,
+"prize": "100만 원",
+"start": "2026-12-15",
 "end": "2027-01-15",
 "field": [
-"디자인"
+"디자인",
+"IT·과학"
 ],
 "pop": 106,
-"poster_src": "https://api.linkareer.com/attachments/1017755",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017754"
 },
 {
 "id": "lk371728",
@@ -3571,17 +3848,19 @@
 "url": "https://linkareer.com/activity/371728",
 "title": "『수필가』 2027년 봄호 신인등단 작품 공모전",
 "host": "주식회사 수필가",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 120,
+"prize": "120만 원",
+"start": "2026-12-16",
 "end": "2027-01-15",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 7,
-"poster_src": "https://api.linkareer.com/attachments/1015325",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1015324"
 },
 {
 "id": "lk371324",
@@ -3589,17 +3868,18 @@
 "url": "https://linkareer.com/activity/371324",
 "title": "G20 인천 유치 응원 영상 공모전",
 "host": "인천테크노파크",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-15",
 "end": "2027-01-15",
 "field": [
 "영상·사진"
 ],
 "pop": 12,
-"poster_src": "https://api.linkareer.com/attachments/1013626",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1013625"
 },
 {
 "id": "lk370781",
@@ -3607,17 +3887,19 @@
 "url": "https://linkareer.com/activity/370781",
 "title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
 "host": "무신사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 350,
+"prize": "350만 원",
+"start": "2026-12-14",
 "end": "2027-01-15",
 "field": [
-"기타"
+"영상·사진",
+"기획·마케팅"
 ],
 "pop": 145,
-"poster_src": "https://api.linkareer.com/attachments/1011043",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1011042"
 },
 {
 "id": "lk370694",
@@ -3625,17 +3907,18 @@
 "url": "https://linkareer.com/activity/370694",
 "title": "[계란공룡] 계란공룡 동화 리메이크 스토리 공모전",
 "host": "계란공룡",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-11",
 "end": "2027-01-15",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 37,
-"poster_src": "https://api.linkareer.com/attachments/1010645",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1010644"
 },
 {
 "id": "lk364773",
@@ -3643,17 +3926,18 @@
 "url": "https://linkareer.com/activity/364773",
 "title": "사랑의열매 배분사업 아이디어 공모전",
 "host": "사회복지공동모금회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 600,
+"prize": "600만 원",
+"start": "2026-11-16",
 "end": "2027-01-15",
 "field": [
 "기획·마케팅"
 ],
 "pop": 835,
-"poster_src": "https://api.linkareer.com/attachments/989460",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/989459"
 },
 {
 "id": "lk364670",
@@ -3661,17 +3945,18 @@
 "url": "https://linkareer.com/activity/364670",
 "title": "[사회복지공동모금회] 사랑의열매 배분사업 아이디어 공모전",
 "host": "사회복지공동모금회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 600,
+"prize": "600만 원",
+"start": "2026-11-16",
 "end": "2027-01-15",
 "field": [
 "기획·마케팅"
 ],
 "pop": 99,
-"poster_src": "https://api.linkareer.com/attachments/989078",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/989077"
 },
 {
 "id": "lk348653",
@@ -3679,17 +3964,19 @@
 "url": "https://linkareer.com/activity/348653",
 "title": "[상주시] 상주시 대표축제 대국민 아이디어 공모전",
 "host": "(주)헤이데이미디어",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 6000,
+"prize": "6,000만 원",
+"start": "2026-10-01",
 "end": "2027-01-15",
 "field": [
 "기획·마케팅"
 ],
 "pop": 114,
-"poster_src": "https://api.linkareer.com/attachments/933130",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/933129"
 },
 {
 "id": "lk344134",
@@ -3697,17 +3984,19 @@
 "url": "https://linkareer.com/activity/344134",
 "title": "제2회 WATER KOREA 대학(원)생 논문 공모전",
 "host": "한국상하수도협회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 1700,
+"prize": "1,700만 원",
+"start": "2026-09-01",
 "end": "2027-01-15",
 "field": [
-"글·논문"
+"글·논문",
+"IT·과학"
 ],
 "pop": 144,
-"poster_src": "https://api.linkareer.com/attachments/918017",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/918016"
 },
 {
 "id": "lk342146",
@@ -3715,17 +4004,18 @@
 "url": "https://linkareer.com/activity/342146",
 "title": "Allcon X 7th Da-Ho Awards",
 "host": "Da-Ho Construction Agency",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-08-15",
 "end": "2027-01-15",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 5,
-"poster_src": "https://api.linkareer.com/attachments/910749",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/910748"
 },
 {
 "id": "lk373206",
@@ -3733,17 +4023,19 @@
 "url": "https://linkareer.com/activity/373206",
 "title": "[한국교원대학교 교육박물관] 2026 특별기획전 연계 공모전 '나의 교실 이야기'",
 "host": "한국교원대학교 교육박물관",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 100,
+"prize": "100만 원",
+"start": "2026-11-25",
 "end": "2027-01-17",
 "field": [
-"기획·마케팅"
+"디자인",
+"글·논문"
 ],
 "pop": 21,
-"poster_src": "https://api.linkareer.com/attachments/1021809",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1021808"
 },
 {
 "id": "lk372611",
@@ -3751,18 +4043,19 @@
 "url": "https://linkareer.com/activity/372611",
 "title": "대성 AI영상광고 공모전",
 "host": "대성히트에너시스",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 2000,
+"prize": "2,000만 원",
+"start": "2026-12-21",
 "end": "2027-01-17",
 "field": [
-"영상·사진",
-"기획·마케팅"
+"영상·사진"
 ],
 "pop": 60,
-"poster_src": "https://api.linkareer.com/attachments/1019451",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1019450"
 },
 {
 "id": "lk371896",
@@ -3770,17 +4063,18 @@
 "url": "https://linkareer.com/activity/371896",
 "title": "2026-2027년 강원국제개발협력센터 SDGs 사진 공모전「물의 증언」",
 "host": "강원국제개발협력센터",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 200,
+"prize": "200만 원",
+"start": "2026-12-28",
 "end": "2027-01-17",
 "field": [
 "영상·사진"
 ],
 "pop": 8,
-"poster_src": "https://api.linkareer.com/attachments/1016277",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1016274"
 },
 {
 "id": "lk371088",
@@ -3788,17 +4082,18 @@
 "url": "https://linkareer.com/activity/371088",
 "title": "제88회 시샘 송년 시낭송회 제15회 백석시노래말꽃놀이 최종회",
 "host": "시샘시낭송협회",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-14",
 "end": "2027-01-17",
 "field": [
 "기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1012751",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1012750"
 },
 {
 "id": "lk368021",
@@ -3806,17 +4101,19 @@
 "url": "https://linkareer.com/activity/368021",
 "title": "[메타툰] 여성향 단편 노블코믹스 작화 모집 공모전",
 "host": "주식회사 메타툰",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-01",
 "end": "2027-01-17",
 "field": [
-"기타"
+"디자인",
+"IT·과학"
 ],
 "pop": 9,
-"poster_src": "https://api.linkareer.com/attachments/1001211",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1001210"
 },
 {
 "id": "lk364816",
@@ -3824,17 +4121,19 @@
 "url": "https://linkareer.com/activity/364816",
 "title": "제2회 교원그룹과 함께하는 루브 골드버그 머신 콘테스트 아시아 대표 선발대회",
 "host": "루브 골드버그 재단",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-16",
 "end": "2027-01-17",
 "field": [
-"기타"
+"글·논문",
+"IT·과학"
 ],
 "pop": 10,
-"poster_src": "https://api.linkareer.com/attachments/989629",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/989628"
 },
 {
 "id": "lk364442",
@@ -3842,17 +4141,18 @@
 "url": "https://linkareer.com/activity/364442",
 "title": "2026 어린이공감예술공모전 <산타에게 보내는 마음>",
 "host": "하나문화재단",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-14",
 "end": "2027-01-17",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 3,
-"poster_src": "https://api.linkareer.com/attachments/988213",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/988212"
 },
 {
 "id": "lk372710",
@@ -3860,17 +4160,18 @@
 "url": "https://linkareer.com/activity/372710",
 "title": "탄소공(Zero)감(減) 비법 공모",
 "host": "서울특별시 도봉구",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-21",
 "end": "2027-01-18",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 10,
-"poster_src": "https://api.linkareer.com/attachments/1019829",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1019828"
 },
 {
 "id": "lk371158",
@@ -3878,17 +4179,18 @@
 "url": "https://linkareer.com/activity/371158",
 "title": "2027년 천만문화재단 CHUNMAN ART for YOUNG 공모",
 "host": "재단법인 천만문화재단",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 12000,
+"prize": "1억 2,000만 원",
+"start": "2026-12-14",
 "end": "2027-01-18",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 15,
-"poster_src": "https://api.linkareer.com/attachments/1013084",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1013083"
 },
 {
 "id": "lk369702",
@@ -3896,17 +4198,18 @@
 "url": "https://linkareer.com/activity/369702",
 "title": "2027년 SBS문화재단 극본공모",
 "host": "SBS문화재단",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 10000,
+"prize": "1억 원",
+"start": "2027-01-06",
 "end": "2027-01-18",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 43,
-"poster_src": "https://api.linkareer.com/attachments/1006946",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1006945"
 },
 {
 "id": "lk362618",
@@ -3914,17 +4217,18 @@
 "url": "https://linkareer.com/activity/362618",
 "title": "2027 오펜 공모전 (스토리텔러) 공모전",
 "host": "CJ ENM",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2027-01-04",
 "end": "2027-01-18",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 58,
-"poster_src": "https://api.linkareer.com/attachments/981951",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/981950"
 },
 {
 "id": "lk359542",
@@ -3932,17 +4236,20 @@
 "url": "https://linkareer.com/activity/359542",
 "title": "[씬메이커] 예의주시 스토리 소재 공모전",
 "host": "씬메이커",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 90,
+"prize": "90만 원",
+"start": "2026-10-20",
 "end": "2027-01-18",
 "field": [
-"기타"
+"기획·마케팅",
+"글·논문"
 ],
 "pop": 37,
-"poster_src": "https://api.linkareer.com/attachments/971243",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/971242"
 },
 {
 "id": "lk359533",
@@ -3950,17 +4257,18 @@
 "url": "https://linkareer.com/activity/359533",
 "title": "2027 오펜 공모전 (스토리텔러)",
 "host": "CJ ENM",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2027-01-04",
 "end": "2027-01-18",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 80,
-"poster_src": "https://api.linkareer.com/attachments/971230",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/971228"
 },
 {
 "id": "lk366095",
@@ -3968,17 +4276,18 @@
 "url": "https://linkareer.com/activity/366095",
 "title": "월드 주니어 미술대회(World Junior Art Competition)",
 "host": "국제파인아트디자인협회",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2027-01-13",
 "end": "2027-01-19",
 "field": [
 "디자인"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/994069",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/994068"
 },
 {
 "id": "lk373198",
@@ -3986,17 +4295,18 @@
 "url": "https://linkareer.com/activity/373198",
 "title": "「경기도의회와 나」 도민 수기 공모전",
 "host": "경기도의회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 330,
+"prize": "330만 원",
+"start": "2026-12-21",
 "end": "2027-01-20",
 "field": [
 "글·논문"
 ],
 "pop": 5,
-"poster_src": "https://api.linkareer.com/attachments/1021790",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1021789"
 },
 {
 "id": "lk372369",
@@ -4004,17 +4314,19 @@
 "url": "https://linkareer.com/activity/372369",
 "title": "2027년 혜안재단 제2기 미래장학생 모집",
 "host": "재단법인 혜안재단",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 400,
+"prize": "400만 원",
+"start": "2026-12-14",
 "end": "2027-01-20",
 "field": [
-"기타"
+"글·논문",
+"IT·과학"
 ],
-"pop": 18,
-"poster_src": "https://api.linkareer.com/attachments/1018475",
-"thin": true
+"pop": 19,
+"poster_src": "https://api.linkareer.com/attachments/1018476"
 },
 {
 "id": "lk372072",
@@ -4022,17 +4334,18 @@
 "url": "https://linkareer.com/activity/372072",
 "title": "2027년 1월 시인투데이 월간 작품상·신인상 공모",
 "host": "한국문예미디어",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-18",
 "end": "2027-01-20",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 8,
-"poster_src": "https://api.linkareer.com/attachments/1017401",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017400"
 },
 {
 "id": "lk370830",
@@ -4040,17 +4353,18 @@
 "url": "https://linkareer.com/activity/370830",
 "title": "제15회 전국어린이독후감쓰기 대회",
 "host": "숲속동화문학회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"청소년"
+],
+"man": 31,
+"prize": "31만 원",
+"start": "2026-12-11",
 "end": "2027-01-20",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1011251",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1011250"
 },
 {
 "id": "lk367810",
@@ -4058,17 +4372,18 @@
 "url": "https://linkareer.com/activity/367810",
 "title": "2027년 시산맥 신춘문예 공모",
 "host": "시산맥",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 300,
+"prize": "300만 원",
+"start": "2027-01-01",
 "end": "2027-01-20",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 25,
-"poster_src": "https://api.linkareer.com/attachments/1000488",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1000487"
 },
 {
 "id": "lk359172",
@@ -4076,17 +4391,18 @@
 "url": "https://linkareer.com/activity/359172",
 "title": "[대한구강보건협회] 제59회 2026 구강보건 작품 공모전",
 "host": "대한구강보건협회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 580,
+"prize": "580만 원",
+"start": "2026-10-22",
 "end": "2027-01-20",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 45,
-"poster_src": "https://api.linkareer.com/attachments/969898",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/969897"
 },
 {
 "id": "lk371042",
@@ -4094,17 +4410,18 @@
 "url": "https://linkareer.com/activity/371042",
 "title": "한국토지주택공사(LH) 신도시 혁신 아이디어 공모전",
 "host": "한국토지주택공사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 50000,
+"prize": "5억 원",
+"start": "2026-12-14",
 "end": "2027-01-22",
 "field": [
 "기획·마케팅"
 ],
 "pop": 62,
-"poster_src": "https://api.linkareer.com/attachments/1012537",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1012536"
 },
 {
 "id": "lk363341",
@@ -4112,17 +4429,20 @@
 "url": "https://linkareer.com/activity/363341",
 "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
 "host": "밝은성모안과의원",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-11-09",
 "end": "2027-01-22",
 "field": [
+"영상·사진",
 "디자인"
 ],
 "pop": 303,
-"poster_src": "https://api.linkareer.com/attachments/984575",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/984573"
 },
 {
 "id": "lk372086",
@@ -4130,17 +4450,18 @@
 "url": "https://linkareer.com/activity/372086",
 "title": "2026, 2027 브릴리언트 인터내셔널 뮤직 콩쿠르",
 "host": "브릴리언트 인터내셔널 뮤직 콩쿠르",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-18",
 "end": "2027-01-23",
 "field": [
 "기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1017445",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017443"
 },
 {
 "id": "lk373065",
@@ -4148,17 +4469,19 @@
 "url": "https://linkareer.com/activity/373065",
 "title": "[데뷔캔버스] 2027년 1기 신인 작가 25명 모집",
 "host": "케이베스트투어",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2027-01-04",
 "end": "2027-01-24",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 3,
-"poster_src": "https://api.linkareer.com/attachments/1021078",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1021076"
 },
 {
 "id": "lk372084",
@@ -4166,17 +4489,19 @@
 "url": "https://linkareer.com/activity/372084",
 "title": "인간관계 유통기한",
 "host": "루프웍스",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 90,
+"prize": "90만 원",
+"start": "2026-12-18",
 "end": "2027-01-24",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 50,
-"poster_src": "https://api.linkareer.com/attachments/1017440",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017439"
 },
 {
 "id": "lk370256",
@@ -4184,17 +4509,18 @@
 "url": "https://linkareer.com/activity/370256",
 "title": "2027 WAKEONE the LAND NO - LIMIT (웨이크원 공개 오디션)",
 "host": "주식회사 웨이크원 (wakeone)",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-09",
 "end": "2027-01-24",
 "field": [
-"IT·과학"
+"기타"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/1008967",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1008964"
 },
 {
 "id": "lk369701",
@@ -4202,17 +4528,18 @@
 "url": "https://linkareer.com/activity/369701",
 "title": "한국인공지능올림피아드 (KOAI) 2027",
 "host": "한국정보기술진흥원",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-14",
 "end": "2027-01-24",
 "field": [
-"기타"
+"IT·과학"
 ],
 "pop": 4,
-"poster_src": "https://api.linkareer.com/attachments/1006943",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1006942"
 },
 {
 "id": "lk368167",
@@ -4220,17 +4547,18 @@
 "url": "https://linkareer.com/activity/368167",
 "title": "제6회 하나금융그룹 발달장애인 미술공모전 <하나아트버스>",
 "host": "스프링샤인",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1020,
+"prize": "1,020만 원",
+"start": "2026-11-23",
 "end": "2027-01-24",
 "field": [
 "디자인"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1001768",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1001767"
 },
 {
 "id": "lk373403",
@@ -4238,17 +4566,18 @@
 "url": "https://linkareer.com/activity/373403",
 "title": "마이웨이북스 출간 작가 프로젝트",
 "host": "마이웨이북스",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-25",
 "end": "2027-01-25",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 4,
-"poster_src": "https://api.linkareer.com/attachments/1022455",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022454"
 },
 {
 "id": "lk373305",
@@ -4256,17 +4585,19 @@
 "url": "https://linkareer.com/activity/373305",
 "title": "NRO 2027 여름 음악제 단원 영상 오디션",
 "host": "National Repertory Orchestra",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-23",
 "end": "2027-01-25",
 "field": [
-"영상·사진"
+"기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1022136",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022135"
 },
 {
 "id": "lk369910",
@@ -4274,17 +4605,18 @@
 "url": "https://linkareer.com/activity/369910",
 "title": "전국건축작품자랑 공모전 2026-2027",
 "host": "전건작 / 출판사 감도",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 2000,
+"prize": "2,000만 원",
+"start": "2026-12-01",
 "end": "2027-01-26",
 "field": [
 "디자인"
 ],
 "pop": 24,
-"poster_src": "https://api.linkareer.com/attachments/1007656",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1007655"
 },
 {
 "id": "lk367996",
@@ -4292,17 +4624,18 @@
 "url": "https://linkareer.com/activity/367996",
 "title": "2027 국제학생미술대회",
 "host": "월간교육신문",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-05",
 "end": "2027-01-27",
 "field": [
 "디자인"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/1001125",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1001124"
 },
 {
 "id": "lk373312",
@@ -4310,17 +4643,18 @@
 "url": "https://linkareer.com/activity/373312",
 "title": "2027 서대문독립민주마라톤",
 "host": "사단법인 서대문공동체라디오",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 120,
+"prize": "120만 원",
+"start": "2026-12-23",
 "end": "2027-01-28",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1022159",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022158"
 },
 {
 "id": "lk372893",
@@ -4328,17 +4662,18 @@
 "url": "https://linkareer.com/activity/372893",
 "title": "제13회 아트인더글라스 공모",
 "host": "와이넬",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 300,
+"prize": "300만 원",
+"start": "2027-01-01",
 "end": "2027-01-29",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1020480",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1020479"
 },
 {
 "id": "lk371723",
@@ -4346,17 +4681,18 @@
 "url": "https://linkareer.com/activity/371723",
 "title": "2027 DOAM OPEN CALL: 도암갤러리 기획 공모",
 "host": "도암갤러리",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-16",
 "end": "2027-01-29",
 "field": [
-"기획·마케팅"
+"디자인"
 ],
 "pop": 11,
-"poster_src": "https://api.linkareer.com/attachments/1015305",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1015304"
 },
 {
 "id": "lk370822",
@@ -4364,17 +4700,18 @@
 "url": "https://linkareer.com/activity/370822",
 "title": "2027 KRISS 60초 숏폼 공모전 「측정으로 소개해요」",
 "host": "한국표준과학연구원",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 200,
+"prize": "200만 원",
+"start": "2026-12-11",
 "end": "2027-01-29",
 "field": [
 "영상·사진"
 ],
 "pop": 60,
-"poster_src": "https://api.linkareer.com/attachments/1011226",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1011225"
 },
 {
 "id": "lk369081",
@@ -4382,17 +4719,18 @@
 "url": "https://linkareer.com/activity/369081",
 "title": "캠퍼스 불편수집소 대학생 창업 아이디어 공모전",
 "host": "캠퍼스 불편수집소",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 100,
+"prize": "100만 원",
+"start": "2027-01-04",
 "end": "2027-01-29",
 "field": [
 "기획·마케팅"
 ],
-"pop": 143,
-"poster_src": "https://api.linkareer.com/attachments/1004779",
-"thin": true
+"pop": 144,
+"poster_src": "https://api.linkareer.com/attachments/1004778"
 },
 {
 "id": "lk366578",
@@ -4400,17 +4738,18 @@
 "url": "https://linkareer.com/activity/366578",
 "title": "2027 고용패널조사 학술대회 논문 공모",
 "host": "고용노동부",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 600,
+"prize": "600만 원",
+"start": "2026-11-23",
 "end": "2027-01-29",
 "field": [
 "글·논문"
 ],
 "pop": 53,
-"poster_src": "https://api.linkareer.com/attachments/995955",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/995954"
 },
 {
 "id": "lk365527",
@@ -4418,17 +4757,18 @@
 "url": "https://linkareer.com/activity/365527",
 "title": "제5회 진주남강청소년문학상 현상 공모",
 "host": "진주남강문학회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"청소년"
+],
+"man": 110,
+"prize": "110만 원",
+"start": "2026-12-01",
 "end": "2027-01-30",
 "field": [
 "글·논문"
 ],
 "pop": 6,
-"poster_src": "https://api.linkareer.com/attachments/992084",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/992083"
 },
 {
 "id": "lk361280",
@@ -4436,17 +4776,18 @@
 "url": "https://linkareer.com/activity/361280",
 "title": "2026–27 스토리리그 AI 영상 예고편 공모전",
 "host": "티엔제이인터내셔널",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 400,
+"prize": "400만 원",
+"start": "2026-11-30",
 "end": "2027-01-30",
 "field": [
 "영상·사진"
 ],
 "pop": 145,
-"poster_src": "https://api.linkareer.com/attachments/977555",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/977554"
 },
 {
 "id": "lk373517",
@@ -4454,17 +4795,19 @@
 "url": "https://linkareer.com/activity/373517",
 "title": "영화 <고딩형사> 공식 홍보 크리에이터 모집!",
 "host": "(주)퓨어글로벌",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-24",
 "end": "2027-01-31",
 "field": [
-"기타"
+"영상·사진",
+"기획·마케팅"
 ],
 "pop": 12,
-"poster_src": "https://api.linkareer.com/attachments/1022804",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022803"
 },
 {
 "id": "lk373367",
@@ -4472,17 +4815,19 @@
 "url": "https://linkareer.com/activity/373367",
 "title": "파세오 브랜드 패키지 디자인 공모전",
 "host": "모나리자",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 300,
+"prize": "300만 원",
+"start": "2026-12-21",
 "end": "2027-01-31",
 "field": [
-"디자인"
+"디자인",
+"기획·마케팅"
 ],
 "pop": 19,
-"poster_src": "https://api.linkareer.com/attachments/1022339",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022338"
 },
 {
 "id": "lk373113",
@@ -4490,17 +4835,18 @@
 "url": "https://linkareer.com/activity/373113",
 "title": "파세오 브랜드 패키지 디자인 공모전",
 "host": "모나리자",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 800,
+"prize": "800만 원",
+"start": "2026-12-21",
 "end": "2027-01-31",
 "field": [
 "디자인"
 ],
 "pop": 12,
-"poster_src": "https://api.linkareer.com/attachments/1021220",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1021219"
 },
 {
 "id": "lk372865",
@@ -4508,17 +4854,18 @@
 "url": "https://linkareer.com/activity/372865",
 "title": "2027 중환자실 사랑방 기고문 및 사진 공모",
 "host": "대한중환자의학회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 200,
+"prize": "200만 원",
+"start": "2026-12-22",
 "end": "2027-01-31",
 "field": [
 "영상·사진"
 ],
 "pop": 4,
-"poster_src": "https://api.linkareer.com/attachments/1020294",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1020293"
 },
 {
 "id": "lk372701",
@@ -4526,17 +4873,18 @@
 "url": "https://linkareer.com/activity/372701",
 "title": "시민의회 활성화 프로젝트 공모전",
 "host": "시민의회전국포럼",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 210,
+"prize": "210만 원",
+"start": "2027-01-01",
 "end": "2027-01-31",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 10,
-"poster_src": "https://api.linkareer.com/attachments/1019807",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1019806"
 },
 {
 "id": "lk372188",
@@ -4544,18 +4892,18 @@
 "url": "https://linkareer.com/activity/372188",
 "title": "2026 남이섬 AI 영상 광고 숏폼 겨울 공모전",
 "host": "남이섬",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-18",
 "end": "2027-01-31",
 "field": [
-"영상·사진",
-"기획·마케팅"
+"영상·사진"
 ],
 "pop": 79,
-"poster_src": "https://api.linkareer.com/attachments/1017787",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017786"
 },
 {
 "id": "lk371585",
@@ -4563,17 +4911,18 @@
 "url": "https://linkareer.com/activity/371585",
 "title": "[대한중환자의학회] 제10회 중환자실 수기공모전",
 "host": "대한중환자의학회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 340,
+"prize": "340만 원",
+"start": "2026-12-15",
 "end": "2027-01-31",
 "field": [
 "글·논문"
 ],
 "pop": 5,
-"poster_src": "https://api.linkareer.com/attachments/1014611",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1014610"
 },
 {
 "id": "lk371144",
@@ -4581,17 +4930,19 @@
 "url": "https://linkareer.com/activity/371144",
 "title": "첫선 — 제1회 AI 창작·메이커 등단전",
 "host": "첫선 by 실속플러스",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 20,
+"prize": "20만 원",
+"start": "2026-12-14",
 "end": "2027-01-31",
 "field": [
-"기타"
+"IT·과학"
 ],
-"pop": 53,
-"poster_src": "https://api.linkareer.com/attachments/1013045",
-"thin": true
+"pop": 54,
+"poster_src": "https://api.linkareer.com/attachments/1013044"
 },
 {
 "id": "lk369880",
@@ -4599,17 +4950,19 @@
 "url": "https://linkareer.com/activity/369880",
 "title": "[크리에이터클럽] 포트폴리오 뽐내기 챌린지 - 매주 최대 20명 상품권 증정!",
 "host": "크리에이터클럽",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 34,
+"prize": "34만 원",
+"start": "2026-12-08",
 "end": "2027-01-31",
 "field": [
-"기타"
+"영상·사진",
+"디자인"
 ],
 "pop": 8,
-"poster_src": "https://api.linkareer.com/attachments/1008519",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1008687"
 },
 {
 "id": "lk369707",
@@ -4617,17 +4970,18 @@
 "url": "https://linkareer.com/activity/369707",
 "title": "제3회 ISAC 국제 주니어 음악 콩쿠르",
 "host": "Ise-Shima Art Company",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-07",
 "end": "2027-01-31",
 "field": [
 "기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1006964",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1006963"
 },
 {
 "id": "lk369284",
@@ -4635,17 +4989,19 @@
 "url": "https://linkareer.com/activity/369284",
 "title": "2027년도 서울특별시의회 청년 학술 논문 공모전 주제 제안",
 "host": "서울특별시의회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 550,
+"prize": "550만 원",
+"start": "2026-12-04",
 "end": "2027-01-31",
 "field": [
 "글·논문"
 ],
 "pop": 88,
-"poster_src": "https://api.linkareer.com/attachments/1005351",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1005350"
 },
 {
 "id": "lk368790",
@@ -4653,17 +5009,19 @@
 "url": "https://linkareer.com/activity/368790",
 "title": "[통일정책, 캠페인 아이디어 내고 해외 가자!] 2027 원코리아 유스챌린지 공모전",
 "host": "GPY Korea",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"청소년",
+"대학생"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-12-01",
 "end": "2027-01-31",
 "field": [
 "기획·마케팅"
 ],
 "pop": 38,
-"poster_src": "https://api.linkareer.com/attachments/1003810",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1003779"
 },
 {
 "id": "lk368364",
@@ -4671,17 +5029,18 @@
 "url": "https://linkareer.com/activity/368364",
 "title": "우리가 쓰는 국민추천제 첫 문장! - 국민추천제 홍보 문구 공모",
 "host": "인사혁신처",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-30",
 "end": "2027-01-31",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 64,
-"poster_src": "https://api.linkareer.com/attachments/1002415",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1002414"
 },
 {
 "id": "lk368355",
@@ -4689,17 +5048,18 @@
 "url": "https://linkareer.com/activity/368355",
 "title": "국민추천제 개편 누리집 탐정단 모집",
 "host": "인사혁신처",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-30",
 "end": "2027-01-31",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 5,
-"poster_src": "https://api.linkareer.com/attachments/1002400",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1002399"
 },
 {
 "id": "lk367999",
@@ -4707,17 +5067,18 @@
 "url": "https://linkareer.com/activity/367999",
 "title": "WCF 부산관광 콘텐츠 공모전",
 "host": "부산광역시",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-01",
 "end": "2027-01-31",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 32,
-"poster_src": "https://api.linkareer.com/attachments/1001132",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1001131"
 },
 {
 "id": "lk367998",
@@ -4725,17 +5086,18 @@
 "url": "https://linkareer.com/activity/367998",
 "title": "저스트런텐 세종 10K 러닝대회",
 "host": "(주)러닝브레이커",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 220,
+"prize": "220만 원",
+"start": "2026-12-01",
 "end": "2027-01-31",
 "field": [
 "기타"
 ],
 "pop": 4,
-"poster_src": "https://api.linkareer.com/attachments/1001129",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1001128"
 },
 {
 "id": "lk367850",
@@ -4743,17 +5105,19 @@
 "url": "https://linkareer.com/activity/367850",
 "title": "2027 핀업컨셉디자인어워드",
 "host": "사단법인 한국디자인혁신협회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 800,
+"prize": "800만 원",
+"start": "2027-01-01",
 "end": "2027-01-31",
 "field": [
-"디자인"
+"디자인",
+"기획·마케팅"
 ],
 "pop": 132,
-"poster_src": "https://api.linkareer.com/attachments/1000627",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1000628"
 },
 {
 "id": "lk361049",
@@ -4761,17 +5125,18 @@
 "url": "https://linkareer.com/activity/361049",
 "title": "2026 미미홈 꾸미기 콘테스트 (미미홈꾸)",
 "host": "(주)미미월드",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 120,
+"prize": "120만 원",
+"start": "2026-11-01",
 "end": "2027-01-31",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 88,
-"poster_src": "https://api.linkareer.com/attachments/976653",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/976652"
 },
 {
 "id": "lk360534",
@@ -4779,17 +5144,18 @@
 "url": "https://linkareer.com/activity/360534",
 "title": "제10회 서울무용영화제 출품 공모",
 "host": "영상예술포럼",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 300,
+"prize": "300만 원",
+"start": "2026-10-29",
 "end": "2027-01-31",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 11,
-"poster_src": "https://api.linkareer.com/attachments/974775",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/974774"
 },
 {
 "id": "lk360532",
@@ -4797,17 +5163,18 @@
 "url": "https://linkareer.com/activity/360532",
 "title": "제17회 천강문학상 작품 공모",
 "host": "의령군",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 7200,
+"prize": "7,200만 원",
+"start": "2027-01-01",
 "end": "2027-01-31",
 "field": [
 "글·논문"
 ],
 "pop": 54,
-"poster_src": "https://api.linkareer.com/attachments/974769",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/974768"
 },
 {
 "id": "lk355277",
@@ -4815,17 +5182,18 @@
 "url": "https://linkareer.com/activity/355277",
 "title": "2027 제3회 소원문학상 공모전",
 "host": "(주)소원나무",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 4500,
+"prize": "4,500만 원",
+"start": "2026-11-01",
 "end": "2027-01-31",
 "field": [
 "글·논문"
 ],
 "pop": 38,
-"poster_src": "https://api.linkareer.com/attachments/956035",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/956034"
 },
 {
 "id": "lk355215",
@@ -4833,17 +5201,18 @@
 "url": "https://linkareer.com/activity/355215",
 "title": "2027 제3회 소원문학상",
 "host": "(주)소원나무",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-11-01",
 "end": "2027-01-31",
 "field": [
 "글·논문"
 ],
 "pop": 24,
-"poster_src": "https://api.linkareer.com/attachments/955863",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/955861"
 },
 {
 "id": "lk352683",
@@ -4851,17 +5220,18 @@
 "url": "https://linkareer.com/activity/352683",
 "title": "[Ise-Shima Art Company] 제7회 ISAC 국제 팝·미디어 음악 작곡 콩쿠르 2027",
 "host": "Ise-Shima Art Company",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 87,
+"prize": "87만 원",
+"start": "2026-09-21",
 "end": "2027-01-31",
 "field": [
 "기타"
 ],
 "pop": 8,
-"poster_src": "https://api.linkareer.com/attachments/946721",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/946720"
 },
 {
 "id": "lk348846",
@@ -4869,17 +5239,18 @@
 "url": "https://linkareer.com/activity/348846",
 "title": "단편영화 공모전 : 7th Da-Ho Award Asian International Short Film Competition",
 "host": "Da-Ho Construction Co., Ltd.",
-"who": [],
+"who": [
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-09-07",
 "end": "2027-01-31",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 20,
-"poster_src": "https://api.linkareer.com/attachments/933639",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/933638"
 },
 {
 "id": "lk341810",
@@ -4887,17 +5258,18 @@
 "url": "https://linkareer.com/activity/341810",
 "title": "제4회 현대문학x미래엔 청소년문학상 공모전",
 "host": "현대문학",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 2500,
+"prize": "2,500만 원",
+"start": "2026-08-10",
 "end": "2027-01-31",
 "field": [
 "글·논문"
 ],
 "pop": 88,
-"poster_src": "https://api.linkareer.com/attachments/909424",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/909423"
 },
 {
 "id": "lk340640",
@@ -4905,17 +5277,19 @@
 "url": "https://linkareer.com/activity/340640",
 "title": "IN:SENSE Design Award 2027 국제 감각디자인 공모전",
 "host": "IN:SENSE Design",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-09-28",
 "end": "2027-01-31",
 "field": [
 "디자인"
 ],
 "pop": 190,
-"poster_src": "https://api.linkareer.com/attachments/904965",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/904964"
 },
 {
 "id": "lk339681",
@@ -4923,17 +5297,18 @@
 "url": "https://linkareer.com/activity/339681",
 "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화)",
 "host": "Da-Ho Construction Co",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-08-01",
 "end": "2027-01-31",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 8,
-"poster_src": "https://api.linkareer.com/attachments/901194",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/901193"
 },
 {
 "id": "lk373515",
@@ -4941,17 +5316,18 @@
 "url": "https://linkareer.com/activity/373515",
 "title": "애니메이션 〈인생의 계단〉 BGM 공모전 | 레모네이션",
 "host": "(주)레몬사운드",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-22",
 "end": "2027-02-01",
 "field": [
 "기타"
 ],
 "pop": 3,
-"poster_src": "https://api.linkareer.com/attachments/1022809",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022807"
 },
 {
 "id": "lk373143",
@@ -4959,17 +5335,19 @@
 "url": "https://linkareer.com/activity/373143",
 "title": "청년 예술가 도전 프로젝트 BOOST 100",
 "host": "재단법인 엠앤제이문화복지재단",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-12-08",
 "end": "2027-02-01",
 "field": [
-"기타"
+"디자인",
+"글·논문"
 ],
 "pop": 11,
-"poster_src": "https://api.linkareer.com/attachments/1021574",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1021573"
 },
 {
 "id": "lk371254",
@@ -4977,17 +5355,18 @@
 "url": "https://linkareer.com/activity/371254",
 "title": "2027 대구핫페스티벌 퍼레이드 참가자 모집",
 "host": "대구광역시",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 10000,
+"prize": "1억 원",
+"start": "2026-12-08",
 "end": "2027-02-01",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1013432",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1013430"
 },
 {
 "id": "lk370835",
@@ -4995,17 +5374,18 @@
 "url": "https://linkareer.com/activity/370835",
 "title": "투데이신문 제12회 직장인 신춘문예 작품 공모",
 "host": "투데이신문사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"직장인/일반인"
+],
+"man": 600,
+"prize": "600만 원",
+"start": "2026-12-11",
 "end": "2027-02-01",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 13,
-"poster_src": "https://api.linkareer.com/attachments/1011268",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1011267"
 },
 {
 "id": "lk366319",
@@ -5013,17 +5393,18 @@
 "url": "https://linkareer.com/activity/366319",
 "title": "키위 오픈 기념 웹툰 연재 공모전 (누구나 작가가 될 수 있다)",
 "host": "키위툴즈",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-21",
 "end": "2027-02-01",
 "field": [
-"디자인"
+"기획·마케팅"
 ],
 "pop": 16,
-"poster_src": "https://api.linkareer.com/attachments/995011",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/995010"
 },
 {
 "id": "lk369097",
@@ -5031,17 +5412,18 @@
 "url": "https://linkareer.com/activity/369097",
 "title": "LOTTE Design Challenge 2027",
 "host": "롯데지주",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 5700,
+"prize": "5,700만 원",
+"start": "2027-01-18",
 "end": "2027-02-03",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 617,
-"poster_src": "https://api.linkareer.com/attachments/1004844",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1004841"
 },
 {
 "id": "lk372856",
@@ -5049,17 +5431,20 @@
 "url": "https://linkareer.com/activity/372856",
 "title": "한솔제지 제9회 인스퍼어워드(9th INSPER Awards)",
 "host": "한솔제지(주)",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 12000,
+"prize": "1억 2,000만 원",
+"start": "2026-12-01",
 "end": "2027-02-04",
 "field": [
-"기타"
+"디자인",
+"기획·마케팅"
 ],
 "pop": 24,
-"poster_src": "https://api.linkareer.com/attachments/1020274",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1020275"
 },
 {
 "id": "lk371578",
@@ -5067,17 +5452,20 @@
 "url": "https://linkareer.com/activity/371578",
 "title": "한솔제지 제9회 인스퍼어워드(9th INSPER Awards)",
 "host": "한솔제지",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 2100,
+"prize": "2,100만 원",
+"start": "2026-12-01",
 "end": "2027-02-04",
 "field": [
-"기타"
+"디자인",
+"기획·마케팅"
 ],
 "pop": 37,
-"poster_src": "https://api.linkareer.com/attachments/1014596",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1014595"
 },
 {
 "id": "lk371446",
@@ -5085,17 +5473,20 @@
 "url": "https://linkareer.com/activity/371446",
 "title": "한솔제지 제9회 인스퍼 어워드 (9th INSPER Awards)",
 "host": "한솔제지(주)",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 10000,
+"prize": "1억 원",
+"start": "2026-12-01",
 "end": "2027-02-04",
 "field": [
-"기타"
+"디자인",
+"기획·마케팅"
 ],
 "pop": 9,
-"poster_src": "https://api.linkareer.com/attachments/1014102",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1014101"
 },
 {
 "id": "lk332168",
@@ -5103,17 +5494,18 @@
 "url": "https://linkareer.com/activity/332168",
 "title": "제1회 해냄 청소년 인문 사회 도서 공모전",
 "host": "(주)해냄에듀",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"직장인/일반인"
+],
+"man": 4000,
+"prize": "4,000만 원",
+"start": "2026-06-29",
 "end": "2027-02-04",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 22,
-"poster_src": "https://api.linkareer.com/attachments/874531",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/874530"
 },
 {
 "id": "lk371937",
@@ -5121,17 +5513,18 @@
 "url": "https://linkareer.com/activity/371937",
 "title": "아이스크림 중·고등학교 선생님 아이디어 공모전",
 "host": "아이스크림미디어",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"직장인/일반인"
+],
+"man": 10000,
+"prize": "1억 원",
+"start": "2026-12-16",
 "end": "2027-02-05",
 "field": [
 "기획·마케팅"
 ],
 "pop": 4,
-"poster_src": "https://api.linkareer.com/attachments/1016443",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1016442"
 },
 {
 "id": "lk371642",
@@ -5139,17 +5532,18 @@
 "url": "https://linkareer.com/activity/371642",
 "title": "[더 라이트 핸즈] 2027년도 '핸즈가 쏘아올린 꿈' 대학 장학생 모집",
 "host": "더 라이트 핸즈",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 500,
+"prize": "500만 원",
+"start": "2027-01-18",
 "end": "2027-02-05",
 "field": [
 "기타"
 ],
 "pop": 15,
-"poster_src": "https://api.linkareer.com/attachments/1014919",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1014918"
 },
 {
 "id": "lk363049",
@@ -5157,17 +5551,18 @@
 "url": "https://linkareer.com/activity/363049",
 "title": "1등 경품이 무려 bhc 치킨 1년 이용권! ㅣ bhc 뚝닭댄스챌린지",
 "host": "bhc",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-06",
 "end": "2027-02-06",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 10,
-"poster_src": "https://api.linkareer.com/attachments/983611",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/983610"
 },
 {
 "id": "lk372885",
@@ -5175,17 +5570,18 @@
 "url": "https://linkareer.com/activity/372885",
 "title": "[충북국제개발협력센터 ODA 공모전] 충청북도 지역자원을 활용한 '국제개발협력 아이디어 공모전'",
 "host": "청주대학교 산학협력단 충북국제개발협력센터",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 240,
+"prize": "240만 원",
+"start": "2027-01-04",
 "end": "2027-02-07",
 "field": [
 "기획·마케팅"
 ],
 "pop": 62,
-"poster_src": "https://api.linkareer.com/attachments/1020462",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1020458"
 },
 {
 "id": "lk367093",
@@ -5193,17 +5589,18 @@
 "url": "https://linkareer.com/activity/367093",
 "title": "제14회 국제 e-모빌리티 엑스포 제3회 청소년 국제 컨퍼런스(학술 대회)",
 "host": "국제e-모빌리티엑스포조직위원회",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2027-01-11",
 "end": "2027-02-08",
 "field": [
 "글·논문"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/997709",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/997708"
 },
 {
 "id": "lk372074",
@@ -5211,17 +5608,18 @@
 "url": "https://linkareer.com/activity/372074",
 "title": "'숏~폼나는 빙판생활' 숏폼 공모전",
 "host": "서울특별시체육회",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-18",
 "end": "2027-02-09",
 "field": [
 "영상·사진"
 ],
 "pop": 13,
-"poster_src": "https://api.linkareer.com/attachments/1017404",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017403"
 },
 {
 "id": "lk369277",
@@ -5229,17 +5627,18 @@
 "url": "https://linkareer.com/activity/369277",
 "title": "2027년 울산 시사음악신문 콩쿠르 [ 피아노, 성악(동요), 관.현악 ]",
 "host": "시사음악신문",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-04",
 "end": "2027-02-12",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1005328",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1005327"
 },
 {
 "id": "lk373526",
@@ -5247,17 +5646,20 @@
 "url": "https://linkareer.com/activity/373526",
 "title": "[SBS A&T] 크리크루 오픈 기념 SeeU Re:Voice 창작 공모전",
 "host": "SBS A&T",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 2200,
+"prize": "2,200만 원",
+"start": "2026-12-21",
 "end": "2027-02-14",
 "field": [
-"기타"
+"영상·사진",
+"디자인",
+"IT·과학"
 ],
 "pop": 4,
-"poster_src": "https://api.linkareer.com/attachments/1022833",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022832"
 },
 {
 "id": "lk368664",
@@ -5265,18 +5667,18 @@
 "url": "https://linkareer.com/activity/368664",
 "title": "Scientific Figure 학생상 과학 논문 그림 공모",
 "host": "Scientific Figure",
-"who": [],
+"who": [
+"대학생"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-02",
 "end": "2027-02-15",
 "field": [
-"글·논문",
 "IT·과학"
 ],
 "pop": 20,
-"poster_src": "https://api.linkareer.com/attachments/1003384",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1003383"
 },
 {
 "id": "lk368258",
@@ -5284,17 +5686,18 @@
 "url": "https://linkareer.com/activity/368258",
 "title": "제22회 생활문예대상 공모전",
 "host": "좋은생각사람들",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 2250,
+"prize": "2,250만 원",
+"start": "2026-12-01",
 "end": "2027-02-15",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 229,
-"poster_src": "https://api.linkareer.com/attachments/1002086",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1002085"
 },
 {
 "id": "lk356288",
@@ -5302,17 +5705,18 @@
 "url": "https://linkareer.com/activity/356288",
 "title": "제2회 블루카이트 창작 글쓰기 대회",
 "host": "블루카이트 출판사",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-10-13",
 "end": "2027-02-15",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 14,
-"poster_src": "https://api.linkareer.com/attachments/959680",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/959679"
 },
 {
 "id": "lk371731",
@@ -5320,17 +5724,18 @@
 "url": "https://linkareer.com/activity/371731",
 "title": "한미클래식 영재 음악 콩쿨",
 "host": "노바예술단",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-16",
 "end": "2027-02-16",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1015346",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1015345"
 },
 {
 "id": "lk371586",
@@ -5338,17 +5743,18 @@
 "url": "https://linkareer.com/activity/371586",
 "title": "세계 어린이 미술 & 디자인 대회 (World Children Art & Design Contest)",
 "host": "국제파인아트디자인협회",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2027-02-10",
 "end": "2027-02-17",
 "field": [
 "디자인"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1014613",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1014612"
 },
 {
 "id": "lk370294",
@@ -5356,17 +5762,18 @@
 "url": "https://linkareer.com/activity/370294",
 "title": "2027 뉴욕미래써밋 국제음악콩쿠르",
 "host": "소리아트공연기획",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-09",
 "end": "2027-02-17",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1009106",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1009105"
 },
 {
 "id": "lk364948",
@@ -5374,17 +5781,18 @@
 "url": "https://linkareer.com/activity/364948",
 "title": "2026 아이디어스테이션 | 11.19.~20. 원광대학교",
 "host": "주식회사 아이디어파트너스",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-11-19",
 "end": "2027-02-17",
 "field": [
-"기획·마케팅"
+"기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/990033",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/990031"
 },
 {
 "id": "lk370766",
@@ -5392,17 +5800,18 @@
 "url": "https://linkareer.com/activity/370766",
 "title": "제4회 신인작가 출판공모전",
 "host": "주식회사 구텐베르크",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-11",
 "end": "2027-02-18",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 24,
-"poster_src": "https://api.linkareer.com/attachments/1011889",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1011890"
 },
 {
 "id": "lk371157",
@@ -5410,17 +5819,18 @@
 "url": "https://linkareer.com/activity/371157",
 "title": "제11회 현대키즈모터쇼",
 "host": "현대자동차",
-"who": [],
+"who": [
+"청소년"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-21",
 "end": "2027-02-21",
 "field": [
-"기타"
+"디자인"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1013080",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1013079"
 },
 {
 "id": "lk373400",
@@ -5428,17 +5838,18 @@
 "url": "https://linkareer.com/activity/373400",
 "title": "[충청음악제] 제1회 충청음악제 음악콩쿠르",
 "host": "충청음악제",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-15",
 "end": "2027-02-23",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1022449",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022450"
 },
 {
 "id": "lk371148",
@@ -5446,17 +5857,18 @@
 "url": "https://linkareer.com/activity/371148",
 "title": "56회 동백대상국제음악콩쿠르",
 "host": "(사)한국문화예술진흥회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 685,
+"prize": "685만 원",
+"start": "2026-12-14",
 "end": "2027-02-24",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1013054",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1013053"
 },
 {
 "id": "lk370578",
@@ -5464,18 +5876,20 @@
 "url": "https://linkareer.com/activity/370578",
 "title": "(18만원-돈의 설계자 시즌1) 웹툰 캐릭터 & 네이밍 공모전",
 "host": "(주)스페이스피플",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 2000,
+"prize": "2,000만 원",
+"start": "2026-12-14",
 "end": "2027-02-24",
 "field": [
 "디자인",
-"기획·마케팅"
+"기획·마케팅",
+"IT·과학"
 ],
 "pop": 12,
-"poster_src": "https://api.linkareer.com/attachments/1010161",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1010157"
 },
 {
 "id": "lk372407",
@@ -5483,18 +5897,20 @@
 "url": "https://linkareer.com/activity/372407",
 "title": "(18만원-돈의 설계자 시즌1. 가칭)을 위한 웹툰 캐릭터 & 네이밍 공모전",
 "host": "(주)스페이스피플",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 2000,
+"prize": "2,000만 원",
+"start": "2026-12-14",
 "end": "2027-02-25",
 "field": [
 "디자인",
-"기획·마케팅"
+"기획·마케팅",
+"IT·과학"
 ],
 "pop": 6,
-"poster_src": "https://api.linkareer.com/attachments/1018672",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1018671"
 },
 {
 "id": "lk370492",
@@ -5502,18 +5918,20 @@
 "url": "https://linkareer.com/activity/370492",
 "title": "[스페이스피플] 웹툰 캐릭터 & 네이밍 공모전 (18만원-돈의 설계자 시즌1)",
 "host": "스페이스피플",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 2000,
+"prize": "2,000만 원",
+"start": "2026-12-14",
 "end": "2027-02-25",
 "field": [
 "디자인",
-"기획·마케팅"
+"기획·마케팅",
+"IT·과학"
 ],
 "pop": 22,
-"poster_src": "https://api.linkareer.com/attachments/1009795",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1009793"
 },
 {
 "id": "lk369913",
@@ -5521,17 +5939,20 @@
 "url": "https://linkareer.com/activity/369913",
 "title": "제3회 컴투스 글로벌 게임개발 공모전 ‘컴:온’",
 "host": "컴투스",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 4000,
+"prize": "4,000만 원",
+"start": "2026-12-23",
 "end": "2027-02-25",
 "field": [
+"디자인",
+"기획·마케팅",
 "IT·과학"
 ],
 "pop": 36,
-"poster_src": "https://api.linkareer.com/attachments/1019128",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1019124"
 },
 {
 "id": "lk373402",
@@ -5539,17 +5960,20 @@
 "url": "https://linkareer.com/activity/373402",
 "title": "학산문화사 제4회 장르불문 웹툰 공모전",
 "host": "주식회사 학산문화사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 3000,
+"prize": "3,000만 원",
+"start": "2026-12-28",
 "end": "2027-02-26",
 "field": [
-"디자인"
+"디자인",
+"IT·과학"
 ],
 "pop": 4,
-"poster_src": "https://api.linkareer.com/attachments/1022467",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022459"
 },
 {
 "id": "lk373093",
@@ -5557,17 +5981,19 @@
 "url": "https://linkareer.com/activity/373093",
 "title": "[한국그림책출판협회] 제4회 그림책 공모전",
 "host": "한국그림책출판협회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 5000,
+"prize": "5,000만 원",
+"start": "2027-01-01",
 "end": "2027-02-26",
 "field": [
-"기타"
+"디자인",
+"글·논문"
 ],
 "pop": 41,
-"poster_src": "https://api.linkareer.com/attachments/1021155",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1021154"
 },
 {
 "id": "lk372692",
@@ -5575,17 +6001,19 @@
 "url": "https://linkareer.com/activity/372692",
 "title": "2027 국제청소년환경미디어콘테스트",
 "host": "FEE KOREA",
-"who": [],
+"who": [
+"청소년",
+"대학생"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2027-01-04",
 "end": "2027-02-26",
 "field": [
-"기타"
+"영상·사진"
 ],
 "pop": 5,
-"poster_src": "https://api.linkareer.com/attachments/1019777",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1019776"
 },
 {
 "id": "lk372078",
@@ -5593,17 +6021,19 @@
 "url": "https://linkareer.com/activity/372078",
 "title": "2027 YRE '청소년 환경 리포터' 한국 콘테스트",
 "host": "재단법인환경교육재단한국사무소",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2027-01-04",
 "end": "2027-02-26",
 "field": [
-"기타"
+"영상·사진",
+"기획·마케팅"
 ],
 "pop": 18,
-"poster_src": "https://api.linkareer.com/attachments/1017419",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1017418"
 },
 {
 "id": "lk368648",
@@ -5611,17 +6041,18 @@
 "url": "https://linkareer.com/activity/368648",
 "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전",
 "host": "개똥이네 놀이터",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 500,
+"prize": "500만 원",
+"start": "2026-12-02",
 "end": "2027-02-26",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 20,
-"poster_src": "https://api.linkareer.com/attachments/1003326",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1003325"
 },
 {
 "id": "lk356284",
@@ -5629,17 +6060,18 @@
 "url": "https://linkareer.com/activity/356284",
 "title": "농업가치 확산을 위한 농심천심 대학(원)생 논문 공모전",
 "host": "농업협동조합중앙회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 2000,
+"prize": "2,000만 원",
+"start": "2027-02-22",
 "end": "2027-02-26",
 "field": [
 "글·논문"
 ],
 "pop": 201,
-"poster_src": "https://api.linkareer.com/attachments/1012490",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/959666"
 },
 {
 "id": "lk372800",
@@ -5647,17 +6079,18 @@
 "url": "https://linkareer.com/activity/372800",
 "title": "[황금가지] 제10회 ZA 문학 공모전",
 "host": "황금가지",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 450,
+"prize": "450만 원",
+"start": "2027-01-01",
 "end": "2027-02-28",
 "field": [
 "글·논문"
 ],
 "pop": 25,
-"poster_src": "https://api.linkareer.com/attachments/1020102",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1020101"
 },
 {
 "id": "lk371151",
@@ -5665,17 +6098,18 @@
 "url": "https://linkareer.com/activity/371151",
 "title": "키위 제1회 웹소설 공모전 「당신의 이야기를 연재하세요」",
 "host": "키위웹툰",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-14",
 "end": "2027-02-28",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 35,
-"poster_src": "https://api.linkareer.com/attachments/1013063",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1013062"
 },
 {
 "id": "lk371009",
@@ -5683,17 +6117,18 @@
 "url": "https://linkareer.com/activity/371009",
 "title": "[진도군] 2027년 제47회 진도신비의바닷길축제 AI 창작 노래 영상 공모전",
 "host": "진도군",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 500,
+"prize": "500만 원",
+"start": "2026-12-09",
 "end": "2027-02-28",
 "field": [
 "영상·사진"
 ],
 "pop": 19,
-"poster_src": "https://api.linkareer.com/attachments/1012401",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1012399"
 },
 {
 "id": "lk368161",
@@ -5701,17 +6136,18 @@
 "url": "https://linkareer.com/activity/368161",
 "title": "[레드버튼] 2027 제1차 레드버튼 오리지널 보드게임 공모전",
 "host": "레드버튼",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 200,
+"prize": "200만 원",
+"start": "2027-01-01",
 "end": "2027-02-28",
 "field": [
-"IT·과학"
+"기획·마케팅"
 ],
 "pop": 105,
-"poster_src": "https://api.linkareer.com/attachments/1001742",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1001741"
 },
 {
 "id": "lk367983",
@@ -5719,17 +6155,19 @@
 "url": "https://linkareer.com/activity/367983",
 "title": "2027 제17회 DB보험금융공모전(IFC) 공모요강",
 "host": "DB김준기문화재단",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 5000,
+"prize": "5,000만 원",
+"start": "2026-12-01",
 "end": "2027-02-28",
 "field": [
-"기타"
+"기획·마케팅",
+"글·논문"
 ],
 "pop": 776,
-"poster_src": "https://api.linkareer.com/attachments/1001080",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1001079"
 },
 {
 "id": "lk368013",
@@ -5737,17 +6175,18 @@
 "url": "https://linkareer.com/activity/368013",
 "title": "제8회 뉴스읽기 뉴스일기 공모전 뉴스일기장 배포",
 "host": "한국언론진흥재단",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-01",
 "end": "2027-03-01",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 46,
-"poster_src": "https://api.linkareer.com/attachments/1001185",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1001184"
 },
 {
 "id": "lk358118",
@@ -5755,17 +6194,18 @@
 "url": "https://linkareer.com/activity/358118",
 "title": "[알파사이츠]Asia Case Competition",
 "host": "알파사이츠 유한회사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 135,
+"prize": "135만 원",
+"start": "2026-10-20",
 "end": "2027-03-01",
 "field": [
-"기타"
+"기획·마케팅"
 ],
 "pop": 23,
-"poster_src": "https://api.linkareer.com/attachments/966178",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/966184"
 },
 {
 "id": "lk373447",
@@ -5773,17 +6213,18 @@
 "url": "https://linkareer.com/activity/373447",
 "title": "2027 제2회 KCO 신진 작곡 공모전",
 "host": "코리안챔버오케스트라",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 650000,
+"prize": "65억 원",
+"start": "2026-12-24",
 "end": "2027-03-02",
 "field": [
 "기타"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/1022577",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022576"
 },
 {
 "id": "lk372522",
@@ -5791,17 +6232,18 @@
 "url": "https://linkareer.com/activity/372522",
 "title": "제3회 화성시 영아티스트 콩쿠르 참가자 모집",
 "host": "(사)도이치음악협회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 100,
+"prize": "100만 원",
+"start": "2026-12-12",
 "end": "2027-03-07",
 "field": [
 "기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1019150",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1019149"
 },
 {
 "id": "lk370818",
@@ -5809,17 +6251,19 @@
 "url": "https://linkareer.com/activity/370818",
 "title": "ZNOMUSIC 레이블 싱어송라이터 모집",
 "host": "ZNOMUSIC",
-"who": [],
+"who": [
+"대학생",
+"직장인/일반인"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-11",
 "end": "2027-03-11",
 "field": [
 "기타"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/1011213",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1011212"
 },
 {
 "id": "lk368896",
@@ -5827,17 +6271,18 @@
 "url": "https://linkareer.com/activity/368896",
 "title": "2027 5·18문학상 신인상 작품 공모",
 "host": "5‧18기념재단",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1100,
+"prize": "1,100만 원",
+"start": "2027-03-02",
 "end": "2027-03-11",
 "field": [
 "글·논문"
 ],
 "pop": 38,
-"poster_src": "https://api.linkareer.com/attachments/1004090",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1004089"
 },
 {
 "id": "lk370825",
@@ -5845,17 +6290,18 @@
 "url": "https://linkareer.com/activity/370825",
 "title": "제3회 디오오케스트라 영아티스트 콩쿠르",
 "host": "사단법인 디오오케스트라",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-11",
 "end": "2027-03-16",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1011235",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1011234"
 },
 {
 "id": "lk371612",
@@ -5863,17 +6309,20 @@
 "url": "https://linkareer.com/activity/371612",
 "title": "제11회 청소년 국제 학술논문대회 (IJAC)",
 "host": "(사)사람과세계경영학회",
-"who": [],
+"who": [
+"청소년",
+"대학생"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2027-01-01",
 "end": "2027-03-20",
 "field": [
-"글·논문"
+"글·논문",
+"IT·과학"
 ],
 "pop": 68,
-"poster_src": "https://api.linkareer.com/attachments/1014747",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1014746"
 },
 {
 "id": "lk371142",
@@ -5881,17 +6330,19 @@
 "url": "https://linkareer.com/activity/371142",
 "title": "제11회 청소년 국제 학술논문대회 (11th IJAC)",
 "host": "(사)사람과세계경영학회(P&GBA)",
-"who": [],
+"who": [
+"청소년",
+"대학생"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2027-01-01",
 "end": "2027-03-20",
 "field": [
 "글·논문"
 ],
 "pop": 23,
-"poster_src": "https://api.linkareer.com/attachments/1013036",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1013035"
 },
 {
 "id": "lk371732",
@@ -5899,17 +6350,18 @@
 "url": "https://linkareer.com/activity/371732",
 "title": "2027 제1회 대한민국 국제 성악 콩쿠르",
 "host": "(사)뉴서울오페라단",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1020,
+"prize": "1,020만 원",
+"start": "2026-12-16",
 "end": "2027-03-25",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1015350",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1015349"
 },
 {
 "id": "lk372841",
@@ -5917,17 +6369,19 @@
 "url": "https://linkareer.com/activity/372841",
 "title": "학산문화사 제4회 장르불문 웹툰 공모전",
 "host": "학산문화사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 3000,
+"prize": "3,000만 원",
+"start": "2026-12-28",
 "end": "2027-03-28",
 "field": [
-"디자인"
+"디자인",
+"IT·과학"
 ],
 "pop": 15,
-"poster_src": "https://api.linkareer.com/attachments/1020234",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1020233"
 },
 {
 "id": "lk361494",
@@ -5935,17 +6389,18 @@
 "url": "https://linkareer.com/activity/361494",
 "title": "2027 제주 국제무용콩쿠르 지역 예선전",
 "host": "제주국제무용제 조직위원회",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2027-01-02",
 "end": "2027-03-28",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/978361",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/978360"
 },
 {
 "id": "lk370821",
@@ -5953,17 +6408,18 @@
 "url": "https://linkareer.com/activity/370821",
 "title": "슈퍼스타K : 새로운 기적을 노래하라 공개 모집",
 "host": "Mnet(CJ ENM)",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 30000,
+"prize": "3억 원",
+"start": "2026-12-11",
 "end": "2027-03-31",
 "field": [
 "기타"
 ],
 "pop": 6,
-"poster_src": "https://api.linkareer.com/attachments/1011223",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1011222"
 },
 {
 "id": "lk370199",
@@ -5971,17 +6427,18 @@
 "url": "https://linkareer.com/activity/370199",
 "title": "제 8회 상하사진전",
 "host": "상하농원",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 650,
+"prize": "650만 원",
+"start": "2026-12-01",
 "end": "2027-03-31",
 "field": [
 "영상·사진"
 ],
 "pop": 13,
-"poster_src": "https://api.linkareer.com/attachments/1008751",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1008750"
 },
 {
 "id": "lk367826",
@@ -5989,17 +6446,18 @@
 "url": "https://linkareer.com/activity/367826",
 "title": "제2회 그린스테이지 희곡 공모전",
 "host": "서강대학교 커뮤니케이션센터",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 400,
+"prize": "400만 원",
+"start": "2027-03-02",
 "end": "2027-03-31",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 16,
-"poster_src": "https://api.linkareer.com/attachments/1014689",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1014688"
 },
 {
 "id": "lk362663",
@@ -6007,17 +6465,18 @@
 "url": "https://linkareer.com/activity/362663",
 "title": "2027 창비 청소년 문학상 공모",
 "host": "창비",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 2000,
+"prize": "2,000만 원",
+"start": "2027-01-04",
 "end": "2027-03-31",
 "field": [
 "글·논문"
 ],
 "pop": 133,
-"poster_src": "https://api.linkareer.com/attachments/982086",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/982085"
 },
 {
 "id": "lk354558",
@@ -6025,17 +6484,18 @@
 "url": "https://linkareer.com/activity/354558",
 "title": "제 6회 한미협회&포니정재단 주최 대학생 에세이 공모전",
 "host": "한미협회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생"
+],
+"man": 5200,
+"prize": "5,200만 원",
+"start": "2026-10-01",
 "end": "2027-03-31",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 163,
-"poster_src": "https://api.linkareer.com/attachments/953501",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/953499"
 },
 {
 "id": "lk372690",
@@ -6043,17 +6503,18 @@
 "url": "https://linkareer.com/activity/372690",
 "title": "2027 고래마라톤",
 "host": "울산광역시 남구육상연맹",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2026-12-21",
 "end": "2027-04-11",
 "field": [
 "기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/1019769",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1019768"
 },
 {
 "id": "lk371150",
@@ -6061,17 +6522,18 @@
 "url": "https://linkareer.com/activity/371150",
 "title": "2027 Seoul Classic Piano Competition (서울 클래식 피아노 콩쿠르)",
 "host": "CMDI Events LLC",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 5000,
+"prize": "5,000만 원",
+"start": "2026-12-14",
 "end": "2027-04-12",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1013060",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1013059"
 },
 {
 "id": "lk373307",
@@ -6079,17 +6541,18 @@
 "url": "https://linkareer.com/activity/373307",
 "title": "2027 아산 이봉주 희망나눔 마라톤",
 "host": "주식회사 오소컴퍼니",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 120,
+"prize": "120만 원",
+"start": "2026-12-23",
 "end": "2027-04-30",
 "field": [
 "기타"
 ],
 "pop": 0,
-"poster_src": "https://api.linkareer.com/attachments/1022141",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1022140"
 },
 {
 "id": "lk369393",
@@ -6097,17 +6560,18 @@
 "url": "https://linkareer.com/activity/369393",
 "title": "제03회 문예지 시울 원고 공모전",
 "host": "문화출판 더하다",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2027-01-01",
 "end": "2027-04-30",
 "field": [
-"기타"
+"글·논문"
 ],
 "pop": 17,
-"poster_src": "https://api.linkareer.com/attachments/1005904",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1005903"
 },
 {
 "id": "lk362567",
@@ -6115,17 +6579,18 @@
 "url": "https://linkareer.com/activity/362567",
 "title": "제11회 디멘시아문학상 공모전",
 "host": "디멘시아북스",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 400,
+"prize": "400만 원",
+"start": "2026-11-06",
 "end": "2027-04-30",
 "field": [
 "글·논문"
 ],
 "pop": 37,
-"poster_src": "https://api.linkareer.com/attachments/981766",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/981765"
 },
 {
 "id": "lk362553",
@@ -6133,17 +6598,18 @@
 "url": "https://linkareer.com/activity/362553",
 "title": "제11회 디멘시아문학상 공모전",
 "host": "디멘시아북스/디멘시아뉴스",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 420,
+"prize": "420만 원",
+"start": "2026-11-02",
 "end": "2027-04-30",
 "field": [
 "글·논문"
 ],
 "pop": 13,
-"poster_src": "https://api.linkareer.com/attachments/981725",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/981724"
 },
 {
 "id": "lk362185",
@@ -6151,17 +6617,18 @@
 "url": "https://linkareer.com/activity/362185",
 "title": "GoodNovel 제2회 대형 웹소설 공모전｜WRITE YOUR WORLD",
 "host": "GoodNovel (굿노벨)",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 5000,
+"prize": "5,000만 원",
+"start": "2026-11-04",
 "end": "2027-05-01",
 "field": [
-"IT·과학"
+"글·논문"
 ],
 "pop": 42,
-"poster_src": "https://api.linkareer.com/attachments/980626",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/980625"
 },
 {
 "id": "lk338666",
@@ -6169,17 +6636,18 @@
 "url": "https://linkareer.com/activity/338666",
 "title": "2027 청주국제공예공모전",
 "host": "청주공예비엔날레조직위원회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 12000,
+"prize": "1억 2,000만 원",
+"start": "2027-03-26",
 "end": "2027-05-05",
 "field": [
 "디자인"
 ],
 "pop": 35,
-"poster_src": "https://api.linkareer.com/attachments/897558",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/897560"
 },
 {
 "id": "lk338658",
@@ -6187,17 +6655,19 @@
 "url": "https://linkareer.com/activity/338658",
 "title": "[청주공예비엔날레] 2027 청주국제공예공모전",
 "host": "청주공예비엔날레 조직위원회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 12800,
+"prize": "1억 2,800만 원",
+"start": "2026-03-26",
 "end": "2027-05-05",
 "field": [
 "디자인"
 ],
 "pop": 16,
-"poster_src": "https://api.linkareer.com/attachments/897535",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/897534"
 },
 {
 "id": "lk373173",
@@ -6205,17 +6675,19 @@
 "url": "https://linkareer.com/activity/373173",
 "title": "[길벗어린이] 제3회 길벗어린이 민들레그림책상 공모전",
 "host": "길벗어린이",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1500,
+"prize": "1,500만 원",
+"start": "2026-12-01",
 "end": "2027-05-31",
 "field": [
-"기타"
+"디자인",
+"글·논문"
 ],
 "pop": 15,
-"poster_src": "https://api.linkareer.com/attachments/1021670",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1021669"
 },
 {
 "id": "lk362700",
@@ -6223,17 +6695,18 @@
 "url": "https://linkareer.com/activity/362700",
 "title": "[자갈치문학상운영위원회] 제1회 자갈치문학상 공모",
 "host": "자갈치문학상운영위원회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2027-04-01",
 "end": "2027-05-31",
 "field": [
 "글·논문"
 ],
 "pop": 35,
-"poster_src": "https://api.linkareer.com/attachments/982222",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/982221"
 },
 {
 "id": "lk359794",
@@ -6241,17 +6714,18 @@
 "url": "https://linkareer.com/activity/359794",
 "title": "2026-2027 서울영아티스트 전국 음악콩쿠르",
 "host": "서울영아티스트협회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 100,
+"prize": "100만 원",
+"start": "2026-10-27",
 "end": "2027-06-09",
 "field": [
 "기타"
 ],
 "pop": 1,
-"poster_src": "https://api.linkareer.com/attachments/972233",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/972232"
 },
 {
 "id": "lk371724",
@@ -6259,17 +6733,18 @@
 "url": "https://linkareer.com/activity/371724",
 "title": "아엘음악콩쿠르",
 "host": "아엘문화예술기획",
-"who": [],
+"who": [
+"누구나"
+],
 "man": 0,
 "prize": "",
-"start": "",
+"start": "2027-01-01",
 "end": "2027-06-22",
 "field": [
 "기타"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/1015311",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/1015310"
 },
 {
 "id": "lk366094",
@@ -6277,17 +6752,18 @@
 "url": "https://linkareer.com/activity/366094",
 "title": "제3회 내포문화숲길 사진 공모전",
 "host": "사)내포문화숲길",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 610,
+"prize": "610만 원",
+"start": "2027-01-01",
 "end": "2027-08-06",
 "field": [
 "영상·사진"
 ],
 "pop": 17,
-"poster_src": "https://api.linkareer.com/attachments/994065",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/994064"
 },
 {
 "id": "lk363609",
@@ -6295,17 +6771,18 @@
 "url": "https://linkareer.com/activity/363609",
 "title": "2027년 제14회 LS ELECTRIC배 전국수중사진공모전",
 "host": "(사)대한수중·핀수영협회",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 3000,
+"prize": "3,000만 원",
+"start": "2026-11-02",
 "end": "2027-08-31",
 "field": [
 "영상·사진"
 ],
 "pop": 2,
-"poster_src": "https://api.linkareer.com/attachments/985491",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/985490"
 },
 {
 "id": "lk357887",
@@ -6313,17 +6790,18 @@
 "url": "https://linkareer.com/activity/357887",
 "title": "제1회 우리학교 청소년 문학상 공모",
 "host": "우리학교 출판사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 2000,
+"prize": "2,000만 원",
+"start": "2026-10-16",
 "end": "2027-09-30",
 "field": [
 "글·논문"
 ],
 "pop": 44,
-"poster_src": "https://api.linkareer.com/attachments/965362",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/965361"
 },
 {
 "id": "lk360251",
@@ -6331,17 +6809,18 @@
 "url": "https://linkareer.com/activity/360251",
 "title": "2026 해양 창업아이디어 공모전 Spark-up 1876",
 "host": "부산항만공사",
-"who": [],
-"man": 0,
-"prize": "",
-"start": "",
+"who": [
+"누구나"
+],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-10-21",
 "end": "2027-11-16",
 "field": [
 "기획·마케팅"
 ],
 "pop": 36,
-"poster_src": "https://api.linkareer.com/attachments/973756",
-"thin": true
+"poster_src": "https://api.linkareer.com/attachments/973755"
 },
 {
 "id": "tc113584",
@@ -6597,7 +7076,7 @@
 "field": [
 "글·논문"
 ],
-"pop": 63,
+"pop": 64,
 "poster_src": null
 },
 {
@@ -6715,7 +7194,7 @@
 "field": [
 "글·논문"
 ],
-"pop": 15,
+"pop": 16,
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=2f4b19b159b641e7b1d1a673cfecd09d.jpg&filegubun=poster"
 },
 {
@@ -6770,7 +7249,7 @@
 "field": [
 "글·논문"
 ],
-"pop": 38,
+"pop": 39,
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=501b04b0a175476d8c71818d96af6159.png&filegubun=poster"
 },
 {
@@ -6832,7 +7311,7 @@
 "field": [
 "디자인"
 ],
-"pop": 13,
+"pop": 14,
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=404eab74b77f4e29871f56d444b91faa.jpg&filegubun=poster"
 },
 {
@@ -7081,7 +7560,7 @@
 "field": [
 "영상·사진"
 ],
-"pop": 19,
+"pop": 20,
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=e6388e6809d04906bb1324f8a28f720f.jpg&filegubun=poster"
 },
 {
@@ -7446,7 +7925,7 @@
 "field": [
 "영상·사진"
 ],
-"pop": 42,
+"pop": 43,
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=307389b59037416592d40caf862c4da3.jpg&filegubun=poster"
 },
 {
@@ -7664,7 +8143,7 @@
 "field": [
 "글·논문"
 ],
-"pop": 39,
+"pop": 40,
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=e6000522ad2c4dcbb1656fa9fe97ea7d.jpg&filegubun=poster"
 },
 {
@@ -8023,7 +8502,7 @@
 "field": [
 "글·논문"
 ],
-"pop": 70,
+"pop": 71,
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=3114bb81431d4eb28219a2bf9c6872da.jpg&filegubun=poster"
 },
 {
@@ -8121,7 +8600,7 @@
 "field": [
 "글·논문"
 ],
-"pop": 87,
+"pop": 88,
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=4d0be55c47b049aba7bb6426e2e06b89.jpg&filegubun=poster"
 },
 {
@@ -8899,7 +9378,7 @@
 "field": [
 "글·논문"
 ],
-"pop": 27,
+"pop": 28,
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=5b5c00c3862e4c6fb749ca4abcfdbbc4.jpg&filegubun=poster"
 },
 {
@@ -9040,7 +9519,7 @@
 "field": [
 "기획·마케팅"
 ],
-"pop": 125,
+"pop": 126,
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=1530f267a8f24d2da10bf88b653b31e5.jpg&filegubun=poster"
 },
 {
@@ -9381,7 +9860,7 @@
 "디자인",
 "기획·마케팅"
 ],
-"pop": 47,
+"pop": 48,
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=aaa5c91aacee4f078fa07a85d3bb0944.jpg&filegubun=poster"
 },
 {
@@ -9978,7 +10457,7 @@
 "영상·사진",
 "디자인"
 ],
-"pop": 55,
+"pop": 56,
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=00dd73e33ffd4636b579025424b0425b.jpg&filegubun=poster"
 },
 {
@@ -10112,7 +10591,7 @@
 "field": [
 "글·논문"
 ],
-"pop": 51,
+"pop": 52,
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=c8552c5c592b4922ac8e1ac759301be2.jpg&filegubun=poster"
 },
 {
@@ -10288,7 +10767,7 @@
 "field": [
 "글·논문"
 ],
-"pop": 47,
+"pop": 48,
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=d75e1f3834d2434ab10ecc0045f75703.jpg&filegubun=poster"
 },
 {
@@ -10348,7 +10827,7 @@
 "영상·사진",
 "디자인"
 ],
-"pop": 236,
+"pop": 237,
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=a43e43a0d1e347bbae6b986356ada8ad.jpg&filegubun=poster"
 },
 {
