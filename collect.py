@@ -17,6 +17,7 @@ POSTERS = SITE / 'posters'
 KST = timezone(timedelta(hours=9))
 NOW = datetime.now(KST)
 TODAY = NOW.strftime('%Y-%m-%d')
+RECENT = (NOW - timedelta(days=4)).strftime('%Y-%m-%d')    # 이보다 먼저 올라온 공고는 올라온 날을 화면 자료에 넣지 않는다(NEW 표시는 3일 안)
 HORIZON = (NOW + timedelta(days=200)).strftime('%Y-%m-%d')  # 이보다 먼 상시 모집은 달력에 넣지 않는다
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; contest-calendar/1.0)'}
 CACHE = ROOT / 'cache.json'                        # 합치기 전 원자료
@@ -233,7 +234,7 @@ def linkareer(old):
         return dict(id='lk' + a['id'], src='링커리어', url=f"{LK}/activity/{a['id']}", title=clean(a['title']),
                     host=clean(a['organizationName']), who=who, man=man, prize=won_text(man) if man else '',
                     start=datetime.fromtimestamp(start / 1000, KST).strftime('%Y-%m-%d') if start else '',
-                    end=end, field=fields_of(names('categories')), pop=a['scrapCount'], poster_src=poster,
+                    end=end, field=fields_of(names('categories')), pop=a['scrapCount'], poster_src=poster, born=day(d.get('createdAt')),
                     sig=marks((st.get((d.get('detailText') or {}).get('__ref')) or {}).get('text')),
                     **links_of((st.get((d.get('detailText') or {}).get('__ref')) or {}).get('text'), d.get('applyDetail'), d.get('homepageURL')))
 
@@ -296,7 +297,7 @@ def thinkgood(old):
                 who=who, man=man, prize=won_text(man) if man else TC_SIZE.get(r['award_size'], ''),
                 start=(r['accept_dt'] or '')[:10], end=r['finish_dt'][:10],
                 field=fields_of([TC_FIELD.get(c, '') for c in (r['contest_field'] or '').split(',')]),
-                pop=(r['hit'] or 0) // 40, sig=marks(r['competition_syllabus']),
+                pop=(r['hit'] or 0) // 40, sig=marks(r['competition_syllabus']), born=(r.get('putup_sdt') or '')[:10],
                 poster_src=f"{TC}/thinkgood/common/display.do?filepath={r['poster_path']}&filename={r['poster_name']}&filegubun=poster"
                 if r['poster_name'] else None, **links_of(r['competition_syllabus'], r.get('hompage_url')))
             new, prev = out[r['contest_pk']], old.get(f"tc{r['contest_pk']}", {})
@@ -342,8 +343,10 @@ def relisted(a, b):
             and (SequenceMatcher(None, x, y).ratio() > .75 or bool(a['man']) and a['man'] == b['man']))
 
 
-def better_link(twin, c):
-    """두 곳에 올라온 공모전이면 더 알맞은 주소를 쓴다. fix.json 의 rank -1 은 원래 공고로 두라는 뜻"""
+def absorb(twin, c):
+    """두 곳에 올라온 공모전이면 더 알맞은 주소와 더 먼저 올라온 날을 남긴다(모르면 옛것으로 본다).
+    fix.json 의 rank -1 은 원래 공고로 두라는 뜻"""
+    twin['born'] = min(twin.get('born') or '', c.get('born') or '')
     if c.get('rank', 9) < twin.get('rank', 9):
         twin['link'], twin['rank'] = c['link'], c['rank']
 
@@ -357,7 +360,7 @@ def merge(items):
         if twin:
             for f in ('prize', 'man', 'who', 'start', 'poster_src'):
                 twin[f] = twin[f] or c[f]
-            better_link(twin, c)
+            absorb(twin, c)
             twin['ends'].append(c['end'])
         else:
             kept.append({**c, 'ends': [c['end']]})
@@ -431,7 +434,7 @@ def merge_posters(live):
         if twin:
             for f in ('prize', 'man', 'who', 'start'):
                 twin[f] = twin[f] or c[f]
-            better_link(twin, c)
+            absorb(twin, c)
         else:
             kept.append(c)
             marks[c['id']] = m if sum(m) > 40 else []
@@ -485,6 +488,8 @@ def main():
         else:
             c.pop('etc', None)
         c['url'] = c.get('link') or c['url']         # 공식 주소가 없으면 원래 공고
+        if (c.get('born') or '') < RECENT:
+            c.pop('born', None)
         c['host'] = '' if c['host'].strip() in ('링커리어', '씽굿') else c['host']
     live.sort(key=lambda c: (c['end'], -c['pop']))
     names = {c['id'] for c in live}

@@ -21,6 +21,8 @@ const who=c=>{
 
 // all은 작품이나 아이디어를 내는 공모전, etc는 상시·기타. 달력, 한눈에 보기, 마감 알림은 all만 쓴다
 const FIELDS=['전체','영상·사진','디자인','기획·마케팅','글·논문','IT·과학','기타'];
+// NEW: 올라온 지 3일 안인 공모전. born은 공고가 처음 올라온 날이고, 정말 새것이 있을 때만 버튼과 표시가 나온다
+const fresh=c=>!!c.born&&left(c.born)>=-3;
 let all=[],etc=[],ym=thisM,last=thisM,day='',field='전체',view='home',tab='calendar',ready=false,failed=false;
 
 // 즐겨찾기는 이 기기에만 저장한다. 저장이 막힌 브라우저에서도 화면은 그대로 돈다
@@ -30,14 +32,14 @@ const keep=()=>{try{localStorage.setItem('fav',JSON.stringify([...fav]))}catch{}
 
 const row=c=>{
   const w=who(c),none=!w&&!c.prize;
-  return `<article class="row"><span class="pic">${c.img?`<img src="posters/${c.id}.webp" alt="" loading="lazy">`:''}</span><div>
+  return `<article class="row"><span class="pic">${c.img?`<img src="posters/${c.id}.webp" alt="" loading="lazy">`:''}${fresh(c)?'<em class="new">NEW</em>':''}</span><div>
 <p class="top"><b class="dd">${dl(c.end)}</b>${esc(c.host)}</p>
 <h4><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a></h4>
 ${none?'<p class="unk">대상·상금은 공고에서 확인</p>':`<p class="${w?'':'unk'}">${w?esc(w):'대상은 공고에서 확인'}</p><p class="${c.prize?'won':'unk'}">${c.prize?'상금 '+esc(c.prize):'상금은 공고에서 확인'}</p>`}
 <p class="per">${c.start?dot(c.start)+' ~ '+dot(c.end):dot(c.end)+'까지'}</p></div>
 <button class="fav" data-fav="${c.id}" aria-pressed="${fav.has(c.id)}" aria-label="${esc(c.title)} 즐겨찾기"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.7 6.500 7 .5-5.400 4.500 1.700 6.800L12 17.200l-6 3.700 1.700-6.800L2.300 9.600l7-.5z"/></svg></button></article>`;
 };
-const inField=c=>field==='전체'||c.field.includes(field);
+const isIn=(c,f)=>f==='전체'||(f==='NEW'?fresh(c):c.field.includes(f)),inField=c=>isIn(c,field);
 const byEnd=(a,b)=>a.end<b.end?-1:a.end>b.end?1:b.pop-a.pop;
 const src=()=>tab==='etc'?etc:tab==='favorites'?[...all,...etc].sort(byEnd):all;
 const pool=()=>src().filter(tab==='calendar'?inField:c=>tab==='etc'||fav.has(c.id));   // 분야는 공모전에서만 고른다
@@ -57,6 +59,7 @@ function drawList(){
   if(q){L=L.filter(hit);t=`검색 결과 ${L.length}건`;const n=!f&&!o&&etc.filter(hit).length;if(n)more=`<p class="more"><a class="btn" href="#etc">상시·기타에서 ${n}건 보기</a></p>`}
   else if(day){L=L.filter(c=>c.end===day);t=`${kday(day)} 마감 ${L.length}건`}
   else if(f||o)t=`${f?'즐겨찾기':'상시·기타'} ${L.length}건`;
+  else if(field==='NEW'){L.sort((a,b)=>a.born<b.born?1:a.born>b.born?-1:0);t=`새로 올라온 공모전 ${L.length}건`}   // 새것은 달과 상관없이 전부
   else{L=L.filter(c=>c.end.startsWith(ym));t=`${+ym.slice(5)}월 마감 ${L.length}건`}
   $('#clear').hidden=!day||!!q;$('#lfields').hidden=f||o;$('#hint').hidden=!o;$('#q').placeholder=o?'상시·기타 검색':'공모전 검색';
   if(!ready){$('#lt').textContent=failed?'':'불러오는 중';$('#rows').innerHTML=failed?'<p class="none">목록을 불러오지 못했어요.<br>새로고침해 주세요.</p>':'';return}
@@ -76,8 +79,8 @@ function drawWall(){
   z+=(6-new Date(z).getUTCDay())*DAY;
   let h='';
   for(let t=a;t<=z;t+=DAY){
-    const k=iso(t),d=+k.slice(8),mm=+k.slice(5,7),L=(by[k]||[]).slice().sort((p,q)=>q.img-p.img||q.pop-p.pop),w=new Date(t).getUTCDay();
-    const cls=[w===0&&'sun',w===6&&'sat',k===today&&'now',k<today&&'past'].filter(Boolean).join(' '),n=`<span>${d===1?mm+'/':t===a?`<i>${mm}/</i>`:''}${d}</span>`;
+    const k=iso(t),d=+k.slice(8),mm=+k.slice(5,7),L=(by[k]||[]).slice().sort((p,q)=>q.img-p.img||fresh(q)-fresh(p)||q.pop-p.pop),w=new Date(t).getUTCDay();
+    const cls=[w===0&&'sun',w===6&&'sat',k===today&&'now',k<today&&'past',L.some(c=>c.img&&fresh(c))&&'has'].filter(Boolean).join(' '),n=`<span>${d===1?mm+'/':t===a?`<i>${mm}/</i>`:''}${d}</span>`;
     h+=L.length?`<button class="${cls}" data-d="${k}" aria-label="${mm}월 ${d}일 마감 ${L.length}건">${n}<b>${L.length}건</b><span class="ps">${L.filter(c=>c.img).slice(0,4).map(c=>`<img src="posters/${c.id}.webp" alt="" loading="lazy">`).join('')}</span></button>`:`<span class="${cls}">${n}</span>`;
   }
   $('#wall').innerHTML=`<div class="days">${h}</div>`;
@@ -133,7 +136,7 @@ function menu(on){$('#menu').hidden=!on;$('#start').setAttribute('aria-expanded'
 let dayw=null;   // {k:날짜, f:분야, top:보던 자리, min:최소화}
 function openDay(k){dayw={k,f:field,top:0};showDay()}
 function showDay(){
-  const {k,f,top}=dayw,L=all.filter(c=>c.end===k&&(f==='전체'||c.field.includes(f)));dayw.min=false;
+  const {k,f,top}=dayw,L=all.filter(c=>c.end===k&&isIn(c,f));dayw.min=false;
   $('#dayt').textContent=`${kday(k)} 마감 ${L.length}건`;$('#dayl').innerHTML=L.map(row).join('');
   if(!$('#dayd').open)$('#dayd').showModal();$('#dayl').scrollTop=top;tasks();fit();
 }
@@ -157,7 +160,8 @@ $('#mini').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;const k
   if(day&&matchMedia('(max-width:859px)').matches)$('.find').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 $('#wall').onclick=e=>{const b=e.target.closest('[data-d]');if(b)openDay(b.dataset.d)};
 // 분야 버튼은 목록과 한눈에 보기에 똑같이 있고, 한쪽에서 고르면 다른 쪽에도 이어진다
-$$('.fields').forEach(e=>e.innerHTML=FIELDS.map(f=>`<button class="btn" data-f="${f}" aria-pressed="${f===field}">${f}</button>`).join(''));
+const chips=n=>$$('.fields').forEach(e=>e.innerHTML=FIELDS.map((f,i)=>`<button class="btn" data-f="${f}" aria-pressed="${f===field}">${f}</button>`+(i||!n?'':`<button class="btn nw" data-f="NEW" aria-pressed="false" aria-label="새로 올라온 공모전 ${n}건">NEW ${n}</button>`)).join(''));
+chips(0);
 $$('.fields').forEach(e=>e.onclick=v=>{const b=v.target.closest('button');if(!b)return;field=b.dataset.f;
   $$('.fields button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.f===field));
   if(day&&!pool().some(c=>c.end===day))day='';   // 고른 날짜에 그 분야가 없으면 달 전체로
@@ -182,7 +186,7 @@ const tick=()=>$('#clock').textContent=kst({hour:'numeric',minute:'2-digit',hour
 route();
 
 fetch('data/contests.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
-  const live=d.items.filter(c=>c.end>=today).sort(byEnd);all=live.filter(c=>!c.etc);etc=live.filter(c=>c.etc);ready=true;
+  const live=d.items.filter(c=>c.end>=today).sort(byEnd);all=live.filter(c=>!c.etc);etc=live.filter(c=>c.etc);ready=true;chips(all.filter(fresh).length);
   const [dd,tt]=d.updated.split(' ');$$('.when').forEach(e=>e.textContent=`${dd.replaceAll('-','.')} ${tt} 확인`);
   const wk=all.filter(c=>left(c.end)<=7).length;
   if(wk)$('#alert-t').innerHTML=`일주일 안에 마감하는<br>공모전이 <b>${wk}개</b> 있어요.`;else $('#alert')?.remove();
