@@ -7,7 +7,7 @@ from difflib import SequenceMatcher
 from PIL import Image
 
 import collect as K
-import gain
+import gain, stay
 from who import narrow, text_of, who_of
 
 DATA = K.SITE / 'data' / 'activities.json'
@@ -78,7 +78,8 @@ def full(a, d):
     c['told'] = int(not w['why'].startswith('대상 칸'))                  # 대상이 글에도 적혀 있다
     c.update(K.period(L, born or K.TODAY, c['end'], c['title']))
     if first and first[:7] >= max(recruit or '', K.TODAY)[:7] and (not last or first <= last and K.days(first, last) < 800):
-        c['run'] = [first[:7], last[:7] if last else '']          # 활동 기간이 모집보다 이르게 적힌 공고는 해를 잘못 적은 것이라 싣지 않는다
+        c['fld'] = [first[:7], last[:7] if last else '']          # 올린 사람이 고른 활동 기간. 모집보다 이르게 적힌 것은 해를 잘못 적은 것이다
+    c['run'] = stay.stay(L, born or K.TODAY, c['end'])
     c['poster_src'] = d['poster'] or c['poster_src']
     c.update(K.links_of(d['body'], d['apply'], d['home']))
     return c
@@ -188,6 +189,11 @@ def paid(c, f):
     return dict(pay=1) if 2 in F[:2] else {}, ['참가비'] * any(F)
 
 
+def spent(c):
+    """활동 기간. 고른 칸만 있으면 틀릴 때가 많아서, 글이나 포스터, 양식에 적힌 것만 쓴다. fix.json 의 run 은 checked 에서 덮어쓴다"""
+    return dict(run=stay.settle(c.get('fld'), *((p or {}).get('run') for p in (c, c.get('pt'), c.get('pg')))))
+
+
 def checked(c, f):
     """collect.py 의 checked 와 같다. 대상은 can, few, age, lim 으로 바로잡는다"""
     end, ck, hold, memo = K.by_hand(c, f)
@@ -197,7 +203,7 @@ def checked(c, f):
     if 'g' in c['can']:
         more.pop('no', None)
     got, (pay, cost) = gained(c, f), paid(c, f)
-    return {**c, **got, **pay, 'gask': got['gask'] + unsure(c, f) + cost, **{k: v for k, v in more.items() if v}, 'end': end, 'ck': ck, 'hold': hold, 'memo': memo or '',
+    return {**c, **got, **pay, **spent(c), 'gask': got['gask'] + unsure(c, f) + cost, **{k: v for k, v in more.items() if v}, 'end': end, 'ck': ck, 'hold': hold, 'memo': memo or '',
             'whold': '' if {'can', 'few'} & f.keys() or '대상' in f.get('seen', '') else who_hold(c),
             **{k: v for k, v in f.items() if k not in ('same', 'end', 'ends', 'of', 'ck', 'seen', 'why', 'memo', 'drop')}}
 
