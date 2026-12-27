@@ -10,7 +10,7 @@ from urllib.parse import quote, urlsplit
 
 from PIL import Image
 
-import form, notice, poster as ocr
+import form, gain, notice, poster as ocr
 from who import asked, campus, eligible, grad_of, grad_said, limit, only_for, period, students_only, text_of, told, who_of
 
 ROOT = Path(__file__).resolve().parent
@@ -262,7 +262,8 @@ def settle(c):
     form_ = c.get('pg') or {}
     if form_.get('open') is False:
         return e, '', '접수 양식이 닫힘'
-    blank = c['src'] == '링커리어' and bool(first) and days(first, e) in ((90,) if c.get('start') else (89, 90))      # 마감 칸을 비우고 올리면 시작일에서 꼭 90일 뒤로 채워진다. 이 날짜는 믿지 않는다
+    # 올릴 때 '상시모집'(ALWAYS)이나 '모집 시 마감'(ASAP)을 고르면 마감 칸은 시작일에서 꼭 90일 뒤로 저절로 채워진다. 이 날짜는 믿지 않는다
+    blank = c['rt'] != 'NORMAL' if c.get('rt') else c['src'] == '링커리어' and bool(first) and days(first, e) in ((90,) if c.get('start') else (89, 90))
     P = [c] + [p for p in (c.get('pt'), form_) if p]
     same = sum(p.get('till') == e or bool(p.get('said')) and (not p.get('till') or p['till'] > e) for p in P) + (c.get('page') == e and not blank)
     other = [p['till'] for p in P if p.get('till') and p['till'] != e and not (p.get('said') and p['till'] > e)]
@@ -289,7 +290,7 @@ def proof(c, lines, act, is_form=False):
     p = period(lines, c.get('born') or TODAY, c['end'])
     if act:
         w = who_of('', [], asked(lines) if is_form else lines)
-        p.update({k: w[k] for k in ('can', 'no', 'age') if k in w} if not w['why'].startswith('대상 칸') else {})
+        p.update({k: w[k] for k in ('can', 'no', 'age') if k in w} if not w['why'].startswith('대상 칸') else {}, gs=gain.said(lines))
     else:
         school = campus(lines)
         p.update(stu=students_only('', lines) or 'u' * bool(school), only=only_for('', lines), lim=f'{school} 학생만' if school else limit(lines),
@@ -415,7 +416,7 @@ def linkareer(old):
             return None
         return dict(id='lk' + a['id'], src='링커리어', url=f"{LK}/activity/{a['id']}", title=clean(a['title']),
                     host=clean(a['organizationName']), who=[], man=0, prize='', start='', end=day(a['recruitCloseAt']),
-                    field=fields_of([a['title']]), pop=a['scrapCount'], poster_src=a.get('thumb'), thin=True)
+                    field=fields_of([a['title']]), pop=a['scrapCount'], rt=a.get('recruitType'), poster_src=a.get('thumb'), thin=True)
 
     more = again([c for i, c in old.items() if i[:2] == 'lk' and i[2:] in listed], LK_AGAIN)
 
@@ -428,7 +429,7 @@ def linkareer(old):
         if not end:
             return None
         if known(prev) and prev['end'] == end and prev['title'] == clean(a['title']):
-            return {**prev, 'pop': a['scrapCount']}
+            return {**prev, 'pop': a['scrapCount'], 'rt': a.get('recruitType')}
         st = next_data(get(f"{LK}/activity/{a['id']}"))
         d = st['Activity:' + a['id']]
         names = lambda key: [clean(st[r['__ref']]['name']) for r in d.get(key) or []]
@@ -443,7 +444,7 @@ def linkareer(old):
         return keep_links(dict(id='lk' + a['id'], src='링커리어', url=f"{LK}/activity/{a['id']}", title=clean(a['title']), **read(clean(a['title']), text, day(d.get('createdAt')), end),
                     host=clean(a['organizationName']), who=who, man=man, prize=won_text(man) if man else '',
                     start=datetime.fromtimestamp(start / 1000, KST).strftime('%Y-%m-%d') if start else '',
-                    end=end, field=fields_of(names('categories')), pop=a['scrapCount'], poster_src=poster, born=day(d.get('createdAt')),
+                    end=end, field=fields_of(names('categories')), pop=a['scrapCount'], rt=a.get('recruitType'), poster_src=poster, born=day(d.get('createdAt')),
                     sig=marks(text), **links_of(text, d.get('applyDetail'), d.get('homepageURL'))), prev)
 
     # 새 공고만 한 번에 하나씩, 쉬어 가며 연다. 잇달아 막히면 그날은 그만두고 나머지는 다음 날 이어서 받는다.
@@ -722,12 +723,12 @@ def dropped(c, f):
     return bool(f.get('drop')) and f.get('of', c['end']) == c['end']
 
 
-def park(name, items):
+def park(name, items, say='확인이 안 끝나서 안 실은 것'):
     """확인이 안 끝난 공고를 hold.json 에 적어 둔다. 사이트에는 안 나온다. 나중에 직접 열어 보고 fix.json 에 적으면 실린다"""
     all_ = json.loads(HOLD.read_text('utf8')) if HOLD.exists() else {}
     all_[name] = [dict(id=c['id'], end=c['end'], why=c['hold'] or c['whold'], title=c['title'], url=c['url']) for c in sorted(items, key=lambda c: c['end'])]
     HOLD.write_text(json.dumps(all_, ensure_ascii=False, indent=1), 'utf8', newline='\n')
-    print(name, '확인이 안 끝나서 안 실은 것', len(items))
+    print(name, say, len(items))
     for c in all_[name]:
         print('  ', c['id'], c['end'], c['why'], '|', c['title'][:40])
 

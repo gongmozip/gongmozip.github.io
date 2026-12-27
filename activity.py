@@ -7,6 +7,7 @@ from difflib import SequenceMatcher
 from PIL import Image
 
 import collect as K
+import gain
 from who import text_of, who_of
 
 DATA = K.SITE / 'data' / 'activities.json'
@@ -41,7 +42,7 @@ def flat(st, i):
     names = lambda k: [K.clean(st[r['__ref']].get('name')) if '__ref' in r else r.get('name') for r in d.get(k) or []]
     files = [st[f['__ref']] for f in d.get('files') or []]
     return dict(targets=names('targets'), kinds=names('categories'), gains=names('benefits'), regions=names('regions'), districts=names('regionDistricts'),
-                body=(st.get((d.get('detailText') or {}).get('__ref')) or {}).get('text') or '', apply=d.get('applyDetail'), home=d.get('homepageURL'),
+                body=(st.get((d.get('detailText') or {}).get('__ref')) or {}).get('text') or '', extra=K.clean(d.get('additionalBenefit') or ''), apply=d.get('applyDetail'), home=d.get('homepageURL'),
                 poster=next((f['url'] for f in files if st[f['type']['__ref']]['name'] == '포스터'), None),
                 times=[d.get(k) for k in ('recruitStartAt', 'activityStartAt', 'activityEndAt', 'createdAt')])
 
@@ -50,7 +51,7 @@ def basic(a):
     """목록에 있는 것만. 상세를 못 열었을 때 쓰고, thin 표시가 있으면 다음에 다시 연다"""
     return dict(id='lk' + a['id'], src='링커리어', url=f"{K.LK}/activity/{a['id']}", title=K.clean(a['title']), host=K.clean(a['organizationName']),
                 can='u' if '대학생' in a['title'] else '', kind=[k for k in ('서포터즈', '마케터', '기자단', '봉사단', '멘토링', '체험단') if k in a['title']] or ['기타'],
-                gain=[], start='', end=K.day(a['recruitCloseAt']), pop=a['scrapCount'], poster_src=a.get('thumb'), thin=True)
+                gain=[], start='', end=K.day(a['recruitCloseAt']), pop=a['scrapCount'], rt=a.get('recruitType'), poster_src=a.get('thumb'), thin=True)
 
 
 def full(a, d):
@@ -63,7 +64,9 @@ def full(a, d):
     if not w['can']:
         c['who'] = '·'.join(d['targets'])
     c['kind'] = list(dict.fromkeys(KIND.get(k, k) for k in d['kinds'])) or c['kind']
-    c['gain'] = list(dict.fromkeys(GAIN.get(g, g) for g in d['gains']))
+    c['gain'] = list(dict.fromkeys(GAIN.get(g, g) for g in d['gains']))           # 올린 사람이 고른 칸. 활동비와 사은품은 checked 에서 글과 맞춰 본다
+    c['gs'] = gain.said(L + [d['extra']])
+    c['pic'] = int('<img' in d['body'] and not re.search(gain.TOLD, ' '.join(L)))      # 혜택이 글 속 그림에만 적혀 있을 수 있는 공고
     if '해외탐방-유료' in d['kinds']:
         c['pay'] = 1
     place = [x for x in d['districts'] if x and x != '전체'] if len(d['regions']) < 2 else []
@@ -90,7 +93,7 @@ def collect(old):
     for a in sorted(L.values(), key=lambda a: a['recruitCloseAt']):
         prev, now = old.get('lk' + a['id']), basic(a)
         if prev and not prev.get('thin') and prev.get('rule') == K.RULE and prev['id'] not in more and (prev['title'], prev['end']) == (now['title'], now['end']):
-            out.append({**prev, 'pop': now['pop']})
+            out.append({**prev, 'pop': now['pop'], 'rt': now['rt']})
             continue
         if blocked < 3 and opened < MAX:
             opened += 1
@@ -162,6 +165,14 @@ def who_hold(c):
     return ''
 
 
+def gained(c, f):
+    """활동비와 사은품은 칸만 믿지 않고 글, 포스터, 양식에도 적힌 것만 쓴다. gask 는 직접 열어 봐야 하는 것이고, fix.json 에 gain 을 적으면 끝난다"""
+    if 'gain' in f or 'gs' not in c:
+        return {'gask': []}
+    got, ask = gain.settle(c['gain'], c['kind'], c['gs'], *((c.get(k) or {}).get('gs') for k in ('pt', 'pg')))
+    return dict(gain=got, gask=ask + ['글 속 그림'] * bool(c.get('pic')))
+
+
 def checked(c, f):
     """collect.py 의 checked 와 같다. 대상은 can, few, age, lim 으로 바로잡는다"""
     end, ck, hold, memo = K.by_hand(c, f)
@@ -170,7 +181,7 @@ def checked(c, f):
     more = {k: next((p[k] for p in P if p.get(k)), None) for k in ('no', 'age') if not c.get(k)}
     if 'g' in c['can']:
         more.pop('no', None)
-    return {**c, **{k: v for k, v in more.items() if v}, 'end': end, 'ck': ck, 'hold': hold, 'memo': memo or '',
+    return {**c, **gained(c, f), **{k: v for k, v in more.items() if v}, 'end': end, 'ck': ck, 'hold': hold, 'memo': memo or '',
             'whold': '' if {'can', 'few'} & f.keys() or '대상' in f.get('seen', '') else who_hold(c),
             **{k: v for k, v in f.items() if k not in ('same', 'end', 'ends', 'of', 'ck', 'seen', 'why', 'memo', 'drop')}}
 
@@ -195,6 +206,7 @@ def main():
     live = [c for c in merge(items) if c['can'] or c.get('thin') or c.get('few')]      # 청소년이나 어린이만 되는 것은 뺀다. few 는 예술인처럼 특정한 사람만 되는 것
     K.park('대외활동', [c for c in live if c['hold'] or c['whold']])
     live = [c for c in live if not c['hold'] and not c['whold']]
+    K.park('혜택', [{**c, 'hold': '활동비·사은품 확인: ' + ', '.join(c['gask'])} for c in live if c.get('gask')], '사이트에는 실었지만 활동비나 사은품을 못 확인한 것')
     with ThreadPoolExecutor(6) as ex:
         list(ex.map(poster, live))
     names = {c['id'] for c in live}

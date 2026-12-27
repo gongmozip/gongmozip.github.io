@@ -146,12 +146,20 @@ h1,h2,h3,h4{font-size:inherit;line-height:inherit}
 .tag.lim{background:#fff3c9;color:#5c4300;white-space:normal}
 .tags>span{font-size:14px;margin-left:3px}
 p>.tag:not(.tags>*){margin-left:7px;display:inline-block}
-/* 목록 순서: 목록 위에 붙은 머리글. 고른 것만 눌려 들어가 있다 */
-.sort{display:flex;flex:none}
+/* 목록 순서: 목록 위에 붙은 머리글. 고른 것만 눌려 들어가 있다. 대외활동에는 그 오른쪽에 혜택 버튼이 붙는데, 여러 개 켤 수 있어서 네모 표시를 달았다 */
+.sort{display:flex;flex-wrap:wrap;flex:none;container-type:inline-size}
 .sort button{border:0;background:var(--face);box-shadow:var(--up);min-height:38px;padding:3px 14px 6px;font-size:15px;font-weight:500;white-space:nowrap;cursor:pointer;touch-action:manipulation}
 .sort::after{content:"";flex:1;background:var(--face);box-shadow:var(--up)}
 .sort [aria-pressed=true],.sort button:active{box-shadow:var(--down);background:#fff;font-weight:700;color:var(--navy)}
-.sort [aria-pressed=true]::before{content:"";display:inline-block;width:6px;height:11px;margin:0 9px 1px 1px;border:solid currentColor;border-width:0 2.500px 2.500px 0;rotate:42deg}
+.sort [data-s][aria-pressed=true]::before{content:"";display:inline-block;width:6px;height:11px;margin:0 9px 1px 1px;border:solid currentColor;border-width:0 2.500px 2.500px 0;rotate:42deg}
+.sort [data-g]:not([hidden]){display:inline-flex;align-items:center;justify-content:center}
+.sort [data-g]:nth-of-type(4){margin-left:9px}
+.sort [data-g]::before{content:"";flex:none;width:13px;height:13px;margin:2px 9px 0 0;background:#fff;box-shadow:0 0 0 1px #85857a,inset 1px 1px #c9c9bc}
+.sort [data-g][aria-pressed=true]::before{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 13 13'%3E%3Cpath d='M2.500 6.500l3 3 5-6' fill='none' stroke='%2310107a' stroke-width='2.200'/%3E%3C/svg%3E")}
+.sort b{margin-left:7px;font-size:.86em;font-weight:400;color:var(--dim)}
+.sort button:disabled{color:#a3a396;cursor:default;box-shadow:var(--up);background:var(--face)}
+/* 목록 칸이 좁으면(폰, 창을 줄였을 때) 혜택 버튼 둘은 아랫줄에 반씩 */
+@container (max-width:619px){body[data-tab=activity] .sort::after{display:block;order:1;flex:0 0 100%;height:3px}.sort [data-s]{flex:1 1 auto}.sort [data-g]:not([hidden]){order:2;flex:1 1 40%;margin:0}}
 .more{padding:16px 12px 20px;text-align:center}
 .none+.more{padding-top:0;margin-top:-30px}
 .wall .days{gap:1px;background:#d8d8cc;border-block:1px solid #d8d8cc}
@@ -210,7 +218,7 @@ body[data-view=home] .app,body:not([data-view=home]) .home,body[data-view=cal] :
   .head{margin-bottom:10px;gap:8px}.ymt{font-size:19px}.left{margin-bottom:16px}
   .mini .days>*{height:50px;padding-top:4px;gap:2px}
   .find{margin-bottom:7px;scroll-margin-top:8px}.find input{width:auto;flex:1;max-width:190px}
-  .sort button{flex:1 1 auto;min-height:42px;padding-inline:4px;font-size:14px}.sort::after{display:none}
+  .sort button{min-height:42px;padding-inline:4px;font-size:14px}.sort [data-s]{flex:1 1 auto}.sort [data-g]{font-size:15px}.sort::after{display:none}
   .row{grid-template-columns:84px minmax(0,1fr) 44px;gap:10px;padding:14px 2px 15px 9px}.pic{height:117px}.row h4{font-size:17px}
   .task [data-task]{width:auto;flex:0 1 150px;padding-inline:9px;font-size:14px}
   .task[data-n="2"] [data-task]{flex:1 1 0;justify-content:center;padding-inline:4px;font-size:13px}.task[data-n="2"] [data-task] img{display:none}

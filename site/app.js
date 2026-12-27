@@ -34,10 +34,11 @@ const state={con:0,act:0},on=()=>state[tab==='activity'?'act':'con'],stamp={};  
 // g가 없는 것은 둘로 나뉜다. no는 공고에서 대학원생을 뺀 것, 나머지는 되는지 모르는 것(ask). ask는 공고에 대학원생 이야기가 없는 것
 // '모두'는 대학생, 대학원생, 직장인이 다 되는 것만. 한 학교 학생만 되는 것(lim)은 대학생 버튼에 두고, 특정한 사람만 되는 것(few)은 '전체'에만 둔다
 const WHO={u:'대학생',g:'대학원생',a:'모두'},KINDS=['전체','NEW','서포터즈','마케터','기자단','봉사단','멘토링','해외탐방','체험단','강연','기타'];
-const fs=new Set(),ks=new Set(),ws=new Set();let maybe=false;   // maybe: 대학원생을 골랐을 때 안 적힌 것도 같이 보기
+const GAINS=['활동비','사은품'],fs=new Set(),ks=new Set(),ws=new Set(),gs=new Set();let maybe=false;   // maybe: 대학원생을 골랐을 때 안 적힌 것도 같이 보기
 const flip=(S,x)=>S.has(x)?S.delete(x):S.add(x),ask=c=>c.can.includes('u')&&!/[ga]/.test(c.can)&&!c.no,every=c=>[...'uga'].every(k=>c.can.includes(k));
 const isIn=(c,S,key)=>{const L=[...S].filter(x=>x!=='NEW');return (!S.has('NEW')||fresh(c))&&(!L.length||L.some(x=>c[key].includes(x)))};
 const isWho=(c,S,m=maybe)=>[...S].every(w=>w==='a'?every(c):c.can.includes(w)||w==='g'&&m&&ask(c));
+const isGain=(c,S)=>[...S].every(g=>(c.gain||[]).some(x=>x.includes(g)));   // 둘 다 고르면 둘 다 주는 것만
 const reach=c=>{const h=x=>c.who.some(w=>w.includes(x));return c.few?'':h('누구나')||h('일반인')?'uga':(h('대학생')?'u':'')+(h('대학원생')?'g':'')};   // 공모전은 대상 칸에서
 
 // 즐겨찾기는 이 기기에만 저장한다. 저장이 막힌 브라우저에서도 화면은 그대로 돈다
@@ -72,7 +73,7 @@ const SORTS={end:['마감 빠른 순',byEnd],long:['기간 많이 남은 순',cm
 let sorts={},whole=true;
 const posted=d=>({0:'오늘',[-1]:'어제'}[left(d)]||dot(d))+' 올라옴';
 const src=()=>tab==='etc'?etc:tab==='activity'?act:tab==='favorites'?[...all,...etc,...act].sort(byEnd):all;
-const want=(c,m)=>tab==='calendar'?isIn(c,fs,'field')&&isWho(c,ws,m):tab==='activity'?isIn(c,ks,'kind')&&isWho(c,ws,m):tab==='etc'||fav.has(c.id);
+const want=(c,m)=>tab==='calendar'?isIn(c,fs,'field')&&isWho(c,ws,m):tab==='activity'?isIn(c,ks,'kind')&&isWho(c,ws,m)&&isGain(c,gs):tab==='etc'||fav.has(c.id);
 const pool=()=>src().filter(c=>want(c));
 // 대학원생을 골랐을 때 목록 끝에 붙는 안내. inside는 지금 보고 있는 달이나 날짜, 검색어 안에 있는지
 const askBox=inside=>{const n=ws.has('g')&&/cal|act/.test(tab)?src().filter(c=>ask(c)&&want(c,true)&&inside(c)).length:0,w=tab==='activity'?'활동':'공모전';
@@ -101,17 +102,18 @@ function drawList(){
   else if(month){inside=c=>c.day.startsWith(ym);L=L.filter(inside);t=`${+ym.slice(5)}월 마감 ${L.length}건`;part=s!=='end'}
   else t=`${!sel?'공모전 전체':one.length===1&&!ws.size?(one[0]==='기타'?'기타 분야':one[0]):'고른 공모전'} ${L.length}건`;
   more=askBox(inside)+more;
-  $$('.sort button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s));
-  $('#clear').hidden=!(v?ws.size||ks.size:day||part)||!!q;$('#lfields').hidden=f||o||v;$('#hint').hidden=!o;$('#q').placeholder=o?'상시·기타 검색':v?'대외활동 검색':'공모전 검색';
+  $$('.sort [data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s));
+  $('#clear').hidden=!(v?ws.size||ks.size||gs.size:day||part)||!!q;$('#lfields').hidden=f||o||v;$('#hint').hidden=!o;$('#q').placeholder=o?'상시·기타 검색':v?'대외활동 검색':'공모전 검색';
   if(on()<1){$('#lt').textContent=on()?'':'불러오는 중';$('#rows').innerHTML=on()?FAIL:'';return}
   $('#lt').textContent=t;
-  $('#rows').innerHTML=(L.length?care+L.map(c=>row(c,s==='born')).join(''):'')+(L.length?'':`<p class="none">${q?`찾는 ${o?'공고가':v?'대외활동이':'공모전이'} 없어요.<br>다른 단어로 검색해 보세요.`:o?'지금은 모아 둔 공고가 없어요.':v?'고른 조건에 맞는 활동이 없어요.<br>대상이나 종류를 바꿔 보세요.':f?'아직 담아 둔 공고가 없어요.<br>목록에서 별을 누르면 여기에 모여요.':sel?`${month?'이 달에는 ':''}고른 조건에 맞는<br>공모전이 없어요.`:`${month?'이 달에 마감하는':'지금은'} 공모전이 ${month?'아직 ':''}없어요.`}</p>`)+more;
+  $('#rows').innerHTML=(L.length?care+L.map(c=>row(c,s==='born')).join(''):'')+(L.length?'':`<p class="none">${q?`찾는 ${o?'공고가':v?'대외활동이':'공모전이'} 없어요.<br>다른 단어로 검색해 보세요.`:o?'지금은 모아 둔 공고가 없어요.':v?'고른 조건에 맞는 활동이 없어요.<br>고른 버튼을 하나 풀어 보세요.':f?'아직 담아 둔 공고가 없어요.<br>목록에서 별을 누르면 여기에 모여요.':sel?`${month?'이 달에는 ':''}고른 조건에 맞는<br>공모전이 없어요.`:`${month?'이 달에 마감하는':'지금은'} 공모전이 ${month?'아직 ':''}없어요.`}</p>`)+more;
 }
 
 // 눌린 버튼 표시. 대외활동에는 숫자도 있는데, 다른 쪽에서 고른 것까지 셈한 것이라 눌렀을 때 나올 개수와 같다
 function drawPick(){
   $$('.fields button').forEach(b=>{const {f,w}=b.dataset;b.setAttribute('aria-pressed',w?ws.has(w):f==='전체'?!fs.size&&!ws.size:fs.has(f))});
-  const n=(K,W)=>act.filter(c=>isIn(c,new Set(K),'kind')&&isWho(c,new Set(W))).length,set=(b,m,sel)=>{b.lastElementChild.textContent=m;b.setAttribute('aria-pressed',sel);b.disabled=!m&&!sel;if(b.dataset.k==='NEW')b.hidden=!m&&!sel},nw=[...ks].filter(k=>k==='NEW');
+  const n=(K,W,G=gs)=>act.filter(c=>isIn(c,new Set(K),'kind')&&isWho(c,new Set(W))&&isGain(c,G)).length,set=(b,m,sel)=>{b.lastElementChild.textContent=m;b.setAttribute('aria-pressed',sel);b.disabled=!m&&!sel;if(b.dataset.k==='NEW')b.hidden=!m&&!sel},nw=[...ks].filter(k=>k==='NEW');
+  $$('.sort [data-g]').forEach(b=>{set(b,n(ks,ws,new Set([...gs,b.dataset.g])),gs.has(b.dataset.g));b.hidden=tab!=='activity'});
   $$('#whos button').forEach(b=>set(b,n(ks,[...ws,b.dataset.w]),ws.has(b.dataset.w)));
   $$('#kinds button').forEach(b=>{const k=b.dataset.k;set(b,n(k==='전체'?[]:k==='NEW'?[...ks,k]:[...nw,k],ws),k==='전체'?!ks.size:ks.has(k))});
 }
@@ -219,10 +221,10 @@ $('#dayd').addEventListener('close',()=>{if(dayw&&!dayw.min&&!$('#dayd').open)da
 
 $$('[data-go]').forEach(b=>b.onclick=()=>{ym=shift(ym,+b.dataset.go);day='';whole=false;draw();$('#rows').scrollTop=$('.wall').scrollTop=0});
 $('#now').onclick=()=>{ym=thisM;day='';whole=false;$('#q').value='';draw();$('#rows').scrollTop=0};
-$('#clear').onclick=()=>{day='';whole=true;if(tab==='activity'){ws.clear();ks.clear()}draw();$('#rows').scrollTop=0};
+$('#clear').onclick=()=>{day='';whole=true;if(tab==='activity'){ws.clear();ks.clear();gs.clear()}draw();$('#rows').scrollTop=0};
 // 순서 버튼과 크기 손잡이는 여기서 만든다. 새로 올린 직후 예전 index.html 을 들고 있는 사람에게도 똑같이 나온다
-$('#rows').insertAdjacentHTML('beforebegin',`<div class="sort" role="group" aria-label="목록 순서">${Object.entries(SORTS).map(([k,[n]])=>`<button data-s="${k}">${n}</button>`).join('')}</div>`);
-$('.sort').onclick=e=>{const b=e.target.closest('button');if(!b)return;sorts[tab]=b.dataset.s;whole=true;if(b.dataset.s==='long')day='';   // 한 날짜 안에서는 남은 기간이 다 같다
+$('#rows').insertAdjacentHTML('beforebegin',`<div class="sort" role="group" aria-label="목록 순서와 혜택">${Object.entries(SORTS).map(([k,[n]])=>`<button data-s="${k}">${n}</button>`).join('')}${GAINS.map(g=>`<button data-g="${g}" aria-pressed="false" hidden>${g}<b></b></button>`).join('')}</div>`);
+$('.sort').onclick=e=>{const b=e.target.closest('button');if(!b)return;const {s,g}=b.dataset;if(g)flip(gs,g);else{sorts[tab]=s;whole=true;if(s==='long')day=''}   // 한 날짜 안에서는 남은 기간이 다 같다
   draw();$('#rows').scrollTop=0};
 $('#cal').insertAdjacentHTML('beforeend','<i class="grip" title="끌어서 창 크기 바꾸기" aria-hidden="true"></i>');
 // 대외활동 고르는 판. 컴퓨터에서는 왼쪽에 목록 상자로, 폰에서는 목록 위에 옆으로 미는 버튼으로 보인다
