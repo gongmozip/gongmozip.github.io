@@ -11,7 +11,7 @@ from urllib.parse import quote, urlsplit
 from PIL import Image
 
 import form, gain, notice, poster as ocr, prize, stay
-from who import asked, began, campus, eligible, grad_of, grad_said, limit, narrow, only_for, period, spans, students_only, text_of, told, who_of
+from who import asked, began, campus, eligible, grad_of, grad_said, limit, narrow, only_for, period, spans, students_only, text_of, told, who_of, wide
 
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / 'site'
@@ -239,7 +239,7 @@ def read(title, body, born, end):
     only 특정한 사람만 됨(환자 가족), lim 지역이나 나이나 학교 제한, told 대상이 글에도 적혀 있음. 나머지는 who.py 의 period"""
     L = text_of(body)
     school = campus(L)
-    return dict(grad=grad_of(title, body), stu=students_only(title, L) or 'u' * bool(school), only=only_for(title, L), told=told(L),
+    return dict(grad=grad_of(title, body), stu=students_only(title, L) or 'u' * bool(school), only=only_for(title, L), told=told(L), nar=narrow(L), wide=wide(L),
                 lim=f'{school} 학생만' if school else limit(L), rule=RULE, read=TODAY, spans=spans(L, born or TODAY), pz=prize.money(L), **period(L, born or TODAY, end, title))
 
 
@@ -283,12 +283,12 @@ def proof(c, lines, act, is_form=False):
     p = dict(period(lines, c.get('born') or TODAY, c['end']), spans=spans(lines, c.get('born') or TODAY))
     if act:
         w = who_of('', [], asked(lines) if is_form else lines)
-        p.update({k: w[k] for k in ('can', 'no', 'age') if k in w} if not w['why'].startswith('대상 칸') else {}, gs=gain.said(lines), nar=narrow(lines), fee=gain.fee(lines),
+        p.update({k: w[k] for k in ('can', 'no', 'age') if k in w} if not w['why'].startswith('대상 칸') else {}, gs=gain.said(lines), nar=narrow(lines), told=told(lines), fee=gain.fee(lines),
                  run=stay.stay(lines, c.get('born') or TODAY, c['end']))
     else:
         school = campus(lines)
         p.update(stu=students_only('', lines) or 'u' * bool(school), only=only_for('', lines), lim=f'{school} 학생만' if school else limit(lines),
-                 no=int(grad_said(eligible(lines))[0] < 0), told=told(lines), pz=prize.money(lines))
+                 no=int(grad_said(eligible(lines))[0] < 0), told=told(lines), nar=narrow(lines), wide=wide(lines), pz=prize.money(lines))
     return {k: v for k, v in p.items() if v}
 
 
@@ -335,13 +335,14 @@ def look_forms(items, act=False):
 
 
 def page_says(u, c, ours):
-    """공식 화면을 열어 마감을 맞대 본다. (공고 칸의 마감이 그대로 적혀 있는지, 우리 마감(ours)은 안 보이고 다른 마감만 적혀 있으면 그 날).
+    """공식 화면을 열어 마감을 맞대 본다. (공고 칸의 마감이 그대로 적혀 있는지, 우리 마감(ours)은 안 보이고 다른 마감만 적혀 있으면 그 날, 참가비가 금액과 함께 적혀 있는지).
     발표나 행사 날짜로 적힌 것은 치지 않는다. 공고 글에 적힌 다른 마감까지 같이 있으면 어느 쪽인지 알 수 없으므로 맞다고 하지 않는다(공모 기간과 접수 기간이 따로 적힌 화면)"""
     try:
         t = notice.fetch(u)[1]
     except Exception:
         return None
     L = text_of(re.sub(r'(?s)<(script|style)\b.*?</\1>', ' ', t))
+    cost = gain.fee(L) == 2
     dot = lambda d: r'(?<!\d)0?{}\s*[./월-]\s*0?{}(?!\d)'.format(*(int(x) for x in d[5:].split('-')))
 
     def there(d):
@@ -350,10 +351,10 @@ def page_says(u, c, ours):
     ok = there(c['end']) and not (c.get('till') and c['till'] != c['end'] and there(c['till']))
     till = period(L, c.get('born') or TODAY, ours)['till']
     if not till or till == ours or any(re.search(dot(ours), x) for x in L):
-        return ok, ''
+        return ok, '', cost
     if days(ours, till) == 1 and any(re.search(dot(till) + r'.{0,8}(?<!\d)0?0\s*(:\s*00|시)', x) for x in L):       # 14일 0시 마감은 13일까지와 같은 말
-        return True, ''
-    return ok, till
+        return True, '', cost
+    return ok, till, cost
 
 
 def confirm(items):
@@ -365,7 +366,7 @@ def confirm(items):
     with ThreadPoolExecutor(24) as ex:
         for c, r in zip(todo, ex.map(lambda c: page_says(goes(c), c, by_hand(c, F(c))[0]), todo)):
             if r:                                   # 못 열었으면 지난번에 본 것을 그대로 둔다
-                c['page'], c['moved'] = c['end'] if r[0] else '', r[1]
+                c['page'], c['moved'], c['pfee'] = c['end'] if r[0] else '', r[1], r[2]
     print('공식 화면 열어 봄', len(todo), '마감이 그대로 보임', sum(bool(c.get('page')) for c in todo), '다른 마감이 보임', [c['id'] for c in todo if c.get('moved')])
 
 
@@ -589,6 +590,8 @@ def join_who(twin, c):
     """대상을 직접 확인한 쪽이 있으면 묻지 않고, 없으면 어느 한쪽이라도 걸린 까닭을 남긴다"""
     twin['whold'] = '' if twin.get('wset') or c.get('wset') else twin['whold'] or c['whold']
     twin['wset'] = twin.get('wset') or c.get('wset')
+    both = twin.get('uask') or c.get('uask') or []          # 안 보이게 되는 쪽 글에만 적힌 조건도 읽어 본다. 참가비는 대상과 따로 확인한다
+    twin['uask'] = [x for x in both if '참가비' in x] if twin['wset'] else both
 
 
 def join_end(o, L):
@@ -660,6 +663,8 @@ def is_etc(c):
 def poster(c):
     """세로 480px 안쪽의 작은 webp. 실패하면 포스터 없이 보여 준다."""
     path = POSTERS / f"{c['id']}.webp"
+    if c.get('poster_src') == '':                  # fix.json 에서 뺀 그림(다른 공고의 포스터를 잘못 올린 것)
+        path.unlink(missing_ok=True)
     if not path.exists() and c['poster_src']:
         try:
             im = Image.open(io.BytesIO(get(c['poster_src'], tries=2)))
@@ -741,9 +746,29 @@ def who_hold(c):
             return f"대상 확인: {name}에는 {p['only']}"
         if p.get('stu') and wide:
             return f'대상 확인: {name}에는 학생만'
-        if p.get('lim') and p['lim'] != c.get('lim'):
+        if p.get('lim') and p['lim'].replace('만 ', '') != (c.get('lim') or '').replace('만 ', ''):
             return f"대상 확인: {name}에는 {p['lim']}"
     return ''
+
+
+def unsure(c, f):
+    """사이트에는 싣되 지원 조건을 직접 읽어 봐야 하는 까닭. 조건을 적었거나(lim, only, few) 읽어 봤으면(seen 대상) 끝난 것이다"""
+    if {'lim', 'only', 'few'} & f.keys() or '대상' in f.get('seen', ''):
+        return []
+    P = [p for p in (c, c.get('pt'), c.get('pg')) if p]
+    out = ['지역·학년·전공·경력·팀 조건'] * any(p.get('nar') for p in P) + ['대상이 글에 안 적혀 있음. 공식 화면을 볼 것'] * (not any(p.get('told') or p.get('can') for p in P))
+    if 'can' in c:
+        young = re.search(r'(1\d|2[0-4])세( 이하)?$', c.get('age') or '')                 # 스물네 살까지만 받는 청소년 활동은 대학원생이나 직장인이 있을 수 없다
+        more = {k for p in P[1:] if p.get('told') for k in p.get('can') or ''} - set(c['can']) if c.get('told') and 'can' not in f and not young else ()
+        return out + [f"포스터나 양식에는 {'·'.join({'u': '대학생', 'g': '대학원생', 'j': '졸업생', 'a': '모두'}[k] for k in sorted(more))}도 됨"] * bool(more)
+    return out + ['글에는 누구나로 적혀 있음'] * (any(p.get('wide') for p in P) and bool(c.get('who')) and not (WIDE | {'대상 제한 없음'}) & set(c['who']) and 'who' not in f)
+
+
+def costly(c, f):
+    """공식 화면에는 참가비가 적혀 있는데 글과 포스터, 양식에는 없는 공고. 읽어 봤으면 seen 에 참가비를 적는다"""
+    P = [c, c.get('pt') or {}, c.get('pg') or {}]
+    known = any(p.get('fee') or (p.get('pz') or {}).get('c') for p in P) or 'pay' in f or c.get('pay') or re.search('참가비|회비|출품료', f.get('prize') or '')
+    return ['공식 화면에 참가비가 적혀 있음'] * bool(c.get('pfee') and not known and '참가비' not in f.get('seen', ''))
 
 
 def by_hand(c, f):
@@ -764,9 +789,12 @@ def checked(c, f):
     """맞대 본 결과와 직접 확인한 값(f)을 넣는다. hold 마감 때문에, whold 대상 때문에 싣지 않는 까닭"""
     end, ck, hold, memo = by_hand(c, f)
     hold = hold or shifted(c, f, end)
+    if not c.get('lim') and not {'who', 'only', 'lim'} & f.keys():          # 나이가 포스터나 양식에만 적혀 있으면 그 값을 쓴다
+        c = {**c, 'lim': next((p['lim'] for p in (c.get('pt') or {}, c.get('pg') or {}) if re.fullmatch(r'(만 )?\d\d세 이상', p.get('lim') or '')), c.get('lim') or '')}
     whold = '' if {'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '') else who_hold(c)
     no = any((c.get(k) or {}).get('no') for k in ('pt', 'pg')) and c.get('grad', 0) in (0, None)
-    return {**c, **starts(c, f), **prizes(c, f), 'end': end, 'ck': ck, 'hold': hold, 'whold': whold, 'memo': memo or '', 'hset': memo is not None, 'wset': not whold and bool({'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '')), **({'grad': -1} if no else {}),
+    ask = unsure(c, f) + costly(c, f)
+    return {**c, **starts(c, f), **prizes(c, f), 'end': end, 'ck': ck, 'hold': hold, 'whold': whold, 'uask': ask, 'memo': memo or '', 'hset': memo is not None, 'wset': not whold and bool({'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '')), **({'grad': -1} if no else {}),
             **(dict(stu='', only='', lim='', set=1) if 'who' in f else {}), **{k: v for k, v in f.items() if k in KEYS}}
 
 
@@ -854,6 +882,7 @@ def main():
             c.pop('born', None)
         c['host'] = '' if c['host'].strip() in ('링커리어', '씽굿') else c['host']
     park('상금', [{**c, 'hold': '더 확인: ' + ', '.join(c['pask'])} for c in live if c['pask']], '사이트에는 실었지만 상금이나 참가비를 더 확인할 것')
+    park('조건', [{**c, 'hold': '더 확인: ' + ', '.join(c['uask'])} for c in live if c['uask']], '사이트에는 실었지만 지원 조건을 더 확인할 것')
     live.sort(key=lambda c: (c['end'], -c['pop']))
     names = {c['id'] for c in live}
     for f in POSTERS.glob('*.webp'):

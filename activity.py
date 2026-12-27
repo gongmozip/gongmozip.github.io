@@ -138,6 +138,8 @@ def merge(items):
 def poster(c):
     """목록에 작게 나오는 그림이라 가로 220px 이면 넉넉하다"""
     path = POSTERS / f"{c['id']}.webp"
+    if c.get('poster_src') == '':                  # fix.json 에서 뺀 그림(다른 공고의 포스터를 잘못 올린 것)
+        path.unlink(missing_ok=True)
     if not path.exists() and c['poster_src'] and not c.get('thin'):          # 목록의 작은 그림은 잘려 있을 때가 있어서 상세를 연 뒤에 받는다
         try:
             im = Image.open(io.BytesIO(K.get(c['poster_src'], tries=2))).convert('RGBA')
@@ -162,7 +164,7 @@ def who_hold(c):
         can = p.get('can', '')
         if can and ('a' in c['can'] and 'a' not in can or not c.get('told') and can != c['can'] or p.get('no') and 'g' in c['can']):
             return f"대상 확인: {name}에는 {'·'.join(NAME[k] for k in can)}" + (', 대학원생 안 됨' if p.get('no') else '')
-        if p.get('age') and c.get('age') and p['age'] != c['age']:
+        if p.get('age') and c.get('age') and p['age'].replace('만 ', '') != c['age'].replace('만 ', ''):
             return f"대상 확인: {name}에는 {p['age']}"
     return ''
 
@@ -173,11 +175,6 @@ def gained(c, f):
         return {'gask': []}
     got, ask = gain.settle(c['gain'], c['kind'], c['gs'], *((c.get(k) or {}).get('gs') for k in ('pt', 'pg')))
     return dict(gain=got, gask=ask + ['글 속 그림'] * bool(c.get('pic')))
-
-
-def unsure(c, f):
-    """대학생이어도 사는 곳, 학년, 전공이 맞아야 하는데 그 조건(lim)을 아직 안 적은 공고"""
-    return ['사는 곳·학년·전공 조건'] if not {'lim', 'few'} & f.keys() and any((p or {}).get('nar') for p in (c, c.get('pt'), c.get('pg'))) else []
 
 
 def paid(c, f):
@@ -205,7 +202,7 @@ def checked(c, f):
     if 'g' in c['can']:
         more.pop('no', None)
     got, (pay, cost) = gained(c, f), paid(c, f)
-    return {**c, **K.starts(c, f), **got, **pay, **spent(c), 'gask': got['gask'] + unsure(c, f) + cost, **{k: v for k, v in more.items() if v}, 'end': end, 'ck': ck, 'hold': hold, 'memo': memo or '',
+    return {**c, **K.starts(c, f), **got, **pay, **spent(c), 'gask': got['gask'] + K.unsure(c, f) + cost + K.costly(c, f), **{k: v for k, v in more.items() if v}, 'end': end, 'ck': ck, 'hold': hold, 'memo': memo or '',
             'whold': '' if {'can', 'few'} & f.keys() or '대상' in f.get('seen', '') else who_hold(c),
             **{k: v for k, v in f.items() if k not in ('same', 'end', 'ends', 'of', 'ck', 'seen', 'why', 'memo', 'drop', 'start')}}
 
