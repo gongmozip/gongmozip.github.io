@@ -3,7 +3,8 @@
 import json, re, urllib.error, urllib.request
 
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; contest-calendar/1.0)'}
-FORM = r'forms\.gle|docs\.google\.com/forms|form\.naver\.com|naver\.me'
+FORM = (r'forms\.gle|docs\.google\.com/forms|form\.naver\.com|naver\.me'
+        r'|//(www\.)?(bit\.ly|buly\.kr|tinyurl\.com|url\.kr|me2\.do|han\.gl|abit\.ly|vo\.la|vvd\.bz|zrr\.kr|c11\.kr|m\.site\.naver\.com)/')          # 뒤의 것은 짧은 주소. 열어 보면 양식인 때가 많다(동양북스 스터디는 여기에만 도서 구매가 필수라고 적혀 있었다)
 
 
 def fetch(u, n=1500000):
@@ -44,6 +45,9 @@ def read(u):
         return None
     try:
         url, page = fetch(u)
+        m = re.search(r'forms(?:/|%2F)d(?:/|%2F)([\w-]{20,})(?:/|%2F)edit', url)          # 고치는 주소를 잘못 걸어 둔 공고. 답하는 주소로 바꿔 연다
+        if m:
+            url, page = fetch(f'https://docs.google.com/forms/d/{m[1]}/viewform')
         ok, lines = google(url, page) if 'docs.google.com/forms' in url else naver(url)
     except Exception:
         return None

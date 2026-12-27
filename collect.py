@@ -239,7 +239,7 @@ def read(title, body, born, end):
     only 특정한 사람만 됨(환자 가족), lim 지역이나 나이나 학교 제한, told 대상이 글에도 적혀 있음. 나머지는 who.py 의 period"""
     L = text_of(body)
     school = campus(L)
-    return dict(grad=grad_of(title, body), stu=students_only(title, L) or 'u' * bool(school), only=only_for(title, L), told=told(L), nar=narrow(L), wide=wide(L),
+    return dict(grad=grad_of(title, body), stu=students_only(title, L) or 'u' * bool(school), only=only_for(title, L), told=told(L), nar=narrow(L), wide=wide(L), buy=gain.buy(L),
                 lim=f'{school} 학생만' if school else limit(L), rule=RULE, read=TODAY, spans=spans(L, born or TODAY), pz=prize.money(L), **period(L, born or TODAY, end, title))
 
 
@@ -283,12 +283,12 @@ def proof(c, lines, act, is_form=False):
     p = dict(period(lines, c.get('born') or TODAY, c['end']), spans=spans(lines, c.get('born') or TODAY))
     if act:
         w = who_of('', [], asked(lines) if is_form else lines)
-        p.update({k: w[k] for k in ('can', 'no', 'age') if k in w} if not w['why'].startswith('대상 칸') else {}, gs=gain.said(lines), nar=narrow(lines), told=told(lines), fee=gain.fee(lines),
+        p.update({k: w[k] for k in ('can', 'no', 'age') if k in w} if not w['why'].startswith('대상 칸') else {}, gs=gain.said(lines), nar=narrow(lines), told=told(lines), fee=gain.fee(lines), buy=gain.buy(lines),
                  run=stay.stay(lines, c.get('born') or TODAY, c['end']))
     else:
         school = campus(lines)
         p.update(stu=students_only('', lines) or 'u' * bool(school), only=only_for('', lines), lim=f'{school} 학생만' if school else limit(lines),
-                 no=int(grad_said(eligible(lines))[0] < 0), told=told(lines), nar=narrow(lines), wide=wide(lines), pz=prize.money(lines))
+                 no=int(grad_said(eligible(lines))[0] < 0), told=told(lines), nar=narrow(lines), wide=wide(lines), buy=gain.buy(lines), pz=prize.money(lines))
     return {k: v for k, v in p.items() if v}
 
 
@@ -765,10 +765,12 @@ def unsure(c, f):
 
 
 def costly(c, f):
-    """공식 화면에는 참가비가 적혀 있는데 글과 포스터, 양식에는 없는 공고. 읽어 봤으면 seen 에 참가비를 적는다"""
+    """책이나 제품을 사야 하는지, 공식 화면에만 참가비가 적혀 있는지 직접 읽어 봐야 하는 까닭. 읽어 봤으면 seen 에 참가비를 적는다"""
     P = [c, c.get('pt') or {}, c.get('pg') or {}]
-    known = any(p.get('fee') or (p.get('pz') or {}).get('c') for p in P) or 'pay' in f or c.get('pay') or re.search('참가비|회비|출품료', f.get('prize') or '')
-    return ['공식 화면에 참가비가 적혀 있음'] * bool(c.get('pfee') and not known and '참가비' not in f.get('seen', ''))
+    known = any(p.get('fee') or (p.get('pz') or {}).get('c') for p in P) or 'pay' in f or c.get('pay') or re.search('참가비|회비|출품료|기금|구매', f.get('prize') or '')
+    if known or '참가비' in f.get('seen', ''):
+        return []
+    return ['참가비나 사야 할 것이 있는지 볼 것'] if any(p.get('buy') for p in P) else ['공식 화면에 참가비가 적혀 있음'] * bool(c.get('pfee'))
 
 
 def by_hand(c, f):

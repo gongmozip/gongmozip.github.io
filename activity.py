@@ -67,7 +67,7 @@ def full(a, d):
     c['gain'] = list(dict.fromkeys(GAIN.get(g, g) for g in d['gains']))           # 올린 사람이 고른 칸. 활동비와 사은품은 checked 에서 글과 맞춰 본다
     c['gs'] = gain.said(L + [d['extra']])
     c['pic'] = int('<img' in d['body'] and not re.search(gain.TOLD, ' '.join(L)))      # 혜택이 글 속 그림에만 적혀 있을 수 있는 공고
-    c['nar'], c['fee'] = narrow(L), gain.fee(L)
+    c['nar'], c['fee'], c['buy'] = narrow(L), gain.fee(L), gain.buy(L)
     if '해외탐방-유료' in d['kinds']:
         c['pay'] = 1
     place = [x for x in d['districts'] if x and x != '전체'] if len(d['regions']) < 2 else []
