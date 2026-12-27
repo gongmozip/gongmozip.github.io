@@ -30,17 +30,21 @@ let fav=new Set();
 try{fav=new Set(JSON.parse(localStorage.getItem('fav')||'[]'))}catch{}
 const keep=()=>{try{localStorage.setItem('fav',JSON.stringify([...fav]))}catch{}};
 
-const row=c=>{
+const row=(c,when)=>{
   const w=who(c),none=!w&&!c.prize;
   return `<article class="row"><span class="pic">${c.img?`<img src="posters/${c.id}.webp" alt="" loading="lazy">`:''}${fresh(c)?'<em class="new">NEW</em>':''}</span><div>
 <p class="top"><b class="dd">${dl(c.end)}</b>${esc(c.host)}</p>
 <h4><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a></h4>
 ${none?'<p class="unk">대상·상금은 공고에서 확인</p>':`<p class="${w?'':'unk'}">${w?esc(w):'대상은 공고에서 확인'}</p><p class="${c.prize?'won':'unk'}">${c.prize?'상금 '+esc(c.prize):'상금은 공고에서 확인'}</p>`}
-<p class="per">${c.start?dot(c.start)+' ~ '+dot(c.end):dot(c.end)+'까지'}</p></div>
+<p class="per">${c.start?dot(c.start)+' ~ '+dot(c.end):dot(c.end)+'까지'}${when&&c.born?' · '+posted(c.born):''}</p></div>
 <button class="fav" data-fav="${c.id}" aria-pressed="${fav.has(c.id)}" aria-label="${esc(c.title)} 즐겨찾기"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.7 6.500 7 .5-5.400 4.500 1.700 6.800L12 17.200l-6 3.700 1.700-6.800L2.300 9.600l7-.5z"/></svg></button></article>`;
 };
 const isIn=(c,f)=>f==='전체'||(f==='NEW'?fresh(c):c.field.includes(f)),inField=c=>isIn(c,field);
-const byEnd=(a,b)=>a.end<b.end?-1:a.end>b.end?1:b.pop-a.pop;
+const cmp=(k,s)=>(a,b)=>{const x=a[k]||'',y=b[k]||'';return x<y?-s:x>y?s:b.pop-a.pop},byEnd=cmp('end',1);
+// 목록 순서. 마감 빠른 순은 달력에 펴 둔 달만, 나머지 둘은 누르면 달과 상관없이 전부 세운다. 고른 순서는 칸마다 따로 기억한다
+const SORTS={end:['마감 빠른 순',byEnd],long:['기간 많이 남은 순',cmp('end',-1)],born:['최신순',cmp('born',-1)]};
+let sorts={},whole=true;
+const posted=d=>({0:'오늘',[-1]:'어제'}[left(d)]||dot(d))+' 올라옴';
 const src=()=>tab==='etc'?etc:tab==='favorites'?[...all,...etc].sort(byEnd):all;
 const pool=()=>src().filter(tab==='calendar'?inField:c=>tab==='etc'||fav.has(c.id));   // 분야는 공모전에서만 고른다
 const group=L=>{const by={};L.forEach(c=>(by[c.end]??=[]).push(c));return by};
@@ -56,16 +60,18 @@ function drawMini(){
   $('#mini').innerHTML=h;
 }
 function drawList(){
-  const q=$('#q').value.trim().toLowerCase(),f=tab==='favorites',o=tab==='etc',hit=c=>q.split(/\s+/).every(w=>(c.title+' '+c.host).toLowerCase().includes(w));let L=pool(),t,more='';
+  const q=$('#q').value.trim().toLowerCase(),f=tab==='favorites',o=tab==='etc',s=sorts[tab]||'end',month=s==='end'||!whole,hit=c=>q.split(/\s+/).every(w=>(c.title+' '+c.host).toLowerCase().includes(w));let L=pool().sort(SORTS[s][1]),t,more='',part=false;
   if(q){L=L.filter(hit);t=`검색 결과 ${L.length}건`;const n=!f&&!o&&etc.filter(hit).length;if(n)more=`<p class="more"><a class="btn" href="#etc">상시·기타에서 ${n}건 보기</a></p>`}
   else if(day){L=L.filter(c=>c.end===day);t=`${kday(day)} 마감 ${L.length}건`}
   else if(f||o)t=`${f?'즐겨찾기':'상시·기타'} ${L.length}건`;
-  else if(field==='NEW'){L.sort((a,b)=>a.born<b.born?1:a.born>b.born?-1:0);t=`새로 올라온 공모전 ${L.length}건`}   // 새것은 달과 상관없이 전부
-  else{L=L.filter(c=>c.end.startsWith(ym));t=`${+ym.slice(5)}월 마감 ${L.length}건`}
-  $('#clear').hidden=!day||!!q;$('#lfields').hidden=f||o;$('#hint').hidden=!o;$('#q').placeholder=o?'상시·기타 검색':'공모전 검색';
+  else if(field==='NEW')t=`새로 올라온 공모전 ${L.length}건`;   // 새것은 달과 상관없이 전부
+  else if(month){L=L.filter(c=>c.end.startsWith(ym));t=`${+ym.slice(5)}월 마감 ${L.length}건`;part=s!=='end'}
+  else t=`${field==='전체'?'공모전 전체':field==='기타'?'기타 분야':field} ${L.length}건`;
+  $$('.sort button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s));
+  $('#clear').hidden=!(day||part)||!!q;$('#lfields').hidden=f||o;$('#hint').hidden=!o;$('#q').placeholder=o?'상시·기타 검색':'공모전 검색';
   if(!ready){$('#lt').textContent=failed?'':'불러오는 중';$('#rows').innerHTML=failed?FAIL:'';return}
   $('#lt').textContent=t;
-  $('#rows').innerHTML=(L.map(row).join('')||`<p class="none">${q?`찾는 ${o?'공고가':'공모전이'} 없어요.<br>다른 단어로 검색해 보세요.`:o?'지금은 모아 둔 공고가 없어요.':f?'아직 담아 둔 공모전이 없어요.<br>목록에서 별을 누르면 여기에 모여요.':`이 달에 마감하는 ${field==='전체'?'':field==='기타'?'기타 분야 ':field+' '}공모전이 아직 없어요.`}</p>`)+more;
+  $('#rows').innerHTML=(L.map(c=>row(c,s==='born')).join('')||`<p class="none">${q?`찾는 ${o?'공고가':'공모전이'} 없어요.<br>다른 단어로 검색해 보세요.`:o?'지금은 모아 둔 공고가 없어요.':f?'아직 담아 둔 공모전이 없어요.<br>목록에서 별을 누르면 여기에 모여요.':`${month?'이 달에 마감하는':'지금은'} ${field==='전체'?'':field==='기타'?'기타 분야 ':field+' '}공모전이 ${month?'아직 ':''}없어요.`}</p>`)+more;
 }
 
 // 한눈에 보기: 주 단위로 빈칸 없이 이어서 채운다. 이번 달은 이번 주부터 시작하고, 남은 주가 적으면 다음 달 끝까지 보여 준다
@@ -97,7 +103,7 @@ function draw(){
   if(view==='big')drawWall();
 }
 
-// 컴퓨터에서는 창 위쪽 바를 잡고 끌 수 있고, 누른 창이 맨 앞으로 온다. 폰은 창이 위아래로 쌓여 있어서 움직이지 않는다
+// 컴퓨터에서는 창 위쪽 바를 잡고 끌 수 있고, 달력 창은 오른쪽 아래 모서리로 크기를 바꾼다. 누른 창이 맨 앞으로 온다. 폰은 창이 위아래로 쌓여 있어서 움직이지 않는다
 const pc=matchMedia('(min-width:860px)'),at=new Map();let z=1;
 function front(w){w.style.zIndex=++z;if(w.closest('.side'))$('.side').style.zIndex=z}
 function move(w,x,y){   // 바가 화면 밖이나 작업 표시줄 아래로 사라지지 않게. 왼쪽으로는 버튼 옆에 다시 잡을 자리까지 남긴다
@@ -105,16 +111,24 @@ function move(w,x,y){   // 바가 화면 밖이나 작업 표시줄 아래로 �
   x=Math.round(Math.min(innerWidth-120-l,Math.max(220-r.width-l,x)));y=Math.round(Math.max(-t,Math.min(low-t,y)));
   at.set(w,[x,y]);w.style.translate=`${x}px ${y}px`;
 }
-function fit(){if(pc.matches)at.forEach(([x,y],w)=>{if(w.offsetWidth&&!w.classList.contains('full'))move(w,x,y)})}
+// 오른쪽 아래 모서리를 끌면 왼쪽 위는 그대로 두고 크기만 바뀐다. 창이 세로 가운데에 놓이므로 달라진 높이의 반만큼 옮겨 준다
+function size(w,wd,ht){
+  const [x,y]=at.get(w)||[0,0],r=w.getBoundingClientRect(),lim=(v,lo,hi)=>Math.max(lo,Math.min(v,hi));
+  wd=Math.round(lim(wd,800,innerWidth-r.left));const half=Math.round((lim(ht,460,innerHeight-$('.task').offsetHeight-r.top)-r.height)/2);
+  w.style.setProperty('--ww',wd+'px');w.style.setProperty('--hh',r.height+half*2+'px');
+  at.set(w,[x,y+half]);w.style.translate=`${x}px ${y+half}px`;
+}
+function fit(){if(pc.matches)at.forEach(([x,y],w)=>{if(!w.offsetWidth||w.classList.contains('full'))return;move(w,x,y);
+  if(w.style.getPropertyValue('--ww')){const r=w.getBoundingClientRect();size(w,r.width,r.height)}})}
 addEventListener('resize',fit);
 document.addEventListener('pointerdown',e=>{
-  const w=e.target.closest('.win:not(.menu)'),bar=e.target.closest('.bar');
+  const w=e.target.closest('.win:not(.menu)'),grip=e.target.closest('.grip'),bar=grip||e.target.closest('.bar');
   if(!w||!pc.matches)return;
   front(w);
   if(!bar||e.button||e.target.closest('a,button')||w.classList.contains('full'))return;
-  const [a,b]=at.get(w)||[0,0],off=new AbortController(),o={signal:off.signal};let far=false;
+  const [a,b]=at.get(w)||[0,0],r=w.getBoundingClientRect(),off=new AbortController(),o={signal:off.signal};let far=false;
   bar.setPointerCapture(e.pointerId);w.classList.add('drag');
-  bar.addEventListener('pointermove',v=>{const x=v.clientX-e.clientX,y=v.clientY-e.clientY;if(far||Math.hypot(x,y)>3){far=true;move(w,a+x,b+y)}},o);
+  bar.addEventListener('pointermove',v=>{const x=v.clientX-e.clientX,y=v.clientY-e.clientY;if(far||Math.hypot(x,y)>3){far=true;grip?size(w,r.width+x,r.height+y):move(w,a+x,b+y)}},o);
   const end=()=>{off.abort();w.classList.remove('drag');
     if(far){const no=v=>v.stopPropagation();addEventListener('click',no,true);setTimeout(()=>removeEventListener('click',no,true))}};   // 끌고 놓은 것을 누른 것으로 치지 않는다
   bar.addEventListener('pointerup',end,o);bar.addEventListener('pointercancel',end,o);
@@ -145,7 +159,7 @@ let dayw=null;   // {k:날짜, f:분야, top:보던 자리, min:최소화}
 function openDay(k){dayw={k,f:field,top:0};showDay()}
 function showDay(){
   const {k,f,top}=dayw,L=all.filter(c=>c.end===k&&isIn(c,f));dayw.min=false;
-  $('#dayt').textContent=`${kday(k)} 마감 ${L.length}건`;$('#dayl').innerHTML=L.map(row).join('');
+  $('#dayt').textContent=`${kday(k)} 마감 ${L.length}건`;$('#dayl').innerHTML=L.map(c=>row(c)).join('');
   if(!$('#dayd').open)$('#dayd').showModal();$('#dayl').scrollTop=top;tasks();fit();
 }
 function tasks(){
@@ -157,9 +171,14 @@ $('#daymin').onclick=()=>{dayw.top=$('#dayl').scrollTop;dayw.min=true;$('#dayd')
 $('[data-task=day]').onclick=()=>dayw&&showDay();
 $('#dayd').addEventListener('close',()=>{if(dayw&&!dayw.min&&!$('#dayd').open)dayw=null;tasks()});
 
-$$('[data-go]').forEach(b=>b.onclick=()=>{ym=shift(ym,+b.dataset.go);day='';draw();$('#rows').scrollTop=$('.wall').scrollTop=0});
-$('#now').onclick=()=>{ym=thisM;day='';$('#q').value='';draw();$('#rows').scrollTop=0};
-$('#clear').onclick=()=>{day='';draw()};
+$$('[data-go]').forEach(b=>b.onclick=()=>{ym=shift(ym,+b.dataset.go);day='';whole=false;draw();$('#rows').scrollTop=$('.wall').scrollTop=0});
+$('#now').onclick=()=>{ym=thisM;day='';whole=false;$('#q').value='';draw();$('#rows').scrollTop=0};
+$('#clear').onclick=()=>{day='';whole=true;draw();$('#rows').scrollTop=0};
+// 순서 버튼과 크기 손잡이는 여기서 만든다. 새로 올린 직후 예전 index.html 을 들고 있는 사람에게도 똑같이 나온다
+$('#rows').insertAdjacentHTML('beforebegin',`<div class="sort" role="group" aria-label="목록 순서">${Object.entries(SORTS).map(([k,[n]])=>`<button data-s="${k}">${n}</button>`).join('')}</div>`);
+$('.sort').onclick=e=>{const b=e.target.closest('button');if(!b)return;sorts[tab]=b.dataset.s;whole=true;if(b.dataset.s==='long')day='';   // 한 날짜 안에서는 남은 기간이 다 같다
+  draw();$('#rows').scrollTop=0};
+$('#cal').insertAdjacentHTML('beforeend','<i class="grip" title="끌어서 창 크기 바꾸기" aria-hidden="true"></i>');
 $('#q').oninput=drawList;
 $('#mini').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;const k=b.dataset.d;day=day===k?'':k;$('#q').value='';draw();$('#rows').scrollTop=0;
   $(`#mini [data-d="${k}"]`)?.focus({preventScroll:true});

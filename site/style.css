@@ -122,6 +122,12 @@ h1,h2,h3,h4{font-size:inherit;line-height:inherit}
 .fields[hidden]{display:none}
 .right .fields{flex:none}
 .hint{color:var(--dim);font-size:14px;padding:0 2px 10px}
+/* 목록 순서: 목록 위에 붙은 머리글. 고른 것만 눌려 들어가 있다 */
+.sort{display:flex;flex:none}
+.sort button{border:0;background:var(--face);box-shadow:var(--up);min-height:38px;padding:3px 14px 6px;font-size:15px;font-weight:500;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+.sort::after{content:"";flex:1;background:var(--face);box-shadow:var(--up)}
+.sort [aria-pressed=true],.sort button:active{box-shadow:var(--down);background:#fff;font-weight:700;color:var(--navy)}
+.sort [aria-pressed=true]::before{content:"";display:inline-block;width:6px;height:11px;margin:0 9px 1px 1px;border:solid currentColor;border-width:0 2.500px 2.500px 0;rotate:42deg}
 .more{padding:16px 12px 20px;text-align:center}
 .none+.more{padding-top:0;margin-top:-30px}
 .wall .days{gap:1px;background:#d8d8cc;border-block:1px solid #d8d8cc}
@@ -143,7 +149,7 @@ dialog.win[open]{display:flex;flex-direction:column}
 dialog::backdrop{background:rgba(10,20,60,.34)}
 dialog .rows{margin:6px 3px 3px;overflow-y:auto;overscroll-behavior:contain;min-height:0}
 #helpd{width:min(420px,100vw - 28px)}
-.note{padding:20px 18px 8px;font-size:16px;line-height:1.6}.note p+p{margin-top:10px}
+.note{padding:20px 18px 8px;font-size:16px;line-height:1.6;overflow-y:auto;min-height:0}dialog .pair{flex:none}.note p+p{margin-top:10px}
 .task{position:fixed;z-index:20;inset:auto 0 0;height:calc(var(--task) + var(--safe));padding:4px 4px calc(3px + var(--safe));display:flex;gap:5px;background:var(--face);box-shadow:inset 0 2px #fff}
 .task .btn{min-height:0;padding:0 12px 2px;gap:9px}
 #start{font-size:17px}
@@ -154,6 +160,7 @@ dialog .rows{margin:6px 3px 3px;overflow-y:auto;overscroll-behavior:contain;min-
 .menu{position:fixed;z-index:21;left:4px;bottom:calc(var(--task) + var(--safe));width:250px;border-left:26px solid var(--navy)}
 .menu a{display:flex;align-items:center;gap:12px;min-height:46px;padding:0 12px;font-weight:700;font-size:16px}
 .menu a:hover,.menu a:focus-visible{background:var(--navy);color:#fff}
+.grip{display:none}
 .menu img{width:26px;height:24px;object-fit:contain}
 
 body[data-view=home] .app,body:not([data-view=home]) .home,body[data-view=cal] :is(#fields,.wall),body[data-view=big] :is(.left,.find,.right),body:not([data-tab=calendar]) .swap{display:none}
@@ -175,6 +182,7 @@ body[data-view=home] .app,body:not([data-view=home]) .home,body[data-view=cal] :
   .head{margin-bottom:10px;gap:8px}.ymt{font-size:19px}.left{margin-bottom:16px}
   .mini .days>*{height:50px;padding-top:4px;gap:2px}
   .find{margin-bottom:7px;scroll-margin-top:8px}.find input{width:auto;flex:1;max-width:190px}
+  .sort button{flex:1 1 auto;min-height:42px;padding-inline:4px;font-size:14px}.sort::after{display:none}
   .row{grid-template-columns:84px minmax(0,1fr) 44px;gap:10px;padding:14px 2px 15px 9px}.pic{height:117px}.row h4{font-size:17px}
   .task [data-task]{width:auto;flex:0 1 150px;padding-inline:9px;font-size:14px}
   .task[data-n="2"] [data-task]{flex:1 1 0;justify-content:center;padding-inline:4px;font-size:13px}.task[data-n="2"] [data-task] img{display:none}
@@ -201,8 +209,14 @@ body[data-view=home] .app,body:not([data-view=home]) .home,body[data-view=cal] :
   .soon{width:302px;margin:18px 0 0 24px}
   .home,.app{position:absolute}
   .home{width:541px;left:max(var(--sr),calc(50% - 270px));top:50%;transform:translateY(-50%)}
-  .app{--w:min(1040px,100vw - var(--sr) - 18px);width:var(--w);left:max(var(--sr),calc(50% - 520px));top:50%;height:min(836px,100% - 28px);transform:translateY(-50%);display:flex;flex-direction:column}
+  .app{--w:min(1040px,100vw - var(--sr) - 18px);width:var(--ww,var(--w));left:max(var(--sr),calc(50% - 520px));top:50%;height:var(--hh,min(836px,100% - 28px));transform:translateY(-50%);display:flex;flex-direction:column}
   .app.full{translate:none!important;inset:0;width:auto;height:auto;transform:none}
+  /* 창 크기 손잡이: 오른쪽 아래 빗금 세 줄 */
+  .app .status{margin-right:27px}
+  .grip{--c:#77776c;display:block;position:absolute;right:-8px;bottom:-8px;width:42px;height:42px;cursor:nwse-resize;touch-action:none}
+  .grip::before{content:"";position:absolute;right:14px;bottom:14px;width:22px;height:22px;background:repeating-linear-gradient(135deg,#0000 0 2px,#fff 2px 3.500px,var(--c) 3.500px 5.200px);clip-path:polygon(100% 5%,100% 100%,5% 100%)}
+  .grip:hover,.drag .grip{--c:var(--navy)}
+  .full .grip{display:none}.app.full .status{margin-right:3px}
   .cols{flex:1;min-height:0;display:grid;grid-template:auto minmax(0,1fr)/383px minmax(0,1fr);gap:14px 16px;padding:16px 10px 0}
   .head{grid-area:1/1;align-self:start}.find,#fields{grid-area:1/2}.left{grid-area:2/1}.right{grid-area:2/2}.wall{grid-area:2/1/3/3}
   /* 숫자 달력은 창 높이에 맞춰 칸이 늘어난다 */

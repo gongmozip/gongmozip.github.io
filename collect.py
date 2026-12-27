@@ -17,7 +17,6 @@ POSTERS = SITE / 'posters'
 KST = timezone(timedelta(hours=9))
 NOW = datetime.now(KST)
 TODAY = NOW.strftime('%Y-%m-%d')
-RECENT = (NOW - timedelta(days=4)).strftime('%Y-%m-%d')    # 이보다 먼저 올라온 공고는 올라온 날을 화면 자료에 넣지 않는다(NEW 표시는 3일 안)
 HORIZON = (NOW + timedelta(days=200)).strftime('%Y-%m-%d')  # 이보다 먼 상시 모집은 달력에 넣지 않는다
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; contest-calendar/1.0)'}
 CACHE = ROOT / 'cache.json'                        # 합치기 전 원자료
@@ -263,7 +262,7 @@ def linkareer(old):
             time.sleep(LK_WAIT)
             if c and c is not prev:
                 old[c['id']] = c
-                CACHE.write_text(json.dumps(list(old.values()), ensure_ascii=False, indent=0), 'utf8')
+                CACHE.write_text(json.dumps(list(old.values()), ensure_ascii=False, indent=0), 'utf8', newline='\n')
     print('링커리어 새로 연 공고', opened, '목록', len(listed), '막힘' if blocked >= 3 else '')
     return out
 
@@ -465,7 +464,7 @@ def main():
     if len(failed) == 2:
         sys.exit('두 사이트 모두 실패해서 아무것도 바꾸지 않았습니다.')
     choose_links(items)
-    CACHE.write_text(json.dumps(items, ensure_ascii=False, indent=0), 'utf8')
+    CACHE.write_text(json.dumps(items, ensure_ascii=False, indent=0), 'utf8', newline='\n')
 
     # 공고를 직접 열어 보고 바로잡은 값(마감일, 같은 공모전, 나누기, 누르면 열릴 주소)을 덧씌운다
     fix = json.loads((ROOT / 'fix.json').read_text('utf8'))
@@ -488,7 +487,7 @@ def main():
         else:
             c.pop('etc', None)
         c['url'] = c.get('link') or c['url']         # 공식 주소가 없으면 원래 공고
-        if (c.get('born') or '') < RECENT:
+        if not c.get('born'):       # 올라온 날(NEW 표시와 최신순에 쓴다)을 모르면 칸을 비운다. 최신순에서는 맨 뒤로 간다
             c.pop('born', None)
         c['host'] = '' if c['host'].strip() in ('링커리어', '씽굿') else c['host']
     live.sort(key=lambda c: (c['end'], -c['pop']))
@@ -499,7 +498,7 @@ def main():
     # 새로 받지 않았으면 화면의 확인 시각도 그대로 둔다
     when = json.loads(DATA.read_text('utf8'))['updated'] if '--다시정리' in sys.argv and DATA.exists() else NOW.strftime('%Y-%m-%d %H:%M')
     DATA.write_text(json.dumps(dict(updated=when, stale=failed,
-        items=[{k: v for k, v in c.items() if k not in ('poster_src', 'thin', 'sig', 'links', 'more', 'link', 'rank')} for c in live]), ensure_ascii=False, separators=(',', ':')), 'utf8')
+        items=[{k: v for k, v in c.items() if k not in ('poster_src', 'thin', 'sig', 'links', 'more', 'link', 'rank')} for c in live]), ensure_ascii=False, separators=(',', ':')), 'utf8', newline='\n')
     print('공모전', sum('etc' not in c for c in live), '상시·기타', sum('etc' in c for c in live), '포스터 없음', sum(not c['img'] for c in live), '상금 모름', sum(not c['prize'] for c in live))
 
 
