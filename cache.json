@@ -2493,7 +2493,7 @@
 "field": [
 "기획·마케팅"
 ],
-"pop": 463,
+"pop": 464,
 "poster_src": "https://api.linkareer.com/attachments/1008406",
 "born": "2026-12-09",
 "sig": "공상",
@@ -5576,7 +5576,7 @@
 "기획·마케팅",
 "IT·과학"
 ],
-"pop": 180,
+"pop": 181,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1008720",
 "born": "2026-12-09",
@@ -5674,7 +5674,7 @@
 "field": [
 "기획·마케팅"
 ],
-"pop": 44,
+"pop": 45,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020653",
 "born": "2026-12-22",
@@ -7180,7 +7180,9 @@
 "rank": 1,
 "lr": 2,
 "tried": "2026-12-28",
-"pg": {}
+"pg": {},
+"page": "",
+"moved": "2027-01-03"
 },
 {
 "id": "lk372277",
@@ -9370,7 +9372,7 @@
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 20,
+"pop": 21,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1017774",
 "born": "2026-12-18",
@@ -9627,7 +9629,7 @@
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 151,
+"pop": 153,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1011042",
 "born": "2026-12-11",
@@ -10160,6 +10162,18 @@
 "src": "링커리어",
 "url": "https://linkareer.com/activity/368021",
 "title": "[메타툰] 여성향 단편 노블코믹스 작화 모집 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-17",
+"said": 1,
+"last": "2027-01-17",
+"held": 0,
+"roll": "",
 "host": "주식회사 메타툰",
 "who": [
 "누구나"
@@ -10173,44 +10187,42 @@
 "IT·과학"
 ],
 "pop": 9,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1001210",
+"born": "2026-12-01",
+"sig": "상",
 "links": [
 "https://www.metatoon.co.kr/fair"
 ],
 "more": [
 "https://metatoon.co.kr/fair"
 ],
-"link": "",
-"rank": 9,
-"born": "2026-12-01",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1001210",
 "r": 2
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
+"pg": {},
 "page": "2027-01-17",
-"moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-17",
-"said": 1,
-"last": "2027-01-17",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"moved": ""
 },
 {
 "id": "lk364816",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/364816",
 "title": "제2회 교원그룹과 함께하는 루브 골드버그 머신 콘테스트 아시아 대표 선발대회",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "2027-02-28",
+"held": 0,
+"roll": "",
 "host": "루브 골드버그 재단",
 "who": [
 "누구나"
@@ -10224,43 +10236,44 @@
 "IT·과학"
 ],
 "pop": 10,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/989628",
+"born": "2026-11-16",
+"sig": "상",
 "links": [
 "https://www.wonderlandkorea.com/56"
 ],
 "more": [],
-"link": "https://www.wonderlandkorea.com/56",
-"rank": 0,
-"born": "2026-11-16",
-"stu": "",
-"grad": 0,
-"page": "2027-01-17",
 "pt": {
 "u": "https://api.linkareer.com/attachments/989628",
 "r": 2,
 "last": "2027-02-27"
 },
-"pg": {},
+"link": "https://www.wonderlandkorea.com/56",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-01-17",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "2027-02-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk364442",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/364442",
 "title": "2026 어린이공감예술공모전 <산타에게 보내는 마음>",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
 "host": "하나문화재단",
 "who": [
 "누구나"
@@ -10273,18 +10286,14 @@
 "디자인"
 ],
 "pop": 3,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/988212",
+"born": "2026-11-14",
+"sig": "",
 "links": [
 "https://hanaarton.org/contest"
 ],
 "more": [],
-"link": "https://hanaarton.org/contest",
-"rank": 0,
-"born": "2026-11-14",
-"stu": "",
-"grad": 0,
-"page": "",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/988212",
 "r": 2,
@@ -10292,26 +10301,31 @@
 "said": 1,
 "last": "2027-01-17"
 },
+"link": "https://hanaarton.org/contest",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk372710",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/372710",
 "title": "탄소공(Zero)감(減) 비법 공모",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "도봉구민",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-18",
+"said": 1,
+"last": "2027-04-30",
+"held": 0,
+"roll": "",
 "host": "서울특별시 도봉구",
 "who": [
 "누구나"
@@ -10323,19 +10337,17 @@
 "field": [
 "기획·마케팅"
 ],
-"pop": 11,
+"pop": 12,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019828",
+"born": "2026-12-21",
+"sig": "상",
 "links": [
 "https://www.seec.or.kr/bbs/board.php?bo_table=notice&wr_id=396"
 ],
 "more": [
 "https://zero-c-mileage.dobong.go.kr/m/page/down.asp"
 ],
-"link": "https://www.seec.or.kr/bbs/board.php?bo_table=notice&wr_id=396",
-"rank": 0,
-"born": "2026-12-21",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1019828",
 "r": 2,
@@ -10344,22 +10356,13 @@
 "last": "2027-04-28",
 "lim": "도봉구민"
 },
-"pg": {},
+"link": "https://www.seec.or.kr/bbs/board.php?bo_table=notice&wr_id=396",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-01-18",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "도봉구민",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-18",
-"said": 1,
-"last": "2027-04-30",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk371158",
@@ -10367,6 +10370,17 @@
 "url": "https://linkareer.com/activity/371158",
 "title": "2027년 천만문화재단 CHUNMAN ART for YOUNG 공모",
 "grad": 1,
+"stu": "ug",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-18",
+"said": 1,
+"last": "2027-05-28",
+"held": 0,
+"roll": "",
 "host": "재단법인 천만문화재단",
 "who": [
 "대학생"
@@ -10379,6 +10393,7 @@
 "디자인"
 ],
 "pop": 15,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1013083",
 "born": "2026-12-14",
 "sig": "상",
@@ -10388,37 +10403,34 @@
 "more": [
 "https://cay.or.kr"
 ],
-"link": "",
-"rank": 9,
-"stu": "ug",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1013083",
 "r": 2,
 "said": 1,
 "last": "2027-01-18"
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
+"pg": {},
 "page": "",
-"moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-18",
-"said": 1,
-"last": "2027-05-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"moved": ""
 },
 {
 "id": "lk369702",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/369702",
 "title": "2027년 SBS문화재단 극본공모",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-18",
+"said": 1,
+"last": "2027-05-28",
+"held": 0,
+"roll": "",
 "host": "SBS문화재단",
 "who": [
 "누구나"
@@ -10431,18 +10443,16 @@
 "글·논문"
 ],
 "pop": 44,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1006945",
+"born": "2026-12-07",
+"sig": "상",
 "links": [
 "https://foundation.sbs.co.kr/drama/introduce/"
 ],
 "more": [
 "https://foundation.sbs.co.kr/drama/qna/"
 ],
-"link": "https://foundation.sbs.co.kr/drama/introduce/",
-"rank": 0,
-"born": "2026-12-07",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1006945",
 "r": 2,
@@ -10451,28 +10461,31 @@
 "last": "2027-01-18",
 "told": 1
 },
-"pg": {},
+"link": "https://foundation.sbs.co.kr/drama/introduce/",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-18",
-"said": 1,
-"last": "2027-05-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk362618",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/362618",
 "title": "2027 오펜 공모전 (스토리텔러) 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
 "host": "CJ ENM",
 "who": [
 "누구나"
@@ -10485,17 +10498,14 @@
 "글·논문"
 ],
 "pop": 58,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/981950",
+"born": "2026-11-06",
+"sig": "",
 "links": [
 "https://open.cjenm.com/ko/applyinfo/story/"
 ],
 "more": [],
-"link": "https://open.cjenm.com/ko/applyinfo/story/",
-"rank": 0,
-"born": "2026-11-06",
-"stu": "",
-"grad": 0,
-"page": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/981950",
 "r": 2,
@@ -10503,27 +10513,31 @@
 "said": 1,
 "last": "2027-01-18"
 },
-"pg": {},
+"link": "https://open.cjenm.com/ko/applyinfo/story/",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk359542",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/359542",
 "title": "[씬메이커] 예의주시 스토리 소재 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2026-11-15",
+"said": 0,
+"last": "2026-11-15",
+"held": 0,
+"roll": "",
 "host": "씬메이커",
 "who": [
 "대학생",
@@ -10538,38 +10552,23 @@
 "글·논문"
 ],
 "pop": 37,
+"rt": "ASAP",
 "poster_src": "https://api.linkareer.com/attachments/971242",
+"born": "2026-10-26",
+"sig": "상",
 "links": [
 "https://form.naver.com/response/5Mnrs55tp2k"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"born": "2026-10-26",
-"stu": "",
-"grad": 0,
-"page": "",
-"pg": {
-"u": "https://form.naver.com/response/5Mnrs55tp2k",
-"open": true
-},
 "pt": {
 "u": "https://api.linkareer.com/attachments/971242",
 "r": 2
 },
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2026-11-15",
-"said": 0,
-"last": "2026-11-15",
-"held": 0,
-"roll": "",
-"rt": "ASAP"
+"pg": {
+"u": "https://form.naver.com/response/5Mnrs55tp2k",
+"open": true
+}
 },
 {
 "id": "lk359533",
@@ -10578,6 +10577,16 @@
 "title": "2027 오펜 공모전 (스토리텔러)",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-18",
+"said": 1,
+"last": "2027-06-01",
+"held": 0,
+"roll": "",
 "host": "CJ ENM",
 "who": [
 "누구나"
@@ -10589,7 +10598,8 @@
 "field": [
 "글·논문"
 ],
-"pop": 80,
+"pop": 79,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/971228",
 "born": "2026-10-26",
 "sig": "상",
@@ -10597,10 +10607,6 @@
 "https://open.cjenm.com/ko/applyinfo/story/"
 ],
 "more": [],
-"link": "https://open.cjenm.com/ko/applyinfo/story/",
-"rank": 0,
-"page": "",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/971228",
 "r": 2,
@@ -10608,26 +10614,31 @@
 "said": 1,
 "last": "2027-01-18"
 },
+"link": "https://open.cjenm.com/ko/applyinfo/story/",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-18",
-"said": 1,
-"last": "2027-06-01",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk366095",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/366095",
 "title": "월드 주니어 미술대회(World Junior Art Competition)",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-19",
+"said": 1,
+"last": "2027-01-26",
+"held": 0,
+"roll": "",
 "host": "국제파인아트디자인협회",
 "who": [
 "청소년"
@@ -10640,11 +10651,14 @@
 "디자인"
 ],
 "pop": 2,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/994068",
 "born": "2026-11-21",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [
+"https://ifineartdesign.com/WJAC.html"
+],
+"more": [],
 "pt": {
 "u": "https://api.linkareer.com/attachments/994068",
 "r": 2,
@@ -10653,23 +10667,31 @@
 "held": 1,
 "told": 1
 },
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-19",
-"said": 1,
-"last": "2027-01-26",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"link": "https://ifineartdesign.com/WJAC.html",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {},
+"page": "2027-01-19",
+"moved": ""
 },
 {
 "id": "lk373198",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/373198",
 "title": "「경기도의회와 나」 도민 수기 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "경기도 거주자",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-20",
+"said": 1,
+"last": "2027-02-15",
+"held": 0,
+"roll": "",
 "host": "경기도의회",
 "who": [
 "누구나"
@@ -10682,40 +10704,29 @@
 "글·논문"
 ],
 "pop": 7,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1021789",
+"born": "2026-12-23",
+"sig": "상",
 "links": [
 "https://www.ggc.go.kr/site/main/board/pblcntc/95541"
 ],
 "more": [
 "https://www.ggc.go.kr"
 ],
-"link": "https://www.ggc.go.kr/site/main/board/pblcntc/95541",
-"rank": 0,
-"born": "2026-12-23",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1021789",
 "r": 2,
 "said": 1,
 "last": "2027-01-20"
 },
-"pg": {},
+"link": "https://www.ggc.go.kr/site/main/board/pblcntc/95541",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "경기도 거주자",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-20",
-"said": 1,
-"last": "2027-02-15",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk372369",
@@ -10723,6 +10734,17 @@
 "url": "https://linkareer.com/activity/372369",
 "title": "2027년 혜안재단 제2기 미래장학생 모집",
 "grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-20",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "",
 "host": "재단법인 혜안재단",
 "who": [
 "대학생"
@@ -10736,6 +10758,7 @@
 "IT·과학"
 ],
 "pop": 23,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1018476",
 "born": "2026-12-19",
 "sig": "상",
@@ -10743,10 +10766,6 @@
 "https://hyeanfd.org/"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"page": "",
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1018476",
 "r": 2,
@@ -10755,26 +10774,26 @@
 "stu": "u",
 "told": 1
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-20",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk372072",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/372072",
 "title": "2027년 1월 시인투데이 월간 작품상·신인상 공모",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-20",
+"said": 1,
+"last": "2027-01-28",
+"held": 0,
+"roll": "",
 "host": "한국문예미디어",
 "who": [
 "누구나"
@@ -10787,45 +10806,46 @@
 "글·논문"
 ],
 "pop": 8,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1017400",
+"born": "2026-12-18",
+"sig": "상",
 "links": [
 "https://www.poetnews.com/"
 ],
 "more": [
 "https://www.poetnews.com"
 ],
-"link": "https://www.poetnews.com/462/",
-"rank": 0,
-"born": "2026-12-18",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1017400",
 "r": 2,
 "last": "2027-01-28"
 },
-"pg": {},
+"link": "https://www.poetnews.com/462/",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-01-20",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-20",
-"said": 1,
-"last": "2027-01-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk370830",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/370830",
 "title": "제15회 전국어린이독후감쓰기 대회",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-20",
+"said": 1,
+"last": "2027-02-04",
+"held": 0,
+"roll": "",
 "host": "숲속동화문학회",
 "who": [
 "청소년"
@@ -10838,34 +10858,47 @@
 "글·논문"
 ],
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1011250",
 "born": "2026-12-11",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [
+"https://cafe.daum.net/chorokiya/eB5/510"
+],
+"more": [
+"https://book.cap89.com"
+],
 "pt": {
 "u": "https://api.linkareer.com/attachments/1011250",
 "r": 2,
 "last": "2027-02-04",
 "told": 1
 },
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-20",
-"said": 1,
-"last": "2027-02-04",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"link": "https://book.cap89.com",
+"rank": 1,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {},
+"page": "2027-01-20",
+"moved": ""
 },
 {
 "id": "lk367810",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/367810",
 "title": "2027년 시산맥 신춘문예 공모",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-20",
+"said": 1,
+"last": "2027-05-28",
+"held": 0,
+"roll": "",
 "host": "시산맥",
 "who": [
 "누구나"
@@ -10878,18 +10911,16 @@
 "글·논문"
 ],
 "pop": 26,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1000487",
+"born": "2026-11-30",
+"sig": "상",
 "links": [
 "https://cafe.daum.net/poemmtss"
 ],
 "more": [
 "http://cafe.daum.net/poemmtss"
 ],
-"link": "",
-"rank": 9,
-"born": "2026-11-30",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1000487",
 "r": 2,
@@ -10897,26 +10928,26 @@
 "said": 1,
 "last": "2027-05-28"
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-20",
-"said": 1,
-"last": "2027-05-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk359172",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/359172",
 "title": "[대한구강보건협회] 제59회 2026 구강보건 작품 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-26",
+"said": 1,
+"last": "2027-03-06",
+"held": 0,
+"roll": "",
 "host": "대한구강보건협회",
 "who": [
 "누구나"
@@ -10929,16 +10960,16 @@
 "영상·사진"
 ],
 "pop": 48,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/969897",
+"born": "2026-10-23",
+"sig": "상",
 "links": [
 "https://www.dental.or.kr"
 ],
-"more": [],
-"link": "",
-"rank": 9,
-"born": "2026-10-23",
-"stu": "",
-"grad": 0,
+"more": [
+"http://www.dental.or.kr"
+],
 "pt": {
 "u": "https://api.linkareer.com/attachments/969897",
 "r": 2,
@@ -10947,28 +10978,28 @@
 "last": "2027-03-06",
 "told": 1
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
+"pg": {},
 "page": "2027-01-20",
-"moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-26",
-"said": 1,
-"last": "2027-03-06",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"moved": ""
 },
 {
 "id": "lk371042",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/371042",
 "title": "한국토지주택공사(LH) 신도시 혁신 아이디어 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-22",
+"said": 1,
+"last": "2027-01-22",
+"held": 0,
+"roll": "",
 "host": "한국토지주택공사",
 "who": [
 "누구나"
@@ -10981,42 +11012,40 @@
 "기획·마케팅"
 ],
 "pop": 61,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012536",
+"born": "2026-12-14",
+"sig": "상",
 "links": [
 "https://www.lh.or.kr/"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"born": "2026-12-14",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1012536",
 "r": 2,
 "said": 1,
 "last": "2027-02-03"
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-22",
-"said": 1,
-"last": "2027-01-22",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk363341",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/363341",
 "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-22",
+"said": 1,
+"last": "2027-02-05",
+"held": 0,
+"roll": "",
 "host": "밝은성모안과의원",
 "who": [
 "대학생",
@@ -11031,16 +11060,14 @@
 "디자인"
 ],
 "pop": 304,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/984573",
+"born": "2026-11-10",
+"sig": "상",
 "links": [
 "https://www.oklasik.com/font_grandopen"
 ],
 "more": [],
-"link": "https://www.oklasik.com/font_grandopen",
-"rank": 0,
-"born": "2026-11-10",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/984573",
 "r": 2,
@@ -11048,28 +11075,31 @@
 "last": "2027-01-22",
 "told": 1
 },
-"pg": {},
+"link": "https://www.oklasik.com/font_grandopen",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-22",
-"said": 1,
-"last": "2027-02-05",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk372086",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/372086",
 "title": "2026, 2027 브릴리언트 인터내셔널 뮤직 콩쿠르",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "2027-05-22",
+"held": 0,
+"roll": "",
 "host": "브릴리언트 인터내셔널 뮤직 콩쿠르",
 "who": [
 "누구나"
@@ -11082,17 +11112,14 @@
 "기타"
 ],
 "pop": 1,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1017443",
+"born": "2026-12-18",
+"sig": "상",
 "links": [
 "http://www.brilliantmusic.co.kr/"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"born": "2026-12-18",
-"page": "",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1017443",
 "r": 2,
@@ -11100,27 +11127,28 @@
 "held": 1,
 "told": 1
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "2027-05-22",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {},
+"page": "",
+"moved": ""
 },
 {
 "id": "lk373065",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/373065",
 "title": "[데뷔캔버스] 2027년 1기 신인 작가 25명 모집",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-24",
+"said": 1,
+"last": "2027-01-31",
+"held": 0,
+"roll": "",
 "host": "케이베스트투어",
 "who": [
 "대학생",
@@ -11134,44 +11162,42 @@
 "디자인"
 ],
 "pop": 4,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1021076",
+"born": "2026-12-23",
+"sig": "상",
 "links": [
 "https://debutcanvas.com/"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"born": "2026-12-23",
-"page": "2027-01-24",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1021076",
 "r": 2,
 "said": 1,
 "last": "2027-01-24"
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-24",
-"said": 1,
-"last": "2027-01-31",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {},
+"page": "2027-01-24",
+"moved": ""
 },
 {
 "id": "lk372084",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/372084",
 "title": "인간관계 유통기한",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "20대",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-24",
+"said": 1,
+"last": "2027-01-24",
+"held": 0,
+"roll": "",
 "host": "루프웍스",
 "who": [
 "대학생",
@@ -11185,42 +11211,40 @@
 "글·논문"
 ],
 "pop": 55,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1017439",
+"born": "2026-12-18",
+"sig": "상",
 "links": [
 "https://loopworksstudio.netlify.app/"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"born": "2026-12-18",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1017439",
 "r": 2,
 "lim": "20대",
 "told": 1
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "20대",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-24",
-"said": 1,
-"last": "2027-01-24",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk370256",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/370256",
 "title": "2027 WAKEONE the LAND NO - LIMIT (웨이크원 공개 오디션)",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "2027-01-31",
+"held": 0,
+"roll": "",
 "host": "주식회사 웨이크원 (wakeone)",
 "who": [
 "청소년"
@@ -11233,33 +11257,48 @@
 "기타"
 ],
 "pop": 2,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1008964",
 "born": "2026-12-09",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "",
+"links": [
+"https://docs.google.com/forms/d/e/1FAIpQLSd2pujKdsW5b4PPgx_lrur1atGLZVt6cdLuJdpKKsUrjodqgg/viewform",
+"https://www.instagram.com/wakeone.audition/"
+],
+"more": [
+"https://linktr.ee/WAKEONEAUDITION"
+],
 "pt": {
 "u": "https://api.linkareer.com/attachments/1008964",
 "r": 2,
 "last": "2027-01-31"
 },
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "2027-01-31",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {
+"u": "https://docs.google.com/forms/d/e/1FAIpQLSd2pujKdsW5b4PPgx_lrur1atGLZVt6cdLuJdpKKsUrjodqgg/viewform",
+"open": true
+}
 },
 {
 "id": "lk369701",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/369701",
 "title": "한국인공지능올림피아드 (KOAI) 2027",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-12",
+"said": 1,
+"last": "2027-07-10",
+"held": 0,
+"roll": "",
 "host": "한국정보기술진흥원",
 "who": [
 "청소년"
@@ -11272,33 +11311,44 @@
 "IT·과학"
 ],
 "pop": 4,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1006942",
 "born": "2026-12-07",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [
+"https://kitpa.org/koai/2027"
+],
+"more": [],
 "pt": {
 "u": "https://api.linkareer.com/attachments/1006942",
 "r": 2,
 "last": "2027-01-30"
 },
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-12",
-"said": 1,
-"last": "2027-07-10",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"link": "https://kitpa.org/koai/2027",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {},
+"page": "",
+"moved": ""
 },
 {
 "id": "lk368167",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/368167",
 "title": "제6회 하나금융그룹 발달장애인 미술공모전 <하나아트버스>",
+"grad": 0,
+"stu": "",
+"only": "발달장애인",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-24",
+"said": 1,
+"last": "2027-05-14",
+"held": 0,
+"roll": "",
 "host": "스프링샤인",
 "who": [
 "누구나"
@@ -11311,7 +11361,10 @@
 "디자인"
 ],
 "pop": 1,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1001767",
+"born": "2026-12-01",
+"sig": "상",
 "links": [
 "https://forms.gle/vVhTf8txmKCH6Kw66",
 "https://springshine.co.kr/"
@@ -11319,11 +11372,6 @@
 "more": [
 "https://forms.gle/z8cb4gP2BBxKXDJAA"
 ],
-"link": "",
-"rank": 9,
-"born": "2026-12-01",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1001767",
 "r": 2,
@@ -11333,28 +11381,28 @@
 "only": "발달장애인",
 "told": 1
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
+"pg": {},
 "page": "2027-01-24",
-"moved": "",
-"only": "발달장애인",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-24",
-"said": 1,
-"last": "2027-05-14",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"moved": ""
 },
 {
 "id": "lk373403",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/373403",
 "title": "마이웨이북스 출간 작가 프로젝트",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-25",
+"said": 1,
+"last": "2027-01-25",
+"held": 0,
+"roll": "",
 "host": "마이웨이북스",
 "who": [
 "누구나"
@@ -11367,12 +11415,12 @@
 "글·논문"
 ],
 "pop": 10,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022454",
+"born": "2026-12-24",
+"sig": "상",
 "links": [],
 "more": [],
-"born": "2026-12-24",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1022454",
 "r": 2,
@@ -11381,24 +11429,25 @@
 "last": "2027-01-25",
 "told": 1
 },
-"pg": {},
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-25",
-"said": 1,
-"last": "2027-01-25",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk373305",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/373305",
 "title": "NRO 2027 여름 음악제 단원 영상 오디션",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-26",
+"said": 1,
+"last": "2027-08-14",
+"held": 0,
+"roll": "",
 "host": "National Repertory Orchestra",
 "who": [
 "대학생",
@@ -11412,26 +11461,27 @@
 "기타"
 ],
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022135",
 "born": "2026-12-23",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [
+"https://grounz.net/announcement/view/7351"
+],
+"more": [
+"https://app.getacceptd.com/nromusic"
+],
 "pt": {
 "u": "https://api.linkareer.com/attachments/1022135",
 "r": 2
 },
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-26",
-"said": 1,
-"last": "2027-08-14",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"link": "https://grounz.net/announcement/view/7351",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {},
+"page": "",
+"moved": ""
 },
 {
 "id": "lk369910",
@@ -11439,6 +11489,17 @@
 "url": "https://linkareer.com/activity/369910",
 "title": "전국건축작품자랑 공모전 2026-2027",
 "grad": 1,
+"stu": "ug",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 1,
+"last": "2027-01-26",
+"held": 0,
+"roll": "",
 "host": "전건작 / 출판사 감도",
 "who": [
 "대학생"
@@ -11451,6 +11512,7 @@
 "디자인"
 ],
 "pop": 24,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1007655",
 "born": "2026-12-08",
 "sig": "상",
@@ -11458,9 +11520,6 @@
 "https://koreanarch.com/competition"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"stu": "ug",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1007655",
 "r": 2,
@@ -11469,26 +11528,26 @@
 "last": "2027-02-16",
 "told": 1
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 1,
-"last": "2027-01-26",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk367996",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/367996",
 "title": "2027 국제학생미술대회",
+"grad": 0,
+"stu": "",
+"only": "초등학생",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-27",
+"said": 1,
+"last": "2027-02-11",
+"held": 0,
+"roll": "",
 "host": "월간교육신문",
 "who": [
 "청소년"
@@ -11501,11 +11560,16 @@
 "디자인"
 ],
 "pop": 2,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1001124",
 "born": "2026-12-01",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [
+"https://www.kidjob.co.kr/kboard/kboard.php?board=news&act=view&no=479"
+],
+"more": [
+"http://www.kidjob.co.kr"
+],
 "pt": {
 "u": "https://api.linkareer.com/attachments/1001124",
 "r": 2,
@@ -11515,23 +11579,31 @@
 "only": "초등학생",
 "told": 1
 },
-"only": "초등학생",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-27",
-"said": 1,
-"last": "2027-02-11",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"link": "https://www.kidjob.co.kr/kboard/kboard.php?board=news&act=view&no=479",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {},
+"page": "2027-01-27",
+"moved": ""
 },
 {
 "id": "lk373312",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/373312",
 "title": "2027 서대문독립민주마라톤",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-28",
+"said": 1,
+"last": "2027-03-01",
+"held": 1,
+"roll": "",
 "host": "사단법인 서대문공동체라디오",
 "who": [
 "누구나"
@@ -11544,45 +11616,46 @@
 "기타"
 ],
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022158",
+"born": "2026-12-23",
+"sig": "",
 "links": [
 "https://sdmrun.com/"
 ],
 "more": [
 "http://sdmrun.com"
 ],
-"link": "http://sdmrun.com",
-"rank": 1,
-"born": "2026-12-23",
-"page": "2027-01-28",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1022158",
 "r": 2,
 "last": "2027-05-18"
 },
-"pg": {},
+"link": "http://sdmrun.com",
+"rank": 1,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-01-28",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-28",
-"said": 1,
-"last": "2027-03-01",
-"held": 1,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk372893",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/372893",
 "title": "제13회 아트인더글라스 공모",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-29",
+"said": 1,
+"last": "2027-01-29",
+"held": 0,
+"roll": "",
 "host": "와이넬",
 "who": [
 "누구나"
@@ -11595,18 +11668,16 @@
 "디자인"
 ],
 "pop": 1,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020479",
+"born": "2026-12-22",
+"sig": "",
 "links": [],
 "more": [
 "http://www.winell.co.kr",
 "https://puech-haut.com",
 "https://arthub.co.kr/sub04/board01_view.htm?No=27429&sType1=1&sType2=2&sType3=3"
 ],
-"link": "https://arthub.co.kr/sub04/board01_view.htm?No=27429&sType1=1&sType2=2&sType3=3",
-"rank": 0,
-"born": "2026-12-22",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1020479",
 "r": 2,
@@ -11615,28 +11686,31 @@
 "last": "2027-02-05",
 "told": 1
 },
-"pg": {},
+"link": "https://arthub.co.kr/sub04/board01_view.htm?No=27429&sType1=1&sType2=2&sType3=3",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-01-29",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-29",
-"said": 1,
-"last": "2027-01-29",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk371723",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/371723",
 "title": "2027 DOAM OPEN CALL: 도암갤러리 기획 공모",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-10",
+"said": 1,
+"last": "2027-12-28",
+"held": 0,
+"roll": "",
 "host": "도암갤러리",
 "who": [
 "누구나"
@@ -11649,17 +11723,14 @@
 "디자인"
 ],
 "pop": 11,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1015304",
+"born": "2026-12-16",
+"sig": "상",
 "links": [
 "https://doam.me/Exhibition_Information/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176892995&t=board"
 ],
 "more": [],
-"link": "https://doam.me/Exhibition_Information/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176892995&t=board",
-"rank": 0,
-"born": "2026-12-16",
-"page": "",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1015304",
 "r": 2,
@@ -11667,27 +11738,31 @@
 "said": 1,
 "last": "2027-01-29"
 },
-"pg": {},
+"link": "https://doam.me/Exhibition_Information/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176892995&t=board",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-10",
-"said": 1,
-"last": "2027-12-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk370822",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/370822",
 "title": "2027 KRISS 60초 숏폼 공모전 「측정으로 소개해요」",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-29",
+"said": 1,
+"last": "2027-02-02",
+"held": 0,
+"roll": "",
 "host": "한국표준과학연구원",
 "who": [
 "누구나"
@@ -11700,16 +11775,14 @@
 "영상·사진"
 ],
 "pop": 61,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1011225",
+"born": "2026-12-11",
+"sig": "상",
 "links": [
 "https://www.kriss.re.kr/board.es?mid=a10503000000&bid=0002&act=view&list_no=63973&nPage=1"
 ],
 "more": [],
-"link": "https://www.kriss.re.kr/board.es?mid=a10503000000&bid=0002&act=view&list_no=63973&nPage=1",
-"rank": 0,
-"born": "2026-12-11",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1011225",
 "r": 2,
@@ -11718,22 +11791,13 @@
 "last": "2027-02-22",
 "told": 1
 },
-"pg": {},
+"link": "https://www.kriss.re.kr/board.es?mid=a10503000000&bid=0002&act=view&list_no=63973&nPage=1",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-01-29",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-29",
-"said": 1,
-"last": "2027-02-02",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk369081",
@@ -11741,6 +11805,17 @@
 "url": "https://linkareer.com/activity/369081",
 "title": "캠퍼스 불편수집소 대학생 창업 아이디어 공모전",
 "grad": 0,
+"stu": "u",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-29",
+"said": 1,
+"last": "2027-02-10",
+"held": 0,
+"roll": "",
 "host": "캠퍼스 불편수집소",
 "who": [
 "대학생"
@@ -11753,12 +11828,12 @@
 "기획·마케팅"
 ],
 "pop": 150,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1004778",
 "born": "2026-12-04",
 "sig": "공상",
 "links": [],
 "more": [],
-"stu": "u",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1004778",
 "r": 2,
@@ -11767,24 +11842,25 @@
 "stu": "u",
 "told": 1
 },
-"pg": {},
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-29",
-"said": 1,
-"last": "2027-02-10",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk366578",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/366578",
 "title": "2027 고용패널조사 학술대회 논문 공모",
+"grad": 1,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-29",
+"said": 1,
+"last": "2027-06-28",
+"held": 0,
+"roll": "",
 "host": "고용노동부",
 "who": [
 "누구나"
@@ -11797,18 +11873,17 @@
 "글·논문"
 ],
 "pop": 55,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/995954",
+"born": "2026-11-24",
+"sig": "상",
 "links": [
 "https://survey.keis.or.kr/madang/notice/Read.jsp?ntt_id=6130"
 ],
 "more": [
+"http://www.keis.or.kr",
 "https://survey.keis.or.kr"
 ],
-"link": "https://survey.keis.or.kr/madang/notice/Read.jsp?ntt_id=6130",
-"rank": 0,
-"born": "2026-11-24",
-"stu": "",
-"grad": 1,
 "pt": {
 "u": "https://api.linkareer.com/attachments/995954",
 "r": 2,
@@ -11816,28 +11891,31 @@
 "said": 1,
 "last": "2027-06-28"
 },
-"pg": {},
+"link": "https://survey.keis.or.kr/madang/notice/Read.jsp?ntt_id=6130",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-01-29",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-29",
-"said": 1,
-"last": "2027-06-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk365527",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/365527",
 "title": "제5회 진주남강청소년문학상 현상 공모",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-30",
+"said": 1,
+"last": "2027-01-30",
+"held": 0,
+"roll": "",
 "host": "진주남강문학회",
 "who": [
 "청소년"
@@ -11850,11 +11928,14 @@
 "글·논문"
 ],
 "pop": 6,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/992083",
 "born": "2026-11-19",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [
+"https://cafe.naver.com/jinjunamgangmundan/86"
+],
+"more": [],
 "pt": {
 "u": "https://api.linkareer.com/attachments/992083",
 "r": 2,
@@ -11863,23 +11944,29 @@
 "last": "2027-02-28",
 "told": 1
 },
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-30",
-"said": 1,
-"last": "2027-01-30",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk361280",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/361280",
 "title": "2026–27 스토리리그 AI 영상 예고편 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-30",
+"said": 1,
+"last": "2027-03-28",
+"held": 0,
+"roll": "",
 "host": "티엔제이인터내셔널",
 "who": [
 "누구나"
@@ -11892,46 +11979,47 @@
 "영상·사진"
 ],
 "pop": 146,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/977554",
+"born": "2026-11-02",
+"sig": "상",
 "links": [
 "https://storyleague.co.kr/"
 ],
 "more": [
 "https://www.instagram.com/storyleague.co.kr"
 ],
-"link": "https://storyleague.co.kr/",
-"rank": 1,
-"born": "2026-11-02",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/977554",
 "r": 2,
 "till": "2027-01-30",
 "last": "2027-01-30"
 },
-"pg": {},
+"link": "https://storyleague.co.kr/",
+"rank": 1,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-01-30",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-30",
-"said": 1,
-"last": "2027-03-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk373517",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/373517",
 "title": "영화 <고딩형사> 공식 홍보 크리에이터 모집!",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "2027-01-13",
+"held": 0,
+"roll": "",
 "host": "(주)퓨어글로벌",
 "who": [
 "누구나"
@@ -11944,39 +12032,28 @@
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 17,
+"pop": 18,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022803",
+"born": "2026-12-24",
+"sig": "",
 "links": [
 "https://brivyy.co.kr/"
 ],
 "more": [
 "https://brivyy.co.kr/buzzbox/buzzbox_030"
 ],
-"link": "https://brivyy.co.kr/buzzbox/buzzbox_030",
-"rank": 0,
-"born": "2026-12-24",
-"page": "",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1022803",
 "r": 2
 },
-"pg": {},
+"link": "https://brivyy.co.kr/buzzbox/buzzbox_030",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "2027-01-13",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk373367",
@@ -11984,6 +12061,17 @@
 "url": "https://linkareer.com/activity/373367",
 "title": "파세오 브랜드 패키지 디자인 공모전",
 "grad": 1,
+"stu": "ug",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-02-26",
+"held": 0,
+"roll": "",
 "host": "모나리자",
 "who": [
 "대학생"
@@ -11997,6 +12085,7 @@
 "기획·마케팅"
 ],
 "pop": 25,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022338",
 "born": "2026-12-24",
 "sig": "상",
@@ -12004,9 +12093,6 @@
 "https://www.monalisa.co.kr/"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"stu": "ug",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1022338",
 "r": 2,
@@ -12015,20 +12101,8 @@
 "stu": "ug",
 "told": 1
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-02-26",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk373113",
@@ -12037,6 +12111,16 @@
 "title": "파세오 브랜드 패키지 디자인 공모전",
 "grad": 1,
 "stu": "ug",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-02-26",
+"held": 0,
+"roll": "",
 "host": "모나리자",
 "who": [
 "누구나"
@@ -12049,6 +12133,7 @@
 "디자인"
 ],
 "pop": 15,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1021219",
 "born": "2026-12-23",
 "sig": "상",
@@ -12056,10 +12141,6 @@
 "https://www.monalisa.co.kr/"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"page": "",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/1021219",
 "r": 2,
@@ -12068,25 +12149,26 @@
 "stu": "ug",
 "told": 1
 },
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-02-26",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk372865",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/372865",
 "title": "2027 중환자실 사랑방 기고문 및 사진 공모",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-03-28",
+"held": 0,
+"roll": "",
 "host": "대한중환자의학회",
 "who": [
 "누구나"
@@ -12099,16 +12181,14 @@
 "영상·사진"
 ],
 "pop": 8,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020293",
+"born": "2026-12-22",
+"sig": "",
 "links": [
 "https://www.ksccm.org/html/?pmode=BBBS0041600106"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"born": "2026-12-22",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1020293",
 "r": 2,
@@ -12117,26 +12197,26 @@
 "last": "2027-04-23",
 "held": 1
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-03-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk372701",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/372701",
 "title": "시민의회 활성화 프로젝트 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-04",
+"said": 1,
+"last": "2027-02-18",
+"held": 0,
+"roll": "",
 "host": "시민의회전국포럼",
 "who": [
 "누구나"
@@ -12149,16 +12229,14 @@
 "기획·마케팅"
 ],
 "pop": 13,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019806",
+"born": "2026-12-21",
+"sig": "상",
 "links": [
 "https://caforum.kr/posts/o7tr4Lk"
 ],
 "more": [],
-"link": "https://caforum.kr/posts/o7tr4Lk",
-"rank": 0,
-"born": "2026-12-21",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1019806",
 "r": 2,
@@ -12167,28 +12245,31 @@
 "last": "2027-02-04",
 "told": 1
 },
-"pg": {},
+"link": "https://caforum.kr/posts/o7tr4Lk",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-04",
-"said": 1,
-"last": "2027-02-18",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk372188",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/372188",
 "title": "2026 남이섬 AI 영상 광고 숏폼 겨울 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-02-08",
+"held": 0,
+"roll": "",
 "host": "남이섬",
 "who": [
 "누구나"
@@ -12201,16 +12282,14 @@
 "영상·사진"
 ],
 "pop": 79,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1017786",
+"born": "2026-12-18",
+"sig": "상",
 "links": [
 "https://www.namisum.com/36/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177082937&t=board"
 ],
 "more": [],
-"link": "https://www.namisum.com/36/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177082937&t=board",
-"rank": 0,
-"born": "2026-12-18",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1017786",
 "r": 2,
@@ -12219,28 +12298,31 @@
 "last": "2027-02-08",
 "told": 1
 },
-"pg": {},
+"link": "https://www.namisum.com/36/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177082937&t=board",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-01-31",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-02-08",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk371585",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/371585",
 "title": "[대한중환자의학회] 제10회 중환자실 수기공모전",
+"grad": 0,
+"stu": "",
+"only": "환자와 가족",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-04-23",
+"held": 1,
+"roll": "",
 "host": "대한중환자의학회",
 "who": [
 "누구나"
@@ -12253,17 +12335,17 @@
 "글·논문"
 ],
 "pop": 6,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1014610",
+"born": "2026-12-16",
+"sig": "상",
 "links": [
 "https://general.ksccm.org/html/?pmode=public",
 "https://www.ksccm.org"
 ],
-"more": [],
-"link": "https://general.ksccm.org/html/?pmode=public",
-"rank": 0,
-"born": "2026-12-16",
-"stu": "",
-"grad": 0,
+"more": [
+"http://www.ksccm.org"
+],
 "pt": {
 "u": "https://api.linkareer.com/attachments/1014610",
 "r": 2,
@@ -12274,28 +12356,31 @@
 "only": "환자와 가족",
 "told": 1
 },
-"pg": {},
+"link": "https://general.ksccm.org/html/?pmode=public",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "",
 "moved": "",
-"only": "환자와 가족",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-04-23",
-"held": 1,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk371144",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/371144",
 "title": "첫선 — 제1회 AI 창작·메이커 등단전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-02-05",
+"held": 0,
+"roll": "",
 "host": "첫선 by 실속플러스",
 "who": [
 "대학생",
@@ -12309,16 +12394,14 @@
 "IT·과학"
 ],
 "pop": 59,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1013044",
+"born": "2026-12-14",
+"sig": "상",
 "links": [
 "https://cheotseon.com/"
 ],
 "more": [],
-"link": "https://cheotseon.com/",
-"rank": 1,
-"born": "2026-12-14",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1013044",
 "r": 2,
@@ -12326,28 +12409,31 @@
 "stu": "u",
 "told": 1
 },
-"pg": {},
+"link": "https://cheotseon.com/",
+"rank": 1,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-01-31",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-02-05",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk369880",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/369880",
 "title": "[크리에이터클럽] 포트폴리오 뽐내기 챌린지 - 매주 최대 20명 상품권 증정!",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-01-31",
+"held": 0,
+"roll": "",
 "host": "크리에이터클럽",
 "who": [
 "누구나"
@@ -12361,41 +12447,38 @@
 "디자인"
 ],
 "pop": 8,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1008687",
+"born": "2026-12-08",
+"sig": "상",
 "links": [
 "https://share.cre8orclub.com/event?go=weeklybest-linkareer"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"born": "2026-12-08",
-"page": "",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1008687",
 "r": 2
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-01-31",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk369707",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/369707",
 "title": "제3회 ISAC 국제 주니어 음악 콩쿠르",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-03-28",
+"held": 0,
+"roll": "",
 "host": "Ise-Shima Art Company",
 "who": [
 "청소년"
@@ -12408,33 +12491,44 @@
 "기타"
 ],
 "pop": 1,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1006963",
 "born": "2026-12-07",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [
+"https://ko.iseshimaart.com/competition-for-youngmusicians"
+],
+"more": [],
 "pt": {
 "u": "https://api.linkareer.com/attachments/1006963",
 "r": 2,
 "told": 1
 },
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-03-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"link": "https://ko.iseshimaart.com/competition-for-youngmusicians",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {},
+"page": "2027-01-31",
+"moved": ""
 },
 {
 "id": "lk369284",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/369284",
 "title": "2027년도 서울특별시의회 청년 학술 논문 공모전 주제 제안",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-01-31",
+"held": 0,
+"roll": "",
 "host": "서울특별시의회",
 "who": [
 "대학생",
@@ -12448,43 +12542,29 @@
 "글·논문"
 ],
 "pop": 88,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1005350",
+"born": "2026-12-04",
+"sig": "상",
 "links": [
 "https://form.naver.com/response/6qedWH5Ds37"
 ],
 "more": [
 "https://naver.me/56XWrvOh"
 ],
-"link": "",
-"rank": 9,
-"born": "2026-12-04",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1005350",
 "r": 2,
 "last": "2027-09-30"
 },
+"tried": "2026-12-28",
 "pg": {
 "u": "https://form.naver.com/response/6qedWH5Ds37",
 "open": true,
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-01-31"
-},
-"lr": 2,
-"tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-01-31",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+}
 },
 {
 "id": "lk368790",
@@ -12492,6 +12572,17 @@
 "url": "https://linkareer.com/activity/368790",
 "title": "[통일정책, 캠페인 아이디어 내고 해외 가자!] 2027 원코리아 유스챌린지 공모전",
 "grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "만 19~34세",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-03-01",
+"held": 0,
+"roll": "",
 "host": "GPY Korea",
 "who": [
 "청소년",
@@ -12505,6 +12596,7 @@
 "기획·마케팅"
 ],
 "pop": 38,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1003779",
 "born": "2026-12-03",
 "sig": "공상",
@@ -12513,9 +12605,6 @@
 "https://bit.ly/2027OneKoreaYouthSummit",
 "https://bit.ly/OneKoreaYouthChallenge"
 ],
-"link": "",
-"rank": 9,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1003779",
 "r": 2,
@@ -12523,28 +12612,28 @@
 "said": 1,
 "last": "2027-03-01"
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
+"pg": {},
 "page": "2027-01-31",
-"moved": "",
-"only": "",
-"told": 1,
-"lim": "만 19~34세",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-03-01",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"moved": ""
 },
 {
 "id": "lk368364",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/368364",
 "title": "우리가 쓰는 국민추천제 첫 문장! - 국민추천제 홍보 문구 공모",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2026-12-31",
+"said": 0,
+"last": "2027-01-28",
+"held": 0,
+"roll": "",
 "host": "인사혁신처",
 "who": [
 "누구나"
@@ -12557,19 +12646,16 @@
 "기획·마케팅"
 ],
 "pop": 65,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1002414",
+"born": "2026-12-02",
+"sig": "상",
 "links": [
 "https://form.naver.com/response/8KdmBcTRjYg"
 ],
 "more": [
 "https://naver.me/GprML2S8"
 ],
-"link": "",
-"rank": 9,
-"born": "2026-12-02",
-"stu": "",
-"grad": 0,
-"page": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1002414",
 "r": 2,
@@ -12577,30 +12663,31 @@
 "last": "2027-01-28",
 "told": 1
 },
+"tried": "2026-12-28",
 "pg": {
 "u": "https://form.naver.com/response/8KdmBcTRjYg",
 "open": true
 },
-"lr": 2,
-"tried": "2026-12-28",
-"moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2026-12-31",
-"said": 0,
-"last": "2027-01-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"page": "",
+"moved": ""
 },
 {
 "id": "lk368355",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/368355",
 "title": "국민추천제 개편 누리집 탐정단 모집",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "",
 "host": "인사혁신처",
 "who": [
 "누구나"
@@ -12613,17 +12700,14 @@
 "기획·마케팅"
 ],
 "pop": 5,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1002399",
+"born": "2026-12-02",
+"sig": "상",
 "links": [
 "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/?boardId=bbs_0000000000000020&mode=view&cntId=1932&category=&pageIdx="
 ],
 "more": [],
-"link": "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/?boardId=bbs_0000000000000020&mode=view&cntId=1932&category=&pageIdx=",
-"rank": 0,
-"born": "2026-12-02",
-"page": "2027-01-31",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1002399",
 "r": 2,
@@ -12632,27 +12716,31 @@
 "last": "2027-02-28",
 "told": 1
 },
-"pg": {},
+"link": "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/?boardId=bbs_0000000000000020&mode=view&cntId=1932&category=&pageIdx=",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-01-31",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk367999",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/367999",
 "title": "WCF 부산관광 콘텐츠 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-02-17",
+"held": 0,
+"roll": "",
 "host": "부산광역시",
 "who": [
 "누구나"
@@ -12665,16 +12753,14 @@
 "영상·사진"
 ],
 "pop": 34,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1001131",
+"born": "2026-12-01",
+"sig": "상",
 "links": [
 "https://www.instagram.com/p/Df6SSqSxr_Z/"
 ],
 "more": [],
-"link": "https://www.instagram.com/p/Df6SSqSxr_Z/",
-"rank": 0,
-"born": "2026-12-01",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1001131",
 "r": 2,
@@ -12683,28 +12769,31 @@
 "last": "2027-02-17",
 "told": 1
 },
-"pg": {},
+"link": "https://www.instagram.com/p/Df6SSqSxr_Z/",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-01-31",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-02-17",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk367998",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/367998",
 "title": "저스트런텐 세종 10K 러닝대회",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-01-31",
+"held": 0,
+"roll": "",
 "host": "(주)러닝브레이커",
 "who": [
 "누구나"
@@ -12717,46 +12806,44 @@
 "기타"
 ],
 "pop": 4,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1001128",
+"born": "2026-12-01",
+"sig": "상",
 "links": [
 "https://runten.co.kr/competitions/a6d83a00-01d5-44f2-8bca-9449612e5c90"
 ],
 "more": [
 "https://runten.co.kr/"
 ],
-"link": "",
-"rank": 9,
-"born": "2026-12-01",
-"page": "",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1001128",
 "r": 2,
 "last": "2027-02-27",
 "held": 1
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-01-31",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {},
+"page": "",
+"moved": ""
 },
 {
 "id": "lk367850",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/367850",
 "title": "2027 핀업컨셉디자인어워드",
+"grad": 1,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-04-28",
+"held": 0,
+"roll": "",
 "host": "사단법인 한국디자인혁신협회",
 "who": [
 "누구나"
@@ -12770,44 +12857,42 @@
 "기획·마케팅"
 ],
 "pop": 135,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1000628",
+"born": "2026-11-30",
+"sig": "상",
 "links": [
 "https://www.pinup.or.kr/concept/pages/main.php"
 ],
 "more": [
 "http://www.pinup.or.kr/concept"
 ],
-"link": "",
-"rank": 9,
-"born": "2026-11-30",
-"stu": "",
-"grad": 1,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1000628",
 "r": 2,
 "said": 1,
 "last": "2027-02-28"
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-04-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk361049",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/361049",
 "title": "2026 미미홈 꾸미기 콘테스트 (미미홈꾸)",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-02-08",
+"held": 0,
+"roll": "",
 "host": "(주)미미월드",
 "who": [
 "누구나"
@@ -12820,50 +12905,48 @@
 "영상·사진"
 ],
 "pop": 88,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/976652",
+"born": "2026-10-30",
+"sig": "상",
 "links": [
 "https://cafe.naver.com/mimiworldfriends/44049"
 ],
 "more": [
 "https://docs.google.com/forms/d/e/1FAIpQLSdo3cGyhLEIll63FB7CuXz7NJN1tDwisqHi7lyqtcxa_vgoHg/viewform"
 ],
-"link": "",
-"rank": 9,
-"born": "2026-10-30",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/976652",
 "r": 2,
 "said": 1,
 "last": "2027-02-08"
 },
+"tried": "2026-12-28",
 "pg": {
 "u": "https://docs.google.com/forms/d/e/1FAIpQLSdo3cGyhLEIll63FB7CuXz7NJN1tDwisqHi7lyqtcxa_vgoHg/viewform",
 "open": true,
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-03-08"
-},
-"lr": 2,
-"tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-02-08",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+}
 },
 {
 "id": "lk360534",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/360534",
 "title": "제10회 서울무용영화제 출품 공모",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-04-30",
+"held": 0,
+"roll": "",
 "host": "영상예술포럼",
 "who": [
 "누구나"
@@ -12876,16 +12959,14 @@
 "영상·사진"
 ],
 "pop": 11,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/974774",
+"born": "2026-10-29",
+"sig": "상",
 "links": [
 "http://www.sedaff.com/main/main.asp"
 ],
 "more": [],
-"link": "http://www.sedaff.com/main/main.asp",
-"rank": 1,
-"born": "2026-10-29",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/974774",
 "r": 2,
@@ -12894,28 +12975,31 @@
 "last": "2027-01-31",
 "told": 1
 },
-"pg": {},
+"link": "http://www.sedaff.com/main/main.asp",
+"rank": 1,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-04-30",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk360532",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/360532",
 "title": "제17회 천강문학상 작품 공모",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-01-31",
+"held": 0,
+"roll": "",
 "host": "의령군",
 "who": [
 "누구나"
@@ -12928,16 +13012,14 @@
 "글·논문"
 ],
 "pop": 54,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/974768",
+"born": "2026-10-29",
+"sig": "상",
 "links": [
 "https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000070&menuCd=DOM_000000203003001001&dataSid=316445&gosiNo=36301"
 ],
 "more": [],
-"link": "https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000070&menuCd=DOM_000000203003001001&dataSid=316445&gosiNo=36301",
-"rank": 0,
-"born": "2026-10-29",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/974768",
 "r": 2,
@@ -12946,28 +13028,31 @@
 "last": "2027-03-28",
 "told": 1
 },
-"pg": {},
+"link": "https://www.uiryeong.go.kr/board/view.uiryeong?boardId=BBS_0000070&menuCd=DOM_000000203003001001&dataSid=316445&gosiNo=36301",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-01-31",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-01-31",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk355277",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/355277",
 "title": "2027 제3회 소원문학상 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-03-19",
+"held": 0,
+"roll": "",
 "host": "(주)소원나무",
 "who": [
 "누구나"
@@ -12980,41 +13065,30 @@
 "글·논문"
 ],
 "pop": 39,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/956034",
+"born": "2026-10-07",
+"sig": "상",
 "links": [
 "https://www.sowonnamu.co.kr/posts/13?parentId=55&menuId=56"
 ],
 "more": [
 "https://docs.google.com/forms/d/e/1FAIpQLSeXWdordXmtpQTUeSmbDGSmTGHCoKkiEH-f3I3jjJujBcMItA/viewform"
 ],
-"link": "https://www.sowonnamu.co.kr/posts/13?parentId=55&menuId=56",
-"rank": 0,
-"born": "2026-10-07",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/956034",
 "r": 2
 },
+"link": "https://www.sowonnamu.co.kr/posts/13?parentId=55&menuId=56",
+"rank": 0,
+"lr": 2,
+"page": "",
+"moved": "",
+"tried": "2026-12-28",
 "pg": {
 "u": "https://docs.google.com/forms/d/e/1FAIpQLSeXWdordXmtpQTUeSmbDGSmTGHCoKkiEH-f3I3jjJujBcMItA/viewform",
 "open": true
-},
-"lr": 2,
-"tried": "2026-12-28",
-"page": "",
-"moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-03-19",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+}
 },
 {
 "id": "lk355215",
@@ -13023,6 +13097,16 @@
 "title": "2027 제3회 소원문학상",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-03-19",
+"held": 0,
+"roll": "",
 "host": "(주)소원나무",
 "who": [
 "누구나"
@@ -13035,6 +13119,7 @@
 "글·논문"
 ],
 "pop": 25,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/955861",
 "born": "2026-10-07",
 "sig": "상",
@@ -13044,37 +13129,38 @@
 "more": [
 "https://docs.google.com/forms/d/e/1FAIpQLSeXWdordXmtpQTUeSmbDGSmTGHCoKkiEH-f3I3jjJujBcMItA/viewform"
 ],
-"link": "https://www.sowonnamu.co.kr/posts/13?parentId=55&menuId=56",
-"rank": 0,
-"page": "",
-"pg": {
-"u": "https://docs.google.com/forms/d/e/1FAIpQLSeXWdordXmtpQTUeSmbDGSmTGHCoKkiEH-f3I3jjJujBcMItA/viewform",
-"open": true
-},
 "pt": {
 "u": "https://api.linkareer.com/attachments/955861",
 "r": 2
 },
+"link": "https://www.sowonnamu.co.kr/posts/13?parentId=55&menuId=56",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-03-19",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {
+"u": "https://docs.google.com/forms/d/e/1FAIpQLSeXWdordXmtpQTUeSmbDGSmTGHCoKkiEH-f3I3jjJujBcMItA/viewform",
+"open": true
+}
 },
 {
 "id": "lk352683",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/352683",
 "title": "[Ise-Shima Art Company] 제7회 ISAC 국제 팝·미디어 음악 작곡 콩쿠르 2027",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-01",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "",
 "host": "Ise-Shima Art Company",
 "who": [
 "누구나"
@@ -13087,37 +13173,26 @@
 "기타"
 ],
 "pop": 8,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/946720",
+"born": "2026-09-22",
+"sig": "상",
 "links": [
 "https://www.iseshimaart.com/popular-music-composition-competition",
 "https://www.iseshimaart.com"
 ],
 "more": [],
-"link": "https://www.iseshimaart.com",
-"rank": 1,
-"born": "2026-09-22",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/946720",
 "r": 2
 },
-"pg": {},
+"link": "https://www.iseshimaart.com",
+"rank": 1,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-01-31",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-01",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk348846",
@@ -13126,6 +13201,16 @@
 "title": "단편영화 공모전 : 7th Da-Ho Award Asian International Short Film Competition",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-01-31",
+"held": 0,
+"roll": "",
 "host": "Da-Ho Construction Co., Ltd.",
 "who": [
 "직장인/일반인"
@@ -13138,6 +13223,7 @@
 "영상·사진"
 ],
 "pop": 20,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/933638",
 "born": "2026-09-07",
 "sig": "상",
@@ -13145,35 +13231,36 @@
 "https://www.gomlab.com/contest/detail?id=541&srsltid=AfmBOooDa0mIENinQgJiP6y87COyZM_K_xzUpRWiWcoNXc3NqEbq86Lj"
 ],
 "more": [],
-"link": "https://www.gomlab.com/contest/detail?id=541&srsltid=AfmBOooDa0mIENinQgJiP6y87COyZM_K_xzUpRWiWcoNXc3NqEbq86Lj",
-"rank": 0,
-"page": "2027-01-31",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/933638",
 "r": 2,
 "last": "2027-01-15"
 },
+"link": "https://www.gomlab.com/contest/detail?id=541&srsltid=AfmBOooDa0mIENinQgJiP6y87COyZM_K_xzUpRWiWcoNXc3NqEbq86Lj",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-01-31",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-01-31",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk341810",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/341810",
 "title": "제4회 현대문학x미래엔 청소년문학상 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-01-31",
+"held": 0,
+"roll": "",
 "host": "현대문학",
 "who": [
 "누구나"
@@ -13186,16 +13273,14 @@
 "글·논문"
 ],
 "pop": 88,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/909423",
+"born": "2026-08-10",
+"sig": "상",
 "links": [
 "https://www.hdmh.co.kr/front/customer/newsDetail?idx=242&type=N"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"born": "2026-08-10",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/909423",
 "r": 2,
@@ -13204,28 +13289,26 @@
 "last": "2027-01-31",
 "told": 1
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"page": "2027-01-31",
-"moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-01-31",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk340640",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/340640",
 "title": "IN:SENSE Design Award 2027 국제 감각디자인 공모전",
+"grad": 1,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-05-28",
+"held": 0,
+"roll": "",
 "host": "IN:SENSE Design",
 "who": [
 "대학생",
@@ -13239,7 +13322,10 @@
 "디자인"
 ],
 "pop": 190,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/904964",
+"born": "2026-08-05",
+"sig": "상",
 "links": [
 "https://insensedesign.com/submit",
 "https://insensedesign.com"
@@ -13247,33 +13333,16 @@
 "more": [
 "https://insensedesign.com/auth"
 ],
-"link": "",
-"rank": 9,
-"born": "2026-08-05",
-"stu": "",
-"grad": 1,
 "pt": {
 "u": "https://api.linkareer.com/attachments/904964",
 "r": 2,
 "said": 1,
 "last": "2027-01-31"
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
+"pg": {},
 "page": "",
-"moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-05-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"moved": ""
 },
 {
 "id": "lk339681",
@@ -13282,6 +13351,16 @@
 "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화)",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-01-31",
+"held": 0,
+"roll": "",
 "host": "Da-Ho Construction Co",
 "who": [
 "누구나"
@@ -13294,6 +13373,7 @@
 "영상·사진"
 ],
 "pop": 8,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/901193",
 "born": "2026-07-31",
 "sig": "상",
@@ -13303,35 +13383,36 @@
 "more": [
 "https://www.da-ho.com.tw/"
 ],
-"link": "https://www.da-ho.com.tw/",
-"rank": 1,
-"page": "",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/901193",
 "r": 2,
 "last": "2027-01-15"
 },
+"link": "https://www.da-ho.com.tw/",
+"rank": 1,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-01-31",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk373515",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/373515",
 "title": "애니메이션 〈인생의 계단〉 BGM 공모전 | 레모네이션",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 1,
+"last": "2027-02-01",
+"held": 0,
+"roll": "",
 "host": "(주)레몬사운드",
 "who": [
 "누구나"
@@ -13344,16 +13425,14 @@
 "기타"
 ],
 "pop": 5,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022807",
+"born": "2026-12-24",
+"sig": "",
 "links": [
 "https://www.lemonsound.co/lemonation/the-stairs-of-life-bc271406"
 ],
 "more": [],
-"link": "https://www.lemonsound.co/lemonation/the-stairs-of-life-bc271406",
-"rank": 0,
-"born": "2026-12-24",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1022807",
 "r": 2,
@@ -13361,22 +13440,13 @@
 "said": 1,
 "last": "2027-02-01"
 },
-"pg": {},
+"link": "https://www.lemonsound.co/lemonation/the-stairs-of-life-bc271406",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-02-01",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 1,
-"last": "2027-02-01",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk373143",
@@ -13385,6 +13455,16 @@
 "title": "청년 예술가 도전 프로젝트 BOOST 100",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "만 39세 이하",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-01",
+"said": 1,
+"last": "2027-09-28",
+"held": 0,
+"roll": "",
 "host": "재단법인 엠앤제이문화복지재단",
 "who": [
 "누구나"
@@ -13398,6 +13478,7 @@
 "글·논문"
 ],
 "pop": 13,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1021573",
 "born": "2026-12-23",
 "sig": "상",
@@ -13406,35 +13487,36 @@
 "https://www.mnjfoundation.org/012/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176887021&t=board"
 ],
 "more": [],
-"link": "https://www.mnjfoundation.org/012/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176887021&t=board",
-"rank": 0,
-"page": "2027-02-01",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1021573",
 "r": 2,
 "last": "2027-02-01"
 },
-"pg": {},
+"link": "https://www.mnjfoundation.org/012/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176887021&t=board",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-02-01",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "만 39세 이하",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-01",
-"said": 1,
-"last": "2027-09-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk371254",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/371254",
 "title": "2027 대구핫페스티벌 퍼레이드 참가자 모집",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-01",
+"said": 1,
+"last": "2027-05-30",
+"held": 0,
+"roll": "",
 "host": "대구광역시",
 "who": [
 "누구나"
@@ -13447,17 +13529,14 @@
 "디자인"
 ],
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1013430",
+"born": "2026-12-15",
+"sig": "상",
 "links": [
 "https://daeguhotfestival.kr/"
 ],
 "more": [],
-"link": "https://daeguhotfestival.kr/",
-"rank": 1,
-"born": "2026-12-15",
-"page": "",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1013430",
 "r": 2,
@@ -13465,21 +13544,13 @@
 "said": 1,
 "last": "2027-05-30"
 },
-"pg": {},
+"link": "https://daeguhotfestival.kr/",
+"rank": 1,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-01",
-"said": 1,
-"last": "2027-05-30",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk370835",
@@ -13488,6 +13559,16 @@
 "title": "투데이신문 제12회 직장인 신춘문예 작품 공모",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-01",
+"said": 1,
+"last": "2027-03-28",
+"held": 0,
+"roll": "",
 "host": "투데이신문사",
 "who": [
 "직장인/일반인"
@@ -13500,6 +13581,7 @@
 "글·논문"
 ],
 "pop": 13,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1011267",
 "born": "2026-12-11",
 "sig": "",
@@ -13507,10 +13589,6 @@
 "https://www.ntoday.co.kr/news/articleView.html?idxno=131434"
 ],
 "more": [],
-"link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131434",
-"rank": 0,
-"page": "2027-02-01",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/1011267",
 "r": 2,
@@ -13519,26 +13597,31 @@
 "last": "2027-03-28",
 "told": 1
 },
+"link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131434",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-02-01",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-01",
-"said": 1,
-"last": "2027-03-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk366319",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/366319",
 "title": "키위 오픈 기념 웹툰 연재 공모전 (누구나 작가가 될 수 있다)",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-01",
+"said": 1,
+"last": "2027-02-10",
+"held": 0,
+"roll": "",
 "host": "키위툴즈",
 "who": [
 "누구나"
@@ -13551,16 +13634,14 @@
 "기획·마케팅"
 ],
 "pop": 16,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/995010",
+"born": "2026-11-23",
+"sig": "상",
 "links": [
 "https://kiwiwebtoon.com/"
 ],
 "more": [],
-"link": "https://kiwiwebtoon.com/notices/85b6e6e6-c8e6-4576-8ab1-661457611021",
-"rank": 0,
-"born": "2026-11-23",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/995010",
 "r": 2,
@@ -13568,22 +13649,13 @@
 "said": 1,
 "last": "2027-02-10"
 },
-"pg": {},
+"link": "https://kiwiwebtoon.com/notices/85b6e6e6-c8e6-4576-8ab1-661457611021",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-02-01",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-01",
-"said": 1,
-"last": "2027-02-10",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk369097",
@@ -13591,6 +13663,17 @@
 "url": "https://linkareer.com/activity/369097",
 "title": "LOTTE Design Challenge 2027",
 "grad": 1,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-03",
+"said": 1,
+"last": "2027-03-28",
+"held": 0,
+"roll": "",
 "host": "롯데지주",
 "who": [
 "대학생"
@@ -13602,7 +13685,8 @@
 "field": [
 "디자인"
 ],
-"pop": 660,
+"pop": 661,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1004841",
 "born": "2026-12-04",
 "sig": "상",
@@ -13612,37 +13696,37 @@
 "more": [
 "https://www.lottedesig"
 ],
-"link": "https://www.lottedesignchallenge.com/",
-"rank": 1,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1004841",
 "r": 2,
 "said": 1,
 "last": "2027-02-03"
 },
-"pg": {},
+"link": "https://www.lottedesignchallenge.com/",
+"rank": 1,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-02-03",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-03",
-"said": 1,
-"last": "2027-03-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk372856",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/372856",
 "title": "한솔제지 제9회 인스퍼어워드(9th INSPER Awards)",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
 "host": "한솔제지(주)",
 "who": [
 "대학생",
@@ -13657,38 +13741,23 @@
 "기획·마케팅"
 ],
 "pop": 27,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020275",
+"born": "2026-12-22",
+"sig": "상",
 "links": [
 "https://www.insper.co.kr/award/intro.do"
 ],
 "more": [
-"https://www.insper.co.kr/"
+"http://www.insper.co.kr"
 ],
-"link": "",
-"rank": 9,
-"born": "2026-12-22",
-"stu": "",
-"grad": 0,
-"page": "2027-02-04",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1020275",
 "r": 2,
 "last": "2027-02-04"
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk371578",
@@ -13697,6 +13766,16 @@
 "title": "한솔제지 제9회 인스퍼어워드(9th INSPER Awards)",
 "grad": 1,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "2027-02-28",
+"held": 0,
+"roll": "",
 "host": "한솔제지",
 "who": [
 "대학생",
@@ -13711,6 +13790,7 @@
 "기획·마케팅"
 ],
 "pop": 38,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1014595",
 "born": "2026-12-16",
 "sig": "상",
@@ -13721,28 +13801,13 @@
 "more": [
 "http://www.insper.co.kr"
 ],
-"link": "",
-"rank": 9,
-"page": "2027-02-04",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/1014595",
 "r": 2,
 "last": "2027-02-04"
 },
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "2027-02-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk371446",
@@ -13751,6 +13816,16 @@
 "title": "한솔제지 제9회 인스퍼 어워드 (9th INSPER Awards)",
 "grad": 1,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "2027-02-28",
+"held": 0,
+"roll": "",
 "host": "한솔제지(주)",
 "who": [
 "대학생",
@@ -13765,6 +13840,7 @@
 "기획·마케팅"
 ],
 "pop": 9,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1014101",
 "born": "2026-12-15",
 "sig": "상",
@@ -13774,35 +13850,36 @@
 "more": [
 "http://www.insper.co.kr"
 ],
-"link": "https://www.insper.co.kr/award/intro.do",
-"rank": 1,
-"page": "2027-02-04",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/1014101",
 "r": 2,
 "last": "2027-02-04"
 },
+"link": "https://www.insper.co.kr/award/intro.do",
+"rank": 1,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-02-04",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "2027-02-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk332168",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/332168",
 "title": "제1회 해냄 청소년 인문 사회 도서 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
 "host": "(주)해냄에듀",
 "who": [
 "직장인/일반인"
@@ -13815,11 +13892,14 @@
 "기획·마케팅"
 ],
 "pop": 22,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/874530",
 "born": "2026-07-01",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [
+"https://www.hnedu.co.kr/"
+],
+"more": [],
 "pt": {
 "u": "https://api.linkareer.com/attachments/874530",
 "r": 2,
@@ -13828,17 +13908,13 @@
 "last": "2027-05-10",
 "told": 1
 },
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"link": "https://www.hnedu.co.kr/customer/event.php?ptype=view&idx=9079&page=1&code=event",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {},
+"page": "",
+"moved": ""
 },
 {
 "id": "lk371937",
@@ -13847,6 +13923,16 @@
 "title": "아이스크림 중·고등학교 선생님 아이디어 공모전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-05",
+"said": 1,
+"last": "2027-02-20",
+"held": 0,
+"roll": "",
 "host": "아이스크림미디어",
 "who": [
 "직장인/일반인"
@@ -13859,6 +13945,7 @@
 "기획·마케팅"
 ],
 "pop": 4,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1016442",
 "born": "2026-12-17",
 "sig": "상",
@@ -13866,10 +13953,6 @@
 "https://i-screammedia-platform.github.io/competition/"
 ],
 "more": [],
-"link": "https://i-screammedia-platform.github.io/competition/",
-"rank": 0,
-"page": "2027-02-05",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/1016442",
 "r": 2,
@@ -13878,20 +13961,13 @@
 "last": "2027-02-05",
 "told": 1
 },
+"link": "https://i-screammedia-platform.github.io/competition/",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-02-05",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-05",
-"said": 1,
-"last": "2027-02-20",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk371642",
@@ -13899,6 +13975,17 @@
 "url": "https://linkareer.com/activity/371642",
 "title": "[더 라이트 핸즈] 2027년도 '핸즈가 쏘아올린 꿈' 대학 장학생 모집",
 "grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
 "host": "더 라이트 핸즈",
 "who": [
 "대학생"
@@ -13911,6 +13998,7 @@
 "기타"
 ],
 "pop": 16,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1014918",
 "born": "2026-12-16",
 "sig": "",
@@ -13918,10 +14006,6 @@
 "https://therighthands.or.kr/"
 ],
 "more": [],
-"link": "https://therighthands.or.kr/",
-"rank": 1,
-"page": "2027-02-05",
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1014918",
 "r": 2,
@@ -13931,27 +14015,31 @@
 "stu": "u",
 "told": 1
 },
-"pg": {},
+"link": "https://therighthands.or.kr/",
+"rank": 1,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-02-05",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk363049",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/363049",
 "title": "1등 경품이 무려 bhc 치킨 1년 이용권! ㅣ bhc 뚝닭댄스챌린지",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2026-11-30",
+"said": 0,
+"last": "2026-12-11",
+"held": 0,
+"roll": "",
 "host": "bhc",
 "who": [
 "누구나"
@@ -13964,42 +14052,43 @@
 "영상·사진"
 ],
 "pop": 10,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/983610",
+"born": "2026-11-09",
+"sig": "",
 "links": [
 "https://www.instagram.com/p/De6jL83Cd53/"
 ],
 "more": [],
-"link": "https://www.instagram.com/p/De6jL83Cd53/",
-"rank": 0,
-"born": "2026-11-09",
-"stu": "",
-"grad": 0,
-"page": "",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/983610",
 "r": 2
 },
+"link": "https://www.instagram.com/p/De6jL83Cd53/",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "2026-11-30",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2026-11-30",
-"said": 0,
-"last": "2026-12-11",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk372885",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/372885",
 "title": "[충북국제개발협력센터 ODA 공모전] 충청북도 지역자원을 활용한 '국제개발협력 아이디어 공모전'",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "만 19~34세",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-07",
+"said": 1,
+"last": "2027-02-22",
+"held": 0,
+"roll": "",
 "host": "청주대학교 산학협력단 충북국제개발협력센터",
 "who": [
 "누구나"
@@ -14012,19 +14101,15 @@
 "기획·마케팅"
 ],
 "pop": 68,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020458",
+"born": "2026-12-22",
+"sig": "상",
 "links": [
 "https://cbidcc.imweb.me/notice/?idx=177139781&bmode=view",
 "https://cbidcc.imweb.me/"
 ],
-"more": [
-"https://a.slack-edge.com/production-standard-emoji-assets/17.0/google-medium/1f4cc.png"
-],
-"link": "https://cbidcc.imweb.me/notice/?idx=177139781&bmode=view",
-"rank": 0,
-"born": "2026-12-22",
-"stu": "",
-"grad": 0,
+"more": [],
 "pt": {
 "u": "https://api.linkareer.com/attachments/1020458",
 "r": 2,
@@ -14033,28 +14118,31 @@
 "last": "2027-02-22",
 "told": 1
 },
-"pg": {},
+"link": "https://cbidcc.imweb.me/notice/?idx=177139781&bmode=view",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-02-07",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "만 19~34세",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-07",
-"said": 1,
-"last": "2027-02-22",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk367093",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/367093",
 "title": "제14회 국제 e-모빌리티 엑스포 제3회 청소년 국제 컨퍼런스(학술 대회)",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "2027-03-01",
+"held": 1,
+"roll": "",
 "host": "국제e-모빌리티엑스포조직위원회",
 "who": [
 "청소년"
@@ -14067,11 +14155,14 @@
 "글·논문"
 ],
 "pop": 2,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/997708",
 "born": "2026-11-25",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "",
+"links": [
+"https://docs.google.com/forms/d/e/1FAIpQLScxZ3jGAtdA1qTDBtAPQRRHwW5_1aXX1MP1HMjdngJoRsKU2g/viewform"
+],
+"more": [],
 "pt": {
 "u": "https://api.linkareer.com/attachments/997708",
 "r": 2,
@@ -14081,23 +14172,29 @@
 "held": 1,
 "told": 1
 },
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "2027-03-01",
-"held": 1,
-"roll": "",
-"rt": "NORMAL"
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk372074",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/372074",
 "title": "'숏~폼나는 빙판생활' 숏폼 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-09",
+"said": 1,
+"last": "2027-02-09",
+"held": 0,
+"roll": "",
 "host": "서울특별시체육회",
 "who": [
 "누구나"
@@ -14110,44 +14207,45 @@
 "영상·사진"
 ],
 "pop": 13,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1017403",
+"born": "2026-12-18",
+"sig": "",
 "links": [
 "https://seoulskate.kr/Event/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176927699&t=board"
 ],
 "more": [],
-"link": "https://seoulskate.kr/Event/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176927699&t=board",
-"rank": 0,
-"born": "2026-12-18",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1017403",
 "r": 2,
 "said": 1,
 "last": "2027-02-09"
 },
-"pg": {},
+"link": "https://seoulskate.kr/Event/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176927699&t=board",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-02-09",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-09",
-"said": 1,
-"last": "2027-02-09",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk369277",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/369277",
 "title": "2027년 울산 시사음악신문 콩쿠르 [ 피아노, 성악(동요), 관.현악 ]",
+"grad": 0,
+"stu": "",
+"only": "초등학생",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-12",
+"said": 1,
+"last": "2027-02-20",
+"held": 1,
+"roll": "",
 "host": "시사음악신문",
 "who": [
 "청소년"
@@ -14160,33 +14258,42 @@
 "기타"
 ],
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1005327",
 "born": "2026-12-04",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [
+"https://www.instagram.com/p/DgeNWuqoLf5/?gwpx=MXdpY2poeTcwenoyNA%3D%3D"
+],
+"more": [],
 "pt": {
 "u": "https://api.linkareer.com/attachments/1005327",
 "r": 2,
 "last": "2027-02-20"
 },
-"only": "초등학생",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-12",
-"said": 1,
-"last": "2027-02-20",
-"held": 1,
-"roll": "",
-"rt": "NORMAL"
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk373526",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/373526",
 "title": "[SBS A&T] 크리크루 오픈 기념 SeeU Re:Voice 창작 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-19",
+"said": 1,
+"last": "2027-03-09",
+"held": 0,
+"roll": "",
 "host": "SBS A&T",
 "who": [
 "누구나"
@@ -14201,7 +14308,10 @@
 "IT·과학"
 ],
 "pop": 6,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022832",
+"born": "2026-12-24",
+"sig": "상",
 "links": [
 "https://crecrew.kr/events/?c=5511e96bd92d",
 "https://www.sbsant.co.kr"
@@ -14209,11 +14319,6 @@
 "more": [
 "https://voxfactory.app/pricing/store/product/eae4865d-1bb9-479a-b100-2f9102e2c11f"
 ],
-"link": "https://crecrew.kr/events/?c=5511e96bd92d",
-"rank": 0,
-"born": "2026-12-24",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1022832",
 "r": 2,
@@ -14222,22 +14327,13 @@
 "last": "2027-03-09",
 "told": 1
 },
-"pg": {},
+"link": "https://crecrew.kr/events/?c=5511e96bd92d",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-02-14",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-19",
-"said": 1,
-"last": "2027-03-09",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk368664",
@@ -14245,6 +14341,17 @@
 "url": "https://linkareer.com/activity/368664",
 "title": "Scientific Figure 학생상 과학 논문 그림 공모",
 "grad": 1,
+"stu": "ug",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-15",
+"said": 1,
+"last": "2027-03-31",
+"held": 0,
+"roll": "",
 "host": "Scientific Figure",
 "who": [
 "대학생"
@@ -14257,6 +14364,7 @@
 "IT·과학"
 ],
 "pop": 21,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1003383",
 "born": "2026-12-02",
 "sig": "상",
@@ -14264,9 +14372,6 @@
 "https://scientificfigure.com/ko/awards/student"
 ],
 "more": [],
-"link": "https://scientificfigure.com/ko/awards/student",
-"rank": 0,
-"stu": "ug",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1003383",
 "r": 2,
@@ -14274,28 +14379,31 @@
 "said": 1,
 "last": "2027-02-15"
 },
-"pg": {},
+"link": "https://scientificfigure.com/ko/awards/student",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-02-15",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-15",
-"said": 1,
-"last": "2027-03-31",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk368258",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/368258",
 "title": "제22회 생활문예대상 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-15",
+"said": 1,
+"last": "2027-03-28",
+"held": 0,
+"roll": "",
 "host": "좋은생각사람들",
 "who": [
 "누구나"
@@ -14308,16 +14416,14 @@
 "글·논문"
 ],
 "pop": 232,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1002085",
+"born": "2026-12-01",
+"sig": "상",
 "links": [
 "https://www.positive.co.kr/"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"born": "2026-12-01",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1002085",
 "r": 2,
@@ -14325,26 +14431,26 @@
 "said": 1,
 "last": "2027-02-15"
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-15",
-"said": 1,
-"last": "2027-03-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk356288",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/356288",
 "title": "제2회 블루카이트 창작 글쓰기 대회",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-15",
+"said": 1,
+"last": "2027-03-15",
+"held": 0,
+"roll": "",
 "host": "블루카이트 출판사",
 "who": [
 "청소년"
@@ -14357,11 +14463,16 @@
 "글·논문"
 ],
 "pop": 14,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/959679",
 "born": "2026-10-13",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [
+"https://www.bluekitepublishing.com/ko/writing-contest"
+],
+"more": [
+"https://www.bluekitepublishing.com/"
+],
 "pt": {
 "u": "https://api.linkareer.com/attachments/959679",
 "r": 2,
@@ -14370,23 +14481,29 @@
 "last": "2027-02-15",
 "told": 1
 },
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-15",
-"said": 1,
-"last": "2027-03-15",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk371731",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/371731",
 "title": "한미클래식 영재 음악 콩쿨",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-01-26",
+"said": 1,
+"last": "2027-02-20",
+"held": 0,
+"roll": "",
 "host": "노바예술단",
 "who": [
 "누구나"
@@ -14399,17 +14516,14 @@
 "기타"
 ],
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1015345",
+"born": "2026-12-16",
+"sig": "상",
 "links": [
 "https://xn--hj2bz6flshd3nfsae0af5w.com/competition"
 ],
 "more": [],
-"link": "https://xn--hj2bz6flshd3nfsae0af5w.com/competition",
-"rank": 0,
-"born": "2026-12-16",
-"page": "2027-02-16",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1015345",
 "r": 2,
@@ -14418,27 +14532,31 @@
 "last": "2027-02-20",
 "told": 1
 },
-"pg": {},
+"link": "https://xn--hj2bz6flshd3nfsae0af5w.com/competition",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-02-16",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-01-26",
-"said": 1,
-"last": "2027-02-20",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk371586",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/371586",
 "title": "세계 어린이 미술 & 디자인 대회 (World Children Art & Design Contest)",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-17",
+"said": 1,
+"last": "2027-03-02",
+"held": 0,
+"roll": "",
 "host": "국제파인아트디자인협회",
 "who": [
 "청소년"
@@ -14451,11 +14569,12 @@
 "디자인"
 ],
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1014612",
 "born": "2026-12-16",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [],
+"more": [],
 "pt": {
 "u": "https://api.linkareer.com/attachments/1014612",
 "r": 2,
@@ -14463,23 +14582,25 @@
 "last": "2027-03-02",
 "told": 1
 },
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-17",
-"said": 1,
-"last": "2027-03-02",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk370294",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/370294",
 "title": "2027 뉴욕미래써밋 국제음악콩쿠르",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 1,
+"last": "2027-02-27",
+"held": 1,
+"roll": "",
 "host": "소리아트공연기획",
 "who": [
 "누구나"
@@ -14492,43 +14613,44 @@
 "기타"
 ],
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1009105",
+"born": "2026-12-09",
+"sig": "",
 "links": [
 "https://grounz.net/announcement/view/7213"
 ],
 "more": [],
-"link": "https://grounz.net/announcement/view/7213",
-"rank": 0,
-"born": "2026-12-09",
-"page": "",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1009105",
 "r": 2,
 "last": "2027-02-27"
 },
-"pg": {},
+"link": "https://grounz.net/announcement/view/7213",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 1,
-"last": "2027-02-27",
-"held": 1,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk364948",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/364948",
 "title": "2026 아이디어스테이션 | 11.19.~20. 원광대학교",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "2026-11-20",
+"held": 0,
+"roll": "",
 "host": "주식회사 아이디어파트너스",
 "who": [
 "누구나"
@@ -14541,35 +14663,36 @@
 "기타"
 ],
 "pop": 1,
+"rt": "ASAP",
 "poster_src": "https://api.linkareer.com/attachments/990031",
+"born": "2026-11-17",
+"sig": "",
 "links": [],
 "more": [],
-"born": "2026-11-17",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/990031",
 "r": 2,
 "last": "2026-11-20"
 },
-"pg": {},
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "2026-11-20",
-"held": 0,
-"roll": "",
-"rt": "ASAP"
+"pg": {}
 },
 {
 "id": "lk370766",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/370766",
 "title": "제4회 신인작가 출판공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-03-02",
+"said": 1,
+"last": "2027-04-28",
+"held": 0,
+"roll": "",
 "host": "주식회사 구텐베르크",
 "who": [
 "누구나"
@@ -14582,20 +14705,19 @@
 "글·논문"
 ],
 "pop": 25,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1011890",
+"born": "2026-12-11",
+"sig": "상",
 "links": [
 "https://naver.me/5GcR1laL",
 "https://www.gutenberginc.com/"
 ],
 "more": [
+"http://www.gutenberginc.com",
 "https://blog.naver.com/gutenberg_",
 "https://www.instagram.com/gutenberg.pub/"
 ],
-"link": "https://blog.naver.com/gutenberg_/224512537808",
-"rank": 0,
-"born": "2026-12-11",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1011890",
 "r": 2,
@@ -14604,28 +14726,31 @@
 "last": "2027-03-15",
 "told": 1
 },
-"pg": {},
+"link": "https://blog.naver.com/gutenberg_/224512537808",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-03-02",
-"said": 1,
-"last": "2027-04-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk371157",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/371157",
 "title": "제11회 현대키즈모터쇼",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "2027-05-28",
+"held": 0,
+"roll": "",
 "host": "현대자동차",
 "who": [
 "청소년"
@@ -14638,11 +14763,14 @@
 "디자인"
 ],
 "pop": 1,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1013079",
 "born": "2026-12-14",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [
+"https://kidsmotorshow.com/"
+],
+"more": [],
 "pt": {
 "u": "https://api.linkareer.com/attachments/1013079",
 "r": 2,
@@ -14650,23 +14778,31 @@
 "stu": "u",
 "told": 1
 },
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "2027-05-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"link": "https://kidsmotorshow.com/",
+"rank": 1,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {},
+"page": "",
+"moved": ""
 },
 {
 "id": "lk373400",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/373400",
 "title": "[충청음악제] 제1회 충청음악제 음악콩쿠르",
+"grad": 1,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-23",
+"said": 1,
+"last": "2027-02-27",
+"held": 1,
+"roll": "",
 "host": "충청음악제",
 "who": [
 "누구나"
@@ -14679,17 +14815,16 @@
 "기타"
 ],
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022450",
+"born": "2026-12-24",
+"sig": "상",
 "links": [
 "https://contest.co.kr"
 ],
-"more": [],
-"link": "https://contest.co.kr",
-"rank": 1,
-"born": "2026-12-24",
-"page": "",
-"grad": 1,
-"stu": "",
+"more": [
+"http://www.contest.co.kr"
+],
 "pt": {
 "u": "https://api.linkareer.com/attachments/1022450",
 "r": 2,
@@ -14698,27 +14833,31 @@
 "last": "2027-02-27",
 "told": 1
 },
-"pg": {},
+"link": "https://contest.co.kr",
+"rank": 1,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-23",
-"said": 1,
-"last": "2027-02-27",
-"held": 1,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk371148",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/371148",
 "title": "56회 동백대상국제음악콩쿠르",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "2027-03-01",
+"held": 0,
+"roll": "",
 "host": "(사)한국문화예술진흥회",
 "who": [
 "누구나"
@@ -14731,17 +14870,14 @@
 "기타"
 ],
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1013053",
+"born": "2026-12-14",
+"sig": "상",
 "links": [
 "https://blog.naver.com/ciwcorp/224486311376"
 ],
 "more": [],
-"link": "https://blog.naver.com/ciwcorp/224486311376",
-"rank": 0,
-"born": "2026-12-14",
-"page": "",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1013053",
 "r": 2,
@@ -14749,27 +14885,31 @@
 "last": "2027-03-01",
 "told": 1
 },
-"pg": {},
+"link": "https://blog.naver.com/ciwcorp/224486311376",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "2027-03-01",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk370578",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/370578",
 "title": "(18만원-돈의 설계자 시즌1) 웹툰 캐릭터 & 네이밍 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-25",
+"said": 0,
+"last": "2027-03-10",
+"held": 0,
+"roll": "",
 "host": "(주)스페이스피플",
 "who": [
 "누구나"
@@ -14784,7 +14924,10 @@
 "IT·과학"
 ],
 "pop": 12,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1010157",
+"born": "2026-12-10",
+"sig": "상",
 "links": [
 "http://slssp.co.kr",
 "http://www.slssp.co.kr"
@@ -14792,12 +14935,6 @@
 "more": [
 "https://slssp.co.kr/contest"
 ],
-"link": "https://slssp.co.kr/contest",
-"rank": 0,
-"born": "2026-12-10",
-"stu": "",
-"grad": 0,
-"page": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1010157",
 "r": 2,
@@ -14805,21 +14942,13 @@
 "last": "2027-03-10",
 "told": 1
 },
-"pg": {},
+"link": "https://slssp.co.kr/contest",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-25",
-"said": 0,
-"last": "2027-03-10",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk372407",
@@ -14828,6 +14957,16 @@
 "title": "(18만원-돈의 설계자 시즌1. 가칭)을 위한 웹툰 캐릭터 & 네이밍 공모전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-25",
+"said": 1,
+"last": "2027-03-10",
+"held": 0,
+"roll": "",
 "host": "(주)스페이스피플",
 "who": [
 "누구나"
@@ -14842,6 +14981,7 @@
 "IT·과학"
 ],
 "pop": 6,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1018671",
 "born": "2026-12-20",
 "sig": "상",
@@ -14850,10 +14990,6 @@
 "http://www.slssp.co.kr"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"page": "",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/1018671",
 "r": 2,
@@ -14862,19 +14998,8 @@
 "last": "2027-03-10",
 "told": 1
 },
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-25",
-"said": 1,
-"last": "2027-03-10",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk370492",
@@ -14883,6 +15008,16 @@
 "title": "[스페이스피플] 웹툰 캐릭터 & 네이밍 공모전 (18만원-돈의 설계자 시즌1)",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-25",
+"said": 1,
+"last": "2027-02-25",
+"held": 0,
+"roll": "",
 "host": "스페이스피플",
 "who": [
 "누구나"
@@ -14897,6 +15032,7 @@
 "IT·과학"
 ],
 "pop": 22,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1009793",
 "born": "2026-12-10",
 "sig": "상",
@@ -14904,10 +15040,6 @@
 "https://slssp.co.kr/contest"
 ],
 "more": [],
-"link": "https://slssp.co.kr/contest",
-"rank": 0,
-"page": "2027-02-25",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/1009793",
 "r": 2,
@@ -14916,26 +15048,31 @@
 "last": "2027-03-10",
 "told": 1
 },
+"link": "https://slssp.co.kr/contest",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-02-25",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-25",
-"said": 1,
-"last": "2027-02-25",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk369913",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/369913",
 "title": "제3회 컴투스 글로벌 게임개발 공모전 ‘컴:온’",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-25",
+"said": 1,
+"last": "2027-02-25",
+"held": 0,
+"roll": "",
 "host": "컴투스",
 "who": [
 "누구나"
@@ -14950,17 +15087,15 @@
 "IT·과학"
 ],
 "pop": 42,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019124",
+"born": "2026-12-08",
+"sig": "상",
 "links": [
 "https://contest.com2us.com/",
 "https://contest.com2us.com"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"born": "2026-12-08",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1019124",
 "r": 2,
@@ -14969,22 +15104,10 @@
 "last": "2027-02-25",
 "told": 1
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
+"pg": {},
 "page": "",
-"moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-25",
-"said": 1,
-"last": "2027-02-25",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"moved": ""
 },
 {
 "id": "lk373402",
@@ -14993,6 +15116,16 @@
 "title": "학산문화사 제4회 장르불문 웹툰 공모전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
 "host": "주식회사 학산문화사",
 "who": [
 "대학생",
@@ -15007,6 +15140,7 @@
 "IT·과학"
 ],
 "pop": 4,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022459",
 "born": "2026-12-24",
 "sig": "",
@@ -15020,24 +15154,25 @@
 "last": "2027-02-26",
 "told": 1
 },
-"pg": {},
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"pg": {}
 },
 {
 "id": "lk373093",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/373093",
 "title": "[한국그림책출판협회] 제4회 그림책 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-26",
+"said": 1,
+"last": "2027-04-20",
+"held": 0,
+"roll": "",
 "host": "한국그림책출판협회",
 "who": [
 "누구나"
@@ -15051,37 +15186,26 @@
 "글·논문"
 ],
 "pop": 47,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1021154",
+"born": "2026-12-23",
+"sig": "상",
 "links": [
 "https://www.instagram.com/p/DgY245PE7nj/",
 "https://cafe.naver.com/kpp2020"
 ],
 "more": [],
-"link": "https://www.instagram.com/p/DgY245PE7nj/",
-"rank": 0,
-"born": "2026-12-23",
-"stu": "",
-"grad": 0,
 "pt": {
 "u": "https://api.linkareer.com/attachments/1021154",
 "r": 2
 },
-"pg": {},
+"link": "https://www.instagram.com/p/DgY245PE7nj/",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-02-26",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-26",
-"said": 1,
-"last": "2027-04-20",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk372692",
@@ -15089,6 +15213,17 @@
 "url": "https://linkareer.com/activity/372692",
 "title": "2027 국제청소년환경미디어콘테스트",
 "grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-26",
+"said": 1,
+"last": "2027-02-26",
+"held": 0,
+"roll": "",
 "host": "FEE KOREA",
 "who": [
 "청소년",
@@ -15102,6 +15237,7 @@
 "영상·사진"
 ],
 "pop": 6,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019776",
 "born": "2026-12-21",
 "sig": "상",
@@ -15111,10 +15247,6 @@
 "more": [
 "http://www.fee-korea.org"
 ],
-"link": "https://fee-korea.org/yre/sub4/4_1.php",
-"rank": 0,
-"page": "2027-02-26",
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1019776",
 "r": 2,
@@ -15122,21 +15254,13 @@
 "said": 1,
 "last": "2027-02-26"
 },
-"pg": {},
+"link": "https://fee-korea.org/yre/sub4/4_1.php",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-02-26",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-26",
-"said": 1,
-"last": "2027-02-26",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk372078",
@@ -15145,6 +15269,16 @@
 "title": "2027 YRE '청소년 환경 리포터' 한국 콘테스트",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"till": "2027-02-26",
+"said": 1,
+"last": "2027-02-26",
+"held": 0,
+"roll": "",
 "host": "재단법인환경교육재단한국사무소",
 "who": [
 "누구나"
@@ -15158,6 +15292,7 @@
 "기획·마케팅"
 ],
 "pop": 18,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1017418",
 "born": "2026-12-18",
 "sig": "상",
@@ -15167,10 +15302,6 @@
 "more": [
 "http://www.fee-korea.org"
 ],
-"link": "https://fee-korea.org/yre/main/main.php",
-"rank": 0,
-"page": "",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/1017418",
 "r": 2,
@@ -15178,20 +15309,13 @@
 "said": 1,
 "last": "2027-02-26"
 },
+"link": "https://fee-korea.org/yre/main/main.php",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-26",
-"said": 1,
-"last": "2027-02-26",
-"held": 0,
-"roll": "",
-"rt": "NORMAL"
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk368648",
@@ -15523,7 +15647,7 @@
 "기획·마케팅",
 "글·논문"
 ],
-"pop": 790,
+"pop": 792,
 "poster_src": "https://api.linkareer.com/attachments/1001079",
 "born": "2026-12-01",
 "sig": "상",
@@ -19699,7 +19823,7 @@
 "field": [
 "글·논문"
 ],
-"pop": 25,
+"pop": 26,
 "sig": "상",
 "born": "2026-12-14",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=4870ee51996745d8ba955fe341c1c4a3.jpg&filegubun=poster",
@@ -20001,7 +20125,7 @@
 "field": [
 "디자인"
 ],
-"pop": 29,
+"pop": 30,
 "sig": "상",
 "born": "2026-12-18",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=39152de9305e4919b31ceedb8fc7d24f.jpg&filegubun=poster",
@@ -20266,7 +20390,7 @@
 "field": [
 "기획·마케팅"
 ],
-"pop": 193,
+"pop": 194,
 "sig": "상",
 "born": "2026-12-01",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=9b00e3dfcc8043d3840a5d93cc17936a.jpg&filegubun=poster",
@@ -20318,7 +20442,7 @@
 "field": [
 "기획·마케팅"
 ],
-"pop": 1074,
+"pop": 1075,
 "sig": "상",
 "born": "2026-12-01",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=e943152a11b74019b0799b661cf9ebff.jpg&filegubun=poster",
@@ -21287,7 +21411,7 @@
 "field": [
 "기획·마케팅"
 ],
-"pop": 35,
+"pop": 36,
 "sig": "상",
 "born": "2026-12-15",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=9b55afd9a6724ed6b4247f08f625b2ea.jpg&filegubun=poster",
@@ -21448,7 +21572,7 @@
 "field": [
 "글·논문"
 ],
-"pop": 18,
+"pop": 19,
 "sig": "상",
 "born": "2026-12-18",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=1377ea9937f8471c8ea1b42665d0168b.jpg&filegubun=poster",
@@ -22099,7 +22223,7 @@
 "field": [
 "글·논문"
 ],
-"pop": 51,
+"pop": 52,
 "sig": "상",
 "born": "2026-12-16",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=347709332bf948c89b53a7324add1a8b.jpg&filegubun=poster",
@@ -22766,7 +22890,7 @@
 "기획·마케팅",
 "IT·과학"
 ],
-"pop": 13,
+"pop": 14,
 "sig": "상",
 "born": "2026-12-20",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=25cbcfe36dba4f24ab5ed5caf5b6e7fb.png&filegubun=poster",
@@ -23984,7 +24108,7 @@
 "field": [
 "글·논문"
 ],
-"pop": 96,
+"pop": 97,
 "sig": "상",
 "born": "2026-04-16",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=5017948df62148b0ad405784a0c5141a.jpg&filegubun=poster",
@@ -24339,7 +24463,7 @@
 "field": [
 "기획·마케팅"
 ],
-"pop": 18,
+"pop": 19,
 "sig": "공상",
 "born": "2026-12-21",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=691096c65d0c41458e3893a249d4d776.jpg&filegubun=poster",
@@ -25484,7 +25608,7 @@
 "field": [
 "디자인"
 ],
-"pop": 54,
+"pop": 55,
 "sig": "상",
 "born": "2026-11-25",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=2baece101aff4f9885ac63cfc310b655.jpg&filegubun=poster",
@@ -25693,7 +25817,7 @@
 "field": [
 "영상·사진"
 ],
-"pop": 53,
+"pop": 54,
 "sig": "상",
 "born": "2026-11-13",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=7a9d816919e24f9a8425fcd9cb8061ee.png&filegubun=poster",
@@ -25987,7 +26111,7 @@
 "field": [
 "영상·사진"
 ],
-"pop": 259,
+"pop": 260,
 "sig": "상",
 "born": "2026-10-02",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=6aa30e5b987d4a9fb47eab619c267fca.jpg&filegubun=poster",
@@ -26881,7 +27005,7 @@
 "field": [
 "기획·마케팅"
 ],
-"pop": 66,
+"pop": 67,
 "sig": "상",
 "born": "2026-11-23",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=fd25b2912adb4fb9aa4fb6d8c1990514.jpg&filegubun=poster",
