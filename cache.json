@@ -699,7 +699,7 @@
 "디자인",
 "IT·과학"
 ],
-"pop": 77,
+"pop": 78,
 "poster_src": "https://api.linkareer.com/attachments/1010591",
 "born": "2026-12-11",
 "sig": "상",
@@ -910,10 +910,6 @@
 "said": 1,
 "last": "2027-01-28",
 "spans": [
-[
-"2026-12-09",
-"2026-12-29"
-],
 [
 "2026-12-09",
 "2026-12-29"
@@ -1573,8 +1569,7 @@
 "tried": "2026-12-28",
 "pg": {
 "u": "https://docs.google.com/forms/d/1vDtuKCxyxME6jXuHOmMiBU4dLRTZfWeAJ44zQP5Tzdo/viewform",
-"open": true,
-"spans": []
+"open": true
 },
 "rt": "NORMAL",
 "spans": []
@@ -2931,7 +2926,7 @@
 "field": [
 "기획·마케팅"
 ],
-"pop": 464,
+"pop": 465,
 "poster_src": "https://api.linkareer.com/attachments/1008406",
 "born": "2026-12-09",
 "sig": "공상",
@@ -2956,8 +2951,7 @@
 "u": "https://docs.google.com/forms/d/1H2bM69SiWAqEcrwGUfYUR5rCUge5iiE2X49j3bAEnto/viewform?edit_requested=true",
 "open": true,
 "last": "2027-03-06",
-"told": 1,
-"spans": []
+"told": 1
 },
 "rt": "NORMAL",
 "spans": [
@@ -3591,8 +3585,7 @@
 "tried": "2026-12-28",
 "pg": {
 "u": "https://forms.gle/FezN9gdCq6k3WgUFA",
-"open": true,
-"spans": []
+"open": true
 },
 "rt": "NORMAL",
 "spans": [
@@ -4180,7 +4173,7 @@
 "field": [
 "글·논문"
 ],
-"pop": 99,
+"pop": 100,
 "poster_src": "https://api.linkareer.com/attachments/1001140",
 "born": "2026-12-01",
 "sig": "상",
@@ -6635,8 +6628,7 @@
 "said": 1,
 "last": "2027-01-28",
 "held": 1,
-"told": 1,
-"spans": []
+"told": 1
 },
 "spans": []
 },
@@ -7798,7 +7790,7 @@
 "field": [
 "기획·마케팅"
 ],
-"pop": 1114,
+"pop": 1115,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/987495",
 "born": "2026-11-13",
@@ -11334,7 +11326,7 @@
 "field": [
 "글·논문"
 ],
-"pop": 38,
+"pop": 39,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1010644",
 "born": "2026-12-11",
@@ -14739,10 +14731,6 @@
 [
 "2026-12-07",
 "2027-01-31"
-],
-[
-"2026-12-07",
-"2027-01-31"
 ]
 ]
 },
@@ -14866,8 +14854,7 @@
 "tried": "2026-12-28",
 "pg": {
 "u": "https://form.naver.com/response/8KdmBcTRjYg",
-"open": true,
-"spans": []
+"open": true
 },
 "page": "",
 "moved": "",
@@ -15384,8 +15371,7 @@
 "tried": "2026-12-28",
 "pg": {
 "u": "https://docs.google.com/forms/d/e/1FAIpQLSeXWdordXmtpQTUeSmbDGSmTGHCoKkiEH-f3I3jjJujBcMItA/viewform",
-"open": true,
-"spans": []
+"open": true
 },
 "spans": [
 [
@@ -16560,7 +16546,7 @@
 "field": [
 "기획·마케팅"
 ],
-"pop": 68,
+"pop": 69,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020458",
 "born": "2026-12-22",
@@ -17999,6 +17985,22 @@
 "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2027-02-26"
+]
+],
+"till": "2027-02-26",
+"said": 1,
+"last": "2027-04-29",
+"held": 0,
+"roll": "",
 "host": "개똥이네 놀이터",
 "who": [
 "누구나"
@@ -18011,6 +18013,7 @@
 "글·논문"
 ],
 "pop": 20,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1003325",
 "born": "2026-12-02",
 "sig": "상",
@@ -18018,9 +18021,6 @@
 "https://blog.boribook.com/blogs/1001"
 ],
 "more": [],
-"link": "https://blog.boribook.com/blogs/1001",
-"rank": 0,
-"page": "2027-02-26",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1003325",
 "r": 2,
@@ -18035,27 +18035,13 @@
 ]
 ]
 },
-"pg": {},
+"link": "https://blog.boribook.com/blogs/1001",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-02-26",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-26",
-"said": 1,
-"last": "2027-04-29",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2026-12-01",
-"2027-02-26"
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk356284",
@@ -18063,6 +18049,23 @@
 "url": "https://linkareer.com/activity/356284",
 "title": "농업가치 확산을 위한 농심천심 대학(원)생 논문 공모전",
 "grad": 1,
+"stu": "ug",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2027-02-22",
+"2027-02-26"
+]
+],
+"till": "2027-02-26",
+"said": 1,
+"last": "2027-02-26",
+"held": 0,
+"roll": "",
 "host": "농업협동조합중앙회",
 "who": [
 "대학생"
@@ -18075,6 +18078,7 @@
 "글·논문"
 ],
 "pop": 223,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/959666",
 "born": "2026-10-13",
 "sig": "",
@@ -18082,9 +18086,6 @@
 "https://www.nonghyup.com/introduce/research/researchPaperCompetition.do"
 ],
 "more": [],
-"link": "https://www.nonghyup.com/introduce/research/researchPaperCompetition.do",
-"rank": 0,
-"stu": "ug",
 "pt": {
 "u": "https://api.linkareer.com/attachments/959666",
 "r": 2,
@@ -18098,28 +18099,13 @@
 ]
 ]
 },
-"pg": {},
+"link": "https://www.nonghyup.com/introduce/research/researchPaperCompetition.do",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
 "page": "2027-02-26",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-26",
-"said": 1,
-"last": "2027-02-26",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2027-02-22",
-"2027-02-26"
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk372800",
@@ -18128,6 +18114,22 @@
 "title": "[황금가지] 제10회 ZA 문학 공모전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2027-01-01",
+"2027-02-28"
+]
+],
+"till": "2027-02-28",
+"said": 1,
+"last": "2027-04-28",
+"held": 0,
+"roll": "",
 "host": "황금가지",
 "who": [
 "누구나"
@@ -18140,6 +18142,7 @@
 "글·논문"
 ],
 "pop": 29,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020101",
 "born": "2026-12-22",
 "sig": "상",
@@ -18148,9 +18151,6 @@
 "https://britg.kr"
 ],
 "more": [],
-"link": "https://britg.kr/award/za10/",
-"rank": 0,
-"page": "2027-02-28",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1020101",
 "r": 2,
@@ -18164,27 +18164,13 @@
 ]
 ]
 },
-"pg": {},
+"link": "https://britg.kr/award/za10/",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-02-28",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-28",
-"said": 1,
-"last": "2027-04-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2027-01-01",
-"2027-02-28"
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk371151",
@@ -18193,6 +18179,22 @@
 "title": "키위 제1회 웹소설 공모전 「당신의 이야기를 연재하세요」",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-12-02",
+"2027-02-28"
+]
+],
+"till": "2027-02-28",
+"said": 1,
+"last": "2027-03-15",
+"held": 0,
+"roll": "",
 "host": "키위웹툰",
 "who": [
 "누구나"
@@ -18205,6 +18207,7 @@
 "글·논문"
 ],
 "pop": 37,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1013062",
 "born": "2026-12-14",
 "sig": "공상",
@@ -18212,9 +18215,6 @@
 "https://kiwiwebtoon.com/notices/ab538cec-81ae-413d-95f1-1937a05982ab"
 ],
 "more": [],
-"link": "https://kiwiwebtoon.com/notices/ab538cec-81ae-413d-95f1-1937a05982ab",
-"rank": 0,
-"page": "2027-02-28",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1013062",
 "r": 2,
@@ -18228,27 +18228,13 @@
 ]
 ]
 },
-"pg": {},
+"link": "https://kiwiwebtoon.com/notices/ab538cec-81ae-413d-95f1-1937a05982ab",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-02-28",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-28",
-"said": 1,
-"last": "2027-03-15",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2026-12-02",
-"2027-02-28"
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk371009",
@@ -18257,6 +18243,22 @@
 "title": "[진도군] 2027년 제47회 진도신비의바닷길축제 AI 창작 노래 영상 공모전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-12-09",
+"2027-02-28"
+]
+],
+"till": "2027-02-28",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "",
 "host": "진도군",
 "who": [
 "누구나"
@@ -18269,6 +18271,7 @@
 "영상·사진"
 ],
 "pop": 19,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012399",
 "born": "2026-12-14",
 "sig": "상",
@@ -18276,9 +18279,6 @@
 "https://www.jindo.go.kr"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"page": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1012399",
 "r": 2,
@@ -18296,27 +18296,10 @@
 ]
 ]
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-28",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2026-12-09",
-"2027-02-28"
-]
-]
+"pg": {},
+"page": "",
+"moved": ""
 },
 {
 "id": "lk368161",
@@ -18325,6 +18308,22 @@
 "title": "[레드버튼] 2027 제1차 레드버튼 오리지널 보드게임 공모전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2027-01-01",
+"2027-02-28"
+]
+],
+"till": "2027-02-28",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "",
 "host": "레드버튼",
 "who": [
 "누구나"
@@ -18337,6 +18336,7 @@
 "기획·마케팅"
 ],
 "pop": 107,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1001741",
 "born": "2026-12-01",
 "sig": "상",
@@ -18344,9 +18344,6 @@
 "https://redbutton.co.kr/contact/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?mod=document&pageid=1&uid=174"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"page": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1001741",
 "r": 2,
@@ -18359,26 +18356,8 @@
 ]
 ]
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-28",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2027-01-01",
-"2027-02-28"
-]
-]
+"pg": {}
 },
 {
 "id": "lk367983",
@@ -18386,6 +18365,27 @@
 "url": "https://linkareer.com/activity/367983",
 "title": "2027 제17회 DB보험금융공모전(IFC) 공모요강",
 "grad": 1,
+"stu": "ug",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2027-02-28"
+],
+[
+"2027-02-01",
+"2027-02-28"
+]
+],
+"till": "2027-02-28",
+"said": 1,
+"last": "2027-05-14",
+"held": 1,
+"roll": "",
 "host": "DB김준기문화재단",
 "who": [
 "대학생"
@@ -18399,6 +18399,7 @@
 "글·논문"
 ],
 "pop": 792,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1001079",
 "born": "2026-12-01",
 "sig": "상",
@@ -18409,10 +18410,6 @@
 "https://www.dbifc.co.kr",
 "https://pf.kakao.com/_DcxexgG"
 ],
-"link": "",
-"rank": 9,
-"page": "",
-"stu": "ug",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1001079",
 "r": 2,
@@ -18421,31 +18418,10 @@
 "told": 1,
 "spans": []
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-28",
-"said": 1,
-"last": "2027-05-14",
-"held": 1,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2026-12-01",
-"2027-02-28"
-],
-[
-"2027-02-01",
-"2027-02-28"
-]
-]
+"pg": {},
+"page": "",
+"moved": ""
 },
 {
 "id": "lk368013",
@@ -18454,6 +18430,22 @@
 "title": "제8회 뉴스읽기 뉴스일기 공모전 뉴스일기장 배포",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-08-03",
+""
+]
+],
+"till": "",
+"said": 0,
+"last": "2027-03-28",
+"held": 0,
+"roll": "",
 "host": "한국언론진흥재단",
 "who": [
 "누구나"
@@ -18466,6 +18458,7 @@
 "글·논문"
 ],
 "pop": 46,
+"rt": "ALWAYS",
 "poster_src": "https://api.linkareer.com/attachments/1001184",
 "born": "2026-12-01",
 "sig": "상",
@@ -18475,9 +18468,6 @@
 "more": [
 "http://www.뉴스읽기뉴스일기.org"
 ],
-"link": "",
-"rank": 9,
-"page": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1001184",
 "r": 2,
@@ -18490,26 +18480,8 @@
 ]
 ]
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "2027-03-28",
-"held": 0,
-"roll": "",
-"rt": "ALWAYS",
-"spans": [
-[
-"2026-08-03",
-""
-]
-]
+"pg": {}
 },
 {
 "id": "lk358118",
@@ -18517,6 +18489,18 @@
 "url": "https://linkareer.com/activity/358118",
 "title": "[알파사이츠]Asia Case Competition",
 "grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [],
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
 "host": "알파사이츠 유한회사",
 "who": [
 "대학생"
@@ -18529,6 +18513,7 @@
 "기획·마케팅"
 ],
 "pop": 24,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/966184",
 "born": "2026-10-20",
 "sig": "",
@@ -18537,10 +18522,6 @@
 "https://www.alphasights.com/ko/"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"page": "",
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/966184",
 "r": 2,
@@ -18549,21 +18530,8 @@
 "last": "2027-03-01",
 "spans": []
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": []
+"pg": {}
 },
 {
 "id": "lk373447",
@@ -18572,6 +18540,17 @@
 "title": "2027 제2회 KCO 신진 작곡 공모전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [],
+"till": "2027-03-02",
+"said": 1,
+"last": "2027-03-28",
+"held": 0,
+"roll": "",
 "host": "코리안챔버오케스트라",
 "who": [
 "누구나"
@@ -18584,6 +18563,7 @@
 "기타"
 ],
 "pop": 3,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022576",
 "born": "2026-12-24",
 "sig": "상",
@@ -18595,9 +18575,6 @@
 "https://docs.google.com/document/d/1EhMCfeyHq6l2Vkz55ksohNkvvImADbdTA2yt5YeWm7g/edit?tab=t.0",
 "https://m.blog.naver.com/onstage21_/224502643571"
 ],
-"link": "https://blog.naver.com/onstage21_/224502643571",
-"rank": 0,
-"page": "2027-03-02",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1022576",
 "r": 2,
@@ -18607,35 +18584,43 @@
 "told": 1,
 "spans": []
 },
+"link": "https://blog.naver.com/onstage21_/224502643571",
+"rank": 0,
+"lr": 2,
+"page": "2027-03-02",
+"moved": "",
+"tried": "2026-12-28",
 "pg": {
 "u": "https://forms.gle/1ypXuCG5t8WCVpaK7",
 "open": true,
 "till": "2027-03-02",
 "said": 1,
-"last": "2027-03-28",
-"spans": []
-},
-"lr": 2,
-"tried": "2026-12-28",
-"moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-03-02",
-"said": 1,
-"last": "2027-03-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": []
+"last": "2027-03-28"
+}
 },
 {
 "id": "lk372522",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/372522",
 "title": "제3회 화성시 영아티스트 콩쿠르 참가자 모집",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-12-12",
+"2027-03-07"
+]
+],
+"till": "2027-03-07",
+"said": 1,
+"last": "2027-03-13",
+"held": 1,
+"roll": "",
 "host": "(사)도이치음악협회",
 "who": [
 "누구나"
@@ -18648,17 +18633,14 @@
 "기타"
 ],
 "pop": 1,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019149",
+"born": "2026-12-21",
+"sig": "상",
 "links": [
 "https://www.deutschmv.com"
 ],
 "more": [],
-"link": "https://www.deutschmv.com/복제-도이치음협콩쿠르-2",
-"rank": 0,
-"born": "2026-12-21",
-"page": "2027-03-07",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1019149",
 "r": 2,
@@ -18668,33 +18650,32 @@
 "told": 1,
 "spans": []
 },
-"pg": {},
+"link": "https://www.deutschmv.com/복제-도이치음협콩쿠르-2",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-03-07",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-03-07",
-"said": 1,
-"last": "2027-03-13",
-"held": 1,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2026-12-12",
-"2027-03-07"
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk370818",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/370818",
 "title": "ZNOMUSIC 레이블 싱어송라이터 모집",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [],
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "s",
 "host": "ZNOMUSIC",
 "who": [
 "대학생",
@@ -18708,17 +18689,14 @@
 "기타"
 ],
 "pop": 2,
+"rt": "ALWAYS",
 "poster_src": "https://api.linkareer.com/attachments/1011212",
+"born": "2026-12-11",
+"sig": "",
 "links": [
 "https://www.instagram.com/p/DgKFeFeRYM6/"
 ],
 "more": [],
-"link": "https://www.instagram.com/p/DgKFeFeRYM6/",
-"rank": 0,
-"born": "2026-12-11",
-"page": "",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1011212",
 "r": 2,
@@ -18726,22 +18704,13 @@
 "told": 1,
 "spans": []
 },
-"pg": {},
+"link": "https://www.instagram.com/p/DgKFeFeRYM6/",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "",
-"held": 0,
-"roll": "s",
-"rt": "ALWAYS",
-"spans": []
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk368896",
@@ -18750,6 +18719,22 @@
 "title": "2027 5·18문학상 신인상 작품 공모",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2027-03-02",
+"2027-03-11"
+]
+],
+"till": "2027-03-11",
+"said": 1,
+"last": "2027-03-11",
+"held": 0,
+"roll": "",
 "host": "5‧18기념재단",
 "who": [
 "누구나"
@@ -18762,6 +18747,7 @@
 "글·논문"
 ],
 "pop": 38,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1004089",
 "born": "2026-12-03",
 "sig": "상",
@@ -18769,9 +18755,6 @@
 "https://518.org/base/board/read?boardManagementNo=1&boardNo=48460&menuLevel=2&menuNo=9"
 ],
 "more": [],
-"link": "https://518.org/base/board/read?boardManagementNo=1&boardNo=48460&menuLevel=2&menuNo=9",
-"rank": 0,
-"page": "2027-03-11",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1004089",
 "r": 2,
@@ -18790,33 +18773,37 @@
 ]
 ]
 },
-"pg": {},
+"link": "https://518.org/base/board/read?boardManagementNo=1&boardNo=48460&menuLevel=2&menuNo=9",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-03-11",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-03-11",
-"said": 1,
-"last": "2027-03-11",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2027-03-02",
-"2027-03-11"
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk370825",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/370825",
 "title": "제3회 디오오케스트라 영아티스트 콩쿠르",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-12-09",
+"2027-03-16"
+]
+],
+"till": "2027-03-16",
+"said": 1,
+"last": "2027-05-15",
+"held": 1,
+"roll": "",
 "host": "사단법인 디오오케스트라",
 "who": [
 "누구나"
@@ -18829,17 +18816,14 @@
 "기타"
 ],
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1011234",
+"born": "2026-12-11",
+"sig": "상",
 "links": [
 "https://dioorchestra15444.imweb.me/44/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176890044&t=board"
 ],
 "more": [],
-"link": "https://dioorchestra15444.imweb.me/44/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176890044&t=board",
-"rank": 0,
-"born": "2026-12-11",
-"page": "",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1011234",
 "r": 2,
@@ -18852,27 +18836,13 @@
 ]
 ]
 },
-"pg": {},
+"link": "https://dioorchestra15444.imweb.me/44/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176890044&t=board",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-03-16",
-"said": 1,
-"last": "2027-05-15",
-"held": 1,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2026-12-09",
-"2027-03-16"
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk371612",
@@ -18880,6 +18850,18 @@
 "url": "https://linkareer.com/activity/371612",
 "title": "제11회 청소년 국제 학술논문대회 (IJAC)",
 "grad": -1,
+"stu": "u",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [],
+"till": "2027-03-20",
+"said": 1,
+"last": "2027-05-08",
+"held": 0,
+"roll": "",
 "host": "(사)사람과세계경영학회",
 "who": [
 "청소년",
@@ -18894,6 +18876,7 @@
 "IT·과학"
 ],
 "pop": 73,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1014746",
 "born": "2026-12-16",
 "sig": "상",
@@ -18902,10 +18885,6 @@
 "https://www.pngba.org/"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"page": "",
-"stu": "u",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1014746",
 "r": 2,
@@ -18913,21 +18892,8 @@
 "told": 1,
 "spans": []
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-03-20",
-"said": 1,
-"last": "2027-05-08",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": []
+"pg": {}
 },
 {
 "id": "lk371142",
@@ -18935,6 +18901,18 @@
 "url": "https://linkareer.com/activity/371142",
 "title": "제11회 청소년 국제 학술논문대회 (11th IJAC)",
 "grad": -1,
+"stu": "u",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [],
+"till": "2027-04-10",
+"said": 0,
+"last": "2027-05-08",
+"held": 0,
+"roll": "",
 "host": "(사)사람과세계경영학회(P&GBA)",
 "who": [
 "청소년",
@@ -18948,6 +18926,7 @@
 "글·논문"
 ],
 "pop": 25,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1013035",
 "born": "2026-12-14",
 "sig": "상",
@@ -18955,11 +18934,6 @@
 "https://ijac.pngba.org/"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"page": "",
-"pg": {},
-"stu": "u",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1013035",
 "r": 2,
@@ -18967,26 +18941,32 @@
 "told": 1,
 "spans": []
 },
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-04-10",
-"said": 0,
-"last": "2027-05-08",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": []
+"pg": {}
 },
 {
 "id": "lk371732",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/371732",
 "title": "2027 제1회 대한민국 국제 성악 콩쿠르",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-11-15",
+"2027-03-25"
+]
+],
+"till": "",
+"said": 1,
+"last": "2027-04-10",
+"held": 0,
+"roll": "",
 "host": "(사)뉴서울오페라단",
 "who": [
 "누구나"
@@ -18999,17 +18979,14 @@
 "기타"
 ],
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1015349",
+"born": "2026-12-16",
+"sig": "상",
 "links": [
 "https://www.nsopera.com/contest"
 ],
 "more": [],
-"link": "https://www.nsopera.com/contest",
-"rank": 0,
-"born": "2026-12-16",
-"page": "2027-03-25",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1015349",
 "r": 2,
@@ -19023,27 +19000,13 @@
 ]
 ]
 },
-"pg": {},
+"link": "https://www.nsopera.com/contest",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-03-25",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 1,
-"last": "2027-04-10",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2026-11-15",
-"2027-03-25"
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk372841",
@@ -19052,6 +19015,22 @@
 "title": "학산문화사 제4회 장르불문 웹툰 공모전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-12-28",
+"2027-02-26"
+]
+],
+"till": "2027-02-26",
+"said": 0,
+"last": "2027-02-26",
+"held": 0,
+"roll": "",
 "host": "학산문화사",
 "who": [
 "누구나"
@@ -19065,6 +19044,7 @@
 "IT·과학"
 ],
 "pop": 15,
+"rt": "ASAP",
 "poster_src": "https://api.linkareer.com/attachments/1020233",
 "born": "2026-12-22",
 "sig": "",
@@ -19072,42 +19052,43 @@
 "https://www.instagram.com/p/DhMkdyxHQBJ/"
 ],
 "more": [],
-"link": "https://www.instagram.com/p/DhMkdyxHQBJ/",
-"rank": 0,
-"page": "",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/1020233",
 "r": 2,
 "last": "2026-12-28",
 "spans": []
 },
+"link": "https://www.instagram.com/p/DhMkdyxHQBJ/",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-02-26",
-"said": 0,
-"last": "2027-02-26",
-"held": 0,
-"roll": "",
-"rt": "ASAP",
-"spans": [
-[
-"2026-12-28",
-"2027-02-26"
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk361494",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/361494",
 "title": "2027 제주 국제무용콩쿠르 지역 예선전",
+"grad": -1,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2027-01-02",
+"2027-03-28"
+]
+],
+"till": "2027-03-28",
+"said": 1,
+"last": "2027-04-11",
+"held": 0,
+"roll": "",
 "host": "제주국제무용제 조직위원회",
 "who": [
 "누구나"
@@ -19120,44 +19101,27 @@
 "기타"
 ],
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/978360",
+"born": "2026-11-02",
+"sig": "공상",
 "links": [
 "https://www.esangdance.net/B06/1615"
 ],
 "more": [],
-"link": "https://www.esangdance.net/B06/1615",
-"rank": 0,
-"born": "2026-11-02",
-"page": "",
-"grad": -1,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/978360",
 "r": 2,
 "last": "2027-04-11",
 "spans": []
 },
-"pg": {},
+"link": "https://www.esangdance.net/B06/1615",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-03-28",
-"said": 1,
-"last": "2027-04-11",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2027-01-02",
-"2027-03-28"
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk370821",
@@ -19166,6 +19130,22 @@
 "title": "슈퍼스타K : 새로운 기적을 노래하라 공개 모집",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2027-03-31"
+]
+],
+"till": "2027-03-31",
+"said": 1,
+"last": "2027-03-31",
+"held": 0,
+"roll": "",
 "host": "Mnet(CJ ENM)",
 "who": [
 "누구나"
@@ -19178,6 +19158,7 @@
 "기타"
 ],
 "pop": 7,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1011222",
 "born": "2026-12-11",
 "sig": "상",
@@ -19185,34 +19166,13 @@
 "https://mnetplus.world/event/ko/superstark"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"page": "",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/1011222",
 "r": 2,
 "spans": []
 },
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-03-31",
-"said": 1,
-"last": "2027-03-31",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2026-12-01",
-"2027-03-31"
-]
-]
+"pg": {}
 },
 {
 "id": "lk370199",
@@ -19221,6 +19181,22 @@
 "title": "제 8회 상하사진전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2027-03-31"
+]
+],
+"till": "2027-03-31",
+"said": 1,
+"last": "2027-04-28",
+"held": 0,
+"roll": "",
 "host": "상하농원",
 "who": [
 "누구나"
@@ -19233,6 +19209,7 @@
 "영상·사진"
 ],
 "pop": 13,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1008750",
 "born": "2026-12-09",
 "sig": "상",
@@ -19240,9 +19217,6 @@
 "https://www.sanghafarm.co.kr/brand/bbs/news/view.jsp?seq=513"
 ],
 "more": [],
-"link": "https://www.sanghafarm.co.kr/brand/bbs/news/view.jsp?seq=513",
-"rank": 0,
-"page": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1008750",
 "r": 2,
@@ -19255,27 +19229,13 @@
 ]
 ]
 },
-"pg": {},
+"link": "https://www.sanghafarm.co.kr/brand/bbs/news/view.jsp?seq=513",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-03-31",
-"said": 1,
-"last": "2027-04-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2026-12-01",
-"2027-03-31"
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk367826",
@@ -19284,6 +19244,22 @@
 "title": "제2회 그린스테이지 희곡 공모전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2027-03-02",
+"2027-03-31"
+]
+],
+"till": "2027-03-31",
+"said": 1,
+"last": "2027-07-25",
+"held": 0,
+"roll": "",
 "host": "서강대학교 커뮤니케이션센터",
 "who": [
 "누구나"
@@ -19296,6 +19272,7 @@
 "글·논문"
 ],
 "pop": 16,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1014688",
 "born": "2026-11-30",
 "sig": "상",
@@ -19304,9 +19281,6 @@
 "http://tv.sogang.ac.kr",
 "http://narshasf.kr"
 ],
-"link": "",
-"rank": 9,
-"page": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1014688",
 "r": 2,
@@ -19316,26 +19290,8 @@
 "told": 1,
 "spans": []
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-03-31",
-"said": 1,
-"last": "2027-07-25",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2027-03-02",
-"2027-03-31"
-]
-]
+"pg": {}
 },
 {
 "id": "lk362663",
@@ -19344,6 +19300,22 @@
 "title": "2027 창비 청소년 문학상 공모",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2027-01-04",
+""
+]
+],
+"till": "",
+"said": 1,
+"last": "2027-06-11",
+"held": 0,
+"roll": "",
 "host": "창비",
 "who": [
 "누구나"
@@ -19356,6 +19328,7 @@
 "글·논문"
 ],
 "pop": 134,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/982085",
 "born": "2026-11-06",
 "sig": "상",
@@ -19363,9 +19336,6 @@
 "https://www.changbi.com/contest?type=2"
 ],
 "more": [],
-"link": "https://www.changbi.com/contest?type=2",
-"rank": 0,
-"page": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/982085",
 "r": 2,
@@ -19377,27 +19347,13 @@
 ]
 ]
 },
-"pg": {},
+"link": "https://www.changbi.com/contest?type=2",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 1,
-"last": "2027-06-11",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2027-01-04",
-""
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk354558",
@@ -19405,6 +19361,18 @@
 "url": "https://linkareer.com/activity/354558",
 "title": "제 6회 한미협회&포니정재단 주최 대학생 에세이 공모전",
 "grad": 1,
+"stu": "ug",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [],
+"till": "2027-03-31",
+"said": 1,
+"last": "2027-07-28",
+"held": 0,
+"roll": "",
 "host": "한미협회",
 "who": [
 "대학생"
@@ -19417,6 +19385,7 @@
 "글·논문"
 ],
 "pop": 163,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/953499",
 "born": "2026-10-02",
 "sig": "상",
@@ -19424,10 +19393,6 @@
 "http://www.koramas.or.kr/kor/"
 ],
 "more": [],
-"link": "http://www.koramas.or.kr/kor/",
-"rank": 1,
-"page": "",
-"stu": "ug",
 "pt": {
 "u": "https://api.linkareer.com/attachments/953499",
 "r": 2,
@@ -19438,28 +19403,37 @@
 "told": 1,
 "spans": []
 },
-"pg": {},
+"link": "http://www.koramas.or.kr/kor/",
+"rank": 1,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-03-31",
-"said": 1,
-"last": "2027-07-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": []
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk372690",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/372690",
 "title": "2027 고래마라톤",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-12-21",
+""
+]
+],
+"till": "",
+"said": 0,
+"last": "2027-04-11",
+"held": 1,
+"roll": "",
 "host": "울산광역시 남구육상연맹",
 "who": [
 "누구나"
@@ -19472,17 +19446,14 @@
 "기타"
 ],
 "pop": 1,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019768",
+"born": "2026-12-21",
+"sig": "상",
 "links": [
 "https://gorae-2027-load-check.poisedname32.chatgpt.site/"
 ],
 "more": [],
-"link": "https://gorae-2027-load-check.poisedname32.chatgpt.site/",
-"rank": 1,
-"born": "2026-12-21",
-"page": "",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1019768",
 "r": 2,
@@ -19495,33 +19466,32 @@
 ]
 ]
 },
-"pg": {},
+"link": "https://gorae-2027-load-check.poisedname32.chatgpt.site/",
+"rank": 1,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "2027-04-11",
-"held": 1,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2026-12-21",
-""
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk371150",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/371150",
 "title": "2027 Seoul Classic Piano Competition (서울 클래식 피아노 콩쿠르)",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [],
+"till": "2027-04-12",
+"said": 1,
+"last": "2028-09-28",
+"held": 0,
+"roll": "",
 "host": "CMDI Events LLC",
 "who": [
 "누구나"
@@ -19534,17 +19504,14 @@
 "기타"
 ],
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1013059",
+"born": "2026-12-14",
+"sig": "상",
 "links": [
 "https://seoul.classicpiano.eu/"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"born": "2026-12-14",
-"page": "",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1013059",
 "r": 2,
@@ -19553,28 +19520,29 @@
 "last": "2027-07-30",
 "spans": []
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"moved": "2026-12-15",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-04-12",
-"said": 1,
-"last": "2028-09-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": []
+"pg": {},
+"page": "",
+"moved": "2026-12-15"
 },
 {
 "id": "lk373307",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/373307",
 "title": "2027 아산 이봉주 희망나눔 마라톤",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [],
+"till": "",
+"said": 0,
+"last": "2027-05-16",
+"held": 1,
+"roll": "",
 "host": "주식회사 오소컴퍼니",
 "who": [
 "누구나"
@@ -19587,17 +19555,14 @@
 "기타"
 ],
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022140",
+"born": "2026-12-23",
+"sig": "",
 "links": [
 "https://sunmoonrun2027.imweb.me/?race=overview"
 ],
 "more": [],
-"link": "https://sunmoonrun2027.imweb.me/?race=overview",
-"rank": 0,
-"born": "2026-12-23",
-"page": "",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1022140",
 "r": 2,
@@ -19605,22 +19570,13 @@
 "held": 1,
 "spans": []
 },
-"pg": {},
+"link": "https://sunmoonrun2027.imweb.me/?race=overview",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "2027-05-16",
-"held": 1,
-"roll": "",
-"rt": "NORMAL",
-"spans": []
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk369393",
@@ -19629,6 +19585,22 @@
 "title": "제03회 문예지 시울 원고 공모전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2027-01-01",
+"2027-04-30"
+]
+],
+"till": "2027-04-30",
+"said": 1,
+"last": "2027-05-21",
+"held": 0,
+"roll": "",
 "host": "문화출판 더하다",
 "who": [
 "누구나"
@@ -19641,6 +19613,7 @@
 "글·논문"
 ],
 "pop": 19,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1005903",
 "born": "2026-12-07",
 "sig": "",
@@ -19655,24 +19628,7 @@
 "told": 1,
 "spans": []
 },
-"pg": {},
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-04-30",
-"said": 1,
-"last": "2027-05-21",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2027-01-01",
-"2027-04-30"
-]
-]
+"pg": {}
 },
 {
 "id": "lk362567",
@@ -19681,6 +19637,22 @@
 "title": "제11회 디멘시아문학상 공모전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-11-02",
+"2027-04-30"
+]
+],
+"till": "2027-04-30",
+"said": 1,
+"last": "2027-04-30",
+"held": 0,
+"roll": "",
 "host": "디멘시아북스",
 "who": [
 "누구나"
@@ -19693,6 +19665,7 @@
 "글·논문"
 ],
 "pop": 37,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/981765",
 "born": "2026-11-06",
 "sig": "상",
@@ -19700,9 +19673,6 @@
 "https://www.dementianews.co.kr/news/articleView.html?idxno=11252"
 ],
 "more": [],
-"link": "https://www.dementianews.co.kr/news/articleView.html?idxno=11252",
-"rank": 0,
-"page": "2027-04-30",
 "pt": {
 "u": "https://api.linkareer.com/attachments/981765",
 "r": 2,
@@ -19716,27 +19686,13 @@
 ]
 ]
 },
-"pg": {},
+"link": "https://www.dementianews.co.kr/news/articleView.html?idxno=11252",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-04-30",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-04-30",
-"said": 1,
-"last": "2027-04-30",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2026-11-02",
-"2027-04-30"
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk362553",
@@ -19745,6 +19701,22 @@
 "title": "제11회 디멘시아문학상 공모전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-11-02",
+"2027-04-30"
+]
+],
+"till": "2027-04-30",
+"said": 1,
+"last": "2027-04-30",
+"held": 0,
+"roll": "",
 "host": "디멘시아북스/디멘시아뉴스",
 "who": [
 "누구나"
@@ -19757,6 +19729,7 @@
 "글·논문"
 ],
 "pop": 13,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/981724",
 "born": "2026-11-05",
 "sig": "상",
@@ -19764,10 +19737,6 @@
 "https://www.dementianews.co.kr/news/articleView.html?idxno=11252"
 ],
 "more": [],
-"link": "https://www.dementianews.co.kr/news/articleView.html?idxno=11252",
-"rank": 0,
-"page": "2027-04-30",
-"pg": {},
 "pt": {
 "u": "https://api.linkareer.com/attachments/981724",
 "r": 2,
@@ -19781,26 +19750,13 @@
 ]
 ]
 },
+"link": "https://www.dementianews.co.kr/news/articleView.html?idxno=11252",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-04-30",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-04-30",
-"said": 1,
-"last": "2027-04-30",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2026-11-02",
-"2027-04-30"
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk362185",
@@ -19809,6 +19765,17 @@
 "title": "GoodNovel 제2회 대형 웹소설 공모전｜WRITE YOUR WORLD",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [],
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
 "host": "GoodNovel (굿노벨)",
 "who": [
 "누구나"
@@ -19821,6 +19788,7 @@
 "글·논문"
 ],
 "pop": 42,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/980625",
 "born": "2026-11-04",
 "sig": "공상",
@@ -19828,9 +19796,6 @@
 "https://www.goodnovel.com/contests/write-your-world"
 ],
 "more": [],
-"link": "https://www.goodnovel.com/contests/write-your-world",
-"rank": 0,
-"page": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/980625",
 "r": 2,
@@ -19844,22 +19809,13 @@
 ]
 ]
 },
-"pg": {},
+"link": "https://www.goodnovel.com/contests/write-your-world",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": []
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk338666",
@@ -19868,6 +19824,26 @@
 "title": "2027 청주국제공예공모전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2027-03-26",
+"2027-05-05"
+],
+[
+"2027-06-22",
+"2027-07-19"
+]
+],
+"till": "2027-07-19",
+"said": 0,
+"last": "2027-11-28",
+"held": 0,
+"roll": "",
 "host": "청주공예비엔날레조직위원회",
 "who": [
 "누구나"
@@ -19880,6 +19856,7 @@
 "디자인"
 ],
 "pop": 35,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/897560",
 "born": "2026-07-28",
 "sig": "상",
@@ -19887,29 +19864,27 @@
 "https://www.okcj.org/"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"page": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/897560",
 "r": 2,
 "last": "2027-10-31",
 "spans": []
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
+"pg": {}
+},
+{
+"id": "lk338658",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/338658",
+"title": "[청주공예비엔날레] 2027 청주국제공예공모전",
+"grad": 0,
+"stu": "",
 "only": "",
 "told": 1,
 "lim": "",
 "rule": 2,
-"read": "2026-12-27",
-"till": "2027-07-19",
-"said": 0,
-"last": "2027-11-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
+"read": "2026-12-28",
 "spans": [
 [
 "2027-03-26",
@@ -19919,13 +19894,12 @@
 "2027-06-22",
 "2027-07-19"
 ]
-]
-},
-{
-"id": "lk338658",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/338658",
-"title": "[청주공예비엔날레] 2027 청주국제공예공모전",
+],
+"till": "2027-07-19",
+"said": 0,
+"last": "2027-11-28",
+"held": 0,
+"roll": "",
 "host": "청주공예비엔날레 조직위원회",
 "who": [
 "대학생",
@@ -19939,38 +19913,25 @@
 "디자인"
 ],
 "pop": 16,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/897534",
 "born": "2026-07-28",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [
+"https://www.okcj.org/"
+],
+"more": [],
 "pt": {
 "u": "https://api.linkareer.com/attachments/897534",
 "r": 2,
 "last": "2027-10-31",
 "spans": []
 },
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-07-19",
-"said": 0,
-"last": "2027-11-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2027-03-26",
-"2027-05-05"
-],
-[
-"2027-06-22",
-"2027-07-19"
-]
-]
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk373173",
@@ -19979,6 +19940,22 @@
 "title": "[길벗어린이] 제3회 길벗어린이 민들레그림책상 공모전",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2027-05-31"
+]
+],
+"till": "2027-05-31",
+"said": 1,
+"last": "2027-08-18",
+"held": 0,
+"roll": "",
 "host": "길벗어린이",
 "who": [
 "누구나"
@@ -19991,7 +19968,8 @@
 "디자인",
 "글·논문"
 ],
-"pop": 20,
+"pop": 21,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1021669",
 "born": "2026-12-23",
 "sig": "상",
@@ -20000,9 +19978,6 @@
 "https://www.gilbutkid.co.kr"
 ],
 "more": [],
-"link": "https://www.gilbutkid.co.kr/51/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176128180&t=board",
-"rank": 0,
-"page": "2027-05-31",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1021669",
 "r": 2,
@@ -20015,27 +19990,13 @@
 ]
 ]
 },
-"pg": {},
+"link": "https://www.gilbutkid.co.kr/51/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176128180&t=board",
+"rank": 0,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "2027-05-31",
 "moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-05-31",
-"said": 1,
-"last": "2027-08-18",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2026-12-01",
-"2027-05-31"
-]
-]
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk362700",
@@ -20044,6 +20005,22 @@
 "title": "[자갈치문학상운영위원회] 제1회 자갈치문학상 공모",
 "grad": 0,
 "stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2027-04-01",
+"2027-05-31"
+]
+],
+"till": "2027-05-31",
+"said": 1,
+"last": "2027-07-28",
+"held": 0,
+"roll": "",
 "host": "자갈치문학상운영위원회",
 "who": [
 "누구나"
@@ -20056,6 +20033,7 @@
 "글·논문"
 ],
 "pop": 35,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/982221",
 "born": "2026-11-06",
 "sig": "상",
@@ -20063,9 +20041,6 @@
 "https://blog.naver.com/jagalchi-lit/224303588513"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"page": "2027-05-31",
 "pt": {
 "u": "https://api.linkareer.com/attachments/982221",
 "r": 2,
@@ -20079,33 +20054,29 @@
 ]
 ]
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"moved": "",
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-05-31",
-"said": 1,
-"last": "2027-07-28",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2027-04-01",
-"2027-05-31"
-]
-]
+"pg": {},
+"page": "2027-05-31",
+"moved": ""
 },
 {
 "id": "lk359794",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/359794",
 "title": "2026-2027 서울영아티스트 전국 음악콩쿠르",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [],
+"till": "",
+"said": 0,
+"last": "2027-06-26",
+"held": 1,
+"roll": "",
 "host": "서울영아티스트협회",
 "who": [
 "누구나"
@@ -20118,47 +20089,48 @@
 "기타"
 ],
 "pop": 1,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/972232",
+"born": "2026-10-27",
+"sig": "상",
 "links": [
 "https://seoulyoungartist.com/%ec%8b%a0%ec%b2%ad/"
 ],
 "more": [
 "https://seoulyoungartist.com"
 ],
-"link": "https://seoulyoungartist.com",
-"rank": 1,
-"born": "2026-10-27",
-"page": "",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/972232",
 "r": 2,
 "last": "2027-05-29",
 "spans": []
 },
-"pg": {},
+"link": "https://seoulyoungartist.com",
+"rank": 1,
 "lr": 2,
-"tried": "2026-12-28",
+"page": "",
 "moved": "",
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 0,
-"last": "2027-06-26",
-"held": 1,
-"roll": "",
-"rt": "NORMAL",
-"spans": []
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk371724",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/371724",
 "title": "아엘음악콩쿠르",
+"grad": 0,
+"stu": "",
+"only": "초등학생",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [],
+"till": "2027-03-02",
+"said": 1,
+"last": "2027-06-26",
+"held": 0,
+"roll": "",
 "host": "아엘문화예술기획",
 "who": [
 "누구나"
@@ -20171,17 +20143,14 @@
 "기타"
 ],
 "pop": 2,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1015310",
+"born": "2026-12-16",
+"sig": "상",
 "links": [
 "https://www.instagram.com/aelmu_sic"
 ],
 "more": [],
-"link": "",
-"rank": 9,
-"born": "2026-12-16",
-"page": "",
-"grad": 0,
-"stu": "",
 "pt": {
 "u": "https://api.linkareer.com/attachments/1015310",
 "r": 2,
@@ -20189,27 +20158,36 @@
 "told": 1,
 "spans": []
 },
-"pg": {},
-"lr": 2,
 "tried": "2026-12-28",
-"only": "초등학생",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-03-02",
-"said": 1,
-"last": "2027-06-26",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": []
+"pg": {}
 },
 {
 "id": "lk366094",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/366094",
 "title": "제3회 내포문화숲길 사진 공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2027-01-01",
+"2027-08-06"
+],
+[
+"2022-01-01",
+"2027-08-06"
+]
+],
+"till": "",
+"said": 1,
+"last": "2027-08-06",
+"held": 0,
+"roll": "",
 "host": "사)내포문화숲길",
 "who": [
 "누구나"
@@ -20222,11 +20200,14 @@
 "영상·사진"
 ],
 "pop": 17,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/994064",
 "born": "2026-11-21",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [
+"https://www.naepotrail.org/bbs/notice/1187"
+],
+"more": [],
 "pt": {
 "u": "https://api.linkareer.com/attachments/994064",
 "r": 2,
@@ -20244,33 +20225,37 @@
 ]
 ]
 },
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "",
-"said": 1,
-"last": "2027-08-06",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2027-01-01",
-"2027-08-06"
-],
-[
-"2022-01-01",
-"2027-08-06"
-]
-]
+"link": "https://www.naepotrail.org/bbs/notice/1187",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {},
+"page": "2027-08-06",
+"moved": ""
 },
 {
 "id": "lk363609",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/363609",
 "title": "2027년 제14회 LS ELECTRIC배 전국수중사진공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-09-01",
+"2027-08-31"
+]
+],
+"till": "2027-08-31",
+"said": 1,
+"last": "2027-08-31",
+"held": 0,
+"roll": "",
 "host": "(사)대한수중·핀수영협회",
 "who": [
 "누구나"
@@ -20283,11 +20268,12 @@
 "영상·사진"
 ],
 "pop": 2,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/985490",
 "born": "2026-11-11",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "",
+"links": [],
+"more": [],
 "pt": {
 "u": "https://api.linkareer.com/attachments/985490",
 "r": 2,
@@ -20298,29 +20284,26 @@
 ]
 ]
 },
-"only": "",
-"told": 0,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-08-31",
-"said": 1,
-"last": "2027-08-31",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2026-09-01",
-"2027-08-31"
-]
-]
+"pg": {}
 },
 {
 "id": "lk357887",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/357887",
 "title": "제1회 우리학교 청소년 문학상 공모",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [],
+"till": "2027-09-30",
+"said": 1,
+"last": "2027-12-20",
+"held": 0,
+"roll": "",
 "host": "우리학교 출판사",
 "who": [
 "누구나"
@@ -20333,11 +20316,16 @@
 "글·논문"
 ],
 "pop": 45,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/965361",
 "born": "2026-10-19",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [
+"https://wschool.co.kr/"
+],
+"more": [
+"https://blog.naver.com/woorischool/224442532510"
+],
 "pt": {
 "u": "https://api.linkareer.com/attachments/965361",
 "r": 2,
@@ -20347,24 +20335,37 @@
 "told": 1,
 "spans": []
 },
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2027-09-30",
-"said": 1,
-"last": "2027-12-20",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": []
+"link": "https://blog.naver.com/woorischool/224442532510",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {},
+"page": "2027-09-30",
+"moved": ""
 },
 {
 "id": "lk360251",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/360251",
 "title": "2026 해양 창업아이디어 공모전 Spark-up 1876",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"lim": "",
+"rule": 2,
+"read": "2026-12-28",
+"spans": [
+[
+"2026-10-21",
+"2026-11-16"
+]
+],
+"till": "2026-11-16",
+"said": 0,
+"last": "2026-11-16",
+"held": 0,
+"roll": "",
 "host": "부산항만공사",
 "who": [
 "누구나"
@@ -20377,11 +20378,14 @@
 "기획·마케팅"
 ],
 "pop": 36,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/973755",
 "born": "2026-10-28",
-"pg": {},
-"grad": 0,
-"stu": "",
+"sig": "상",
+"links": [
+"https://www.go-simsa.com/recruit/Jozu4OXw"
+],
+"more": [],
 "pt": {
 "u": "https://api.linkareer.com/attachments/973755",
 "r": 2,
@@ -20393,23 +20397,13 @@
 ]
 ]
 },
-"only": "",
-"told": 1,
-"lim": "",
-"rule": 2,
-"read": "2026-12-27",
-"till": "2026-11-16",
-"said": 0,
-"last": "2026-11-16",
-"held": 0,
-"roll": "",
-"rt": "NORMAL",
-"spans": [
-[
-"2026-10-21",
-"2026-11-16"
-]
-]
+"link": "https://www.go-simsa.com/recruit/Jozu4OXw",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-28",
+"pg": {},
+"page": "",
+"moved": ""
 },
 {
 "id": "tc113584",
@@ -20429,6 +20423,20 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-14",
+"2027-01-08"
+],
+[
+"2026-12-14",
+"2027-01-24"
+],
+[
+"2027-01-30",
+""
+]
+],
 "till": "2027-01-08",
 "said": 0,
 "last": "2027-07-10",
@@ -20471,21 +20479,7 @@
 "page": "",
 "moved": "2026-12-22",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-14",
-"2027-01-08"
-],
-[
-"2026-12-14",
-"2027-01-24"
-],
-[
-"2027-01-30",
-""
-]
-]
+"pg": {}
 },
 {
 "id": "tc113837",
@@ -20508,6 +20502,28 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-23",
+"2027-02-20"
+],
+[
+"2027-04-24",
+"2027-05-22"
+],
+[
+"2027-07-24",
+"2027-08-28"
+],
+[
+"2027-10-30",
+"2027-11-27"
+],
+[
+"2026-12-24",
+"2027-12-16"
+]
+],
 "till": "2027-12-16",
 "said": 1,
 "last": "2027-12-18",
@@ -20543,29 +20559,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-23",
-"2027-02-20"
-],
-[
-"2027-04-24",
-"2027-05-22"
-],
-[
-"2027-07-24",
-"2027-08-28"
-],
-[
-"2027-10-30",
-"2027-11-27"
-],
-[
-"2026-12-24",
-"2027-12-16"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112075",
@@ -20583,6 +20577,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-09-30",
 "said": 1,
 "last": "2027-12-20",
@@ -20618,8 +20613,7 @@
 "page": "2027-09-30",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113191",
@@ -20637,6 +20631,16 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-01",
+"2027-08-06"
+],
+[
+"2022-01-01",
+"2027-08-06"
+]
+],
 "till": "2027-08-06",
 "said": 1,
 "last": "2027-08-06",
@@ -20680,17 +20684,7 @@
 "page": "2027-08-06",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-01",
-"2027-08-06"
-],
-[
-"2022-01-01",
-"2027-08-06"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113810",
@@ -20708,6 +20702,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-05-31",
 "said": 1,
 "last": "2027-08-18",
@@ -20749,8 +20744,7 @@
 "page": "2027-05-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc112129",
@@ -20768,6 +20762,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-04-01",
+"2027-05-31"
+]
+],
 "till": "2027-05-31",
 "said": 1,
 "last": "2027-07-28",
@@ -20807,13 +20807,7 @@
 "page": "2027-05-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-04-01",
-"2027-05-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc111630",
@@ -20831,6 +20825,16 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-10-24",
+"2026-11-21"
+],
+[
+"2027-01-23",
+"2027-02-20"
+]
+],
 "till": "",
 "said": 0,
 "last": "2027-05-22",
@@ -20859,17 +20863,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-10-24",
-"2026-11-21"
-],
-[
-"2027-01-23",
-"2027-02-20"
-]
-]
+"pg": {}
 },
 {
 "id": "tc104617",
@@ -20887,6 +20881,16 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-08-11",
+"2026-08-13"
+],
+[
+"2026-11-04",
+"2026-11-05"
+]
+],
 "till": "",
 "said": 0,
 "last": "2026-11-07",
@@ -20913,17 +20917,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-08-11",
-"2026-08-13"
-],
-[
-"2026-11-04",
-"2026-11-05"
-]
-]
+"pg": {}
 },
 {
 "id": "tc108733",
@@ -20943,6 +20937,16 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-03-26",
+"2027-05-05"
+],
+[
+"2027-06-22",
+"2027-07-19"
+]
+],
 "till": "2027-07-19",
 "said": 0,
 "last": "2027-11-28",
@@ -20975,17 +20979,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-03-26",
-"2027-05-05"
-],
-[
-"2027-06-22",
-"2027-07-19"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113523",
@@ -21003,6 +20997,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-01",
+"2027-04-30"
+]
+],
 "till": "2027-04-30",
 "said": 1,
 "last": "2027-05-21",
@@ -21038,13 +21038,7 @@
 "page": "2027-04-30",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-01",
-"2027-04-30"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113506",
@@ -21062,6 +21056,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-02-01",
+"2027-04-30"
+]
+],
 "till": "2027-04-30",
 "said": 1,
 "last": "2027-05-21",
@@ -21097,13 +21097,7 @@
 "page": "2027-04-30",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-02-01",
-"2027-04-30"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113441",
@@ -21121,6 +21115,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-03-02",
+"2027-03-31"
+]
+],
 "till": "2027-03-31",
 "said": 1,
 "last": "2027-07-25",
@@ -21155,13 +21155,7 @@
 "page": "2027-03-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-03-02",
-"2027-03-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112190",
@@ -21179,6 +21173,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-03-31",
 "said": 1,
 "last": "2027-06-11",
@@ -21205,8 +21200,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc112530",
@@ -21222,6 +21216,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-02",
+"2027-03-28"
+]
+],
 "till": "2027-03-28",
 "said": 1,
 "last": "2027-04-11",
@@ -21254,13 +21254,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-02",
-"2027-03-28"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113633",
@@ -21281,6 +21275,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-03-20",
 "said": 1,
 "last": "2027-05-08",
@@ -21309,8 +21304,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113442",
@@ -21326,6 +21320,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-03-02",
+"2027-03-11"
+]
+],
 "till": "2027-03-11",
 "said": 1,
 "last": "2027-03-11",
@@ -21372,13 +21372,7 @@
 "page": "2027-03-11",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-03-02",
-"2027-03-11"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113846",
@@ -21398,6 +21392,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-21",
+"2027-03-10"
+]
+],
 "till": "2027-03-10",
 "said": 1,
 "last": "2027-03-17",
@@ -21438,13 +21438,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-21",
-"2027-03-10"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113735",
@@ -21462,6 +21456,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-12",
+"2027-03-07"
+]
+],
 "till": "2027-03-07",
 "said": 1,
 "last": "2027-03-13",
@@ -21499,13 +21499,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-12",
-"2027-03-07"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113829",
@@ -21528,6 +21522,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-03-02",
 "said": 1,
 "last": "2027-03-28",
@@ -21565,8 +21560,7 @@
 "page": "2027-03-02",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113813",
@@ -21584,6 +21578,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-02",
+"2027-03-02"
+]
+],
 "till": "2027-03-02",
 "said": 1,
 "last": "2027-03-02",
@@ -21622,13 +21622,7 @@
 "page": "2027-03-02",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-02",
-"2027-03-02"
-]
-]
+"pg": {}
 },
 {
 "id": "tc111538",
@@ -21646,6 +21640,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-03-02",
 "said": 1,
 "last": "2027-05-05",
@@ -21672,8 +21667,7 @@
 "page": "2027-03-01",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113592",
@@ -21691,6 +21685,16 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-09",
+"2027-02-28"
+],
+[
+"2027-04-08",
+"2027-04-10"
+]
+],
 "till": "2027-02-28",
 "said": 1,
 "last": "2027-04-10",
@@ -21717,17 +21721,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-09",
-"2027-02-28"
-],
-[
-"2027-04-08",
-"2027-04-10"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113487",
@@ -21743,6 +21737,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "",
 "said": 0,
 "last": "",
@@ -21776,10 +21771,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"page": "",
-"moved": "",
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113340",
@@ -21797,6 +21789,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-01",
+"2027-02-28"
+]
+],
 "till": "2027-02-28",
 "said": 1,
 "last": "2027-02-28",
@@ -21835,13 +21833,7 @@
 "page": "2027-02-28",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-01",
-"2027-02-28"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113336",
@@ -21860,6 +21852,16 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2027-02-28"
+],
+[
+"2027-02-01",
+"2027-02-28"
+]
+],
 "till": "2027-02-28",
 "said": 1,
 "last": "2027-05-14",
@@ -21893,17 +21895,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2027-02-28"
-],
-[
-"2027-02-01",
-"2027-02-28"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113833",
@@ -21924,6 +21916,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-28",
+"2027-02-26"
+]
+],
 "till": "2027-02-26",
 "said": 1,
 "last": "2027-02-26",
@@ -21959,13 +21957,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-28",
-"2027-02-26"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113770",
@@ -21987,6 +21979,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-04",
+"2027-02-26"
+]
+],
 "till": "2027-02-26",
 "said": 1,
 "last": "2027-02-26",
@@ -22028,13 +22026,7 @@
 "page": "2027-02-26",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-04",
-"2027-02-26"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113697",
@@ -22057,6 +22049,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-04",
+"2027-02-26"
+]
+],
 "till": "2027-02-26",
 "said": 1,
 "last": "2027-02-26",
@@ -22098,13 +22096,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-04",
-"2027-02-26"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113500",
@@ -22122,6 +22114,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2027-02-26"
+]
+],
 "till": "2027-02-26",
 "said": 1,
 "last": "2027-04-29",
@@ -22162,13 +22160,7 @@
 "page": "2027-02-26",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2027-02-26"
-]
-]
+"pg": {}
 },
 {
 "id": "tc111725",
@@ -22187,6 +22179,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-02-22",
+"2027-02-26"
+]
+],
 "till": "2027-02-26",
 "said": 1,
 "last": "2027-02-26",
@@ -22221,13 +22219,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-02-22",
-"2027-02-26"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113705",
@@ -22250,6 +22242,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-23",
+"2027-02-25"
+]
+],
 "till": "2027-02-25",
 "said": 1,
 "last": "2027-02-25",
@@ -22281,13 +22279,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-23",
-"2027-02-25"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113545",
@@ -22305,6 +22297,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-14",
+"2027-02-25"
+]
+],
 "till": "2027-02-25",
 "said": 1,
 "last": "2027-02-25",
@@ -22341,13 +22339,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-14",
-"2027-02-25"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113583",
@@ -22366,6 +22358,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "",
 "said": 0,
 "last": "2027-05-28",
@@ -22400,8 +22393,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113596",
@@ -22419,6 +22411,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-11",
+"2027-02-18"
+]
+],
 "till": "2027-03-02",
 "said": 1,
 "last": "2027-04-28",
@@ -22442,13 +22440,7 @@
 "https://naver.me/5GcR1laL"
 ],
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-11",
-"2027-02-18"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113649",
@@ -22467,6 +22459,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-02-10",
+"2027-02-17"
+]
+],
 "till": "2027-02-17",
 "said": 1,
 "last": "2027-03-02",
@@ -22506,13 +22504,7 @@
 "page": "2027-02-17",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-02-10",
-"2027-02-17"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113341",
@@ -22530,6 +22522,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-02-15",
 "said": 1,
 "last": "2027-03-28",
@@ -22568,8 +22561,7 @@
 "page": "",
 "moved": "2026-12-01",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc111886",
@@ -22589,6 +22581,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-08-15",
+"2027-02-15"
+]
+],
 "till": "2027-02-15",
 "said": 1,
 "last": "2027-03-15",
@@ -22621,13 +22619,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-08-15",
-"2027-02-15"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113795",
@@ -22645,6 +22637,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-06",
+"2027-02-14"
+]
+],
 "till": "2027-02-14",
 "said": 1,
 "last": "2027-05-23",
@@ -22676,13 +22674,7 @@
 "page": "2027-02-14",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-06",
-"2027-02-14"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113723",
@@ -22700,6 +22692,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-18",
+"2027-02-09"
+]
+],
 "till": "2027-02-09",
 "said": 1,
 "last": "2027-02-09",
@@ -22738,13 +22736,7 @@
 "page": "2027-02-09",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-18",
-"2027-02-09"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113422",
@@ -22763,6 +22755,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "",
 "said": 0,
 "last": "2027-03-01",
@@ -22802,8 +22795,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113700",
@@ -22819,6 +22811,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-16",
+"2027-02-05"
+]
+],
 "till": "2027-02-05",
 "said": 1,
 "last": "2027-02-20",
@@ -22861,13 +22859,7 @@
 "page": "2027-02-05",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-16",
-"2027-02-05"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113658",
@@ -22887,6 +22879,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "",
 "said": 0,
 "last": "",
@@ -22917,8 +22910,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc107434",
@@ -22936,6 +22928,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-06-29",
+"2027-02-04"
+]
+],
 "till": "2027-02-04",
 "said": 1,
 "last": "2027-02-04",
@@ -22976,13 +22974,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-06-29",
-"2027-02-04"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113498",
@@ -23002,6 +22994,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-18",
+"2027-02-03"
+]
+],
 "till": "2027-02-03",
 "said": 1,
 "last": "2027-02-03",
@@ -23040,13 +23038,7 @@
 "page": "2027-02-03",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-18",
-"2027-02-03"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113472",
@@ -23066,6 +23058,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-18",
+"2027-02-03"
+]
+],
 "till": "2027-02-03",
 "said": 1,
 "last": "2027-03-28",
@@ -23107,13 +23105,7 @@
 "page": "2027-02-03",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-18",
-"2027-02-03"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113839",
@@ -23131,6 +23123,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-22",
+"2027-02-01"
+]
+],
 "till": "",
 "said": 1,
 "last": "2027-02-01",
@@ -23170,13 +23168,7 @@
 "page": "2027-02-01",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-22",
-"2027-02-01"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113809",
@@ -23196,6 +23188,7 @@
 "lim": "만 39세 이하",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-02-01",
 "said": 1,
 "last": "2027-09-28",
@@ -23228,8 +23221,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113620",
@@ -23247,6 +23239,20 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-08",
+"2027-02-01"
+],
+[
+"2026-12-21",
+"2027-02-01"
+],
+[
+"2027-05-29",
+"2027-05-30"
+]
+],
 "till": "2027-02-01",
 "said": 1,
 "last": "2027-05-30",
@@ -23290,21 +23296,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-08",
-"2027-02-01"
-],
-[
-"2026-12-21",
-"2027-02-01"
-],
-[
-"2027-05-29",
-"2027-05-30"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113612",
@@ -23320,6 +23312,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-11",
+"2027-02-01"
+]
+],
 "till": "2027-02-01",
 "said": 1,
 "last": "2027-03-28",
@@ -23360,13 +23358,7 @@
 "page": "2027-02-01",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-11",
-"2027-02-01"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113208",
@@ -23387,6 +23379,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-21",
+"2027-02-01"
+]
+],
 "till": "2027-02-01",
 "said": 1,
 "last": "2027-02-10",
@@ -23427,13 +23425,7 @@
 "page": "2027-02-01",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-21",
-"2027-02-01"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113796",
@@ -23449,6 +23441,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-16",
+"2027-01-31"
+]
+],
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-04-23",
@@ -23485,13 +23483,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-16",
-"2027-01-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113785",
@@ -23510,6 +23502,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-02-26",
@@ -23540,8 +23533,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113763",
@@ -23559,6 +23551,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-01",
+"2027-01-31"
+]
+],
 "till": "2027-02-04",
 "said": 1,
 "last": "2027-02-18",
@@ -23599,13 +23597,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-01",
-"2027-01-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113720",
@@ -23623,6 +23615,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "",
 "said": 0,
 "last": "",
@@ -23647,8 +23640,7 @@
 "r": 2,
 "spans": []
 },
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113717",
@@ -23669,6 +23661,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-16",
+"2027-01-31"
+]
+],
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-01-31",
@@ -23711,13 +23709,7 @@
 "page": "2027-01-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-16",
-"2027-01-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113716",
@@ -23740,6 +23732,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-18",
+"2027-01-31"
+]
+],
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-02-08",
@@ -23775,13 +23773,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-18",
-"2027-01-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113626",
@@ -23799,6 +23791,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-01-31",
@@ -23838,8 +23831,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113623",
@@ -23859,6 +23851,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-12",
+"2027-01-31"
+]
+],
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-02-05",
@@ -23896,13 +23894,7 @@
 "page": "2027-01-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-12",
-"2027-01-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113377",
@@ -23926,6 +23918,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-24",
+"2027-01-31"
+]
+],
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-01-31",
@@ -23956,13 +23954,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-24",
-"2027-01-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113374",
@@ -23978,6 +23970,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-30",
+"2027-01-31"
+]
+],
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-02-28",
@@ -24018,13 +24016,7 @@
 "page": "2027-01-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-30",
-"2027-01-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113373",
@@ -24042,6 +24034,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-30",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 0,
 "last": "2027-01-28",
@@ -24079,13 +24077,7 @@
 "pg": {
 "u": "https://naver.me/GprML2S8",
 "open": true
-},
-"spans": [
-[
-"2026-11-30",
-"2026-12-31"
-]
-]
+}
 },
 {
 "id": "tc113297",
@@ -24105,6 +24097,16 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-11",
+"2027-01-31"
+],
+[
+"2027-01-01",
+"2027-01-31"
+]
+],
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-04-28",
@@ -24141,17 +24143,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-11",
-"2027-01-31"
-],
-[
-"2027-01-01",
-"2027-01-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112609",
@@ -24169,6 +24161,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-01",
+"2027-01-31"
+]
+],
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-02-08",
@@ -24207,14 +24205,14 @@
 "open": true,
 "till": "2027-01-31",
 "said": 1,
-"last": "2027-03-08"
-},
+"last": "2027-03-08",
 "spans": [
 [
 "2026-11-01",
 "2027-01-31"
 ]
 ]
+}
 },
 {
 "id": "tc112402",
@@ -24232,6 +24230,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-01",
+"2027-01-31"
+]
+],
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-01-31",
@@ -24264,13 +24268,7 @@
 "page": "2027-01-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-01",
-"2027-01-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112394",
@@ -24288,6 +24286,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-10-26",
+"2027-01-31"
+]
+],
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-04-30",
@@ -24328,13 +24332,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-10-26",
-"2027-01-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112370",
@@ -24352,6 +24350,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-01",
+"2027-01-31"
+]
+],
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-03-19",
@@ -24383,13 +24387,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-01",
-"2027-01-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc109322",
@@ -24407,6 +24405,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-05-28",
@@ -24444,8 +24443,7 @@
 "page": "2027-01-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc108996",
@@ -24461,6 +24459,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-08-01",
+"2027-01-31"
+]
+],
 "till": "2027-01-31",
 "said": 1,
 "last": "2027-01-31",
@@ -24495,13 +24499,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-08-01",
-"2027-01-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113013",
@@ -24522,6 +24520,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2027-01-30"
+]
+],
 "till": "2027-01-30",
 "said": 1,
 "last": "2027-01-30",
@@ -24550,13 +24554,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2027-01-30"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112499",
@@ -24579,6 +24577,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-30",
+"2027-01-30"
+]
+],
 "till": "2027-01-30",
 "said": 1,
 "last": "2027-03-28",
@@ -24614,13 +24618,7 @@
 "page": "2027-01-30",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-30",
-"2027-01-30"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113812",
@@ -24640,6 +24638,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-01",
+"2027-01-29"
+]
+],
 "till": "2027-01-29",
 "said": 1,
 "last": "2027-02-05",
@@ -24683,13 +24687,7 @@
 "page": "2027-01-29",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-01",
-"2027-01-29"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113732",
@@ -24707,6 +24705,16 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-15",
+"2027-01-29"
+],
+[
+"2027-02-11",
+"2027-02-24"
+]
+],
 "till": "2027-02-10",
 "said": 1,
 "last": "2027-12-28",
@@ -24747,17 +24755,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-15",
-"2027-01-29"
-],
-[
-"2027-02-11",
-"2027-02-24"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113617",
@@ -24775,6 +24773,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-04",
+"2027-01-29"
+]
+],
 "till": "2027-01-29",
 "said": 1,
 "last": "2027-02-10",
@@ -24807,13 +24811,7 @@
 ]
 ]
 },
-"pg": {},
-"spans": [
-[
-"2027-01-04",
-"2027-01-29"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113615",
@@ -24831,6 +24829,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-11",
+"2027-01-29"
+]
+],
 "till": "2027-01-29",
 "said": 1,
 "last": "2027-02-28",
@@ -24871,13 +24875,7 @@
 "page": "2027-01-29",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-11",
-"2027-01-29"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112825",
@@ -24897,6 +24895,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-01-29",
 "said": 1,
 "last": "2027-06-28",
@@ -24934,8 +24933,7 @@
 "page": "2027-01-29",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113309",
@@ -24954,6 +24952,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-05",
+"2027-01-27"
+]
+],
 "till": "2027-01-27",
 "said": 1,
 "last": "2027-05-13",
@@ -24995,13 +24999,7 @@
 "page": "2027-01-27",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-05",
-"2027-01-27"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113823",
@@ -25019,6 +25017,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-25",
+"2027-01-25"
+]
+],
 "till": "2027-01-25",
 "said": 1,
 "last": "2027-01-25",
@@ -25051,13 +25055,7 @@
 ]
 ]
 },
-"pg": {},
-"spans": [
-[
-"2026-12-25",
-"2027-01-25"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113772",
@@ -25077,6 +25075,12 @@
 "lim": "20대",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-14",
+"2027-01-24"
+]
+],
 "till": "2027-01-24",
 "said": 1,
 "last": "2027-01-24",
@@ -25118,15 +25122,15 @@
 "till": "2027-01-24",
 "said": 1,
 "last": "2027-01-24",
-"lim": "20대",
-"told": 1
-},
 "spans": [
 [
 "2026-12-14",
 "2027-01-24"
 ]
-]
+],
+"lim": "20대",
+"told": 1
+}
 },
 {
 "id": "tc113335",
@@ -25144,6 +25148,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-23",
+"2027-01-24"
+]
+],
 "till": "2027-01-24",
 "said": 1,
 "last": "2027-05-14",
@@ -25180,13 +25190,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-23",
-"2027-01-24"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113650",
@@ -25202,6 +25206,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-14",
+"2027-01-22"
+]
+],
 "till": "2027-01-22",
 "said": 1,
 "last": "2027-02-03",
@@ -25240,13 +25250,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-14",
-"2027-01-22"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112759",
@@ -25268,6 +25272,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-09",
+"2027-01-22"
+]
+],
 "till": "2027-01-22",
 "said": 1,
 "last": "2027-02-05",
@@ -25310,13 +25320,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-09",
-"2027-01-22"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113792",
@@ -25334,6 +25338,12 @@
 "lim": "경기도 거주자",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-21",
+"2027-01-20"
+]
+],
 "till": "2027-01-20",
 "said": 1,
 "last": "2027-02-15",
@@ -25375,13 +25385,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-21",
-"2027-01-20"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113731",
@@ -25399,6 +25403,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-01",
+"2027-01-20"
+]
+],
 "till": "2027-01-20",
 "said": 1,
 "last": "2027-01-28",
@@ -25433,13 +25443,7 @@
 "page": "2027-01-20",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-01",
-"2027-01-20"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113587",
@@ -25457,6 +25461,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-10",
+"2027-01-20"
+]
+],
 "till": "2027-01-20",
 "said": 1,
 "last": "2027-02-04",
@@ -25492,13 +25502,7 @@
 "page": "2027-01-20",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-10",
-"2027-01-20"
-]
-]
+"pg": {}
 },
 {
 "id": "tc111563",
@@ -25516,6 +25520,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-01-20",
 "said": 1,
 "last": "2027-05-28",
@@ -25547,8 +25552,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113111",
@@ -25570,6 +25574,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-13",
+"2027-01-19"
+]
+],
 "till": "2027-01-19",
 "said": 1,
 "last": "2027-01-26",
@@ -25605,13 +25615,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-13",
-"2027-01-19"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113776",
@@ -25629,6 +25633,12 @@
 "lim": "도봉구민",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-30",
+"2027-01-18"
+]
+],
 "till": "2027-01-18",
 "said": 1,
 "last": "2027-04-30",
@@ -25657,13 +25667,7 @@
 "page": "2027-01-18",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-30",
-"2027-01-18"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113546",
@@ -25682,6 +25686,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-16",
+"2027-01-18"
+]
+],
 "till": "2027-01-18",
 "said": 1,
 "last": "2027-05-28",
@@ -25715,13 +25725,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-16",
-"2027-01-18"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113526",
@@ -25737,6 +25741,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-06",
+"2027-01-18"
+]
+],
 "till": "2027-01-18",
 "said": 1,
 "last": "2027-05-28",
@@ -25779,13 +25789,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-06",
-"2027-01-18"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112241",
@@ -25803,6 +25807,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-04",
+"2027-01-18"
+]
+],
 "till": "2027-01-18",
 "said": 1,
 "last": "2027-06-01",
@@ -25842,13 +25852,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-04",
-"2027-01-18"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113787",
@@ -25871,6 +25875,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-21",
+"2027-01-17"
+]
+],
 "till": "2027-01-24",
 "said": 1,
 "last": "2027-02-28",
@@ -25902,13 +25912,7 @@
 "page": "2027-01-17",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-21",
-"2027-01-17"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113619",
@@ -25927,6 +25931,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-14",
+"2027-01-17"
+]
+],
 "till": "2027-01-17",
 "said": 1,
 "last": "2027-03-01",
@@ -25963,13 +25973,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-14",
-"2027-01-17"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113338",
@@ -25989,6 +25993,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2027-01-17"
+]
+],
 "till": "2027-01-17",
 "said": 1,
 "last": "2027-01-17",
@@ -26018,13 +26028,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2027-01-17"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113793",
@@ -26042,6 +26046,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2027-01-15"
+]
+],
 "till": "2027-01-15",
 "said": 1,
 "last": "2027-01-15",
@@ -26076,13 +26086,7 @@
 "page": "2027-01-15",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2027-01-15"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113765",
@@ -26101,6 +26105,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-27",
+"2027-01-15"
+]
+],
 "till": "2027-01-15",
 "said": 1,
 "last": "2027-02-08",
@@ -26131,13 +26141,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-27",
-"2027-01-15"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113685",
@@ -26155,6 +26159,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-15",
+"2027-01-15"
+]
+],
 "till": "2027-01-15",
 "said": 1,
 "last": "2027-02-01",
@@ -26186,13 +26196,7 @@
 "page": "2027-01-15",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-15",
-"2027-01-15"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113684",
@@ -26210,6 +26214,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-17",
+"2027-01-15"
+]
+],
 "till": "2027-01-15",
 "said": 1,
 "last": "2027-01-15",
@@ -26252,13 +26262,7 @@
 "page": "2027-01-15",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-17",
-"2027-01-15"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113590",
@@ -26276,6 +26280,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-01-15",
 "said": 1,
 "last": "2027-01-15",
@@ -26303,8 +26308,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc112969",
@@ -26322,6 +26326,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-16",
+"2027-01-15"
+]
+],
 "till": "2027-01-15",
 "said": 1,
 "last": "2027-03-28",
@@ -26363,13 +26373,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-16",
-"2027-01-15"
-]
-]
+"pg": {}
 },
 {
 "id": "tc111403",
@@ -26387,6 +26391,16 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-09-04",
+"2027-01-15"
+],
+[
+"2026-10-01",
+"2027-01-15"
+]
+],
 "till": "2027-01-15",
 "said": 1,
 "last": "2027-02-28",
@@ -26427,17 +26441,7 @@
 "page": "2027-01-15",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-09-04",
-"2027-01-15"
-],
-[
-"2026-10-01",
-"2027-01-15"
-]
-]
+"pg": {}
 },
 {
 "id": "tc109678",
@@ -26456,6 +26460,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-09-01",
+"2027-01-15"
+]
+],
 "till": "2027-01-15",
 "said": 1,
 "last": "2027-03-28",
@@ -26490,13 +26500,7 @@
 "page": "2027-01-15",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-09-01",
-"2027-01-15"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113408",
@@ -26514,6 +26518,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-27",
+"2027-01-14"
+]
+],
 "till": "2027-01-14",
 "said": 1,
 "last": "2027-01-19",
@@ -26555,13 +26565,7 @@
 "page": "2027-01-14",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-27",
-"2027-01-14"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113284",
@@ -26582,6 +26586,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-16",
+"2027-01-14"
+]
+],
 "till": "",
 "said": 0,
 "last": "2027-02-25",
@@ -26617,13 +26627,7 @@
 "page": "2027-01-14",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-16",
-"2027-01-14"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113821",
@@ -26639,6 +26643,12 @@
 "lim": "2013~2017년생",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-23",
+"2027-01-13"
+]
+],
 "till": "2027-01-13",
 "said": 1,
 "last": "2027-06-28",
@@ -26680,13 +26690,7 @@
 "page": "2027-01-13",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-23",
-"2027-01-13"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113778",
@@ -26707,6 +26711,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-07",
+"2027-01-13"
+]
+],
 "till": "",
 "said": 1,
 "last": "2027-01-13",
@@ -26735,13 +26745,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-07",
-"2027-01-13"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113768",
@@ -26759,6 +26763,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-14",
+"2027-01-12"
+]
+],
 "till": "2027-01-12",
 "said": 1,
 "last": "2027-02-01",
@@ -26794,13 +26804,7 @@
 "page": "2027-01-12",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-14",
-"2027-01-12"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113767",
@@ -26823,6 +26827,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-21",
+"2027-01-11"
+]
+],
 "till": "2027-01-11",
 "said": 1,
 "last": "2027-02-05",
@@ -26851,13 +26861,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-21",
-"2027-01-11"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113711",
@@ -26880,6 +26884,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-21",
+"2027-01-11"
+]
+],
 "till": "2027-01-11",
 "said": 1,
 "last": "2027-01-19",
@@ -26915,13 +26925,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-21",
-"2027-01-11"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113738",
@@ -26941,6 +26945,16 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-16",
+"2027-01-10"
+],
+[
+"2027-08-07",
+"2027-08-08"
+]
+],
 "till": "2027-01-10",
 "said": 1,
 "last": "2028-01-15",
@@ -26978,17 +26992,7 @@
 "page": "2027-01-10",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-16",
-"2027-01-10"
-],
-[
-"2027-08-07",
-"2027-08-08"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113733",
@@ -27009,6 +27013,12 @@
 "lim": "서울·경기 거주 2002~2008년생",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-18",
+"2027-01-10"
+]
+],
 "till": "2027-01-10",
 "said": 1,
 "last": "2027-01-10",
@@ -27043,13 +27053,7 @@
 "page": "2027-01-10",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-18",
-"2027-01-10"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113702",
@@ -27070,6 +27074,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-18",
+"2027-01-10"
+]
+],
 "till": "2027-01-10",
 "said": 1,
 "last": "2027-01-29",
@@ -27112,13 +27122,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-18",
-"2027-01-10"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113659",
@@ -27136,6 +27140,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-15",
+"2027-01-10"
+]
+],
 "till": "2027-01-10",
 "said": 1,
 "last": "2027-01-12",
@@ -27170,13 +27180,7 @@
 "page": "2027-01-10",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-15",
-"2027-01-10"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113595",
@@ -27195,6 +27199,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-11",
+"2027-01-10"
+]
+],
 "till": "2027-01-10",
 "said": 1,
 "last": "2027-02-04",
@@ -27238,13 +27248,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-11",
-"2027-01-10"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113504",
@@ -27264,6 +27268,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-09",
+"2027-01-10"
+]
+],
 "till": "2027-01-10",
 "said": 1,
 "last": "2027-01-28",
@@ -27294,13 +27304,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-09",
-"2027-01-10"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113479",
@@ -27318,6 +27322,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-10",
+"2027-01-10"
+]
+],
 "till": "2027-01-10",
 "said": 1,
 "last": "2027-01-20",
@@ -27361,13 +27371,7 @@
 "page": "2027-01-10",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-10",
-"2027-01-10"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113170",
@@ -27386,6 +27390,12 @@
 "lim": "서울시 거주 만 19~39세",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-01-01",
+"2027-01-10"
+]
+],
 "till": "2027-01-10",
 "said": 1,
 "last": "2027-07-28",
@@ -27431,13 +27441,7 @@
 "page": "2027-01-10",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-01-01",
-"2027-01-10"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112911",
@@ -27455,6 +27459,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-01",
+"2027-01-10"
+]
+],
 "till": "2027-01-10",
 "said": 1,
 "last": "2027-02-19",
@@ -27490,13 +27500,7 @@
 ]
 ]
 },
-"pg": {},
-"spans": [
-[
-"2026-11-01",
-"2027-01-10"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112811",
@@ -27516,6 +27520,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-16",
+"2027-01-10"
+]
+],
 "till": "2027-01-10",
 "said": 1,
 "last": "2027-02-10",
@@ -27550,13 +27560,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-16",
-"2027-01-10"
-]
-]
+"pg": {}
 },
 {
 "id": "tc111826",
@@ -27575,6 +27579,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-02",
+"2027-01-10"
+]
+],
 "till": "2027-01-10",
 "said": 1,
 "last": "2027-01-10",
@@ -27616,13 +27626,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-02",
-"2027-01-10"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113811",
@@ -27640,6 +27644,12 @@
 "lim": "시흥시민",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-21",
+"2027-01-08"
+]
+],
 "till": "2027-01-08",
 "said": 1,
 "last": "2027-02-28",
@@ -27681,13 +27691,7 @@
 "page": "2027-01-08",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-21",
-"2027-01-08"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113709",
@@ -27706,6 +27710,16 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-28",
+"2027-01-08"
+],
+[
+"2027-01-11",
+"2027-01-19"
+]
+],
 "till": "2027-01-08",
 "said": 1,
 "last": "2027-03-18",
@@ -27743,17 +27757,7 @@
 "page": "2027-01-08",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-28",
-"2027-01-08"
-],
-[
-"2027-01-11",
-"2027-01-19"
-]
-]
+"pg": {}
 },
 {
 "id": "tc111171",
@@ -27773,6 +27777,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-09-21",
+"2027-01-08"
+]
+],
 "till": "2027-01-08",
 "said": 1,
 "last": "2027-02-13",
@@ -27817,13 +27827,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-09-21",
-"2027-01-08"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113643",
@@ -27841,6 +27845,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-11",
+"2027-01-07"
+]
+],
 "till": "2027-01-07",
 "said": 1,
 "last": "2027-04-09",
@@ -27887,13 +27897,7 @@
 "page": "2027-01-07",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-11",
-"2027-01-07"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113581",
@@ -27911,6 +27915,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-01-07",
 "said": 1,
 "last": "2027-07-25",
@@ -27942,8 +27947,7 @@
 "page": "2027-01-07",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113194",
@@ -27964,6 +27968,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-10-10",
+"2027-01-07"
+]
+],
 "till": "2027-01-07",
 "said": 1,
 "last": "2027-01-08",
@@ -28001,13 +28011,7 @@
 "page": "2027-01-07",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-10-10",
-"2027-01-07"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113730",
@@ -28023,6 +28027,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-08-31",
+"2027-01-05"
+]
+],
 "till": "2027-01-05",
 "said": 1,
 "last": "2027-01-05",
@@ -28063,13 +28073,7 @@
 "page": "2027-01-05",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-08-31",
-"2027-01-05"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113726",
@@ -28087,6 +28091,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-01-15",
 "said": 0,
 "last": "2027-01-15",
@@ -28119,8 +28124,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113703",
@@ -28138,6 +28142,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2027-01-05"
+]
+],
 "till": "2027-01-05",
 "said": 1,
 "last": "2027-01-05",
@@ -28171,13 +28181,7 @@
 "page": "2027-01-05",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2027-01-05"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113271",
@@ -28200,6 +28204,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-07",
+"2027-01-05"
+]
+],
 "till": "2027-01-05",
 "said": 1,
 "last": "2027-01-22",
@@ -28241,13 +28251,7 @@
 "page": "2027-01-05",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-07",
-"2027-01-05"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113177",
@@ -28266,6 +28270,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-09",
+"2027-01-05"
+]
+],
 "till": "2027-01-05",
 "said": 1,
 "last": "2027-01-05",
@@ -28307,13 +28317,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-09",
-"2027-01-05"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113164",
@@ -28331,6 +28335,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-20",
+"2027-01-05"
+]
+],
 "till": "2027-01-05",
 "said": 1,
 "last": "2027-04-04",
@@ -28369,13 +28379,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-20",
-"2027-01-05"
-]
-]
+"pg": {}
 },
 {
 "id": "tc104315",
@@ -28393,6 +28397,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2027-01-05"
+]
+],
 "till": "2027-01-05",
 "said": 1,
 "last": "2027-01-05",
@@ -28434,13 +28444,7 @@
 "page": "2027-01-05",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2027-01-05"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113394",
@@ -28458,6 +28462,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2027-01-04",
 "said": 1,
 "last": "2027-01-04",
@@ -28499,8 +28504,7 @@
 "page": "2027-01-04",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113706",
@@ -28516,6 +28520,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-14",
+"2027-01-03"
+]
+],
 "till": "2027-01-03",
 "said": 1,
 "last": "2027-01-22",
@@ -28563,13 +28573,7 @@
 "page": "2027-01-03",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-14",
-"2027-01-03"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113540",
@@ -28588,6 +28592,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-08",
+"2027-01-02"
+]
+],
 "till": "2027-01-02",
 "said": 1,
 "last": "2027-02-02",
@@ -28627,13 +28637,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-08",
-"2027-01-02"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113456",
@@ -28654,6 +28658,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-02",
+"2027-01-02"
+]
+],
 "till": "2027-01-02",
 "said": 1,
 "last": "2027-01-30",
@@ -28689,13 +28699,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-02",
-"2027-01-02"
-]
-]
+"pg": {}
 },
 {
 "id": "tc109066",
@@ -28713,6 +28717,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-08-01",
+"2027-01-02"
+]
+],
 "till": "2027-01-02",
 "said": 1,
 "last": "2027-01-02",
@@ -28752,13 +28762,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-08-01",
-"2027-01-02"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113789",
@@ -28774,6 +28778,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-02-05",
@@ -28806,8 +28811,7 @@
 "pg": {
 "u": "https://docs.google.com/forms/d/e/1FAIpQLSeVn7uOu7APG34RLRxoHn0-kLVkyhM72yoTiIjQo42DAAcMKg/viewform",
 "open": true
-},
-"spans": []
+}
 },
 {
 "id": "tc113774",
@@ -28825,6 +28829,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-09",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -28850,13 +28860,7 @@
 "told": 1,
 "spans": []
 },
-"pg": {},
-"spans": [
-[
-"2026-12-09",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113708",
@@ -28874,6 +28878,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-25",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-01-11",
@@ -28915,13 +28925,7 @@
 "page": "2026-12-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-25",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113698",
@@ -28944,6 +28948,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-15",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-01-08",
@@ -28970,13 +28980,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-15",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113680",
@@ -28994,6 +28998,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-01",
+"2026-12-31"
+]
+],
 "till": "2027-01-06",
 "said": 1,
 "last": "2027-01-06",
@@ -29038,13 +29048,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-01",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113648",
@@ -29060,6 +29064,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-24",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-02-04",
@@ -29106,13 +29116,7 @@
 "page": "2026-12-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-24",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113646",
@@ -29130,6 +29134,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-13",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -29169,13 +29179,7 @@
 "page": "2026-12-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-13",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113637",
@@ -29191,6 +29195,12 @@
 "lim": "예원예술대 학생만",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-09",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-01-28",
@@ -29230,13 +29240,7 @@
 "page": "2026-12-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-09",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113621",
@@ -29254,6 +29258,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-10",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -29282,13 +29292,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-10",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113591",
@@ -29311,6 +29315,16 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-07",
+"2026-12-31"
+],
+[
+"2027-01-05",
+"2027-01-07"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-01-12",
@@ -29349,17 +29363,7 @@
 "page": "2026-12-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-07",
-"2026-12-31"
-],
-[
-"2027-01-05",
-"2027-01-07"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113552",
@@ -29379,6 +29383,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-10",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-01-07",
@@ -29423,13 +29433,7 @@
 "page": "2026-12-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-10",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113475",
@@ -29447,6 +29451,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2026-12-31",
 "said": 0,
 "last": "2027-01-28",
@@ -29482,8 +29487,7 @@
 "page": "2026-12-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113469",
@@ -29505,6 +29509,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-01-22",
@@ -29547,13 +29557,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113454",
@@ -29571,6 +29575,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-03",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-02-19",
@@ -29607,13 +29617,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-03",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113453",
@@ -29631,6 +29635,12 @@
 "lim": "부산·경남 거주자",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-02",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-01-28",
@@ -29670,13 +29680,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-02",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113428",
@@ -29694,6 +29698,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-01-31",
@@ -29730,13 +29740,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113420",
@@ -29759,6 +29763,12 @@
 "lim": "만 15~24세",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2029-02-28",
@@ -29797,13 +29807,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113376",
@@ -29821,6 +29825,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-01-28",
@@ -29850,13 +29860,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113349",
@@ -29874,6 +29878,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-01-28",
@@ -29915,13 +29925,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113348",
@@ -29941,6 +29945,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -29974,13 +29984,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113333",
@@ -29996,6 +30000,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -30027,8 +30032,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113327",
@@ -30046,6 +30050,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-01-15",
@@ -30081,13 +30091,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113329",
@@ -30105,6 +30109,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-27",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -30139,13 +30149,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-27",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113320",
@@ -30163,6 +30167,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-25",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -30197,13 +30207,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-25",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113220",
@@ -30222,6 +30226,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -30255,13 +30265,7 @@
 ]
 ]
 },
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113180",
@@ -30281,6 +30285,12 @@
 "lim": "만 19~34세",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-23",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -30336,13 +30346,7 @@
 "page": "2026-12-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-23",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113160",
@@ -30360,6 +30364,16 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2026-12-31"
+],
+[
+"2027-02-15",
+"2027-03-15"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-03-25",
@@ -30403,17 +30417,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2026-12-31"
-],
-[
-"2027-02-15",
-"2027-03-15"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112977",
@@ -30436,6 +30440,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-01",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-01-31",
@@ -30475,13 +30485,7 @@
 "page": "2026-12-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-01",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112913",
@@ -30499,6 +30503,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-01",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -30532,13 +30542,7 @@
 "page": "2026-12-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-01",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112603",
@@ -30556,6 +30560,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2027-12-01",
+"2027-12-31"
+]
+],
 "till": "2027-12-31",
 "said": 0,
 "last": "2028-01-31",
@@ -30584,13 +30594,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2027-12-01",
-"2027-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112502",
@@ -30611,6 +30615,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-01",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -30648,13 +30658,7 @@
 "page": "2026-12-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-01",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112350",
@@ -30673,6 +30677,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-28",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -30701,13 +30711,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-28",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112310",
@@ -30726,6 +30730,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-08-01",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -30759,13 +30769,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-08-01",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112189",
@@ -30781,6 +30785,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -30816,8 +30821,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc111507",
@@ -30835,6 +30839,20 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-10-06",
+"2026-11-05"
+],
+[
+"2026-10-06",
+"2026-12-31"
+],
+[
+"2024-11-06",
+"2026-11-05"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-02-28",
@@ -30856,20 +30874,6 @@
 ],
 "more": [
 "http://www.renet-contest.com"
-],
-"spans": [
-[
-"2026-10-06",
-"2026-11-05"
-],
-[
-"2026-10-06",
-"2026-12-31"
-],
-[
-"2024-11-06",
-"2026-11-05"
-]
 ]
 },
 {
@@ -30888,6 +30892,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "",
 "said": 0,
 "last": "",
@@ -30923,8 +30928,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc110763",
@@ -30942,6 +30946,7 @@
 "lim": "김포시민",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "",
 "said": 0,
 "last": "",
@@ -30984,8 +30989,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc110750",
@@ -31005,6 +31009,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-03-28",
@@ -31040,8 +31045,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc110128",
@@ -31059,6 +31063,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-10-01",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-03-19",
@@ -31098,13 +31108,7 @@
 "rank": 0,
 "lr": 2,
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-10-01",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc108721",
@@ -31122,6 +31126,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-08-03",
+""
+]
+],
 "till": "",
 "said": 0,
 "last": "2027-07-28",
@@ -31158,13 +31168,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-08-03",
-""
-]
-]
+"pg": {}
 },
 {
 "id": "tc106127",
@@ -31185,6 +31189,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-06-01",
+""
+]
+],
 "till": "",
 "said": 0,
 "last": "",
@@ -31222,13 +31232,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-06-01",
-""
-]
-]
+"pg": {}
 },
 {
 "id": "tc104962",
@@ -31246,6 +31250,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -31276,8 +31281,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc103715",
@@ -31295,6 +31299,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-04-02",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
@@ -31321,13 +31331,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-04-02",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc102002",
@@ -31347,6 +31351,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2026-12-31"
+]
+],
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-03-28",
@@ -31390,13 +31400,7 @@
 "page": "2026-12-31",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2026-12-31"
-]
-]
+"pg": {}
 },
 {
 "id": "tc101893",
@@ -31414,6 +31418,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "",
 "said": 0,
 "last": "",
@@ -31446,8 +31451,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc101578",
@@ -31465,6 +31469,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "",
 "said": 0,
 "last": "",
@@ -31493,8 +31498,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113794",
@@ -31512,6 +31516,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2026-12-30",
 "said": 1,
 "last": "2027-01-22",
@@ -31541,8 +31546,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113682",
@@ -31561,6 +31565,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-04",
+"2026-12-30"
+]
+],
 "till": "2026-12-30",
 "said": 1,
 "last": "2027-03-05",
@@ -31590,13 +31600,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-04",
-"2026-12-30"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113660",
@@ -31616,6 +31620,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-15",
+"2026-12-30"
+]
+],
 "till": "2026-12-30",
 "said": 1,
 "last": "2027-01-15",
@@ -31658,13 +31668,7 @@
 "page": "2026-12-30",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-15",
-"2026-12-30"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113638",
@@ -31680,6 +31684,7 @@
 "lim": "제주도민",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2026-12-30",
 "said": 1,
 "last": "2028-03-28",
@@ -31716,8 +31721,7 @@
 "page": "2026-12-30",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113505",
@@ -31733,6 +31737,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-02",
+"2026-12-30"
+]
+],
 "till": "2026-12-30",
 "said": 1,
 "last": "2026-12-30",
@@ -31777,13 +31787,7 @@
 "page": "2026-12-30",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-02",
-"2026-12-30"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113267",
@@ -31801,6 +31805,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2026-12-30"
+]
+],
 "till": "2026-12-30",
 "said": 1,
 "last": "2026-12-30",
@@ -31840,13 +31850,7 @@
 "page": "2026-12-30",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2026-12-30"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113181",
@@ -31865,6 +31869,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2026-12-30",
 "said": 1,
 "last": "2027-02-26",
@@ -31899,8 +31904,7 @@
 "page": "2026-12-30",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113065",
@@ -31918,6 +31922,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "2026-12-30",
 "said": 1,
 "last": "2027-03-28",
@@ -31947,8 +31952,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc112221",
@@ -31966,6 +31970,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-10-14",
+"2026-12-30"
+]
+],
 "till": "2027-01-05",
 "said": 1,
 "last": "2027-02-10",
@@ -32005,13 +32015,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-10-14",
-"2026-12-30"
-]
-]
+"pg": {}
 },
 {
 "id": "tc100631",
@@ -32029,6 +32033,7 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [],
 "till": "",
 "said": 0,
 "last": "",
@@ -32062,8 +32067,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": []
+"pg": {}
 },
 {
 "id": "tc113674",
@@ -32081,6 +32085,24 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-01",
+"2026-12-29"
+],
+[
+"2026-12-18",
+"2026-12-29"
+],
+[
+"2026-12-29",
+"2027-01-03"
+],
+[
+"2027-01-04",
+"2027-01-08"
+]
+],
 "till": "2026-12-29",
 "said": 1,
 "last": "2027-01-11",
@@ -32118,25 +32140,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-01",
-"2026-12-29"
-],
-[
-"2026-12-18",
-"2026-12-29"
-],
-[
-"2026-12-29",
-"2027-01-03"
-],
-[
-"2027-01-04",
-"2027-01-08"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113613",
@@ -32154,6 +32158,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-02",
+"2026-12-29"
+]
+],
 "till": "2026-12-29",
 "said": 1,
 "last": "2026-12-29",
@@ -32194,13 +32204,7 @@
 "page": "2026-12-29",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-02",
-"2026-12-29"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113589",
@@ -32218,6 +32222,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-09",
+"2026-12-29"
+]
+],
 "till": "2026-12-29",
 "said": 1,
 "last": "2026-12-29",
@@ -32246,13 +32256,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-09",
-"2026-12-29"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113388",
@@ -32270,6 +32274,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-02",
+"2026-12-29"
+]
+],
 "till": "2026-12-29",
 "said": 1,
 "last": "2026-12-29",
@@ -32320,13 +32330,7 @@
 "page": "2026-12-29",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-02",
-"2026-12-29"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113604",
@@ -32346,6 +32350,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-14",
+"2026-12-28"
+]
+],
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-01-03",
@@ -32369,13 +32379,7 @@
 "r": 2,
 "spans": []
 },
-"pg": {},
-"spans": [
-[
-"2026-12-14",
-"2026-12-28"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113509",
@@ -32393,6 +32397,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-08",
+"2026-12-28"
+]
+],
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-01-28",
@@ -32433,13 +32443,7 @@
 "page": "2026-12-28",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-12-08",
-"2026-12-28"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113279",
@@ -32459,6 +32463,12 @@
 "lim": "만 19~34세",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-27",
+"2026-12-28"
+]
+],
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-03-29",
@@ -32499,13 +32509,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-27",
-"2026-12-28"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113151",
@@ -32523,6 +32527,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-11-23",
+"2026-12-28"
+]
+],
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-02-10",
@@ -32559,13 +32569,7 @@
 "page": "2026-12-28",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-11-23",
-"2026-12-28"
-]
-]
+"pg": {}
 },
 {
 "id": "tc112918",
@@ -32583,6 +32587,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-10-26",
+"2026-11-16"
+]
+],
 "till": "2026-11-16",
 "said": 0,
 "last": "2026-12-28",
@@ -32626,13 +32636,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-10-26",
-"2026-11-16"
-]
-]
+"pg": {}
 },
 {
 "id": "tc111919",
@@ -32650,6 +32654,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-09-21",
+"2026-12-28"
+]
+],
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-01-30",
@@ -32687,13 +32697,7 @@
 "page": "",
 "moved": "",
 "tried": "2026-12-28",
-"pg": {},
-"spans": [
-[
-"2026-09-21",
-"2026-12-28"
-]
-]
+"pg": {}
 },
 {
 "id": "tc113701",
@@ -32711,6 +32715,12 @@
 "lim": "",
 "rule": 2,
 "read": "2026-12-28",
+"spans": [
+[
+"2026-12-09",
+"2026-12-27"
+]
+],
 "till": "2026-12-27",
 "said": 1,
 "last": "2027-03-05",
@@ -32732,12 +32742,6 @@
 ],
 "more": [],
 "link": "https://bisff.org/page/?pid=recruitment03",
-"rank": 0,
-"spans": [
-[
-"2026-12-09",
-"2026-12-27"
-]
-]
+"rank": 0
 }
 ]
