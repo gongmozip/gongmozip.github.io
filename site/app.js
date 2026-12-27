@@ -265,6 +265,11 @@ addEventListener('hashchange',route);
 const tick=()=>$('#clock').textContent=kst({hour:'numeric',minute:'2-digit',hour12:true});tick();setInterval(tick,5000);
 route();
 
+// 인터넷이 잠깐 끊겨 못 받은 포스터는 조금 뒤에 저절로 다시 부른다(세 번까지)
+addEventListener('error',e=>{
+  const i=e.target,n=+(i.dataset?.re||0);
+  if(i.tagName==='IMG'&&n<3){i.dataset.re=n+1;setTimeout(()=>{i.src=i.src.split('?')[0]+'?'+(n+1)},1000*(n+1))}
+},true);
 const load=n=>fetch(`data/${n}.json`,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
 load('contests').then(d=>{
   const live=d.items.filter(c=>c.end>=today).map(c=>dated({...c,can:reach(c)})).sort(byEnd);all=live.filter(c=>!c.etc);etc=live.filter(c=>c.etc);state.con=1;chips(all.filter(fresh).length);
