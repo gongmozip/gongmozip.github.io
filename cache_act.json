@@ -38,7 +38,11 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://forms.cloud.microsoft/r/0xmtKBegM7",
+"open": true,
+"buy": 1
+},
 "gs": {},
 "rt": "NORMAL",
 "fld": null,
@@ -102,7 +106,11 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://forms.cloud.microsoft/r/90Z4rtTzDK",
+"open": true,
+"buy": 1
+},
 "gs": {},
 "rt": "NORMAL",
 "fld": null,
@@ -179,7 +187,10 @@
 "2026-12-28"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372333",
@@ -254,7 +265,10 @@
 "2026-12-28"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371781",
@@ -314,10 +328,12 @@
 ]
 ],
 "can": "uga",
+"age": "만 19세 이상",
 "gs": {
 "f": 1
 },
 "nar": 1,
+"told": 1,
 "run": [
 "2027-01",
 "2027-12"
@@ -476,7 +492,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371110",
@@ -610,7 +629,10 @@
 "2026-12-28"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk370976",
@@ -762,6 +784,14 @@
 "2026-12-28",
 "17:00"
 ]
+],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2026-12-28",
+"17:00"
+]
 ]
 },
 {
@@ -846,7 +876,7 @@
 ],
 "start": "2026-12-03",
 "end": "2026-12-28",
-"pop": 1579,
+"pop": 1580,
 "poster_src": "https://api.linkareer.com/attachments/998276",
 "born": "2026-11-26",
 "rule": 2,
@@ -914,7 +944,10 @@
 "2026-12-28",
 "14:00"
 ]
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk366436",
@@ -963,7 +996,8 @@
 "pg": {
 "u": "https://docs.google.com/forms/d/e/1FAIpQLSe3ynthNqXLxRWVB5C8TY-Dt6mgcq-ADn-Nwn7Bf2SfAo1KZg/viewform",
 "open": true,
-"last": "2027-01-12"
+"last": "2027-01-12",
+"told": 1
 },
 "gs": {},
 "rt": "NORMAL",
@@ -973,7 +1007,13 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://docs.google.com/forms/d/e/1FAIpQLSe3ynthNqXLxRWVB5C8TY-Dt6mgcq-ADn-Nwn7Bf2SfAo1KZg/viewform"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk353427",
@@ -1054,7 +1094,7 @@
 ],
 "start": "2026-12-18",
 "end": "2026-12-29",
-"pop": 88,
+"pop": 89,
 "poster_src": "https://api.linkareer.com/attachments/1018862",
 "born": "2026-12-21",
 "rule": 2,
@@ -1191,7 +1231,10 @@
 "2026-12-29"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371073",
@@ -1272,7 +1315,8 @@
 "gs": {
 "p": 1
 },
-"nar": 1
+"nar": 1,
+"told": 1
 },
 "gs": {
 "p": 1
@@ -1388,7 +1432,10 @@
 "2026-12-29"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk369196",
@@ -1406,7 +1453,7 @@
 ],
 "start": "2026-12-03",
 "end": "2026-12-29",
-"pop": 94,
+"pop": 95,
 "poster_src": "https://api.linkareer.com/attachments/1005089",
 "born": "2026-12-04",
 "rule": 2,
@@ -1458,6 +1505,12 @@
 "till": "2026-12-29",
 "said": 1,
 "last": "2027-06-28",
+"hrs": [
+[
+"2026-12-29",
+"23:59"
+]
+],
 "spans": [
 [
 "2027-01-10",
@@ -1489,7 +1542,20 @@
 "2026-12-29",
 "23:59"
 ]
+],
+"pfee": false,
+"inner": [
+"https://forms.gle/DfUKAvXkQRVfVaxe8"
+],
+"phr": [
+[
+"2026-12-29",
+"23:59"
 ]
+],
+"pi": {
+"u": "https://forms.gle/DfUKAvXkQRVfVaxe8"
+}
 },
 {
 "id": "lk352287",
@@ -1672,6 +1738,14 @@
 "2026-12-30",
 "23:59"
 ]
+],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2026-12-30",
+"23:59"
+]
 ]
 },
 {
@@ -1712,7 +1786,11 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://forms.cloud.microsoft/r/CZgVbWbmF8",
+"open": true,
+"buy": 1
+},
 "gs": {},
 "rt": "NORMAL",
 "fld": [
@@ -1761,7 +1839,11 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://forms.cloud.microsoft/r/w2LcVTRPxi",
+"open": true,
+"buy": 1
+},
 "gs": {},
 "rt": "NORMAL",
 "fld": [
@@ -1811,7 +1893,11 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://forms.cloud.microsoft/r/kRRYpC18aY",
+"open": true,
+"buy": 1
+},
 "gs": {},
 "rt": "NORMAL",
 "fld": [
@@ -1861,7 +1947,11 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://forms.cloud.microsoft/r/Mm4NpbjkcT",
+"open": true,
+"buy": 1
+},
 "gs": {},
 "rt": "NORMAL",
 "fld": [
@@ -1889,7 +1979,7 @@
 ],
 "start": "2026-12-22",
 "end": "2026-12-30",
-"pop": 63,
+"pop": 64,
 "poster_src": "https://api.linkareer.com/attachments/1020190",
 "born": "2026-12-22",
 "rule": 2,
@@ -1942,7 +2032,10 @@
 "2026-12-30",
 "22:00"
 ]
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372769",
@@ -2356,7 +2449,8 @@
 "last": "2026-12-16",
 "can": "u",
 "age": "만 20~24세",
-"nar": 1
+"nar": 1,
+"told": 1
 },
 "gs": {},
 "rt": "NORMAL",
@@ -2371,7 +2465,10 @@
 "2026-12-30"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk369694",
@@ -2433,7 +2530,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk368929",
@@ -2499,6 +2599,7 @@
 "gs": {
 "p": 1
 },
+"told": 1,
 "run": [
 "2027-02",
 "2027-12"
@@ -2514,7 +2615,10 @@
 "2027-12"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk368863",
@@ -2582,6 +2686,7 @@
 "gs": {
 "p": 1
 },
+"told": 1,
 "run": [
 "2027-01",
 "2027-12"
@@ -2600,7 +2705,13 @@
 "2027-12"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://forms.gle/UdefAyquS44FBC1Q7"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk368318",
@@ -2618,7 +2729,7 @@
 ],
 "start": "2026-12-04",
 "end": "2026-12-30",
-"pop": 430,
+"pop": 431,
 "poster_src": "https://api.linkareer.com/attachments/1022787",
 "born": "2026-12-02",
 "rule": 2,
@@ -2674,7 +2785,15 @@
 "2026-12-30"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": true,
+"inner": [],
+"phr": [
+[
+"2026-12-30",
+"22:00"
+]
+]
 },
 {
 "id": "lk367889",
@@ -2691,7 +2810,7 @@
 ],
 "start": "2026-12-01",
 "end": "2026-12-30",
-"pop": 40,
+"pop": 41,
 "poster_src": "https://api.linkareer.com/attachments/1000758",
 "born": "2026-11-30",
 "rule": 2,
@@ -2723,6 +2842,7 @@
 "u": "https://naver.me/xvCkEfXV",
 "open": true,
 "can": "u",
+"told": 1,
 "fee": 2
 },
 "page": "",
@@ -2740,7 +2860,13 @@
 "2026-12-31"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://naver.me/Fn2mzguz"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk365380",
@@ -3050,7 +3176,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk373175",
@@ -3069,7 +3198,7 @@
 ],
 "start": "2026-12-19",
 "end": "2026-12-31",
-"pop": 96,
+"pop": 97,
 "poster_src": "https://api.linkareer.com/attachments/1021676",
 "born": "2026-12-23",
 "rule": 2,
@@ -3114,6 +3243,12 @@
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-04-30",
+"hrs": [
+[
+"2026-12-31",
+"23:59"
+]
+],
 "spans": [
 [
 "2026-12-19",
@@ -3121,6 +3256,7 @@
 ]
 ],
 "can": "ug",
+"told": 1,
 "run": [
 "2027-01",
 "2027-04"
@@ -3147,7 +3283,20 @@
 "2026-12-31",
 "23:59"
 ]
+],
+"pfee": false,
+"inner": [
+"https://docs.google.com/forms/d/e/1FAIpQLScDAOICzwFq-TfGIjYLAcfGbjHaNGIBzmb7oytlpLINTFDraw/viewform?usp=dialog"
+],
+"phr": [
+[
+"2026-12-31",
+"23:59"
 ]
+],
+"pi": {
+"u": "https://docs.google.com/forms/d/e/1FAIpQLScDAOICzwFq-TfGIjYLAcfGbjHaNGIBzmb7oytlpLINTFDraw/viewform?usp=dialog"
+}
 },
 {
 "id": "lk372928",
@@ -3214,6 +3363,14 @@
 ]
 ],
 "hrs": [
+[
+"2026-12-31",
+"23:59"
+]
+],
+"pfee": false,
+"inner": [],
+"phr": [
 [
 "2026-12-31",
 "23:59"
@@ -3287,6 +3444,7 @@
 ],
 "can": "u",
 "nar": 1,
+"told": 1,
 "run": [
 "2027-01",
 "2027-06"
@@ -3359,7 +3517,15 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://tally.so/r/Ge1JLz",
+"open": true,
+"last": "2027-02-28",
+"run": [
+"2027-02",
+""
+]
+},
 "gs": {},
 "rt": "NORMAL",
 "fld": [
@@ -3456,6 +3622,14 @@
 "2026-12-31",
 "17:00"
 ]
+],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2026-12-31",
+"17:00"
+]
 ]
 },
 {
@@ -3526,6 +3700,7 @@
 ],
 "can": "u",
 "nar": 1,
+"told": 1,
 "run": [
 "2027-01",
 "2027-06"
@@ -3567,7 +3742,7 @@
 ],
 "start": "2026-12-21",
 "end": "2026-12-31",
-"pop": 120,
+"pop": 121,
 "poster_src": "https://api.linkareer.com/attachments/1019796",
 "born": "2026-12-21",
 "rule": 2,
@@ -3611,7 +3786,10 @@
 "2026-12-31"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372683",
@@ -3676,7 +3854,15 @@
 "2026-12-31"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://forms.gle/5iaQ6zPTf2GNGfqQ8"
+],
+"phr": [],
+"pi": {
+"u": "https://forms.gle/5iaQ6zPTf2GNGfqQ8"
+}
 },
 {
 "id": "lk372680",
@@ -3747,6 +3933,7 @@
 "gs": {
 "f": 1
 },
+"told": 1,
 "run": [
 "2027-01",
 "2027-02"
@@ -3834,7 +4021,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372516",
@@ -3891,6 +4081,7 @@
 ]
 ],
 "can": "uga",
+"told": 1,
 "run": [
 "2027-01",
 "2027-03"
@@ -3909,7 +4100,13 @@
 "2027-03"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://forms.gle/nyQhFXMsho9yoH4Z6"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk372344",
@@ -4089,7 +4286,15 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2026-12-31",
+"23:59"
+]
+]
 },
 {
 "id": "lk372157",
@@ -4152,6 +4357,7 @@
 ],
 "can": "uga",
 "nar": 1,
+"told": 1,
 "run": [
 "2027-01",
 "2027-02"
@@ -4296,7 +4502,10 @@
 "2027-03-22"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371705",
@@ -4404,7 +4613,10 @@
 "2027-01"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371428",
@@ -4446,7 +4658,27 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://bit.ly/4jJyrKs",
+"open": true,
+"till": "2026-12-31",
+"said": 1,
+"last": "2027-01-27",
+"spans": [
+[
+"2026-12-15",
+"2026-12-31"
+]
+],
+"gs": {
+"f": 1
+},
+"buy": 1,
+"run": [
+"2027-01",
+"2027-01"
+]
+},
 "gs": {
 "f": 1
 },
@@ -4507,7 +4739,27 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://bit.ly/4u4hb6o",
+"open": true,
+"till": "2026-12-31",
+"said": 1,
+"last": "2027-01-27",
+"spans": [
+[
+"2026-12-15",
+"2026-12-31"
+]
+],
+"gs": {
+"f": 1
+},
+"buy": 1,
+"run": [
+"2027-01",
+"2027-01"
+]
+},
 "gs": {
 "f": 1
 },
@@ -4664,7 +4916,10 @@
 "2026-12-31"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371193",
@@ -4707,7 +4962,11 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://forms.cloud.microsoft/r/gaGNsULy0c?origin=lprLink",
+"open": true,
+"last": "2026-12-26"
+},
 "gs": {},
 "rt": "NORMAL",
 "fld": [
@@ -5072,7 +5331,10 @@
 "2026-12-31"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk370485",
@@ -5091,7 +5353,7 @@
 ],
 "start": "2026-12-09",
 "end": "2026-12-31",
-"pop": 473,
+"pop": 474,
 "poster_src": "https://api.linkareer.com/attachments/1009783",
 "born": "2026-12-10",
 "rule": 2,
@@ -5201,6 +5463,12 @@
 "till": "2026-12-31",
 "said": 1,
 "last": "2028-02-28",
+"hrs": [
+[
+"2026-12-31",
+"18:00"
+]
+],
 "spans": [
 [
 "2026-12-01",
@@ -5209,6 +5477,7 @@
 ],
 "can": "u",
 "nar": 1,
+"told": 1,
 "run": [
 "2027-03",
 "2028-02"
@@ -5348,7 +5617,13 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=1_FwdgtS9Uew71l75lgdjR53rGSI971GrJDtDcr9SqJUOEZMTzNBU0tNSlYwNEE4T0IwWTBQTjdFNC4u",
+"open": true,
+"said": 1,
+"last": "2026-12-31",
+"buy": 1
+},
 "gs": {},
 "rt": "NORMAL",
 "fld": [
@@ -5417,7 +5692,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk369264",
@@ -5531,7 +5809,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk368891",
@@ -5596,7 +5877,17 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://naver.me/G5PgGQdL"
+],
+"phr": [],
+"pi": {
+"u": "https://naver.me/G5PgGQdL",
+"fee": 2,
+"buy": 1
+}
 },
 {
 "id": "lk368736",
@@ -5674,7 +5965,7 @@
 ],
 "start": "2026-12-01",
 "end": "2026-12-31",
-"pop": 614,
+"pop": 615,
 "poster_src": "https://api.linkareer.com/attachments/1000674",
 "born": "2026-11-30",
 "rule": 2,
@@ -5884,7 +6175,13 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://forms.gle/QBaGZYdwXhbBPLXk7"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk367052",
@@ -5954,7 +6251,10 @@
 "2027-03"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": true,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk366393",
@@ -6183,7 +6483,17 @@
 "2027-01"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"http://naver.me/FiOwvhNX",
+"https://forms.cloud.microsoft/r/Wb6WxwKS2v"
+],
+"phr": [],
+"pi": {
+"u": "https://forms.cloud.microsoft/r/Wb6WxwKS2v",
+"buy": 1
+}
 },
 {
 "id": "lk361109",
@@ -6442,6 +6752,7 @@
 "gs": {
 "p": -1
 },
+"told": 1,
 "fee": 1
 },
 "gs": {},
@@ -6454,7 +6765,13 @@
 "2026-12-31"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://form.naver.com/response/A1b5mHmtbC72mzlT9nhUNw"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk352199",
@@ -6706,7 +7023,12 @@
 "2027-08"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"page": "2026-12-31",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk341204",
@@ -6939,7 +7261,13 @@
 "2026-04-30"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://docs.google.com/forms/d/e/1FAIpQLSeylsxdFbRL8ifop-feV8wJ1JnaMp_NbBM4SRo9w-qEyK9BnA/viewform"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk299259",
@@ -7050,7 +7378,8 @@
 "gs": {
 "p": 1,
 "f": 1
-}
+},
+"told": 1
 },
 "gs": {
 "p": 1
@@ -7104,7 +7433,11 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://forms.cloud.microsoft/r/qmxM6XmDBb",
+"open": true,
+"buy": 1
+},
 "gs": {},
 "rt": "NORMAL",
 "fld": [
@@ -7132,7 +7465,7 @@
 ],
 "start": "2026-12-18",
 "end": "2027-01-01",
-"pop": 84,
+"pop": 86,
 "poster_src": "https://api.linkareer.com/attachments/1016097",
 "born": "2026-12-17",
 "rule": 2,
@@ -7258,7 +7591,10 @@
 "2027-01-01"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk355358",
@@ -7455,7 +7791,10 @@
 "2027-01-01"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372723",
@@ -7524,7 +7863,10 @@
 "2027-01-09"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371934",
@@ -7646,7 +7988,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk370897",
@@ -7785,7 +8130,7 @@
 ],
 "start": "2026-12-22",
 "end": "2027-01-03",
-"pop": 73,
+"pop": 74,
 "poster_src": "https://api.linkareer.com/attachments/1021215",
 "born": "2026-12-23",
 "rule": 2,
@@ -7836,6 +8181,7 @@
 ]
 ],
 "can": "uj",
+"told": 1,
 "run": [
 "2027-01",
 "2027-02"
@@ -7875,7 +8221,7 @@
 ],
 "start": "2026-12-23",
 "end": "2027-01-03",
-"pop": 806,
+"pop": 807,
 "poster_src": "https://api.linkareer.com/attachments/1020202",
 "no": 1,
 "born": "2026-12-22",
@@ -7953,7 +8299,7 @@
 ],
 "start": "2026-12-15",
 "end": "2027-01-03",
-"pop": 93,
+"pop": 94,
 "poster_src": "https://api.linkareer.com/attachments/1020034",
 "where": "서울",
 "born": "2026-12-22",
@@ -8000,7 +8346,10 @@
 "2027-01-03"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372724",
@@ -8060,6 +8409,7 @@
 ]
 ],
 "can": "uga",
+"told": 1,
 "run": [
 "2027-02",
 "2027-11"
@@ -8132,7 +8482,10 @@
 "till": "2027-01-03",
 "said": 1,
 "last": "2027-01-03",
-"can": "uga"
+"can": "uga",
+"age": "19세 이상",
+"nar": 1,
+"told": 1
 },
 "gs": {},
 "rt": "NORMAL",
@@ -8215,7 +8568,8 @@
 "can": "uga",
 "gs": {
 "p": 1
-}
+},
+"told": 1
 },
 "gs": {
 "p": 1
@@ -8298,7 +8652,10 @@
 "2027-01-03"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372381",
@@ -8351,6 +8708,12 @@
 "said": 1,
 "last": "2027-04-28",
 "held": 1,
+"hrs": [
+[
+"2027-01-03",
+"24:00"
+]
+],
 "run": [
 "",
 "2027-04"
@@ -8432,7 +8795,10 @@
 "2027-01-03"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372247",
@@ -8513,7 +8879,16 @@
 "2027-01-03"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://docs.google.com/forms/d/e/1FAIpQLSdyr8HH47OpuOyauLQW2nCEWLoZiAgAgLMJiavaJkPms1W-lQ/viewform?usp=header"
+],
+"phr": [],
+"pi": {
+"u": "https://docs.google.com/forms/d/e/1FAIpQLSdyr8HH47OpuOyauLQW2nCEWLoZiAgAgLMJiavaJkPms1W-lQ/viewform?usp=header",
+"nar": 1
+}
 },
 {
 "id": "lk372087",
@@ -8530,7 +8905,7 @@
 ],
 "start": "2026-12-18",
 "end": "2027-01-03",
-"pop": 160,
+"pop": 161,
 "poster_src": "https://api.linkareer.com/attachments/1017452",
 "age": "만 19~34세",
 "where": "인천",
@@ -8591,7 +8966,13 @@
 "2027-01-03"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://forms.gle/9vXP4xb5hArZeixi8"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk371946",
@@ -8610,7 +8991,7 @@
 ],
 "start": "2026-12-17",
 "end": "2027-01-03",
-"pop": 180,
+"pop": 181,
 "poster_src": "https://api.linkareer.com/attachments/1016529",
 "born": "2026-12-17",
 "rule": 2,
@@ -8640,6 +9021,12 @@
 "said": 1,
 "last": "2027-01-23",
 "held": 1,
+"hrs": [
+[
+"2027-01-03",
+"22:00"
+]
+],
 "fee": 1,
 "run": [
 "2027-01",
@@ -8671,7 +9058,7 @@
 ],
 "start": "2026-12-17",
 "end": "2027-01-03",
-"pop": 94,
+"pop": 95,
 "poster_src": "https://api.linkareer.com/attachments/1015814",
 "born": "2026-12-17",
 "rule": 2,
@@ -8728,7 +9115,10 @@
 "2027-01-03",
 "24:00"
 ]
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371622",
@@ -8747,7 +9137,7 @@
 ],
 "start": "2026-12-15",
 "end": "2027-01-03",
-"pop": 177,
+"pop": 179,
 "poster_src": "https://api.linkareer.com/attachments/1014776",
 "age": "만 19~34세",
 "born": "2026-12-16",
@@ -8807,7 +9197,13 @@
 "2027-01-03"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://forms.gle/9vXP4xb5hArZeixi8"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk371593",
@@ -8869,7 +9265,10 @@
 "2027-01-03"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371317",
@@ -8943,7 +9342,10 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371292",
@@ -9005,6 +9407,14 @@
 "run": null,
 "spans": [],
 "hrs": [
+[
+"2027-01-03",
+"23:59"
+]
+],
+"pfee": false,
+"inner": [],
+"phr": [
 [
 "2027-01-03",
 "23:59"
@@ -9076,7 +9486,8 @@
 ]
 ],
 "can": "uga",
-"age": "만 18~24세"
+"age": "만 18~24세",
+"told": 1
 },
 "gs": {},
 "rt": "NORMAL",
@@ -9156,7 +9567,8 @@
 ]
 ],
 "can": "uga",
-"age": "만 18~24세"
+"age": "만 18~24세",
+"told": 1
 },
 "gs": {},
 "rt": "NORMAL",
@@ -9219,7 +9631,15 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=3QuozL10F0-Obe7NC6xaArCJ9Uc4ZuVHkUQ0JvC9CvhUOVRTVzJNR1ZTVVlTNEI1MkZaR0laRlJQNC4u",
+"open": true,
+"last": "2027-01-28",
+"gs": {
+"p": 1
+},
+"nar": 1
+},
 "gs": {
 "p": 1
 },
@@ -9328,6 +9748,14 @@
 "2027-01-03",
 "18:00"
 ]
+],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-03",
+"18:00"
+]
 ]
 },
 {
@@ -9399,6 +9827,7 @@
 ]
 ],
 "can": "ug",
+"told": 1,
 "run": [
 "2027-01",
 "2027-03"
@@ -9476,7 +9905,15 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://forms.gle/UmTvjhhfsPpgTfx7A"
+],
+"phr": [],
+"pi": {
+"u": "https://forms.gle/UmTvjhhfsPpgTfx7A"
+}
 },
 {
 "id": "lk354805",
@@ -9536,7 +9973,13 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://forms.gle/vdhKWhwgh6qHsimq9"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk373648",
@@ -9589,6 +10032,12 @@
 "open": true,
 "said": 1,
 "last": "2027-02-16",
+"hrs": [
+[
+"2027-01-04",
+"23:59"
+]
+],
 "spans": [
 [
 "2026-12-24",
@@ -9643,7 +10092,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-04",
-"pop": 81,
+"pop": 82,
 "poster_src": "https://api.linkareer.com/attachments/1022567",
 "age": "만 19~39세",
 "born": "2026-12-24",
@@ -9782,7 +10231,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-04",
-"pop": 352,
+"pop": 354,
 "poster_src": "https://api.linkareer.com/attachments/1019400",
 "born": "2026-12-21",
 "rule": 2,
@@ -9848,7 +10297,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-04",
-"pop": 43,
+"pop": 44,
 "poster_src": "https://api.linkareer.com/attachments/1018995",
 "born": "2026-12-21",
 "rule": 2,
@@ -9908,7 +10357,7 @@
 ],
 "start": "2026-12-09",
 "end": "2027-01-04",
-"pop": 172,
+"pop": 173,
 "poster_src": "https://api.linkareer.com/attachments/1008410",
 "born": "2026-12-09",
 "rule": 2,
@@ -9956,6 +10405,7 @@
 "gs": {
 "f": 1
 },
+"told": 1,
 "run": [
 "2027-01",
 "2027-05"
@@ -10036,7 +10486,8 @@
 ]
 ],
 "can": "u",
-"nar": 1
+"nar": 1,
+"told": 1
 },
 "gs": {},
 "rt": "NORMAL",
@@ -10113,7 +10564,13 @@
 "2027-03"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": true,
+"inner": [
+"https://tally.so/r/XxjrlO"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk367606",
@@ -10238,7 +10695,10 @@
 "2027-01-04"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk355136",
@@ -10395,7 +10855,10 @@
 "2026-11"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk354769",
@@ -10521,7 +10984,10 @@
 "2027-01-05",
 "23:59"
 ]
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk370449",
@@ -10649,6 +11115,8 @@
 "last": "2027-02-28",
 "can": "uga",
 "age": "만 16~24세",
+"nar": 1,
+"told": 1,
 "run": [
 "2027-02",
 "2027-12"
@@ -10672,7 +11140,16 @@
 "2027-01-05"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://naver.me/xYNwftu9"
+],
+"phr": [],
+"pi": {
+"u": "https://naver.me/xYNwftu9",
+"nar": 1
+}
 },
 {
 "id": "lk362559",
@@ -10912,7 +11389,10 @@
 "2027-01-06"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk373399",
@@ -10965,6 +11445,12 @@
 "till": "2027-01-06",
 "said": 1,
 "last": "2027-11-29",
+"hrs": [
+[
+"2027-01-06",
+"18:00"
+]
+],
 "spans": [
 [
 "2026-12-23",
@@ -10972,6 +11458,8 @@
 ]
 ],
 "can": "u",
+"age": "만 18세 이상",
+"told": 1,
 "run": [
 "2027-01",
 "2027-11"
@@ -11063,6 +11551,12 @@
 "till": "2027-01-06",
 "said": 1,
 "last": "2027-07-10",
+"hrs": [
+[
+"2027-01-06",
+"23:59"
+]
+],
 "spans": [
 [
 "2026-12-23",
@@ -11077,7 +11571,9 @@
 "2027-07-10"
 ]
 ],
+"nar": 1,
 "fee": 1,
+"buy": 1,
 "run": [
 "2027-01",
 "2027-07"
@@ -11110,7 +11606,18 @@
 "2027-01-06",
 "23:59"
 ]
+],
+"pfee": false,
+"inner": [
+"https://docs.google.com/forms/d/e/1FAIpQLSdRGwe7T_1GfIMh7nNS9lbO0ovKadu3h8PiLydBvDyWiVOI_g/viewform"
+],
+"phr": [
+[
+"2027-01-06",
+"23:59"
 ]
+],
+"pi": {}
 },
 {
 "id": "lk372718",
@@ -11186,6 +11693,14 @@
 ]
 ],
 "hrs": [
+[
+"2027-01-06",
+"23:59"
+]
+],
+"pfee": false,
+"inner": [],
+"phr": [
 [
 "2027-01-06",
 "23:59"
@@ -11310,7 +11825,16 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://m.site.naver.com/2gdmp",
+"open": true,
+"last": "2027-04-03",
+"roll": "f",
+"run": [
+"2026-10",
+"2026-11"
+]
+},
 "gs": {},
 "rt": "ASAP",
 "fld": null,
@@ -11440,7 +11964,10 @@
 "2026-10"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk373588",
@@ -11508,6 +12035,16 @@
 "till": "2027-01-07",
 "said": 1,
 "last": "2027-12-31",
+"hrs": [
+[
+"2027-01-07",
+"23:59"
+],
+[
+"2027-01-13",
+"23:59"
+]
+],
 "spans": [
 [
 "2026-12-24",
@@ -11643,7 +12180,7 @@
 ],
 "start": "2026-12-28",
 "end": "2027-01-07",
-"pop": 100,
+"pop": 106,
 "poster_src": "https://api.linkareer.com/attachments/1021987",
 "born": "2026-12-23",
 "rule": 2,
@@ -11725,7 +12262,27 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://bit.ly/4u4qDXk",
+"open": true,
+"till": "2027-01-07",
+"said": 1,
+"last": "2027-02-03",
+"spans": [
+[
+"2026-12-22",
+"2027-01-07"
+]
+],
+"gs": {
+"f": 1
+},
+"buy": 1,
+"run": [
+"2027-01",
+"2027-01"
+]
+},
 "page": "2027-01-07",
 "moved": "",
 "gs": {
@@ -11746,7 +12303,13 @@
 "2027-01-07"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://bit.ly/4u4qDXk"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk373200",
@@ -11765,7 +12328,7 @@
 ],
 "start": "2026-12-22",
 "end": "2027-01-07",
-"pop": 37,
+"pop": 38,
 "poster_src": "https://api.linkareer.com/attachments/1021806",
 "born": "2026-12-23",
 "rule": 2,
@@ -11788,7 +12351,27 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://bit.ly/4APzO05",
+"open": true,
+"till": "2027-01-07",
+"said": 1,
+"last": "2027-02-03",
+"spans": [
+[
+"2026-12-22",
+"2027-01-07"
+]
+],
+"gs": {
+"f": 1
+},
+"buy": 1,
+"run": [
+"2027-01",
+"2027-01"
+]
+},
 "page": "2027-01-07",
 "moved": "",
 "gs": {},
@@ -11807,7 +12390,13 @@
 "2027-01-07"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://bit.ly/4APzO05"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk372869",
@@ -11878,7 +12467,10 @@
 "2027-01-07"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371344",
@@ -11973,7 +12565,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-07",
-"pop": 282,
+"pop": 284,
 "poster_src": "https://api.linkareer.com/attachments/1012545",
 "no": 1,
 "born": "2026-12-14",
@@ -12044,7 +12636,10 @@
 "2027-01-07",
 "17:00"
 ]
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk370944",
@@ -12192,7 +12787,10 @@
 "2027-01-07"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk293244",
@@ -12310,6 +12908,12 @@
 "said": 1,
 "last": "2027-01-28",
 "held": 1,
+"hrs": [
+[
+"2027-01-08",
+"14:00"
+]
+],
 "spans": [
 [
 "2027-01-16",
@@ -12320,7 +12924,8 @@
 "gs": {
 "p": 1
 },
-"nar": 1
+"nar": 1,
+"told": 1
 },
 "gs": {
 "p": 1
@@ -12413,7 +13018,10 @@
 "2027-11"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk373377",
@@ -12486,7 +13094,21 @@
 "2027-01-08",
 "18:00"
 ]
+],
+"pfee": false,
+"inner": [
+"https://docs.google.com/forms/d/1ELYrq9a3iqZju9LYyNTxzSdNErmIpgT-4uE_a6M_1CI/edit"
+],
+"phr": [
+[
+"2027-01-08",
+"18:00"
 ]
+],
+"pi": {
+"u": "https://docs.google.com/forms/d/1ELYrq9a3iqZju9LYyNTxzSdNErmIpgT-4uE_a6M_1CI/edit",
+"nar": 1
+}
 },
 {
 "id": "lk373036",
@@ -12562,7 +13184,10 @@
 "2027-01-08"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372684",
@@ -12688,16 +13313,24 @@
 "till": "2027-01-08",
 "said": 1,
 "last": "2027-04-21",
+"hrs": [
+[
+"2027-01-08",
+"18:00"
+]
+],
 "spans": [
 [
 "2026-12-21",
 "2027-01-08"
 ]
 ],
-"can": "uga",
+"can": "u",
 "gs": {
 "f": 1
 },
+"nar": 1,
+"told": 1,
 "run": [
 "2027-01",
 "2027-04"
@@ -12786,16 +13419,24 @@
 "till": "2027-01-08",
 "said": 1,
 "last": "2027-04-21",
+"hrs": [
+[
+"2027-01-08",
+"18:00"
+]
+],
 "spans": [
 [
 "2026-12-21",
 "2027-01-08"
 ]
 ],
-"can": "uga",
+"can": "u",
 "gs": {
 "f": 1
 },
+"nar": 1,
+"told": 1,
 "run": [
 "2027-01",
 "2027-04"
@@ -12824,7 +13465,21 @@
 "2027-01-08",
 "18:00"
 ]
+],
+"pfee": false,
+"inner": [
+"https://docs.google.com/forms/d/1ELYrq9a3iqZju9LYyNTxzSdNErmIpgT-4uE_a6M_1CI/edit"
+],
+"phr": [
+[
+"2027-01-08",
+"18:00"
 ]
+],
+"pi": {
+"u": "https://docs.google.com/forms/d/1ELYrq9a3iqZju9LYyNTxzSdNErmIpgT-4uE_a6M_1CI/edit",
+"nar": 1
+}
 },
 {
 "id": "lk371834",
@@ -12992,6 +13647,14 @@
 "2027-01-08",
 "23:59"
 ]
+],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-08",
+"23:59"
+]
 ]
 },
 {
@@ -13075,6 +13738,14 @@
 "2027-01-08",
 "17:00"
 ]
+],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-08",
+"17:00"
+]
 ]
 },
 {
@@ -13138,7 +13809,10 @@
 "2027-01"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk370929",
@@ -13206,6 +13880,14 @@
 ]
 ],
 "hrs": [
+[
+"2027-01-08",
+"23:59"
+]
+],
+"pfee": false,
+"inner": [],
+"phr": [
 [
 "2027-01-08",
 "23:59"
@@ -13282,6 +13964,14 @@
 "2027-01-08",
 "23:59"
 ]
+],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-08",
+"23:59"
+]
 ]
 },
 {
@@ -13350,6 +14040,14 @@
 ]
 ],
 "hrs": [
+[
+"2027-01-08",
+"23:59"
+]
+],
+"pfee": false,
+"inner": [],
+"phr": [
 [
 "2027-01-08",
 "23:59"
@@ -13426,6 +14124,14 @@
 "2027-01-08",
 "23:59"
 ]
+],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-08",
+"23:59"
+]
 ]
 },
 {
@@ -13494,6 +14200,14 @@
 ]
 ],
 "hrs": [
+[
+"2027-01-08",
+"23:59"
+]
+],
+"pfee": false,
+"inner": [],
+"phr": [
 [
 "2027-01-08",
 "23:59"
@@ -13570,6 +14284,14 @@
 "2027-01-08",
 "23:59"
 ]
+],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-08",
+"23:59"
+]
 ]
 },
 {
@@ -13637,7 +14359,15 @@
 "2027-01-08"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-08",
+"23:59"
+]
+]
 },
 {
 "id": "lk370917",
@@ -13704,7 +14434,15 @@
 "2027-01-08"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-08",
+"23:59"
+]
+]
 },
 {
 "id": "lk370911",
@@ -13723,7 +14461,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-08",
-"pop": 36,
+"pop": 37,
 "poster_src": "https://api.linkareer.com/attachments/1011926",
 "born": "2026-12-13",
 "rule": 2,
@@ -13782,7 +14520,15 @@
 "2027-01-24"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-08",
+"23:59"
+]
+]
 },
 {
 "id": "lk370713",
@@ -13930,6 +14676,7 @@
 ]
 ],
 "fee": 2,
+"buy": 1,
 "run": [
 "2027-01",
 "2027-02"
@@ -13961,7 +14708,7 @@
 ],
 "start": "2026-11-20",
 "end": "2027-01-09",
-"pop": 67,
+"pop": 68,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1023506",
 "gs": {},
@@ -14157,7 +14904,21 @@
 "2027-01-09",
 "23:00"
 ]
+],
+"pfee": false,
+"inner": [
+"https://forms.gle/C95XoAhQ9bU7CCqk6"
+],
+"phr": [
+[
+"2027-01-09",
+"23:00"
 ]
+],
+"pi": {
+"u": "https://forms.gle/C95XoAhQ9bU7CCqk6",
+"nar": 1
+}
 },
 {
 "id": "lk373666",
@@ -14175,7 +14936,7 @@
 ],
 "start": "2026-12-25",
 "end": "2027-01-10",
-"pop": 55,
+"pop": 56,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1023286",
 "gs": {},
@@ -14213,7 +14974,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk373426",
@@ -14232,7 +14996,7 @@
 ],
 "start": "2026-12-24",
 "end": "2027-01-10",
-"pop": 207,
+"pop": 208,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022510",
 "gs": {
@@ -14412,7 +15176,7 @@
 ],
 "start": "2026-12-22",
 "end": "2027-01-10",
-"pop": 754,
+"pop": 755,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020631",
 "gs": {
@@ -14633,6 +15397,14 @@
 "2027-01-10",
 "24:00"
 ]
+],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-10",
+"24:00"
+]
 ]
 },
 {
@@ -14712,6 +15484,14 @@
 "2027-01-10",
 "18:00"
 ]
+],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-10",
+"18:00"
+]
 ]
 },
 {
@@ -14784,7 +15564,10 @@
 "2027-01-10"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": true,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk368115",
@@ -14903,14 +15686,20 @@
 "page": "",
 "moved": "2026-10-28",
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://m.site.naver.com/2gq9Y",
+"open": false
+},
 "fld": null,
 "run": [
 "2026-11",
 "2026-11"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk356112",
@@ -14959,7 +15748,16 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://tally.so/embed/ArKkkW?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1",
+"https://tally.so/r/ArKkkW"
+],
+"phr": [],
+"pi": {
+"u": "https://tally.so/embed/ArKkkW?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+}
 },
 {
 "id": "lk356103",
@@ -15021,7 +15819,8 @@
 "last": "2026-11-15",
 "gs": {
 "p": 1
-}
+},
+"told": 1
 },
 "fld": null,
 "run": null,
@@ -15146,7 +15945,10 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk355948",
@@ -15208,6 +16010,7 @@
 ]
 ],
 "can": "uga",
+"told": 1,
 "run": [
 "2026-10",
 "2026-10"
@@ -15286,7 +16089,10 @@
 "2027-01-11"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk373254",
@@ -15347,12 +16153,23 @@
 "last": "2027-02-28",
 "can": "u",
 "age": "만 19~39세",
-"nar": 1
+"nar": 1,
+"told": 1
 },
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://forms.gle/H1zn71fxm7nHaNQy9",
+"https://forms.gle/H1zn71fxm7nH"
+],
+"phr": [],
+"pi": {
+"u": "https://forms.gle/H1zn71fxm7nHaNQy9",
+"nar": 1
+}
 },
 {
 "id": "lk372685",
@@ -15429,7 +16246,10 @@
 "2028-03-31"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372573",
@@ -15572,6 +16392,12 @@
 "till": "2027-01-11",
 "said": 1,
 "last": "2027-01-28",
+"hrs": [
+[
+"2027-01-11",
+"18:00"
+]
+],
 "spans": [
 [
 "2026-12-21",
@@ -15583,6 +16409,7 @@
 "gs": {
 "p": 1
 },
+"told": 1,
 "run": [
 "2027-01",
 "2027-12"
@@ -15607,7 +16434,20 @@
 "2027-01-11",
 "18:00"
 ]
+],
+"pfee": false,
+"inner": [
+"https://docs.google.com/forms/d/1KcB1rtg8qUU8o49ktF9fzA1bnRTyM9NIgizl0jHkNtg/edit"
+],
+"phr": [
+[
+"2027-01-11",
+"18:00"
 ]
+],
+"pi": {
+"u": "https://docs.google.com/forms/d/1KcB1rtg8qUU8o49ktF9fzA1bnRTyM9NIgizl0jHkNtg/edit"
+}
 },
 {
 "id": "lk372450",
@@ -15625,7 +16465,7 @@
 ],
 "start": "2026-12-22",
 "end": "2027-01-11",
-"pop": 145,
+"pop": 147,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019931",
 "gs": {
@@ -15745,7 +16585,10 @@
 "2027-01-11"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk356627",
@@ -15827,7 +16670,10 @@
 "2026-10-20",
 "23:59"
 ]
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk356455",
@@ -15974,7 +16820,10 @@
 ""
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371596",
@@ -15993,7 +16842,7 @@
 ],
 "start": "2026-12-15",
 "end": "2027-01-12",
-"pop": 140,
+"pop": 141,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1014648",
 "gs": {},
@@ -16044,7 +16893,10 @@
 "2027-01-12"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk356929",
@@ -16101,7 +16953,10 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk356918",
@@ -16248,7 +17103,14 @@
 "said": 1,
 "last": "2027-01-15",
 "held": 1,
+"hrs": [
+[
+"2027-01-13",
+"23:59"
+]
+],
 "can": "uga",
+"told": 1,
 "run": [
 "2027-01",
 "2027-01"
@@ -16344,7 +17206,10 @@
 ""
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371936",
@@ -16585,7 +17450,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-13",
-"pop": 175,
+"pop": 177,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012274",
 "gs": {},
@@ -16646,6 +17511,14 @@
 ]
 ],
 "hrs": [
+[
+"2027-01-13",
+"12:00"
+]
+],
+"pfee": false,
+"inner": [],
+"phr": [
 [
 "2027-01-13",
 "12:00"
@@ -16722,6 +17595,8 @@
 ]
 ],
 "can": "ug",
+"told": 1,
+"buy": 1,
 "run": [
 "2027-01",
 "2027-01"
@@ -16743,7 +17618,13 @@
 "2027-01-13"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://forms.gle/pnVRxTAiup45tDER6"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk370518",
@@ -16871,7 +17752,8 @@
 ]
 ],
 "can": "uga",
-"age": "만 16~24세"
+"age": "만 16~24세",
+"told": 1
 },
 "fld": [
 "2027-03",
@@ -16887,7 +17769,13 @@
 "2027-01-14"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://naver.me/Gah3qdYe"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk372814",
@@ -16958,7 +17846,8 @@
 ]
 ],
 "can": "u",
-"age": "만 19~24세"
+"age": "만 19~24세",
+"told": 1
 },
 "fld": [
 "2027-03",
@@ -16974,7 +17863,13 @@
 "2027-01-14"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://naver.me/x1unPybM"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk372356",
@@ -17074,7 +17969,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-14",
-"pop": 744,
+"pop": 749,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012448",
 "gs": {
@@ -17412,6 +18307,7 @@
 "said": 1,
 "last": "2028-02-28",
 "can": "uga",
+"told": 1,
 "run": [
 "2027-02",
 "2028-02"
@@ -17426,7 +18322,13 @@
 "2028-02"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://forms.gle/ijH2DrfuRcaNxvKaA"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk341606",
@@ -17548,7 +18450,10 @@
 "2027-01-16"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk370128",
@@ -17683,7 +18588,8 @@
 ]
 ],
 "can": "u",
-"nar": 1
+"nar": 1,
+"told": 1
 },
 "fld": null,
 "run": null,
@@ -17693,7 +18599,17 @@
 "2027-01-17"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://forms.gle/9wfnE55cdSawUMc67",
+"https://forms.gle/TUCxDAFNbpmVL71K9"
+],
+"phr": [],
+"pi": {
+"u": "https://forms.gle/TUCxDAFNbpmVL71K9",
+"nar": 1
+}
 },
 {
 "id": "lk372931",
@@ -17750,6 +18666,12 @@
 "open": true,
 "said": 1,
 "last": "2027-01-21",
+"hrs": [
+[
+"2027-01-17",
+"23:59"
+]
+],
 "spans": [
 [
 "2026-12-21",
@@ -17859,7 +18781,10 @@
 "2027-01-19"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371707",
@@ -17878,7 +18803,7 @@
 ],
 "start": "2026-12-17",
 "end": "2027-01-17",
-"pop": 117,
+"pop": 119,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1015205",
 "gs": {},
@@ -17999,7 +18924,10 @@
 "2027-02-02"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk370873",
@@ -18096,6 +19024,14 @@
 "2027-01-17",
 "18:00"
 ]
+],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-15",
+"18:00"
+]
 ]
 },
 {
@@ -18153,7 +19089,10 @@
 "2027-01-18"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk357439",
@@ -18280,7 +19219,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371399",
@@ -18298,7 +19240,7 @@
 ],
 "start": "2026-12-17",
 "end": "2027-01-18",
-"pop": 189,
+"pop": 190,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1016117",
 "gs": {
@@ -18362,7 +19304,10 @@
 "2027-01-18",
 "10:00"
 ]
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk367839",
@@ -18436,7 +19381,13 @@
 "2027-02"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": true,
+"inner": [
+"https://docs.google.com/forms/d/e/1FAIpQLScBX6CMB3XXLneKf65HhF4gaM5MI_YRN9ew8NALDdMNQ4GdaQ/viewform"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk358308",
@@ -18569,7 +19520,7 @@
 ],
 "start": "2026-12-11",
 "end": "2027-01-19",
-"pop": 110,
+"pop": 111,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1010706",
 "gs": {
@@ -18616,7 +19567,10 @@
 "2027-03"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk358650",
@@ -18666,6 +19620,7 @@
 "u": "https://form.naver.com/response/HjeLcUh47wv",
 "open": false,
 "last": "2026-11-28",
+"told": 1,
 "run": [
 "2026-10",
 "2026-11"
@@ -18880,6 +19835,7 @@
 "can": "uga",
 "age": "만 19~39세",
 "nar": 1,
+"told": 1,
 "run": [
 "2027-01",
 "2027-02"
@@ -18912,7 +19868,7 @@
 ],
 "start": "2026-12-17",
 "end": "2027-01-20",
-"pop": 33,
+"pop": 34,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1015854",
 "age": "1999~2008년생",
@@ -18972,7 +19928,10 @@
 "2027-01-20"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk373301",
@@ -19107,7 +20066,15 @@
 "2027-01"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-20",
+"23:00"
+]
+]
 },
 {
 "id": "lk372622",
@@ -19172,7 +20139,10 @@
 "2027-01"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk359330",
@@ -19570,7 +20540,10 @@
 "2027-01-23"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371236",
@@ -19645,7 +20618,10 @@
 "2027-01-23"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371224",
@@ -19724,7 +20700,10 @@
 "2027-01-23"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk370988",
@@ -19810,7 +20789,10 @@
 "2027-01-23"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk370968",
@@ -19884,7 +20866,10 @@
 "2027-01-23"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk370689",
@@ -20016,7 +21001,8 @@
 "tried": "2026-12-28",
 "pg": {
 "u": "https://docs.google.com/forms/d/e/1FAIpQLSfed0LreJZfsKNeLRmD-6D0oVDK_Ta7F7yCATEYjGieIwNUSg/viewform?usp=header",
-"open": true
+"open": true,
+"told": 1
 },
 "fld": null,
 "run": null,
@@ -20085,7 +21071,12 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"page": "",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk373295",
@@ -20158,7 +21149,10 @@
 "2027-01-24"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372006",
@@ -20215,7 +21209,10 @@
 "2027-01-23"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk368015",
@@ -20427,7 +21424,10 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk359639",
@@ -20538,7 +21538,10 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk360228",
@@ -20626,7 +21629,13 @@
 "2026-11-08",
 "23:59"
 ]
-]
+],
+"pfee": false,
+"inner": [
+"https://forms.gle/Q8SQK3torHkRJxim6"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk300902",
@@ -20679,7 +21688,10 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk360731",
@@ -20729,7 +21741,8 @@
 "gs": {
 "p": -1,
 "f": 1
-}
+},
+"told": 1
 },
 "fld": null,
 "run": null,
@@ -21059,7 +22072,10 @@
 "2027-03"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371916",
@@ -21143,6 +22159,14 @@
 "2027-01-30",
 "23:59"
 ]
+],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-30",
+"23:59"
+]
 ]
 },
 {
@@ -21202,7 +22226,10 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk361143",
@@ -21406,6 +22433,7 @@
 ],
 "can": "u",
 "nar": 1,
+"told": 1,
 "run": [
 "2027-02",
 "2027-12"
@@ -21425,7 +22453,17 @@
 "2027-01-31"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"http://naver.me/FHOfxasI",
+"https://naver.me/FHOfxasI"
+],
+"phr": [],
+"pi": {
+"u": "http://naver.me/FHOfxasI",
+"nar": 1
+}
 },
 {
 "id": "lk373056",
@@ -21500,7 +22538,13 @@
 "2027-01-31"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://naver.me/xWI4UnnK"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk372382",
@@ -21626,7 +22670,10 @@
 ""
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk355344",
@@ -21794,6 +22841,14 @@
 ]
 ],
 "hrs": [
+[
+"2027-02-01",
+"14:00"
+]
+],
+"pfee": false,
+"inner": [],
+"phr": [
 [
 "2027-02-01",
 "14:00"
@@ -22113,7 +23168,9 @@
 ],
 "can": "uga",
 "age": "만 15~34세",
-"fee": 2
+"told": 1,
+"fee": 2,
+"buy": 1
 },
 "fld": [
 "2027-01",
@@ -22129,7 +23186,10 @@
 "2026-12-30"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk361752",
@@ -22414,7 +23474,10 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk362622",
@@ -22600,7 +23663,10 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk363268",
@@ -22789,6 +23855,7 @@
 ],
 "can": "uga",
 "age": "만 19~34세",
+"told": 1,
 "run": [
 "2027-03",
 "2027-12"
@@ -22881,6 +23948,7 @@
 ],
 "can": "uga",
 "age": "만 19~34세",
+"told": 1,
 "run": [
 "2027-03",
 "2027-12"
@@ -23071,7 +24139,13 @@
 "2027-12"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://naver.me/xEXaChkS"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk366587",
@@ -23125,7 +24199,10 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk365321",
@@ -23247,7 +24324,10 @@
 "2027-02-25"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk365926",
@@ -23353,7 +24433,10 @@
 ""
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": true,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk366127",
@@ -23419,7 +24502,8 @@
 ],
 "gs": {
 "p": 1
-}
+},
+"nar": 1
 },
 "page": "",
 "moved": "",
@@ -23429,7 +24513,13 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://docs.google.com/forms/d/e/1FAIpQLSdnm_UlQ_4jyTg5h2YLZfTRUh8ST6ACwQ1_VCwrdznGPCOzZA/viewform"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk366336",
@@ -23651,7 +24741,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk366995",
@@ -23921,7 +25014,12 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"page": "",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk362996",
@@ -24180,7 +25278,7 @@
 ],
 "start": "2026-12-01",
 "end": "2027-02-28",
-"pop": 267,
+"pop": 266,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/998004",
 "gs": {
@@ -24243,7 +25341,10 @@
 "2027-02-28"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk366959",
@@ -24262,7 +25363,7 @@
 ],
 "start": "2026-11-16",
 "end": "2027-02-28",
-"pop": 1758,
+"pop": 1759,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/997351",
 "gs": {
@@ -24301,7 +25402,15 @@
 "2027-07"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-02-28",
+"09:00"
+]
+]
 },
 {
 "id": "lk363210",
@@ -24449,7 +25558,13 @@
 "2026-11-23"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://forms.gle/D3EXDmGP78ZVqruD6"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk368172",
@@ -24551,7 +25666,8 @@
 "last": "2026-12-07",
 "gs": {
 "p": 1
-}
+},
+"buy": 1
 },
 "fld": [
 "2026-12",
@@ -24948,7 +26064,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk369518",
@@ -25008,7 +26127,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk369353",
@@ -25064,7 +26186,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk369336",
@@ -25121,7 +26246,10 @@
 "2027-12"
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": true,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk369487",
@@ -25427,7 +26555,10 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": true,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk370481",
@@ -25481,7 +26612,10 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": true,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk370462",
@@ -25611,7 +26745,10 @@
 "fld": null,
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": true,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk370907",
@@ -25689,7 +26826,10 @@
 "2027-02-03"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": true,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371161",
@@ -25740,7 +26880,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371101",
@@ -25789,7 +26932,8 @@
 "pg": {
 "u": "https://form.naver.com/response/BEfW0oUMZAE",
 "open": true,
-"fee": 2
+"fee": 2,
+"buy": 1
 },
 "fld": [
 "2026-12",
@@ -26052,7 +27196,13 @@
 "2027-02-10"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": true,
+"inner": [
+"https://forms.gle/XijyfGYvCF5z46eU8"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk370920",
@@ -26164,7 +27314,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371668",
@@ -26226,7 +27379,10 @@
 ""
 ],
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372026",
@@ -26291,7 +27447,10 @@
 "2027-02-03"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371938",
@@ -26351,7 +27510,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372349",
@@ -26453,7 +27615,10 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk362916",
@@ -26625,7 +27790,10 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://tally.so/r/RGjpNv",
+"open": true
+},
 "fld": [
 "2026-12",
 "2027-01"
@@ -26916,7 +28084,15 @@
 ],
 "run": null,
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-02-22",
+"18:30"
+]
+]
 },
 {
 "id": "lk373647",
@@ -26934,7 +28110,7 @@
 ],
 "start": "2026-12-25",
 "end": "2027-03-25",
-"pop": 37,
+"pop": 38,
 "rt": "ASAP",
 "poster_src": "https://api.linkareer.com/attachments/1023224",
 "gs": {},
@@ -26983,7 +28159,10 @@
 "2027-02-18"
 ]
 ],
-"hrs": []
+"hrs": [],
+"pfee": true,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk373752",
@@ -27040,7 +28219,10 @@
 "2028-01"
 ],
 "run": null,
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk152475",
@@ -27334,7 +28516,7 @@
 ],
 "start": "2027-01-01",
 "end": "2027-04-01",
-"pop": 2405,
+"pop": 2406,
 "rt": "ALWAYS",
 "poster_src": "https://api.linkareer.com/attachments/1012733",
 "gs": {},
@@ -27374,7 +28556,10 @@
 "tried": "2026-12-28",
 "pg": {},
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk323831",
@@ -27847,7 +29032,7 @@
 ],
 "start": "2026-07-01",
 "end": "2027-09-30",
-"pop": 421,
+"pop": 422,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/534671",
 "gs": {
@@ -28019,7 +29204,17 @@
 "last": "2026-09-09"
 },
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": false,
+"inner": [
+"https://docs.google.com/forms/d/e/1FAIpQLSeTnjZrPR0Y1Pu8aZ7HdEsy-ldpR1sJoEBlNX5h6yWrkfpcDA/viewform?usp=header",
+"https://docs.google.com/forms/d/e/1FAIpQLSeVMLK4EpvCt3_dInwpTo-GLGcq4lxiCnBwpTvosRJ4UCd13A/viewform",
+"https://docs.google.com/forms/d/e/1FAIpQLSeVMLK4EpvCt3_dInwpTo-GLGcq4lxiCnBwpTvosRJ4UCd13A/viewform?embedded=true"
+],
+"phr": [],
+"pi": {
+"u": "https://docs.google.com/forms/d/e/1FAIpQLSeTnjZrPR0Y1Pu8aZ7HdEsy-ldpR1sJoEBlNX5h6yWrkfpcDA/viewform?usp=header"
+}
 },
 {
 "id": "lk328059",
@@ -28075,6 +29270,9 @@
 "tried": "2026-12-28",
 "pg": {},
 "spans": [],
-"hrs": []
+"hrs": [],
+"pfee": true,
+"inner": [],
+"phr": []
 }
 ]
