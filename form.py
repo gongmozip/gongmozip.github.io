@@ -1,0 +1,50 @@
+# 접수 양식(구글, 네이버)을 열어 아직 받고 있는지와 거기 적힌 글을 읽는다. 답을 쓰거나 보내지 않는다.
+# 화면에 숨어 있는 '마감되었습니다' 문구는 믿지 않는다. 주최 측이 미리 써 둔 것이라 받는 중에도 들어 있다(12월 28일 셀라듀에서 잘못 읽었다)
+import json, re, urllib.error, urllib.request
+
+UA = {'User-Agent': 'Mozilla/5.0 (compatible; contest-calendar/1.0)'}
+FORM = r'forms\.gle|docs\.google\.com/forms|form\.naver\.com|naver\.me'
+
+
+def fetch(u, n=1500000):
+    with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=15) as r:
+        return r.geturl(), r.read(n).decode('utf8', 'replace')
+
+
+def google(url, page):
+    """(받고 있는지, 줄들)"""
+    if 'closedform' in url:
+        return False, []
+    m = re.search(r'FB_PUBLIC_LOAD_DATA_\s*=\s*(\[.*?\]);\s*</script>', page, re.S)
+    if not m:
+        return None, []
+    d = json.loads(m[1])[1]
+    text = [d[8] if len(d) > 8 else '', d[0]] + [x for q in d[1] or [] for x in q[1:3]]          # 제목, 설명, 물음과 도움말
+    return True, [x for t in text if isinstance(t, str) for x in t.split('\n')]
+
+
+def naver(url):
+    m = re.search(r'form\.naver\.com/response/([\w-]+)', url)
+    if not m:
+        return None, []
+    try:
+        d = json.loads(fetch(f'https://survey-api.naver.com/api/form/surveys/{m[1]}/access?ignoreCount=true')[1])
+    except urllib.error.HTTPError:                       # 로그인해야 보이는 양식은 401. 받고 있는지 알 수 없다
+        return None, []
+    said = lambda o: ''.join(x['insert'] for x in o.get('richDescription') or [] if isinstance(x.get('insert'), str)) or ('' if 'SNS 체험단을 모집합니다.\n▶활동 내용 :\n' in (o.get('description') or '') else o.get('description') or '')
+    text = [d.get('title') or '', said(d)]
+    for p in d.get('pages') or []:
+        text += [p.get('title') or '', said(p)] + [x for q in p.get('questions') or [] for x in (q.get('title') or '', said(q))]
+    return False if re.search('CLOS|FINISH|END|COMPLET|EXPIR|STOP', d.get('status') or '') else True, [x for t in text for x in t.split('\n')]
+
+
+def read(u):
+    """양식이면 dict(open=받고 있는지(모르면 None), lines=적힌 글). 양식이 아니거나 못 열면 None"""
+    if not re.search(FORM, u):
+        return None
+    try:
+        url, page = fetch(u)
+        ok, lines = google(url, page) if 'docs.google.com/forms' in url else naver(url)
+    except Exception:
+        return None
+    return None if ok is None else dict(open=ok, lines=[re.sub(r'\s+', ' ', x).strip() for x in lines if x and x.strip()])

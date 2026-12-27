@@ -34,21 +34,26 @@ jobs:
     needs: turn
     if: needs.turn.outputs.go == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
+      # 포스터 글자를 읽는 도구가 쓰는 자료. 한 번 받아 두고 다음부터는 다시 받지 않는다
+      - if: github.event_name != 'push'
+        uses: actions/cache@v4
+        with: { path: ~/.cache/contest-ocr, key: contest-ocr-ppocrv5-ko-1 }
       - if: github.event_name != 'push'
         run: |
-          pip install -q pillow
+          pip install -q pillow rapidocr==3.10.1 onnxruntime==1.32.0 || pip install -q pillow
+          python -c "import sys, poster; sys.exit(not poster.engine())" || echo "::warning::포스터 글자를 못 읽어서 처음 보는 공고는 싣지 않습니다"
           python collect.py
           python activity.py || echo "::warning::대외활동을 못 모아서 지난 자료를 그대로 둡니다"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A cache.json cache_act.json site/data site/posters
+          git add -A cache.json cache_act.json hold.json site/data site/posters
           git diff --cached --quiet || git commit -qm "공고 갱신 $(TZ=Asia/Seoul date +%F)"
           git push
       - uses: actions/configure-pages@v5

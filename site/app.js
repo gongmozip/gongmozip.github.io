@@ -5,13 +5,16 @@ const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul'}).format(new 
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const pad=n=>String(n).padStart(2,'0');
 const left=d=>Math.round((Date.parse(d)-Date.parse(today))/864e5);
-const far=d=>left(d)>200,dl=d=>far(d)?'상시':left(d)?'D-'+left(d):'오늘 마감';
+// ck는 collect.py 가 공고 칸, 공고 글, 포스터를 맞대 본 결과. s 상시 모집, b 마감일이 어디에도 안 적힘, f 선착순. 앞의 둘은 day가 비고 달력에 나오지 않는다
+const ck=(c,k)=>(c.ck||'').includes(k),dated=c=>({...c,day:ck(c,'s')||ck(c,'b')?'':c.end});
+const far=d=>left(d)>200,dl=c=>ck(c,'s')?'상시 모집':!c.day?'마감일 안 적힘':far(c.end)?'상시':left(c.end)?'D-'+left(c.end):'오늘 마감';
 const dot=d=>d.slice(5).replace('-','.');
 const kday=d=>{const [,m,a]=d.split('-').map(Number);return `${m}월 ${a}일`};
 const shift=(s,n)=>{const [y,m]=s.split('-').map(Number),t=new Date(Date.UTC(y,m-1+n,1));return t.getUTCFullYear()+'-'+pad(t.getUTCMonth()+1)};
 const who=c=>{
   if(!c.who.length)return '';
-  if(c.who.includes('누구나'))return '전 국민';
+  if(c.few)return c.who[0]+'만';                                            // 환자 가족이나 예술인처럼 특정한 사람만
+  if(c.who.includes('누구나'))return c.lim?c.lim+' 누구나':'전 국민';
   const has=x=>c.who.some(w=>w.includes(x)),r=[];
   if(has('대학생')&&has('대학원생'))r.push('대학(원)생');else if(has('대학생'))r.push('대학생');else if(has('대학원생'))r.push('대학원생');
   c.who.forEach(w=>{if(!w.includes('대학')&&!['어린이','초등학생','중학생','고등학생','청소년'].includes(w))r.push(w)});
@@ -28,13 +31,14 @@ const state={con:0,act:0},on=()=>state[tab==='activity'?'act':'con'],stamp={};  
 
 // 고르는 버튼은 여러 개를 같이 누를 수 있다. 분야(fs)와 활동 종류(ks)는 고른 것 중 하나라도 맞으면 나오고, 대상(ws)은 고른 사람이 다 지원할 수 있는 것만 나온다.
 // 대상은 공모전과 대외활동이 같이 쓴다. can은 지원할 수 있는 사람: u 대학생, g 대학원생, j 졸업생과 취준생, a 직장인까지 모두
-// g가 없는 것은 둘로 나뉜다. no는 공고에서 대학원생을 뺀 것, 나머지는 되는지 모르는 것(ask). ask는 공고에 대학원생 이야기가 없거나, 글을 아직 못 읽은 것(yet)
+// g가 없는 것은 둘로 나뉜다. no는 공고에서 대학원생을 뺀 것, 나머지는 되는지 모르는 것(ask). ask는 공고에 대학원생 이야기가 없는 것
+// '모두'는 대학생, 대학원생, 직장인이 다 되는 것만. 한 학교 학생만 되는 것(lim)은 대학생 버튼에 두고, 특정한 사람만 되는 것(few)은 '전체'에만 둔다
 const WHO={u:'대학생',g:'대학원생',a:'모두'},KINDS=['전체','NEW','서포터즈','마케터','기자단','봉사단','멘토링','해외탐방','체험단','강연','기타'];
 const fs=new Set(),ks=new Set(),ws=new Set();let maybe=false;   // maybe: 대학원생을 골랐을 때 안 적힌 것도 같이 보기
-const flip=(S,x)=>S.has(x)?S.delete(x):S.add(x),ask=c=>!/[ga]/.test(c.can)&&!c.no;
+const flip=(S,x)=>S.has(x)?S.delete(x):S.add(x),ask=c=>c.can.includes('u')&&!/[ga]/.test(c.can)&&!c.no,every=c=>[...'uga'].every(k=>c.can.includes(k));
 const isIn=(c,S,key)=>{const L=[...S].filter(x=>x!=='NEW');return (!S.has('NEW')||fresh(c))&&(!L.length||L.some(x=>c[key].includes(x)))};
-const isWho=(c,S,m=maybe)=>[...S].every(w=>c.can.includes(w)||w==='g'&&m&&ask(c));
-const reach=c=>{const h=x=>c.who.some(w=>w.includes(x));return h('누구나')||h('일반인')?'uga':(h('대학생')?'u':'')+(h('대학원생')?'g':'')};   // 공모전은 대상 칸에서
+const isWho=(c,S,m=maybe)=>[...S].every(w=>w==='a'?every(c):c.can.includes(w)||w==='g'&&m&&ask(c));
+const reach=c=>{const h=x=>c.who.some(w=>w.includes(x));return c.few?'':h('누구나')||h('일반인')?'uga':(h('대학생')?'u':'')+(h('대학원생')?'g':'')};   // 공모전은 대상 칸에서
 
 // 즐겨찾기는 이 기기에만 저장한다. 저장이 막힌 브라우저에서도 화면은 그대로 돈다
 let fav=new Set();
@@ -42,27 +46,29 @@ try{fav=new Set(JSON.parse(localStorage.getItem('fav')||'[]'))}catch{}
 const keep=()=>{try{localStorage.setItem('fav',JSON.stringify([...fav]))}catch{}};
 
 const mon=s=>+s.slice(5,7)+'월';
-const t=(n,k='')=>`<b class="tag ${k}">${n}</b>`,note=c=>c.no?t('대학원생 안 됨','no'):c.can.includes('u')&&ask(c)&&!c.yet?t('대학원생은 안 적힘','ask'):'';
+const t=(n,k='')=>`<b class="tag ${k}">${n}</b>`,note=c=>(c.lim&&!c.few&&!c.who.includes('누구나')?t(esc(c.lim),'lim'):'')+(c.no?t('대학원생 안 됨','no'):ask(c)?t('대학원생은 안 적힘','ask'):'');
 const facts=c=>{   // 대외활동 줄의 대상과 혜택
   const has=k=>c.can.includes(k),money=(c.gain||[]).filter(x=>/비$|금$/.test(x)),rest=(c.gain||[]).filter(x=>!money.includes(x));
-  return `<p class="tags">${has('a')?t(has('u')?'모두 가능':'직장인·일반인'):(has('u')?t('대학생'):'')+(has('g')?t('대학원생'):'')+(has('j')?t('졸업생'):'')+note(c)||`<span class="unk">대상은 공고에서 확인</span>`}${c.age?`<span>${esc(c.age)}</span>`:''}</p>
-<p>${[c.pay&&'<span class="pay">참가비 있음</span>',money.length&&`<span class="won">${esc(money.join(' · '))}</span>`,rest.length&&esc(rest.join(' · '))].filter(Boolean).join(' · ')||'<span class="unk">혜택은 공고에서 확인</span>'}</p>`};
+  return `<p class="tags">${c.few?t(esc(c.few)+'만','lim'):every(c)?t('모두 가능'):(has('u')?t('대학생'):'')+(has('g')?t('대학원생'):'')+(has('j')?t('졸업생'):'')+(has('a')?t('직장인·일반인'):'')+note(c)}${c.age?`<span>${esc(c.age)}</span>`:''}</p>
+<p>${[c.pay&&'<span class="pay">참가비 있음</span>',money.length&&`<span class="won">${esc(money.join(' · '))}</span>`,rest.length&&esc(rest.join(' · '))].filter(Boolean).join(' · ')}</p>`};
 const ran=([a,b])=>{   // 활동 기간. 꼭 1년이면 '1월 ~ 1월'이 되므로 '1월부터 1년'이라고 적고, 더 길면 끝나는 해를 붙인다
   const n=b?(b.slice(0,4)-a.slice(0,4))*12+ +b.slice(5,7)-a.slice(5,7):-1;
-  return ' · 활동 '+(n<0?mon(a)+'부터':!n?mon(a):n===12?mon(a)+'부터 1년':mon(a)+' ~ '+(n>12?b.slice(0,4)+'년 ':'')+mon(b));
+  return '활동 '+(n<0?mon(a)+'부터':!n?mon(a):n===12?mon(a)+'부터 1년':mon(a)+' ~ '+(n>12?b.slice(0,4)+'년 ':'')+mon(b));
 };
+// 날짜 줄. 마감일이 없는 것은 첫 줄에 이미 적혀 있으므로 활동 기간과 장소만 적는다
+const per=(c,when)=>[c.memo&&esc(c.memo),c.day&&(far(c.end)?c.end.replaceAll('-','.')+'까지':c.start?dot(c.start)+' ~ '+dot(c.end):dot(c.end)+'까지')+(ck(c,'f')?' 선착순':''),c.run&&ran(c.run),c.where&&esc(c.where),when&&c.born&&posted(c.born)].filter(Boolean).join(' · ');
 const row=(c,when)=>{
-  const w=c.kind?'':who(c),none=!w&&!c.prize;
+  const w=c.kind?'':who(c);
   return `<article class="row"><span class="pic">${c.img?`<img src="posters/${c.kind?'a/':''}${c.id}.webp" alt="" loading="lazy">`:''}${fresh(c)?'<em class="new">NEW</em>':''}</span><div>
-<p class="top"><b class="dd">${dl(c.end)}</b>${esc(c.host)}</p>
+<p class="top"><b class="dd${c.day?'':' off'}">${dl(c)}</b>${esc(c.host)}</p>
 <h4><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a></h4>
-${c.kind?facts(c):none?'<p class="unk">대상·상금은 공고에서 확인</p>':`<p class="${w?'':'unk'}">${w?esc(w)+note(c):'대상은 공고에서 확인'}</p><p class="${c.prize?'won':'unk'}">${c.prize?'상금 '+esc(c.prize):'상금은 공고에서 확인'}</p>`}
-<p class="per">${far(c.end)?c.end.replaceAll('-','.')+'까지':c.start?dot(c.start)+' ~ '+dot(c.end):dot(c.end)+'까지'}${c.run?ran(c.run):''}${c.where?' · '+esc(c.where):''}${when&&c.born?' · '+posted(c.born):''}</p></div>
+${c.kind?facts(c):(w?`<p>${esc(w)+note(c)}</p>`:'')+(c.prize?`<p class="won">${/^(대상 )?[\d총최약]/.test(c.prize)?'상금 ':''}${esc(c.prize)}</p>`:'')}
+<p class="per">${per(c,when)}</p></div>
 <button class="fav" data-fav="${c.id}" aria-pressed="${fav.has(c.id)}" aria-label="${esc(c.title)} 즐겨찾기"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.7 6.500 7 .5-5.400 4.500 1.700 6.800L12 17.200l-6 3.700 1.700-6.800L2.300 9.600l7-.5z"/></svg></button></article>`;
 };
-const cmp=(k,s)=>(a,b)=>{const x=a[k]||'',y=b[k]||'';return x<y?-s:x>y?s:b.pop-a.pop},byEnd=cmp('end',1);
+const cmp=(k,s)=>(a,b)=>{const x=a[k]||'',y=b[k]||'';return k==='day'&&!x!==!y?(x?-1:1):x<y?-s:x>y?s:b.pop-a.pop},byEnd=cmp('day',1);   // 마감일이 없는 것은 맨 뒤
 // 목록 순서. 마감 빠른 순은 달력에 펴 둔 달만, 나머지 둘은 누르면 달과 상관없이 전부 세운다. 고른 순서는 칸마다 따로 기억한다
-const SORTS={end:['마감 빠른 순',byEnd],long:['기간 많이 남은 순',cmp('end',-1)],born:['최신순',cmp('born',-1)]};
+const SORTS={end:['마감 빠른 순',byEnd],long:['기간 많이 남은 순',cmp('day',-1)],born:['최신순',cmp('born',-1)]};
 let sorts={},whole=true;
 const posted=d=>({0:'오늘',[-1]:'어제'}[left(d)]||dot(d))+' 올라옴';
 const src=()=>tab==='etc'?etc:tab==='activity'?act:tab==='favorites'?[...all,...etc,...act].sort(byEnd):all;
@@ -70,8 +76,8 @@ const want=(c,m)=>tab==='calendar'?isIn(c,fs,'field')&&isWho(c,ws,m):tab==='acti
 const pool=()=>src().filter(c=>want(c));
 // 대학원생을 골랐을 때 목록 끝에 붙는 안내. inside는 지금 보고 있는 달이나 날짜, 검색어 안에 있는지
 const askBox=inside=>{const n=ws.has('g')&&/cal|act/.test(tab)?src().filter(c=>ask(c)&&want(c,true)&&inside(c)).length:0,w=tab==='activity'?'활동':'공모전';
-  return n?`<p class="more">${maybe?'':`대학원생이 되는지 확인 안 된<br>${w}이 ${n}건 더 있어요.<br>`}<button class="btn" data-maybe>${maybe?`확인 안 된 ${w} 빼기`:'같이 보기'}</button></p>`:''};
-const group=L=>{const by={};L.forEach(c=>(by[c.end]??=[]).push(c));return by};
+  return n?`<p class="more">${maybe?'':`공고에 대학원생 이야기가 없는<br>${w}이 ${n}건 더 있어요.<br>`}<button class="btn" data-maybe>${maybe?`안 적힌 ${w} 빼기`:'같이 보기'}</button></p>`:''};
+const group=L=>{const by={};L.forEach(c=>c.day&&(by[c.day]??=[]).push(c));return by};
 const span=s=>{const [y,m]=s.split('-').map(Number);return [y,m,new Date(Date.UTC(y,m-1,1)).getUTCDay(),new Date(Date.UTC(y,m,0)).getUTCDate()]};
 
 const FAIL='<p class="none">목록을 불러오지 못했어요.<br>새로고침해 주세요.</p>';
@@ -83,22 +89,23 @@ function drawMini(){
   }
   $('#mini').innerHTML=h;
 }
+const CARE='지원하기 전에 공식 공고에서 마감과 자격을 꼭 확인하세요.',care=`<p class="care">${CARE}</p>`;
 function drawList(){
   const q=$('#q').value.trim().toLowerCase(),f=tab==='favorites',o=tab==='etc',v=tab==='activity',s=sorts[tab]||'end',month=!v&&(s==='end'||!whole),hit=c=>q.split(/\s+/).every(w=>(c.title+' '+c.host).toLowerCase().includes(w));
   const one=[...fs].filter(x=>x!=='NEW'),sel=fs.size+ws.size;let L=pool().sort(SORTS[s][1]),t,more='',part=false,inside=()=>true;
   if(q){inside=hit;L=L.filter(hit);t=`검색 결과 ${L.length}건`;   // 다른 칸에도 있으면 검색어를 들고 넘어갈 수 있게
     if(!f)more=[['calendar','공모전',all],['activity','대외활동',act],['etc','상시·기타',etc]].map(([k,n,M])=>[k,n,k===tab?0:M.filter(hit).length]).filter(x=>x[2]).map(([k,n,m])=>`<a class="btn" href="#${k}">${n}에서 ${m}건 보기</a>`).join('');if(more)more=`<p class="more">${more}</p>`}
-  else if(day){inside=c=>c.end===day;L=L.filter(inside);t=`${kday(day)} 마감 ${L.length}건`}
+  else if(day){inside=c=>c.day===day;L=L.filter(inside);t=`${kday(day)} 마감 ${L.length}건`}
   else if(f||o||v)t=`${f?'즐겨찾기':o?'상시·기타':'대외활동'} ${L.length}건`;
   else if(fs.has('NEW'))t=`새로 올라온 공모전 ${L.length}건`;   // 새것은 달과 상관없이 전부
-  else if(month){inside=c=>c.end.startsWith(ym);L=L.filter(inside);t=`${+ym.slice(5)}월 마감 ${L.length}건`;part=s!=='end'}
+  else if(month){inside=c=>c.day.startsWith(ym);L=L.filter(inside);t=`${+ym.slice(5)}월 마감 ${L.length}건`;part=s!=='end'}
   else t=`${!sel?'공모전 전체':one.length===1&&!ws.size?(one[0]==='기타'?'기타 분야':one[0]):'고른 공모전'} ${L.length}건`;
   more=askBox(inside)+more;
   $$('.sort button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s));
   $('#clear').hidden=!(v?ws.size||ks.size:day||part)||!!q;$('#lfields').hidden=f||o||v;$('#hint').hidden=!o;$('#q').placeholder=o?'상시·기타 검색':v?'대외활동 검색':'공모전 검색';
   if(on()<1){$('#lt').textContent=on()?'':'불러오는 중';$('#rows').innerHTML=on()?FAIL:'';return}
   $('#lt').textContent=t;
-  $('#rows').innerHTML=(L.map(c=>row(c,s==='born')).join('')||`<p class="none">${q?`찾는 ${o?'공고가':v?'대외활동이':'공모전이'} 없어요.<br>다른 단어로 검색해 보세요.`:o?'지금은 모아 둔 공고가 없어요.':v?'고른 조건에 맞는 활동이 없어요.<br>대상이나 종류를 바꿔 보세요.':f?'아직 담아 둔 공고가 없어요.<br>목록에서 별을 누르면 여기에 모여요.':sel?`${month?'이 달에는 ':''}고른 조건에 맞는<br>공모전이 없어요.`:`${month?'이 달에 마감하는':'지금은'} 공모전이 ${month?'아직 ':''}없어요.`}</p>`)+more;
+  $('#rows').innerHTML=(L.length?care+L.map(c=>row(c,s==='born')).join(''):'')+(L.length?'':`<p class="none">${q?`찾는 ${o?'공고가':v?'대외활동이':'공모전이'} 없어요.<br>다른 단어로 검색해 보세요.`:o?'지금은 모아 둔 공고가 없어요.':v?'고른 조건에 맞는 활동이 없어요.<br>대상이나 종류를 바꿔 보세요.':f?'아직 담아 둔 공고가 없어요.<br>목록에서 별을 누르면 여기에 모여요.':sel?`${month?'이 달에는 ':''}고른 조건에 맞는<br>공모전이 없어요.`:`${month?'이 달에 마감하는':'지금은'} 공모전이 ${month?'아직 ':''}없어요.`}</p>`)+more;
 }
 
 // 눌린 버튼 표시. 대외활동에는 숫자도 있는데, 다른 쪽에서 고른 것까지 셈한 것이라 눌렀을 때 나올 개수와 같다
@@ -131,7 +138,7 @@ function drawWall(){
 }
 function draw(){
   drawPick();if(tab==='activity'&&view==='cal'){drawList();return}   // 대외활동에는 달력 대신 고르는 판이 있다
-  const S=src();last=S.length?S[S.length-1].end.slice(0,7):thisM;if(ym>last)ym=last;
+  last=src().reduce((m,c)=>c.day.slice(0,7)>m?c.day.slice(0,7):m,thisM);if(ym>last)ym=last;
   const [y,m]=span(ym);
   $('.ymt').innerHTML=`<i>${y}년 </i>${m}월`;
   $$('[data-go="-1"]').forEach(b=>b.disabled=ym<=thisM);$$('[data-go="1"]').forEach(b=>b.disabled=ym>=last);
@@ -191,14 +198,14 @@ function route(){
   draw();if(was!==view+tab){scrollTo(0,0);$('#rows').scrollTop=0}
   front($(view==='home'?'.home':'#cal'));fit();
 }
-function when(){const t=stamp[tab==='activity'?'act':'con'];if(t)$$('.when').forEach(e=>e.textContent=`${t.replaceAll('-','.')} 확인`)}
+function when(){const t=stamp[tab==='activity'?'act':'con'];if(t)$$('.when').forEach(e=>e.textContent=`${t.replaceAll('-','.')} 확인${view==='big'?' · '+CARE:''}`)}
 function menu(on){$('#menu').hidden=!on;$('#start').setAttribute('aria-expanded',on)}
 // 날짜 창은 최소화하면 작업 표시줄에 남고, 거기서 누르면 보던 자리 그대로 다시 열린다
 let dayw=null;   // {k:날짜, f:열 때 골라 둔 조건, top:보던 자리, min:최소화}
-function openDay(k){const [f,w,m]=[new Set(fs),new Set(ws),maybe];dayw={k,f:c=>c.end===k&&isIn(c,f,'field')&&isWho(c,w,m),top:0};showDay()}
+function openDay(k){const [f,w,m]=[new Set(fs),new Set(ws),maybe];dayw={k,f:c=>c.day===k&&isIn(c,f,'field')&&isWho(c,w,m),top:0};showDay()}
 function showDay(){
   const {k,f,top}=dayw,L=all.filter(f);dayw.min=false;
-  $('#dayt').textContent=`${kday(k)} 마감 ${L.length}건`;$('#dayl').innerHTML=L.map(c=>row(c)).join('');
+  $('#dayt').textContent=`${kday(k)} 마감 ${L.length}건`;$('#dayl').innerHTML=care+L.map(c=>row(c)).join('');
   if(!$('#dayd').open)$('#dayd').showModal();$('#dayl').scrollTop=top;tasks();fit();
 }
 function tasks(){
@@ -232,11 +239,11 @@ const chips=n=>$$('.fields').forEach(e=>e.innerHTML=`<div class="fl" role="group
 chips(0);
 $$('.fields').forEach(e=>e.onclick=v=>{const b=v.target.closest('button');if(!b)return;const {f,w}=b.dataset;
   if(w){flip(ws,w);maybe=false}else if(f==='전체'){fs.clear();ws.clear()}else flip(fs,f);
-  if(day&&!pool().some(c=>c.end===day))day='';   // 고른 날짜에 맞는 것이 없으면 달 전체로
+  if(day&&!pool().some(c=>c.day===day))day='';   // 고른 날짜에 맞는 것이 없으면 달 전체로
   draw();$('#rows').scrollTop=0;if(f)$$('.fl').forEach(r=>center(r,r.querySelector(`[data-f="${f}"]`)))});
 document.addEventListener('click',e=>{
   const s=e.target.closest('[data-fav]');
-  if(s){const id=s.dataset.fav;fav.has(id)?fav.delete(id):fav.add(id);keep();$$(`[data-fav="${CSS.escape(id)}"]`).forEach(x=>x.setAttribute('aria-pressed',fav.has(id)));if(tab==='favorites'&&view==='cal'){if(day&&!pool().some(c=>c.end===day))day='';draw()}return}
+  if(s){const id=s.dataset.fav;fav.has(id)?fav.delete(id):fav.add(id);keep();$$(`[data-fav="${CSS.escape(id)}"]`).forEach(x=>x.setAttribute('aria-pressed',fav.has(id)));if(tab==='favorites'&&view==='cal'){if(day&&!pool().some(c=>c.day===day))day='';draw()}return}
   if(e.target.closest('.more a'))carry=true;
   if(e.target.closest('[data-maybe]')){maybe=!maybe;draw();if(!maybe)$('#rows').scrollTop=0}
   if(e.target.closest('#start'))return menu($('#menu').hidden);
@@ -246,7 +253,6 @@ document.addEventListener('click',e=>{
 document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
 document.addEventListener('touchstart',()=>{},{passive:true});   // 이게 있어야 아이폰에서도 버튼이 눌려 들어가 보인다
 $$('.cap.max').forEach(b=>b.onclick=()=>b.setAttribute('aria-pressed',b.closest('.win').classList.toggle('full')));
-$('#help').onclick=()=>$('#helpd').showModal();
 let put=0;
 $('#later').onclick=()=>{if(put++)$('#alert').remove();else{$('#alert-t').innerHTML='나중에 보면<br>마감이던데요..';$('#later').textContent='그래도 나중에'}};
 $('#alert-x').onclick=()=>$('#alert').remove();
@@ -256,14 +262,14 @@ route();
 
 const load=n=>fetch(`data/${n}.json`,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
 load('contests').then(d=>{
-  const live=d.items.filter(c=>c.end>=today).map(c=>({...c,can:reach(c)})).sort(byEnd);all=live.filter(c=>!c.etc);etc=live.filter(c=>c.etc);state.con=1;chips(all.filter(fresh).length);
+  const live=d.items.filter(c=>c.end>=today).map(c=>dated({...c,can:reach(c)})).sort(byEnd);all=live.filter(c=>!c.etc);etc=live.filter(c=>c.etc);state.con=1;chips(all.filter(fresh).length);
   stamp.con=d.updated;when();
   const wk=all.filter(c=>left(c.end)<=7).length;
   if(wk)$('#alert-t').innerHTML=`일주일 안에 마감하는<br>공모전이 <b>${wk}개</b> 있어요.`;else $('#alert')?.remove();
   // 곧 마감: 내일부터 사흘 안에 닫히는 것 중 관심이 많은 두 개
   const near=all.filter(c=>c.img&&left(c.end)>0),top=near.filter(c=>left(c.end)<=3).sort((a,b)=>b.pop-a.pop);
   const two=[...top,...near.filter(c=>!top.includes(c))].slice(0,2).sort((a,b)=>a.end<b.end?-1:1);
-  if(two.length)$('#soon-l').innerHTML=two.map(c=>`<a href="${esc(c.url)}" target="_blank" rel="noopener"><img src="posters/${c.id}.webp" alt=""><b class="dd">${dl(c.end)}</b><span>${esc(c.title)}</span></a>`).join('');else $('#soon').remove();
+  if(two.length)$('#soon-l').innerHTML=two.map(c=>`<a href="${esc(c.url)}" target="_blank" rel="noopener"><img src="posters/${c.id}.webp" alt=""><b class="dd">${dl(c)}</b><span>${esc(c.title)}</span></a>`).join('');else $('#soon').remove();
   draw();
 }).catch(()=>{state.con=-1;$('#alert')?.remove();$('#soon')?.remove();draw()})
-.then(()=>load('activities')).then(d=>{act=d.items.map(c=>({can:'',host:'',pop:0,...c})).filter(c=>c.end>=today).sort(byEnd);state.act=1;stamp.act=d.updated;when();draw()}).catch(()=>{state.act=-1;draw()});
+.then(()=>load('activities')).then(d=>{act=d.items.map(c=>dated({can:'',who:'',host:'',pop:0,...c})).filter(c=>c.end>=today).sort(byEnd);state.act=1;stamp.act=d.updated;when();draw()}).catch(()=>{state.act=-1;draw()});

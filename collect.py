@@ -1,7 +1,7 @@
 # 링커리어, 씽굿에서 접수 중인 공모전을 모아 site/data/contests.json 과 작은 포스터를 만든다.
 # 매일 한 번 실행. 이미 아는 공고의 상세 화면과 포스터는 다시 받지 않는다.
 # 한쪽 사이트가 실패하면 그쪽은 어제 자료를 그대로 쓴다. 둘 다 실패하면 파일을 건드리지 않고 오류로 끝낸다.
-import html, io, json, re, socket, sys, time, urllib.error, urllib.request
+import html, io, json, re, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from difflib import SequenceMatcher
 from datetime import datetime, timedelta, timezone
@@ -10,7 +10,8 @@ from urllib.parse import quote, urlsplit
 
 from PIL import Image
 
-from who import grad_of, students_only, text_of
+import form, notice, poster as ocr
+from who import asked, campus, eligible, grad_of, grad_said, limit, only_for, period, students_only, text_of, told, who_of
 
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / 'site'
@@ -19,10 +20,12 @@ POSTERS = SITE / 'posters'
 KST = timezone(timedelta(hours=9))
 NOW = datetime.now(KST)
 TODAY = NOW.strftime('%Y-%m-%d')
+SOON = (NOW + timedelta(days=14)).strftime('%Y-%m-%d')
 HORIZON = (NOW + timedelta(days=200)).strftime('%Y-%m-%d')  # 이보다 먼 상시 모집은 달력에 넣지 않는다
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; contest-calendar/1.0)'}
 CACHE = ROOT / 'cache.json'                        # 합치기 전 원자료
-LK_MAX, LK_WAIT = 400, 1.2                          # 하루에 새로 열 공고 수, 사이 쉬는 초
+HOLD = ROOT / 'hold.json'                          # 확인이 안 끝나서 사이트에 싣지 않은 공고와 그 까닭
+LK_MAX, LK_WAIT, LK_AGAIN = 400, 1.2, 100           # 한 번에 열 공고 수, 사이 쉬는 초, 그중 다시 읽어 볼 공고 수
 LK = 'https://linkareer.com'
 TC = 'https://www.thinkcontest.com'
 
@@ -102,16 +105,30 @@ def marks(body):
 # ── 제목을 누르면 열리는 주소 ───────────────────────────────
 # 공고에 적힌 접수 주소와 홈페이지를 한 번씩 열어 보고, 공모전을 연 곳의 화면 중 가장 알맞은 것을 고른다
 LISTS = r'linkareer\.com|thinkcontest\.com|wevity\.com|all-con\.co\.kr|allforyoung\.com|campuspick\.com|contestkorea\.com'
-FORMS = r'forms\.gle|docs\.google\.com|form\.naver\.com|naver\.me|walla\.my|moaform\.com|tally\.so|onoffmix\.com'
-CLOSED = r'accounts\.google\.com|nid\.naver\.com|band\.us|open\.kakao\.com'       # 로그인이나 가입을 해야 보이는 곳
-FRONT = r'[^/]+(/|/(main|index|home|kr|ko)(/|\.\w+)?)?|(www\.)?(instagram|facebook|blog\.naver|cafe\.naver|cafe\.daum)\.(com|net)/[^/]+/?'
+SHORT = r'naver\.me|bit\.ly|buly\.kr|me2\.do|url\.kr|han\.gl|vo\.la|m\.site\.naver'          # 줄인 주소. 도착한 곳을 쓴다
+LR = 2                                    # 주소 고르는 규칙을 바꾸면 하나 올린다. 전에 고른 주소도 다시 고른다
+
+
+def kind(u):
+    """'앞' 누리집이나 블로그의 첫 화면, '목록' 글 목록, '남' 인스타그램 계정처럼 모집 글을 찾을 수 없는 곳, '글' 그 밖의 안쪽 화면"""
+    p = urlsplit(u)
+    path = [x for x in p.path.split('/') if x]
+    if re.search(r'(^|\.)(instagram|facebook|threads|x|twitter|tiktok|linktr|litt)\.(com|net|ee|ly)$', p.netloc) and not re.search(r'/(p|reel|posts)/', p.path):
+        return '남'
+    if re.search(r'(blog\.naver|cafe\.daum)\.(com|net)$', p.netloc) and len(path) < 2 and not p.query:
+        return '앞'
+    if not p.query and (not path or len(path) < 4 and re.fullmatch(r'(main|mainIntro|index|home|intro|default|kr|ko|kor|web)(\.\w+)?', path[-1], re.I)):
+        return '앞'
+    if path and re.search(r'(^|[_-])(notice|board|bbs|news|list)s?(\.\w+)?$|list\.\w+$', path[-1], re.I) and not re.search(r'(idx|no|seq|id|num|article\w*)=\d{2,}', p.query, re.I):
+        return '목록'
+    return '글'
 
 
 def urls_in(*texts):
     """글에서 홈페이지 주소만 뽑는다. 메일 주소, 전화번호, 공고를 모아 둔 사이트는 버린다"""
     out = []
     for t in texts:
-        for u in re.findall(r'https?://[^\s<>"\'()\[\]]+|(?<![@\w./])www\.[^\s<>"\'()\[\]]+', html.unescape(t or '')):
+        for u in re.findall(r'https?://[^\s<>"\'()\[\]]+|(?<![@\w./])www\.[^\s<>"\'()\[\]]+', notice.plain(t or '')):
             u = (u if u.startswith('http') else 'http://' + u).rstrip('.,;')
             u = re.sub(r'(?<=[?&])(utm_\w+|igshid?|fbclid|__pwa)=[^&#]*&?', '', u)      # 어디서 눌렀는지 적힌 꼬리표
             u = re.sub(r'[?&]+(?=#|$)', '', u)
@@ -120,70 +137,233 @@ def urls_in(*texts):
     return out
 
 
-def get_once(u):
-    return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=12)
-
-
 def links_of(body, *texts):
     """접수 칸과 홈페이지 칸의 주소(links), 본문에만 적힌 주소(more)"""
     links = urls_in(*texts)
-    return dict(links=links, more=[u for u in urls_in(re.sub(r'<[^>]+>', ' ', html.unescape(body or '')))
+    return dict(links=links, more=[u for u in urls_in(re.sub(r'<[^>]+>', ' ', notice.plain(body or '')))
                                    if u not in links and 'drive.google' not in u][:5])
 
 
-def look(u, title):
-    """화면을 열어 공모전 이름이 얼마나 나오는지 본다(0~1).
-    막혀서 못 읽으면 0. 없어졌거나, 로그인해야 보이거나, 파일이 바로 받아지는 주소면 None"""
+def gate(u):
+    """누리집 안의 지원서나 로그인 화면이면 그 누리집의 첫 화면. 거기에 모집 안내가 있다"""
+    p = urlsplit(u)
+    return f'{p.scheme}://{p.netloc}/' if not p.query and re.search(r'(?i)/(apply|auth|login|sign-?(in|up)|register|submit|join)(/|$)', p.path) else u
+
+
+def look(u, c):
+    """화면을 열어 (도착한 주소, 이 공고가 나오는 정도 0~1, 제목의 낱말이 나오는 비율, 마감도 보이는지, 화면 이름이 이 공고인지)를 준다.
+    못 읽었거나, 없어졌거나, 로그인해야 보이거나, 파일이거나, 지원 양식이면 None. 읽어서 확인한 화면만 쓴다"""
+    if re.search(notice.FORM + '|' + notice.SHUT, u):
+        return None
     try:
-        host = urlsplit(u).hostname
-        u = quote(u.replace(host, host.encode('idna').decode(), 1), safe=":/?#[]@!$&'()*+,;=%~")
-        with get_once(u) as r:
-            if re.search(CLOSED, r.geturl()) or 'html' not in r.headers.get('Content-Type', 'html'):
-                return None
-            if m := re.search(r'form\.naver\.com/response/([\w-]+)', r.geturl()):       # 네이버 양식은 로그인해야 보이면 여기서 401을 준다
-                get_once(f'https://survey-api.naver.com/api/form/surveys/{m[1]}/access?ignoreCount=true')
-            b = r.read(600000)
-    except urllib.error.HTTPError as e:
-        return None if e.code in (401, 404, 410) or e.code >= 500 else 0
-    except urllib.error.URLError as e:
-        return None if isinstance(e.reason, socket.gaierror) else 0
-    except (AttributeError, UnicodeError):
-        return None
+        v, page = notice.fetch(u)
     except Exception:
-        return 0
-    t = min((b.decode(e, 'replace') for e in ('utf8', 'cp949')), key=lambda t: t.count('\ufffd')).lower()     # 글자가 덜 깨지는 쪽
-    if len(t) < 3000 and re.search(r'alert\([^)]*(존재하지|없는|없습니다|삭제|잘못)', t):       # 지워진 글
         return None
-    w = re.findall(r'[0-9a-z가-힣]{2,}', re.sub(r'20\d\d년?|제?\s*\d+\s*회|공모전?', '', title.lower()))
-    return sum(x in t for x in w) / max(1, len(w))
+    if not page or re.search(notice.FORM + '|' + notice.SHUT, v) or len(page) < 3000 and re.search(r'alert\([^)]*(존재하지|없는|없습니다|삭제|잘못)', page):       # 지워진 글
+        return None
+    t, name = notice.bare(page).lower(), re.search(r'(?is)<title[^>]*>(.*?)</title>', page)
+    w = re.findall(r'[0-9a-z가-힣]{2,}', re.sub(r'20\d\d년?|제?\s*\d+\s*회|공모전?', '', c['title'].lower()))
+    m, d = int(c['end'][5:7]), int(c['end'][8:])
+    share = lambda x: sum(i in x for i in w) / max(1, len(w))
+    return (v, notice.score(c['title'], t, c['host']), share(t), bool(re.search(rf'(?<!\d)0?{m}\s*[./월-]\s*0?{d}(?!\d)', t)),
+            bool(name) and share(notice.bare(name[1]).lower()) >= .5)
 
 
-def official(title, links, more=()):
-    """(주소, 순위). 공모전 이름이 나오는 화면 0, 접수 양식 1, 그 밖의 안쪽 화면 2, 홈페이지나 계정 첫 화면 3, 없으면 9.
-    첫 화면밖에 없으면 공고 본문에 적힌 주소(more) 가운데 공모전 이름이 나오는 화면을 쓴다"""
-    best = ('', 9)
-    for u in links:
-        s, p = look(u, title), urlsplit(u)
-        if s is None:
+def official(c):
+    """(주소, 순위). 이 공고를 알리는 공식 글 0, 공고가 나와 있는 첫 화면이나 글 목록 1, 없으면 9.
+    지원 양식과 아무 말도 없는 첫 화면은 고르지 않는다. 9면 포스터와 자격이 다 적힌 원래 공고로 간다"""
+    good, fronts = [], []
+    for u in list(dict.fromkeys(map(gate, c['links'] + c.get('more', [])))):
+        if not (r := look(u, c)) or (k := kind(r[0])) == '남':
             continue
-        front = re.fullmatch(FRONT, p.netloc + p.path) and not p.query
-        rank = 1 if re.search(FORMS, u) else 0 if s >= .6 else 3 if front else 2
-        best = min(best, (u, rank), key=lambda b: b[1])
-    if best[1] >= 3:
-        best = next(((u, 1) for u in more if (look(u, title) or 0) >= .6), best)
-    safe = best[0].replace('http://', 'https://', 1)         # https 로도 똑같이 열리면 그쪽을 쓴다
-    if safe != best[0] and (look(safe, title) or 0) >= (look(best[0], title) or .01):
-        best = (safe, best[1])
-    return best
+        v, own, share, day, mine = r
+        go = v if re.search(SHORT, u) else u
+        if k == '글' and max(own, share) >= .6:               # 공고에 적힌 안쪽 화면은 제목이 웬만큼 나오면 맞다
+            good.append((0, not day, -own - share, go))
+        elif k != '글':
+            fronts.append(go)
+            if own >= .75:                                   # 이 공고만을 위한 누리집이면 첫 화면이 가장 좋다
+                good.append((0 if k == '앞' and (mine or day) else 1, not day, -own - share, go))
+    if good and not min(good)[0]:
+        return min(good)[3], int(kind(min(good)[3]) != '글')
+    for u in fronts:                                        # 첫 화면만 적혀 있으면 그 누리집의 게시판에서 모집 글을 찾는다
+        v, own, _ = notice.find(u, c['title'], c['host'])
+        if own >= .75 and (r := look(v, c)) and max(r[1], r[2]) >= .6:
+            return v, 0
+    return (min(good)[3], 1) if good else ('', 9)
 
 
 def choose_links(items):
-    """아직 못 고른 공고만 열어 본다. 하나도 안 열리면 비워 두고(원래 공고로 감) 다음 갱신 때 다시 해 본다"""
-    todo = [c for c in items if (c.get('links') or c.get('more')) and not c.get('link') and c['end'] >= TODAY]
-    with ThreadPoolExecutor(12) as ex:
-        for c, (link, rank) in zip(todo, ex.map(lambda c: official(c['title'], c['links'], c.get('more', ())), todo)):
-            c['link'], c['rank'] = link, rank
+    """아직 못 고른 공고를 열어 본다. 못 찾으면 비워 두고(원래 공고로 감) 다음 날 다시 해 본다.
+    고른 주소도 첫 화면이나 목록은 날마다, 글은 사흘마다 다시 열어서 없어졌거나 내려갔으면 바꾼다"""
+    old = (datetime.fromisoformat(TODAY) - timedelta(days=3)).strftime('%Y-%m-%d')
+    todo = [c for c in items if (c.get('links') or c.get('more')) and c['end'] >= TODAY and c.get('tried') != TODAY
+            and not (c.get('link') and c.get('lr') == LR and c.get('rank') == 0 and c.get('tried', '') > old)]
+    with ThreadPoolExecutor(24) as ex:
+        for c, (link, rank) in zip(todo, ex.map(official, todo)):
+            c.update(link=link, rank=rank, lr=LR, tried=TODAY)
     print('공식 주소 새로 확인', len(todo), '못 찾음', sum(not c['link'] for c in todo))
+
+
+RULE = 2           # 글을 읽는 규칙(who.py)을 고치면 하나 올린다. 이미 읽은 링커리어 공고도 다음 갱신 때 다시 연다
+
+
+def again(prevs, n):
+    """이미 읽은 공고 가운데 이번에 글을 다시 읽을 것들. 주최 측이 나중에 고친 내용을 잡으려는 것이다.
+    사흘 안에 마감하는 것부터, 그다음은 읽은 지 오래된 것부터 n개. 오늘 읽은 것은 건너뛴다"""
+    L = [c for c in prevs if c['end'] >= TODAY and c.get('read', '') < TODAY]
+    L.sort(key=lambda c: (days(TODAY, c['end']) > 3, c.get('read', ''), c['end']))
+    return {c['id'] for c in L[:n]}
+
+
+def keep_links(new, prev):
+    """주소가 그대로면 전에 고른 공식 주소와 공식 화면에서 본 마감을, 포스터가 그대로면 거기서 읽은 것을 이어 쓴다"""
+    if prev and prev.get('pt') and prev['pt'].get('u') == new.get('poster_src') and prev['end'] == new['end']:
+        new['pt'] = prev['pt']
+    if prev and prev.get('links') == new.get('links') and prev.get('link'):
+        new.update({k: prev[k] for k in ('link', 'rank', 'lr', 'page', 'moved') if k in prev})
+    if prev and prev.get('links') == new.get('links') and prev.get('tried'):
+        new['tried'] = prev['tried']
+    return new
+
+
+def read(title, body, born, end):
+    """공고 글에서 대상과 마감을 읽는다. 글은 저장하지 않고 여기서 읽은 것만 남긴다.
+    only 특정한 사람만 됨(환자 가족), lim 지역이나 나이나 학교 제한, told 대상이 글에도 적혀 있음. 나머지는 who.py 의 period"""
+    L = text_of(body)
+    school = campus(L)
+    return dict(grad=grad_of(title, body), stu=students_only(title, L) or 'u' * bool(school), only=only_for(title, L), told=told(L),
+                lim=f'{school} 학생만' if school else limit(L), rule=RULE, read=TODAY, **period(L, born or TODAY, end, title))
+
+
+def settle(c):
+    """마감을 여러 곳에서 맞대 본다: 공고 칸(end), 공고 글(till, said), 포스터(pt), 접수 양식(pg), 공식 화면(page).
+    (사이트에 실을 마감, 표시, 싣지 않는 까닭)을 준다. 두 곳이 같고 다른 날이 어디에도 없어야 싣는다. 까닭이 있으면 hold.json 에만 남는다.
+    표시 s 상시 모집, f 선착순, b 마감일이 어디에도 안 적혀 있지만 접수 양식이 지금 받고 있음"""
+    e, first = c['end'], c.get('start') or c.get('born') or ''
+    if c.get('rule') != RULE or c.get('thin'):
+        return e, '', '글을 아직 못 읽음'
+    if c.get('poster_src') and (c.get('pt') or {}).get('r') != RULE:
+        return e, '', '포스터를 아직 못 읽음'
+    form_ = c.get('pg') or {}
+    if form_.get('open') is False:
+        return e, '', '접수 양식이 닫힘'
+    blank = c['src'] == '링커리어' and bool(first) and days(first, e) in ((90,) if c.get('start') else (89, 90))      # 마감 칸을 비우고 올리면 시작일에서 꼭 90일 뒤로 채워진다. 이 날짜는 믿지 않는다
+    P = [c] + [p for p in (c.get('pt'), form_) if p]
+    same = sum(p.get('till') == e or bool(p.get('said')) and (not p.get('till') or p['till'] > e) for p in P) + (c.get('page') == e and not blank)
+    other = [p['till'] for p in P if p.get('till') and p['till'] != e and not (p.get('said') and p['till'] > e)]
+    roll, last = {p.get('roll') for p in P}, max(p.get('last') or '' for p in P)
+    f = 'f' * ('f' in roll)
+    if same and not other:
+        return e, f, ''
+    if other and not same and len(set(other)) == 1 and (len(other) > 1 or blank):              # 글과 포스터가 같은 다른 날을 말한다. 칸이 비어 있었으면 글에 적힌 날
+        return other[0], f, ''
+    if other:
+        return e, '', '마감이 서로 다름: ' + ', '.join(f"{n} {d[5:].replace('-', '/')}" for n, d in [('칸', e)] * (not blank) + [(n, p.get('till')) for n, p in (('글', c), ('포스터', c.get('pt') or {}), ('양식', form_))] if d)
+    if last and last < (SOON if 's' in roll or blank else TODAY):                       # '상시 모집'이라고 적어 두고 활동은 이미 끝나 가는 글
+        return e, '', '적힌 날짜가 모두 지났거나 곧 끝남 ' + last
+    if 's' in roll:
+        return e, 's', ''
+    if blank and form_.get('open'):
+        return e, 'b' + f, ''
+    return e, '', '마감일이 어디에도 없음' if blank else '마감일이 공고 칸에만 있음'
+
+
+# ── 포스터와 접수 양식 ────────────────────────────────────
+def proof(c, lines, act, is_form=False):
+    """포스터나 접수 양식에 적힌 글에서 마감과 대상만 뽑는다. 글에는 담당자 연락처가 섞여 있어서 저장하지 않는다"""
+    p = period(lines, c.get('born') or TODAY, c['end'])
+    if act:
+        w = who_of('', [], asked(lines) if is_form else lines)
+        p.update({k: w[k] for k in ('can', 'no', 'age') if k in w} if not w['why'].startswith('대상 칸') else {})
+    else:
+        school = campus(lines)
+        p.update(stu=students_only('', lines) or 'u' * bool(school), only=only_for('', lines), lim=f'{school} 학생만' if school else limit(lines),
+                 no=int(grad_said(eligible(lines))[0] < 0), told=told(lines))
+    return {k: v for k, v in p.items() if v}
+
+
+def look_posters(items, act=False, limit_s=720):
+    """처음 보는 포스터의 글자를 읽어 둔다. 마감이 가까운 것부터 읽고, 12분이 넘으면 나머지는 다음 갱신 때 읽는다"""
+    todo = [c for c in items if c['end'] >= TODAY and c.get('poster_src') and not c.get('thin') and not ((c.get('pt') or {}).get('u') == c['poster_src'] and c['pt'].get('r') == RULE)]
+    todo.sort(key=lambda c: c['end'])
+    t, n = time.time(), 0
+
+    def fetch(c):
+        try:
+            return get(c['poster_src'], tries=2)
+        except Exception:
+            return b''
+    with ThreadPoolExecutor(6) as ex:
+        for c, raw in zip(todo, ex.map(fetch, todo)):
+            if time.time() - t > limit_s:
+                break
+            try:
+                L = ocr.lines(raw) if raw else []
+            except Exception as e:
+                print('포스터 못 읽음', c['id'], type(e).__name__)
+                L = []
+            if L is None:                    # 글자 읽는 도구가 없다
+                break
+            c['pt'], n = dict(u=c['poster_src'], r=RULE, **proof(c, L, act)), n + 1
+    print('포스터 글자 읽음', n, '/', len(todo), round(time.time() - t), '초')
+
+
+def look_forms(items, act=False):
+    """접수 양식을 갱신할 때마다 열어서 아직 받고 있는지 보고, 거기 적힌 마감과 대상도 맞대 본다"""
+    fix = json.loads((ROOT / 'fix.json').read_text('utf8'))
+
+    def one(c):
+        U = [u for u in dict.fromkeys([fix.get(c['id'], {}).get('form', '')] + c.get('links', []) + c.get('more', [])) if re.search(form.FORM, u)][:4]
+        R = [(u, r) for u, r in ((u, form.read(u)) for u in U) if r]
+        good = next((x for x in R if x[1]['open']), R[0] if R else None)
+        return dict(u=good[0], open=good[1]['open'], **proof(c, good[1]['lines'], act, True)) if good else None
+    L = [c for c in items if c['end'] >= TODAY and not c.get('thin')]
+    with ThreadPoolExecutor(12) as ex:
+        for c, r in zip(L, ex.map(one, L)):
+            c['pg'] = r or {}
+    print('접수 양식 열어 봄', sum(bool(c['pg']) for c in L), '닫힘', sum(c['pg'].get('open') is False for c in L))
+
+
+def page_says(u, c, ours):
+    """공식 화면을 열어 마감을 맞대 본다. (공고 칸의 마감이 그대로 적혀 있는지, 우리 마감(ours)은 안 보이고 다른 마감만 적혀 있으면 그 날).
+    발표나 행사 날짜로 적힌 것은 치지 않는다. 공고 글에 적힌 다른 마감까지 같이 있으면 어느 쪽인지 알 수 없으므로 맞다고 하지 않는다(공모 기간과 접수 기간이 따로 적힌 화면)"""
+    try:
+        t = notice.fetch(u)[1]
+    except Exception:
+        return None
+    L = text_of(re.sub(r'(?s)<(script|style)\b.*?</\1>', ' ', t))
+    dot = lambda d: r'(?<!\d)0?{}\s*[./월-]\s*0?{}(?!\d)'.format(*(int(x) for x in d[5:].split('-')))
+
+    def there(d):
+        p = period(L, c.get('born') or TODAY, d)
+        return p['till'] == d or bool(p['said']) and not p['till']          # 옆에 걸린 다른 행사 날짜를 마감으로 세지 않게, 화면의 모집 기간이 다르면 아니라고 본다
+    ok = there(c['end']) and not (c.get('till') and c['till'] != c['end'] and there(c['till']))
+    till = period(L, c.get('born') or TODAY, ours)['till']
+    if not till or till == ours or any(re.search(dot(ours), x) for x in L):
+        return ok, ''
+    if days(ours, till) == 1 and any(re.search(dot(till) + r'.{0,8}(?<!\d)0?0\s*(:\s*00|시)', x) for x in L):       # 14일 0시 마감은 13일까지와 같은 말
+        return True, ''
+    return ok, till
+
+
+def confirm(items):
+    """갱신할 때마다 모든 공고의 공식 화면을 다시 열어 본다. page 화면에도 적힌 마감, moved 화면에만 다르게 적힌 마감(주최 측이 날짜를 바꿈)"""
+    fix = json.loads((ROOT / 'fix.json').read_text('utf8'))
+    F = lambda c: fix.get(c['id'], {})
+    goes = lambda c: F(c).get('link', c.get('link'))                       # 손으로 정해 둔 주소가 먼저
+    todo = [c for c in items if c['end'] >= TODAY and goes(c)]
+    with ThreadPoolExecutor(24) as ex:
+        for c, r in zip(todo, ex.map(lambda c: page_says(goes(c), c, by_hand(c, F(c))[0]), todo)):
+            if r:                                   # 못 열었으면 지난번에 본 것을 그대로 둔다
+                c['page'], c['moved'] = c['end'] if r[0] else '', r[1]
+    print('공식 화면 열어 봄', len(todo), '마감이 그대로 보임', sum(bool(c.get('page')) for c in todo), '다른 마감이 보임', [c['id'] for c in todo if c.get('moved')])
+
+
+def shifted(c, f, end):
+    """공식 화면에만 다른 마감이 적혀 있으면 싣지 않는 까닭. mv 는 직접 열어 보고 마감이 아닌 줄 안 날짜"""
+    m = c.get('moved')
+    return f"마감이 서로 다름: 공식 화면 {int(m[5:7])}/{int(m[8:])}" if m and m not in (end, f.get('mv'), *f.get('ends', [])) else ''
 
 
 WIDE = {'누구나', '일반인', '직장인/일반인'}
@@ -223,9 +403,10 @@ def linkareer(old):
                     host=clean(a['organizationName']), who=[], man=0, prize='', start='', end=day(a['recruitCloseAt']),
                     field=fields_of([a['title']]), pop=a['scrapCount'], poster_src=a.get('thumb'), thin=True)
 
-    def known(prev):       # 다시 열지 않아도 되는 공고. 대상 칸이 글과 맞는지(대학생만이면 grad, 누구나면 stu)까지 읽었어야 한다
-        return (prev and not prev.get('thin') and ('grad' in prev or not only_student(prev))
-                and ('stu' in prev or not WIDE & set(prev['who']) or is_etc(prev)))
+    more = again([c for i, c in old.items() if i[:2] == 'lk' and i[2:] in listed], LK_AGAIN)
+
+    def known(prev):       # 다시 열지 않아도 되는 공고. 지금 규칙으로 글까지 읽었고, 이번에 다시 읽을 차례가 아니어야 한다
+        return prev and not prev.get('thin') and prev.get('rule') == RULE and prev['id'] not in more
 
     def detail(a):
         prev = old.get('lk' + a['id'])
@@ -245,11 +426,11 @@ def linkareer(old):
         if not poster and d.get('thumbnailImage'):
             poster = st[d['thumbnailImage']['__ref']]['url']
         text = (st.get((d.get('detailText') or {}).get('__ref')) or {}).get('text')
-        return dict(id='lk' + a['id'], src='링커리어', url=f"{LK}/activity/{a['id']}", title=clean(a['title']), grad=grad_of(clean(a['title']), text), stu=students_only(clean(a['title']), text_of(text)),
+        return keep_links(dict(id='lk' + a['id'], src='링커리어', url=f"{LK}/activity/{a['id']}", title=clean(a['title']), **read(clean(a['title']), text, day(d.get('createdAt')), end),
                     host=clean(a['organizationName']), who=who, man=man, prize=won_text(man) if man else '',
                     start=datetime.fromtimestamp(start / 1000, KST).strftime('%Y-%m-%d') if start else '',
                     end=end, field=fields_of(names('categories')), pop=a['scrapCount'], poster_src=poster, born=day(d.get('createdAt')),
-                    sig=marks(text), **links_of(text, d.get('applyDetail'), d.get('homepageURL')))
+                    sig=marks(text), **links_of(text, d.get('applyDetail'), d.get('homepageURL'))), prev)
 
     # 새 공고만 한 번에 하나씩, 쉬어 가며 연다. 잇달아 막히면 그날은 그만두고 나머지는 다음 날 이어서 받는다.
     # 마감이 가까운 것부터 읽고, 읽는 대로 cache.json 에 저장한다.
@@ -277,7 +458,7 @@ def linkareer(old):
             if c and c is not prev:
                 old[c['id']] = c
                 CACHE.write_text(json.dumps(list(old.values()), ensure_ascii=False, indent=0), 'utf8', newline='\n')
-    print('링커리어 새로 연 공고', opened, '목록', len(listed), '막힘' if blocked >= 3 else '')
+    print('링커리어 연 공고', opened, '그중 다시 읽은 것', len(more), '목록', len(listed), '막힘' if blocked >= 3 else '')
     return out
 
 
@@ -307,15 +488,13 @@ def thinkgood(old):
             out[r['contest_pk']] = dict(
                 id=f"tc{r['contest_pk']}", src='씽굿', title=clean(r['program_nm']), host=clean(r['host_company']),
                 url=f"{TC}/thinkgood/user/contest/view.do?contest_pk={r['contest_pk']}",
-                who=who, grad=grad_of(clean(r['program_nm']), r['competition_syllabus']), stu=students_only(clean(r['program_nm']), text_of(r['competition_syllabus'])), man=man, prize=won_text(man) if man else TC_SIZE.get(r['award_size'], ''),
+                who=who, **read(clean(r['program_nm']), r['competition_syllabus'], (r.get('putup_sdt') or '')[:10], r['finish_dt'][:10]), man=man, prize=won_text(man) if man else TC_SIZE.get(r['award_size'], ''),
                 start=(r['accept_dt'] or '')[:10], end=r['finish_dt'][:10],
                 field=fields_of([TC_FIELD.get(c, '') for c in (r['contest_field'] or '').split(',')]),
                 pop=(r['hit'] or 0) // 40, sig=marks(r['competition_syllabus']), born=(r.get('putup_sdt') or '')[:10],
                 poster_src=f"{TC}/thinkgood/common/display.do?filepath={r['poster_path']}&filename={r['poster_name']}&filegubun=poster"
                 if r['poster_name'] else None, **links_of(r['competition_syllabus'], r.get('hompage_url')))
-            new, prev = out[r['contest_pk']], old.get(f"tc{r['contest_pk']}", {})
-            if prev.get('links') == new['links'] and prev.get('link'):        # 어제 고른 주소를 그대로
-                new['link'], new['rank'] = prev['link'], prev['rank']
+            keep_links(out[r['contest_pk']], old.get(f"tc{r['contest_pk']}"))
         if done or not rows:
             break
     return list(out.values())
@@ -364,26 +543,47 @@ def absorb(twin, c):
         twin['link'], twin['rank'] = c['link'], c['rank']
 
 
+def join_who(twin, c):
+    """대상을 직접 확인한 쪽이 있으면 묻지 않고, 없으면 어느 한쪽이라도 걸린 까닭을 남긴다"""
+    twin['whold'] = '' if twin.get('wset') or c.get('wset') else twin['whold'] or c['whold']
+    twin['wset'] = twin.get('wset') or c.get('wset')
+
+
+def join_end(o, L):
+    """두 번 올라온 공고 o 의 마감을 정한다. L 은 (마감, 표시, 싣지 않는 까닭, 사이트, 직접 확인함)들"""
+    L = [x for x in L if x[4]] or L                                              # 직접 확인한 것이 있으면 그것만 본다
+    sure, ends = [x[:2] for x in L if not x[2]], {x[0] for x in L}
+    clash = next((x[2] for x in L if '서로 다름' in x[2]), '')
+    if sure and not clash and len({e for e, _ in sure}) == 1:                    # 한쪽이라도 확인된 마감이 있으면 그 날
+        o['end'], o['ck'], o['hold'] = *min(sure), ''
+    elif sure:
+        o['hold'] = clash or '두 곳에 올라온 마감이 서로 다름: ' + ', '.join(sorted({e[5:].replace('-', '/') for e, _ in sure}))
+    elif len(ends) == 1 and len({x[3] for x in L}) > 1 and all('칸에만' in x[2] for x in L):      # 두 사이트의 칸에 같은 날이 적혀 있다
+        o['ck'], o['hold'] = '', ''
+
+
 def merge(items):
     """같은 공모전이 두 번 있으면 하나로. 정보가 빈 칸은 서로 채운다.
-    마감일이 다르면 많이 적힌 날짜를, 수가 같으면 놓치지 않게 빠른 날짜를 쓴다."""
+    마감일은 확인된 쪽을 쓴다. 어느 쪽도 글에서는 확인이 안 됐지만 두 사이트의 칸이 같으면 확인된 것으로 본다"""
     kept = []
     for c in sorted(items, key=lambda c: c['src'] != '링커리어'):
         twin = next((o for o in kept if o['end'] == c['end'] and same(o, c) or relisted(o, c)), None)
         if twin:
             for f in ('prize', 'man', 'who', 'start', 'poster_src'):
                 twin[f] = twin[f] or c[f]
-            g = 1 if '대학원생' in c['who'] else c.get('grad')     # 씽굿에는 대학원생 칸이 따로 있어서, 한쪽에만 적혀 있어도 안다
+            g = 1 if '대학원생' in c['who'] and c.get('grad') != 2 else c.get('grad')     # 씽굿에는 대학원생 칸이 따로 있어서, 한쪽에만 적혀 있어도 안다
             if g is not None and not twin.get('grad'):
                 twin['grad'] = g
-            twin['stu'] = twin.get('stu') or c.get('stu') or ''
+            join_who(twin, c)
+            for f in () if twin.get('set') else ('stu', 'only', 'lim'):                    # 대상을 직접 정해 둔 공고는 그대로 둔다
+                twin[f] = twin.get(f) or c.get(f) or ''
             absorb(twin, c)
-            twin['ends'].append(c['end'])
+            twin['all'].append((c['end'], c['ck'], c['hold'], c['src'], c.get('hset')))
         else:
-            kept.append({**c, 'ends': [c['end']]})
+            kept.append({**c, 'all': [(c['end'], c['ck'], c['hold'], c['src'], c.get('hset'))]})
     for o in kept:
-        ends = o.pop('ends')
-        o['end'] = max(sorted(set(ends)), key=ends.count)
+        if len(L := o.pop('all')) > 1:
+            join_end(o, L)
     return kept
 
 
@@ -392,6 +592,7 @@ def merge(items):
 CONTEST = r'공모전|경진대회|콘테스트|contest|해커톤'
 STAGE = (r'콩쿠르|콩쿨|piano competition|마라톤|러닝|audition|가요제|가수|싱어송라이터|시낭송|말하기 대회|퍼레이드'
          r'|(댄스|무용|합창|밴드|노래|가창|치어리딩|태권도|바둑) ?(경연|대회|페스티벌)')
+SKIP = r'오디션|슈퍼스타K|audition|내일배움카드|국비 ?(지원|교육|과정)|K-?디지털 ?트레이닝'           # 기획사 오디션과 국비 교육 광고는 싣지 않는다
 JOIN = (r'장학생|입주기업|수강생|교육생|서포터즈|기자단|체험단|탐정단|발표자|유튜버|크리에이터 모집|내일배움카드|연구과제|지원사업|지원 ?프로젝트'
         r'|전시 지원|전시회|초대전|개인전|국제전(?!자)|open call|작가 모집|작가 공모|작가 \d+명|출간 작가|이벤트|설문|매주')
 WORK = r'공모|챌린지|challenge|competition|대회|메이커톤|아이디어톤|게임잼|신춘문예|문학상|신인상|award|어워드|어워즈|영화제|영상제|사진전|등단'
@@ -401,8 +602,8 @@ def is_etc(c):
     has = lambda pat: re.search(pat, c['title'], re.I)
     if 'etc' in c:                                       # fix.json 에 손으로 정해 둔 것
         return bool(c['etc'])
-    if has(r'상시|수시 ?(접수|모집)') or c['start'] and days(c['start'], c['end']) > 200:
-        return True                                      # 반년 넘게 열어 두는 것
+    if has(r'상시|수시 ?(접수|모집)') or set('sb') & set(c['ck']) or c['start'] and days(c['start'], c['end']) > 200:
+        return True                                      # 반년 넘게 열어 두는 것, 마감일이 안 적힌 것
     if has(CONTEST):
         return False
     if has(STAGE):
@@ -451,11 +652,70 @@ def merge_posters(live):
         if twin:
             for f in ('prize', 'man', 'who', 'start'):
                 twin[f] = twin[f] or c[f]
+            if twin['hold'] and not c['hold']:
+                twin['ck'], twin['hold'] = c['ck'], ''
+            join_who(twin, c)
             absorb(twin, c)
         else:
             kept.append(c)
             marks[c['id']] = m if sum(m) > 40 else []
     return kept
+
+
+KEYS = ('etc', 'who', 'grad', 'only', 'lim', 'link', 'rank', 'poster_src', 'prize')             # fix.json 에서 그대로 덧씌우는 칸
+KEEP = ('id', 'title', 'host', 'url', 'who', 'few', 'lim', 'no', 'ck', 'memo', 'man', 'prize', 'start', 'end', 'born', 'field', 'pop', 'etc', 'img')
+
+
+def who_hold(c):
+    """포스터나 접수 양식에 적힌 대상이 글이나 대상 칸보다 좁으면 그 까닭. 대학원생이 안 된다고 적혀 있으면 묻지 않고 바로 따른다"""
+    wide = bool((WIDE | {'대상 제한 없음'}) & set(c.get('who') or [])) and not c.get('stu')
+    for name, p in (('포스터', c.get('pt') or {}), ('양식', c.get('pg') or {})):
+        if p.get('only') and not c.get('only'):
+            return f"대상 확인: {name}에는 {p['only']}"
+        if p.get('stu') and wide:
+            return f'대상 확인: {name}에는 학생만'
+        if p.get('lim') and p['lim'] != c.get('lim'):
+            return f"대상 확인: {name}에는 {p['lim']}"
+    return ''
+
+
+def by_hand(c, f):
+    """마감과 표시를 정한다. (마감, 표시, 싣지 않는 까닭, 덧붙일 말)
+    fix.json 은 공고를 직접 열어 보고 바로잡은 값이다. of 는 그때 공고 칸에 있던 마감이라, 주최 측이 그 뒤에 칸을 바꿨으면 쓰지 않고 처음부터 다시 맞대 본다.
+    end 바로잡은 마감, ends 여러 번 여는 대회의 마감들(지나면 다음 것), ck 표시, seen 눈으로 확인한 것(마감, 대상), memo 화면에 덧붙일 말"""
+    end, ck, hold = settle(c)
+    if f.get('of', c['end']) != c['end'] or not ({'end', 'ends', 'ck'} & f.keys() or '마감' in f.get('seen', '')):
+        return end, ck, hold, None
+    left = [d for d in f.get('ends', []) if d >= TODAY]
+    memo = f.get('memo', f"다음 접수는 {int(left[1][5:7])}월 {int(left[1][8:])}일까지" if len(left) > 1 else '')
+    if hold == '접수 양식이 닫힘':
+        return c['end'], '', hold, ''
+    return (left or [f.get('end', c['end'])])[0], f.get('ck', re.sub('[bs]', '', ck) if not hold else 'f' * ('f' in (c.get('roll') or ''))), '', memo
+
+
+def checked(c, f):
+    """맞대 본 결과와 직접 확인한 값(f)을 넣는다. hold 마감 때문에, whold 대상 때문에 싣지 않는 까닭"""
+    end, ck, hold, memo = by_hand(c, f)
+    hold = hold or shifted(c, f, end)
+    whold = '' if {'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '') else who_hold(c)
+    no = any((c.get(k) or {}).get('no') for k in ('pt', 'pg')) and c.get('grad', 0) in (0, None)
+    return {**c, 'end': end, 'ck': ck, 'hold': hold, 'whold': whold, 'memo': memo or '', 'hset': memo is not None, 'wset': not whold and bool({'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '')), **({'grad': -1} if no else {}),
+            **(dict(stu='', only='', lim='', set=1) if 'who' in f else {}), **{k: v for k, v in f.items() if k in KEYS}}
+
+
+def dropped(c, f):
+    """끝났거나 모집이 아니라고 직접 확인한 공고. of 가 있으면 주최 측이 마감을 바꿨을 때 다시 살린다"""
+    return bool(f.get('drop')) and f.get('of', c['end']) == c['end']
+
+
+def park(name, items):
+    """확인이 안 끝난 공고를 hold.json 에 적어 둔다. 사이트에는 안 나온다. 나중에 직접 열어 보고 fix.json 에 적으면 실린다"""
+    all_ = json.loads(HOLD.read_text('utf8')) if HOLD.exists() else {}
+    all_[name] = [dict(id=c['id'], end=c['end'], why=c['hold'] or c['whold'], title=c['title'], url=c['url']) for c in sorted(items, key=lambda c: c['end'])]
+    HOLD.write_text(json.dumps(all_, ensure_ascii=False, indent=1), 'utf8', newline='\n')
+    print(name, '확인이 안 끝나서 안 실은 것', len(items))
+    for c in all_[name]:
+        print('  ', c['id'], c['end'], c['why'], '|', c['title'][:40])
 
 
 def main():
@@ -481,35 +741,45 @@ def main():
         items += got
     if len(failed) == 2:
         sys.exit('두 사이트 모두 실패해서 아무것도 바꾸지 않았습니다.')
-    choose_links(items)
+    if '--다시정리' not in sys.argv:
+        choose_links(items)
+        look_posters(items)
+        look_forms(items)
+        confirm(items)
     CACHE.write_text(json.dumps(items, ensure_ascii=False, indent=0), 'utf8', newline='\n')
 
     # 공고를 직접 열어 보고 바로잡은 값(마감일, 같은 공모전, 나누기, 누르면 열릴 주소)을 덧씌운다
     fix = json.loads((ROOT / 'fix.json').read_text('utf8'))
-    items = [{**c, **{k: v for k, v in fix.get(c['id'], {}).items() if k in ('end', 'etc', 'who', 'grad', 'link', 'rank')}, **({'stu': ''} if 'who' in fix.get(c['id'], {}) else {})} for c in items]
-    ids = {c['id'] for c in items if c['end'] >= TODAY}
+    items = [checked(c, fix.get(c['id'], {})) for c in items if not dropped(c, fix.get(c['id'], {}))]
+    ids = {c['id'] for c in items if c['end'] >= TODAY} | {i for i, f in fix.items() if f.get('drop')}
     items = [c for c in items if fix.get(c['id'], {}).get('same') not in ids]
-    # 끝난 옛 공고는 먼저 뺀다(합치면 접수를 연장한 공모전이 사라진다). 기획사 오디션은 싣지 않는다
-    live = merge([c for c in items if TODAY <= c['end'] <= HORIZON and not re.search('오디션|슈퍼스타K', c['title'])])
+    # 끝난 옛 공고는 먼저 뺀다(합치면 접수를 연장한 공모전이 사라진다)
+    live = merge([c for c in items if TODAY <= c['end'] <= HORIZON and not re.search(SKIP, c['title'], re.I)])
     # 대학생이 낼 수 있는 것만. 대상이 비어 있으면 남긴다
     ok = {'누구나', '대학생', '대학원생', '일반인'}
     live = [c for c in live if not c['who'] or ok & set(c['who']) or any('대학' in w or '누구나' in w for w in c['who'])]
     with ThreadPoolExecutor(6) as ex:
         list(ex.map(poster, live))
     live = merge_posters(live)
+    park('공모전', [c for c in live if c['hold'] or c['whold']])
+    live = [c for c in live if not c['hold'] and not c['whold']]
     for c in live:             # 주최 칸에 모은 사이트 이름만 적힌 공고는 비워 둔다
         if c['man'] > 100000:      # 10억 원이 넘으면 잘못 적힌 금액으로 보고 비운다(65억 원으로 적힌 작곡 공모전이 있었다)
-            c['man'], c['prize'] = 0, ''
-        if c.get('stu') and {'누구나', '대학생'} & set(c['who']) and WIDE & set(c['who']):     # 대상 칸은 '누구나'인데 글에는 학생만 된다고 적힌 공모전
+            c['man'], c['prize'] = 0, fix.get(c['id'], {}).get('prize', '')
+        if c.get('only'):           # 환자 가족이나 어느 한 대학 학생처럼 특정한 사람만 되는 공모전. '전체'에는 두고 대상 버튼에서는 뺀다
+            c.update(who=[c['only']], few=1)
+        elif c.get('grad') == 2:    # 로스쿨처럼 대학원에 다니는 사람만
+            c['who'] = ['대학원생']
+        elif c.get('stu') and {'누구나', '대학생'} & set(c['who']) and WIDE & set(c['who']):     # 대상 칸은 '누구나'인데 글에는 학생만 된다고 적힌 공모전
             c['who'] = ['대학생'] + ['대학원생'] * ('g' in c['stu'])
-        if only_student(c):         # 대학원생도 된다고 적혀 있으면 대상에 더하고, 학부생만 되면 no, 글을 아직 못 읽었으면 yet
+        if only_student(c):         # 대학원생도 된다고 적혀 있으면 대상에 더하고, 학부생만 되면 no
             g = c['grad'] if 'grad' in c else grad_of(c['title'], '') or None
-            c.update(dict(yet=1) if g is None else dict(who=c['who'] + ['대학원생']) if g > 0 else dict(no=1) if g else {})
+            c.update({} if g is None else dict(who=c['who'] + ['대학원생']) if g > 0 else dict(no=1) if g else {})
         if is_etc(c):
             c['etc'] = 1
         else:
             c.pop('etc', None)
-        c['url'] = c.get('link') or c['url']         # 공식 주소가 없으면 원래 공고
+        c['url'] = c.get('link') or c['url']         # 공식 모집 글이 없으면 원래 공고
         if not c.get('born'):       # 올라온 날(NEW 표시와 최신순에 쓴다)을 모르면 칸을 비운다. 최신순에서는 맨 뒤로 간다
             c.pop('born', None)
         c['host'] = '' if c['host'].strip() in ('링커리어', '씽굿') else c['host']
@@ -520,8 +790,9 @@ def main():
             f.unlink()
     # 새로 받지 않았으면 화면의 확인 시각도 그대로 둔다
     when = json.loads(DATA.read_text('utf8'))['updated'] if '--다시정리' in sys.argv and DATA.exists() else NOW.strftime('%Y-%m-%d %H:%M')
-    DATA.write_text(json.dumps(dict(updated=when, stale=failed,
-        items=[{k: v for k, v in c.items() if k not in ('poster_src', 'thin', 'sig', 'grad', 'stu', 'links', 'more', 'link', 'rank')} for c in live]), ensure_ascii=False, separators=(',', ':')), 'utf8', newline='\n')
+    DATA.write_text(json.dumps(dict(updated=when, stale=failed, items=[{k: c[k] for k in KEEP if c.get(k) not in (None, '') or k in ('prize', 'host', 'start')} for c in live]),
+                               ensure_ascii=False, separators=(',', ':')), 'utf8', newline='\n')
+    main_ = [c for c in live if 'etc' not in c]
     print('공모전', sum('etc' not in c for c in live), '상시·기타', sum('etc' in c for c in live), '포스터 없음', sum(not c['img'] for c in live), '상금 모름', sum(not c['prize'] for c in live))
 
 

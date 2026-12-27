@@ -31,7 +31,6 @@ h1,h2,h3,h4{font-size:inherit;line-height:inherit}
 .cap.x::before{content:"";width:13px;height:12px;background:linear-gradient(#111,#111);clip-path:polygon(0 0,28% 0,50% 30%,72% 0,100% 0,65% 50%,100% 100%,72% 100%,50% 70%,28% 100%,0 100%,35% 50%)}
 .paper{background:var(--cream);box-shadow:var(--well);padding:3px}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:9px 3px 3px}
-.pair.one{grid-template-columns:140px;justify-content:center;padding-bottom:12px}
 
 /* 첫 화면 */
 .home .paper{margin:7px 3px 0;padding:44px 20px 42px;text-align:center}
@@ -55,7 +54,7 @@ h1,h2,h3,h4{font-size:inherit;line-height:inherit}
 .two a{display:block;font-size:14px;line-height:1.4;font-weight:700;min-width:0}
 .two img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;background:#eee;margin-bottom:8px}
 .two span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:4px}
-.dd{display:inline-block;background:#ffdde4;padding:0 6px;font-weight:700;margin-right:7px;line-height:1.5}
+.dd{display:inline-block;background:#ffdde4;padding:0 6px;font-weight:700;margin-right:7px;line-height:1.5}.dd.off{background:#e9e9e1;color:#55554c}
 
 /* 공모전 달력 */
 .tabs{display:flex;gap:6px;padding:8px 3px 0}
@@ -109,6 +108,7 @@ h1,h2,h3,h4{font-size:inherit;line-height:inherit}
 .fav{position:relative;z-index:1;width:44px;height:44px;border:0;background:none;cursor:pointer;padding:9px;align-self:start;margin-top:-6px}
 .fav svg{width:26px;fill:#fff;stroke:#55554f;stroke-width:1.600}
 .fav[aria-pressed=true] svg{fill:#ffcb1f;stroke:#4a3413}
+.care{padding:8px 12px 9px;background:#ffffe1;border-bottom:1px solid #cfcfa8;color:#4a4a3c;font-size:14px;font-weight:400;line-height:1.5}
 .none{padding:60px 20px;text-align:center;color:var(--dim);font-size:16px}
 .status{display:flex;gap:6px;margin:9px 3px 3px;font-size:13px;font-weight:400}
 .status span{box-shadow:var(--down);padding:5px 10px 6px}
@@ -143,6 +143,7 @@ h1,h2,h3,h4{font-size:inherit;line-height:inherit}
 .tag{padding:1px 8px 2px;background:#d6eed8;color:#12492a;font-size:14px;line-height:1.5;white-space:nowrap}
 .tag.no{background:#e9e9e1;color:#77776d;font-weight:500}
 .tag.ask{background:none;box-shadow:inset 0 0 0 1px #c3c3b6;color:#68685f;font-weight:400}
+.tag.lim{background:#fff3c9;color:#5c4300;white-space:normal}
 .tags>span{font-size:14px;margin-left:3px}
 p>.tag:not(.tags>*){margin-left:7px;display:inline-block}
 /* 목록 순서: 목록 위에 붙은 머리글. 고른 것만 눌려 들어가 있다 */
@@ -171,8 +172,6 @@ dialog.win{margin:auto;width:min(560px,100vw - 20px);max-height:min(720px,100dvh
 dialog.win[open]{display:flex;flex-direction:column}
 dialog::backdrop{background:rgba(10,20,60,.34)}
 dialog .rows{margin:6px 3px 3px;overflow-y:auto;overscroll-behavior:contain;min-height:0}
-#helpd{width:min(420px,100vw - 28px)}
-.note{padding:20px 18px 8px;font-size:16px;line-height:1.6;overflow-y:auto;min-height:0}dialog .pair{flex:none}.note p+p{margin-top:10px}
 .task{position:fixed;z-index:20;inset:auto 0 0;height:calc(var(--task) + var(--safe));padding:4px 4px calc(3px + var(--safe));display:flex;gap:5px;background:var(--face);box-shadow:inset 0 2px #fff}
 .task .btn{min-height:0;padding:0 12px 2px;gap:9px}
 #start{font-size:17px}

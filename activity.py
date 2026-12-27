@@ -12,7 +12,7 @@ from who import text_of, who_of
 DATA = K.SITE / 'data' / 'activities.json'
 POSTERS = K.POSTERS / 'a'
 CACHE = K.ROOT / 'cache_act.json'                    # 합치기 전 원자료. 공고 본문은 담지 않는다(담당자 전화나 메일이 섞여 있다)
-MAX, WAIT = 150, 1.2                                 # 한 번에 새로 열 공고 수, 사이 쉬는 초
+MAX, WAIT, AGAIN = 300, 1.2, 200                     # 한 번에 열 공고 수, 사이 쉬는 초, 그중 다시 읽어 볼 공고 수
 LIST = (K.LK + '/list/activity?filterBy_activityTypeID=1&filterBy_status=OPEN&orderBy_direction=DESC&orderBy_field=CREATED_AT'
         '&excludeEducation=true&page=')
 KIND = {'해외탐방-무료': '해외탐방', '해외탐방-유료': '해외탐방', '봉사단-해외': '봉사단', '봉사단-국내': '봉사단'}
@@ -57,7 +57,8 @@ def full(a, d):
     """사이트에 쓸 것만 뽑는다. d 는 flat 이 준 것"""
     c = basic(a)
     del c['thin']
-    w = who_of(c['title'], d['targets'], text_of(d['body']))
+    L = text_of(d['body'])
+    w = who_of(c['title'], d['targets'], L)
     c.update({k: w[k] for k in ('can', 'no', 'age') if k in w})
     if not w['can']:
         c['who'] = '·'.join(d['targets'])
@@ -69,7 +70,9 @@ def full(a, d):
     if d['regions'] and not any('제한' in r for r in d['regions']):
         c['where'] = ' '.join(['·'.join(d['regions'][:3]) + (' 등' if len(d['regions']) > 3 else '')] + place[:1])
     recruit, first, last, born = map(K.day, d['times'])
-    c['start'], c['born'] = recruit or '', born
+    c['start'], c['born'], c['rule'], c['read'] = recruit or '', born, K.RULE, K.TODAY
+    c['told'] = int(not w['why'].startswith('대상 칸'))                  # 대상이 글에도 적혀 있다
+    c.update(K.period(L, born or K.TODAY, c['end'], c['title']))
     if first and first[:7] >= max(recruit or '', K.TODAY)[:7] and (not last or first <= last and K.days(first, last) < 800):
         c['run'] = [first[:7], last[:7] if last else '']          # 활동 기간이 모집보다 이르게 적힌 공고는 해를 잘못 적은 것이라 싣지 않는다
     c['poster_src'] = d['poster'] or c['poster_src']
@@ -78,26 +81,28 @@ def full(a, d):
 
 
 def collect(old):
-    """새로 올라왔거나 제목, 마감이 바뀐 공고만 한 번에 하나씩 쉬어 가며 연다. 잇달아 막히면 그만두고 다음 갱신 때 이어서 받는다"""
+    """새로 올라왔거나 제목, 마감이 바뀐 공고와, 다시 읽어 볼 차례가 된 공고(K.again)를 한 번에 하나씩 쉬어 가며 연다.
+    잇달아 막히면 그만두고 다음 갱신 때 이어서 받는다"""
     out, blocked, opened, L = [], 0, 0, listed()
     if len(L) < max(1, len(old) // 4):                     # 갑자기 반의반으로 줄면 사이트 모양이 바뀐 것으로 본다
         raise RuntimeError(f'{len(L)}개뿐')
+    more = K.again([c for i, c in old.items() if i[2:] in L], AGAIN)
     for a in sorted(L.values(), key=lambda a: a['recruitCloseAt']):
         prev, now = old.get('lk' + a['id']), basic(a)
-        if prev and not prev.get('thin') and (prev['title'], prev['end']) == (now['title'], now['end']):
+        if prev and not prev.get('thin') and prev.get('rule') == K.RULE and prev['id'] not in more and (prev['title'], prev['end']) == (now['title'], now['end']):
             out.append({**prev, 'pop': now['pop']})
             continue
         if blocked < 3 and opened < MAX:
             opened += 1
             try:
-                now, blocked = full(a, flat(K.next_data(K.get(f"{K.LK}/activity/{a['id']}")), a['id'])), 0
+                now, blocked = K.keep_links(full(a, flat(K.next_data(K.get(f"{K.LK}/activity/{a['id']}")), a['id'])), prev), 0
             except Exception as e:
                 print('상세 실패', a['id'], type(e).__name__, e)
                 blocked += 1
                 time.sleep(4)
             time.sleep(WAIT)
         out.append(prev if prev and now.get('thin') and prev['end'] == now['end'] else now)
-    print('대외활동 새로 연 공고', opened, '목록', len(L), '막힘' if blocked >= 3 else '')
+    print('대외활동 연 공고', opened, '그중 다시 읽은 것', len(more), '목록', len(L), '막힘' if blocked >= 3 else '')
     return out
 
 
@@ -110,13 +115,16 @@ def twins(a, b):
 
 
 def merge(items):
-    """두 번 넘게 올라온 활동은 가장 나중에 올라온 것 하나만 남긴다. 올라온 날은 처음 것을 써서 NEW 가 또 붙지 않게 한다"""
+    """두 번 넘게 올라온 활동은 가장 나중에 올라온 것 하나만 남긴다. 올라온 날은 처음 것을 써서 NEW 가 또 붙지 않게 한다.
+    마감은 다시 올린 글이 맞으므로, 그 글이 확인이 안 됐고 옛 글의 확인된 마감도 다르면 싣지 않는다"""
     kept = []
     for c in sorted(items, key=lambda c: c.get('born') or '', reverse=True):
         twin = next((o for o in kept if twins(o, c)), None)
         if twin:
             K.absorb(twin, c)
             twin['pop'] = max(twin['pop'], c['pop'])
+            if twin['hold'] and not c['hold'] and c['end'] == twin['end'] and '서로 다름' not in twin['hold']:
+                twin['ck'], twin['hold'] = c['ck'], ''
         else:
             kept.append(dict(c))
     return kept
@@ -139,22 +147,54 @@ def poster(c):
     c['img'] = path.exists()
 
 
-KEEP = ('id', 'title', 'host', 'url', 'can', 'no', 'yet', 'age', 'who', 'kind', 'gain', 'pay', 'where', 'run', 'start', 'end', 'born', 'pop', 'img')
+KEEP = ('id', 'title', 'host', 'url', 'can', 'no', 'few', 'lim', 'ck', 'memo', 'age', 'who', 'kind', 'gain', 'pay', 'where', 'run', 'start', 'end', 'born', 'pop', 'img')
+NAME = {'u': '대학생', 'g': '대학원생', 'j': '졸업생', 'a': '모두'}
+
+
+def who_hold(c):
+    """포스터나 접수 양식에 적힌 대상이 사이트에 나갈 것보다 좁으면 그 까닭"""
+    for name, p in (('포스터', c.get('pt') or {}), ('양식', c.get('pg') or {})):
+        can = p.get('can', '')
+        if can and ('a' in c['can'] and 'a' not in can or not c.get('told') and can != c['can'] or p.get('no') and 'g' in c['can']):
+            return f"대상 확인: {name}에는 {'·'.join(NAME[k] for k in can)}" + (', 대학원생 안 됨' if p.get('no') else '')
+        if p.get('age') and c.get('age') and p['age'] != c['age']:
+            return f"대상 확인: {name}에는 {p['age']}"
+    return ''
+
+
+def checked(c, f):
+    """collect.py 의 checked 와 같다. 대상은 can, few, age, lim 으로 바로잡는다"""
+    end, ck, hold, memo = K.by_hand(c, f)
+    hold = hold or K.shifted(c, f, end)
+    P = [c.get('pt') or {}, c.get('pg') or {}]
+    more = {k: next((p[k] for p in P if p.get(k)), None) for k in ('no', 'age') if not c.get(k)}
+    if 'g' in c['can']:
+        more.pop('no', None)
+    return {**c, **{k: v for k, v in more.items() if v}, 'end': end, 'ck': ck, 'hold': hold, 'memo': memo or '',
+            'whold': '' if {'can', 'few'} & f.keys() or '대상' in f.get('seen', '') else who_hold(c),
+            **{k: v for k, v in f.items() if k not in ('same', 'end', 'ends', 'of', 'ck', 'seen', 'why', 'memo', 'drop')}}
 
 
 def main():
     POSTERS.mkdir(parents=True, exist_ok=True)
     old = {c['id']: c for c in json.loads(CACHE.read_text('utf8'))} if CACHE.exists() else {}
     items = list(old.values()) if '--다시정리' in sys.argv else collect(old)
-    K.choose_links(items)
+    if '--다시정리' not in sys.argv:
+        K.choose_links(items)
+        K.look_posters(items, True)
+        K.look_forms(items, True)
+        K.confirm(items)
     CACHE.write_text(json.dumps(items, ensure_ascii=False, indent=0), 'utf8', newline='\n')
 
     # 공고를 직접 열어 보고 바로잡은 값을 덧씌운다(대상, 대학원생 안 됨, 나이, 종류, 마감, 주소, 같은 활동)
     fix = json.loads((K.ROOT / 'fix.json').read_text('utf8'))
-    items = [{**c, **{k: v for k, v in fix.get(c['id'], {}).items() if k != 'same'}} for c in items if c['end'] >= K.TODAY]
-    ids = {c['id'] for c in items}
-    items = [c for c in items if fix.get(c['id'], {}).get('same') not in ids and not fix.get(c['id'], {}).get('drop')]
-    live = [c for c in merge(items) if c['can'] or c.get('thin')]                     # 청소년이나 어린이만 되는 것은 뺀다
+    items = [checked(c, fix.get(c['id'], {})) for c in items if not K.dropped(c, fix.get(c['id'], {}))]
+    items = [c for c in items if c['end'] >= K.TODAY and not re.search(K.SKIP, c['title'], re.I)]
+    ids = {c['id'] for c in items} | {i for i, f in fix.items() if f.get('drop')}
+    items = [c for c in items if fix.get(c['id'], {}).get('same') not in ids]
+    live = [c for c in merge(items) if c['can'] or c.get('thin') or c.get('few')]      # 청소년이나 어린이만 되는 것은 뺀다. few 는 예술인처럼 특정한 사람만 되는 것
+    K.park('대외활동', [c for c in live if c['hold'] or c['whold']])
+    live = [c for c in live if not c['hold'] and not c['whold']]
     with ThreadPoolExecutor(6) as ex:
         list(ex.map(poster, live))
     names = {c['id'] for c in live}
@@ -162,19 +202,15 @@ def main():
         if f.stem not in names:
             f.unlink()
     for c in live:
-        # 접수 양식은 로그인해야 열리고 남은 주소가 회사 첫 화면뿐이면, 모집 글이 있는 원래 공고가 낫다
-        only_front = c.get('rank') == 3 and any(re.search(K.FORMS, u) for u in c['links'])
-        c['url'] = c['link'] if c.get('link') and not only_front else c['url']
+        c['url'] = c.get('link') or c['url']         # 공식 모집 글이 없으면 원래 공고
         c['host'] = '' if c['host'].strip() == '링커리어' else c['host']
-        if c.get('thin'):                 # 글을 아직 못 읽었다
-            c['yet'] = 1
     live.sort(key=lambda c: (c['end'], -c['pop']))
     when = json.loads(DATA.read_text('utf8'))['updated'] if '--다시정리' in sys.argv and DATA.exists() else K.NOW.strftime('%Y-%m-%d %H:%M')
     DATA.write_text(json.dumps(dict(updated=when, items=[{k: c[k] for k in KEEP if c.get(k) not in (None, '', 0)} for c in live]),
                                ensure_ascii=False, separators=(',', ':')), 'utf8', newline='\n')
     n = lambda k: sum(k in c['can'] for c in live)
     print('대외활동', len(live), '대학생', n('u'), '대학원생', n('g'), '모두', n('a'),
-          '대학원생은 안 적힘', sum('g' not in c['can'] and not c.get('no') for c in live), '글 못 읽음', sum(bool(c.get('thin')) for c in live), '포스터 없음', sum(not c['img'] for c in live))
+          '대학원생은 안 적힘', sum('g' not in c['can'] and not c.get('no') for c in live), '포스터 없음', sum(not c['img'] for c in live))
 
 
 if __name__ == '__main__':
