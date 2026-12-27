@@ -1,7 +1,7 @@
 # 링커리어, 씽굿에서 접수 중인 공모전을 모아 site/data/contests.json 과 작은 포스터를 만든다.
 # 매일 한 번 실행. 이미 아는 공고의 상세 화면과 포스터는 다시 받지 않는다.
 # 한쪽 사이트가 실패하면 그쪽은 어제 자료를 그대로 쓴다. 둘 다 실패하면 파일을 건드리지 않고 오류로 끝낸다.
-import html, io, json, re, socket, ssl, sys, time, urllib.error, urllib.request
+import copy, html, io, json, re, socket, ssl, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from difflib import SequenceMatcher
 from datetime import datetime, timedelta, timezone
@@ -25,6 +25,7 @@ HORIZON = (NOW + timedelta(days=200)).strftime('%Y-%m-%d')  # 이보다 먼 상�
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; contest-calendar/1.0)'}
 CACHE = ROOT / 'cache.json'                        # 합치기 전 원자료
 HOLD = ROOT / 'hold.json'                          # 확인이 안 끝나서 사이트에 싣지 않은 공고와 그 까닭
+SEEN = ROOT / 'seen.json'                          # 직접 읽고 원문과 맞대 본 공고와 그때 화면에 보이던 값. 확인도구/적기.py 가 적고, 갱신은 읽기만 한다
 LK_MAX, LK_WAIT, LK_AGAIN = 400, 1.2, 100           # 한 번에 열 공고 수, 사이 쉬는 초, 그중 다시 읽어 볼 공고 수
 LK = 'https://linkareer.com'
 TC = 'https://www.thinkcontest.com'
@@ -611,6 +612,7 @@ def absorb(twin, c):
     """두 곳에 올라온 공모전이면 더 알맞은 주소와 더 먼저 올라온 날을 남긴다(모르면 옛것으로 본다).
     fix.json 의 rank -1 은 원래 공고로 두라는 뜻"""
     twin['born'] = min(twin.get('born') or '', c.get('born') or '')
+    twin['ids'] = twin.get('ids', []) + [c['id']] + c.get('ids', [])
     if twin['src'] != c['src'] and c.get('start') and c['start'] == twin.get('start'):               # 글에 접수 기간이 없을 때만 쓴다. 공고를 낸 날을 똑같이 고른 곳이 있었다
         twin['both'] = c['start']
     twin['spn'] = twin['spn'] + c['spn']
@@ -846,11 +848,106 @@ def dropped(c, f):
 def park(name, items, say='확인이 안 끝나서 안 실은 것'):
     """확인이 안 끝난 공고를 hold.json 에 적어 둔다. 사이트에는 안 나온다. 나중에 직접 열어 보고 fix.json 에 적으면 실린다"""
     all_ = json.loads(HOLD.read_text('utf8')) if HOLD.exists() else {}
-    all_[name] = [dict(id=c['id'], end=c['end'], why=c['hold'] or c['whold'], title=c['title'], url=c['url']) for c in sorted(items, key=lambda c: c['end'])]
+    all_[name] = [dict(id=c['id'], end=c['end'], why=c['hold'] or c['whold'], title=c['title'], url=c['url'], **{k: c[k] for k in ('v', 'ask', 'ids') if c.get(k)}) for c in sorted(items, key=lambda c: c['end'])]
     HOLD.write_text(json.dumps(all_, ensure_ascii=False, indent=1), 'utf8', newline='\n')
     print(name, say, len(items))
     for c in all_[name]:
         print('  ', c['id'], c['end'], c['why'], '|', c['title'][:40])
+
+
+def tidy(items, bad=None):
+    """같은 공모전을 합치고 화면에 나갈 값을 정한다. (실어도 되는 것, 확인이 안 끝난 것, 보안 인증서가 끝난 누리집)"""
+    # 끝난 옛 공고는 먼저 뺀다(합치면 접수를 연장한 공모전이 사라진다)
+    live = merge([c for c in items if TODAY <= c['end'] <= HORIZON and not re.search(SKIP, c['title'], re.I)])
+    # 대학생이 낼 수 있는 것만. 대상이 비어 있으면 남긴다
+    ok = {'누구나', '대학생', '대학원생', '일반인'}
+    live = [c for c in live if not c['who'] or ok & set(c['who']) or any('대학' in w or '누구나' in w for w in c['who'])]
+    with ThreadPoolExecutor(6) as ex:
+        list(ex.map(poster, live))
+    live = merge_posters(live)
+    held = [c for c in live if c['hold'] or c['whold']]
+    live = [c for c in live if not c['hold'] and not c['whold']]
+    bad = lapsed(live) if bad is None else bad
+    for c in live:             # 주최 칸에 모은 사이트 이름만 적힌 공고는 비워 둔다
+        if c['man'] > 100000:      # 10억 원이 넘으면 잘못 적힌 금액으로 보고 비운다(65억 원으로 적힌 작곡 공모전이 있었다)
+            c['man'], c['prize'] = 0, ''
+        if c.get('only'):           # 환자 가족이나 어느 한 대학 학생처럼 특정한 사람만 되는 공모전. '전체'에는 두고 대상 버튼에서는 뺀다
+            c.update(who=[c['only']], few=1)
+        elif c.get('grad') == 2:    # 로스쿨처럼 대학원에 다니는 사람만
+            c['who'] = ['대학원생']
+        elif c.get('stu') and {'누구나', '대학생'} & set(c['who']) and WIDE & set(c['who']):     # 대상 칸은 '누구나'인데 글에는 학생만 된다고 적힌 공모전
+            c['who'] = ['대학생'] + ['대학원생'] * ('g' in c['stu'])
+        if only_student(c):         # 대학원생도 된다고 적혀 있으면 대상에 더하고, 학부생만 되면 no
+            g = c['grad'] if 'grad' in c else grad_of(c['title'], '') or None
+            c.update({} if g is None else dict(who=c['who'] + ['대학원생']) if g > 0 else dict(no=1) if g else {})
+        if is_etc(c):
+            c['etc'] = 1
+        else:
+            c.pop('etc', None)
+        c['start'] = shown_start(c)
+        c['prize'], c['pask'] = shown_prize(c)
+        c['at'], more = shown_at(c)
+        c['uask'] = c['uask'] + more
+        c['url'] = opens(c, bad)
+        if not c.get('born'):       # 올라온 날(NEW 표시와 최신순에 쓴다)을 모르면 칸을 비운다. 최신순에서는 맨 뒤로 간다
+            c.pop('born', None)
+        c['host'] = '' if c['host'].strip() in ('링커리어', '씽굿') else c['host']
+    return live, held, bad
+
+
+# ── 직접 읽은 공고만 싣기 ─────────────────────────────────
+# 저절로 읽은 값만으로는 모자란다. 12월 28일에 재어 보니 공고 450개 가운데 350개에서 대상, 조건, 참가비가 틀리거나 빠졌다.
+# 그래서 새 공고는 원문과 직접 맞대 보고 적기.py 봄 으로 적은 뒤에야 실리고, 실린 뒤에는 그때 본 값만 보인다(사용자 "틀린내용 절대 있어선 안됨").
+# seen.json 에 1 이나 again 이 적혀 있으면 방금 읽었거나 고친 공고다. 내 컴퓨터에서 --다시정리 를 돌릴 때 그 값이 적힌다
+LOOSE = ('id', 'pop', 'img')                       # 틀릴 것이 없는 칸
+
+
+def shows(c, keep):
+    return {k: c[k] for k in keep if k not in LOOSE and c.get(k) not in (None, '', 0, [])}
+
+
+def just(s):
+    """방금 읽었거나 고쳐서 아직 값을 안 적은 공고"""
+    return s is not None and (not isinstance(s, dict) or bool(s.get('again')))
+
+
+def known(items, seen, full):
+    """읽어 본 공고와, 그때 하나로 합쳐져 있던 공고. 방금 읽은 것은 지금 합쳐져 있는 공고까지"""
+    ids = set(seen) | {i for s in seen.values() if isinstance(s, dict) for i in s.get('with', [])} | {i for c in full if just(seen.get(c['id'])) for i in c.get('ids', [])}
+    return [c for c in items if c['id'] in ids]
+
+
+def looked(name, live, full, keep, seen, fix):
+    """읽어 본 공고 live 를 그때 본 값으로 맞춘다. 그 뒤에 값이 달라진 것과 처음 보는 공고는 hold.json 에 적어 다음 확인 때 읽는다.
+    달라진 값은 읽을 때까지 보이지 않고, 마감이 앞당겨졌으면 바로 내린다. 여러 번 여는 대회가 직접 적어 둔 다음 마감으로 넘어가는 것은 괜찮다"""
+    out, moved, wrote = [], [], 0
+    for c in live:
+        if c['id'] not in seen:                    # 합쳐져 있던 짝만 남은 것
+            continue
+        v, s, f = shows(c, keep), seen[c['id']], fix.get(c['id'], {})
+        if just(s):
+            if '--다시정리' in sys.argv:
+                seen[c['id']], wrote = {**v, **({'with': sorted(set(c['ids']))} if c.get('ids') else {})}, wrote + 1
+                if isinstance(s, dict):
+                    print('   고친 값', c['id'], c['title'][:24], {k: [s.get(k), v.get(k)] for k in keep if k not in LOOSE and s.get(k) != v.get(k)})
+        else:
+            free = {'url'} if v['url'].startswith((LK, TC)) or v['url'] == f.get('link') else set()
+            if v['end'] != s['end'] and v['end'] in f.get('ends', []):
+                free |= {'end', 'ck', 'memo', 'at', 'start'}
+            diff = [k for k in keep if v.get(k) != s.get(k) and k not in free and k not in LOOSE]
+            if diff:
+                moved.append({**c, 'hold': '읽어 본 뒤에 바뀜: ' + ', '.join(diff), 'v': {k: [s.get(k), v.get(k)] for k in diff}})
+                if v['end'] < s['end']:
+                    continue
+                c = {**c, **{k: s.get(k, type(v.get(k))()) for k in diff}}
+        if c['end'] >= TODAY:
+            out.append(c)
+    if wrote:
+        SEEN.write_text('{\n' + ',\n'.join(f' "{i}": {json.dumps(seen[i], ensure_ascii=False, separators=(",", ":"))}' for i in sorted(seen)) + '\n}\n', 'utf8', newline='\n')
+        print(name, '읽은 값을 적음', wrote)
+    park('새 ' + name, [{**c, 'hold': '새 공고', 'v': shows(c, keep), 'ask': c.get('uask', []) + c.get('pask', []) + c.get('gask', [])} for c in full if c['id'] not in seen], '읽어 본 뒤에 실을 새 공고')
+    park('바뀐 ' + name, moved, '읽어 본 뒤에 값이 달라진 것')
+    return out
 
 
 def main():
@@ -889,43 +986,12 @@ def main():
     items = [checked(c, fix.get(c['id'], {})) for c in items if not dropped(c, fix.get(c['id'], {}))]
     ids = {c['id'] for c in items if c['end'] >= TODAY} | {i for i, f in fix.items() if f.get('drop')}
     items = [c for c in items if fix.get(c['id'], {}).get('same') not in ids]
-    # 끝난 옛 공고는 먼저 뺀다(합치면 접수를 연장한 공모전이 사라진다)
-    live = merge([c for c in items if TODAY <= c['end'] <= HORIZON and not re.search(SKIP, c['title'], re.I)])
-    # 대학생이 낼 수 있는 것만. 대상이 비어 있으면 남긴다
-    ok = {'누구나', '대학생', '대학원생', '일반인'}
-    live = [c for c in live if not c['who'] or ok & set(c['who']) or any('대학' in w or '누구나' in w for w in c['who'])]
-    with ThreadPoolExecutor(6) as ex:
-        list(ex.map(poster, live))
-    live = merge_posters(live)
-    park('공모전', [c for c in live if c['hold'] or c['whold']])
-    live = [c for c in live if not c['hold'] and not c['whold']]
-    bad = lapsed(live)
-    for c in live:             # 주최 칸에 모은 사이트 이름만 적힌 공고는 비워 둔다
-        if c['man'] > 100000:      # 10억 원이 넘으면 잘못 적힌 금액으로 보고 비운다(65억 원으로 적힌 작곡 공모전이 있었다)
-            c['man'], c['prize'] = 0, ''
-        if c.get('only'):           # 환자 가족이나 어느 한 대학 학생처럼 특정한 사람만 되는 공모전. '전체'에는 두고 대상 버튼에서는 뺀다
-            c.update(who=[c['only']], few=1)
-        elif c.get('grad') == 2:    # 로스쿨처럼 대학원에 다니는 사람만
-            c['who'] = ['대학원생']
-        elif c.get('stu') and {'누구나', '대학생'} & set(c['who']) and WIDE & set(c['who']):     # 대상 칸은 '누구나'인데 글에는 학생만 된다고 적힌 공모전
-            c['who'] = ['대학생'] + ['대학원생'] * ('g' in c['stu'])
-        if only_student(c):         # 대학원생도 된다고 적혀 있으면 대상에 더하고, 학부생만 되면 no
-            g = c['grad'] if 'grad' in c else grad_of(c['title'], '') or None
-            c.update({} if g is None else dict(who=c['who'] + ['대학원생']) if g > 0 else dict(no=1) if g else {})
-        if is_etc(c):
-            c['etc'] = 1
-        else:
-            c.pop('etc', None)
-        c['start'] = shown_start(c)
-        c['prize'], c['pask'] = shown_prize(c)
-        c['at'], more = shown_at(c)
-        c['uask'] = c['uask'] + more
-        c['url'] = opens(c, bad)
-        if not c.get('born'):       # 올라온 날(NEW 표시와 최신순에 쓴다)을 모르면 칸을 비운다. 최신순에서는 맨 뒤로 간다
-            c.pop('born', None)
-        c['host'] = '' if c['host'].strip() in ('링커리어', '씽굿') else c['host']
-    park('상금', [{**c, 'hold': '더 확인: ' + ', '.join(c['pask'])} for c in live if c['pask']], '사이트에는 실었지만 상금이나 참가비를 더 확인할 것')
-    park('조건', [{**c, 'hold': '더 확인: ' + ', '.join(c['uask'])} for c in live if c['uask']], '사이트에는 실었지만 지원 조건을 더 확인할 것')
+    seen = json.loads(SEEN.read_text('utf8'))      # 없으면 여기서 멈추고 사이트는 지난 모습 그대로 남는다
+    full, held, bad = tidy(copy.deepcopy(items))
+    park('공모전', held)
+    live = looked('공모전', tidy(known(items, seen, full), bad)[0], full, KEEP, seen, fix)
+    park('상금', [{**c, 'hold': '더 확인: ' + ', '.join(c['pask'])} for c in full if c['pask'] and c['id'] in seen], '사이트에는 실었지만 상금이나 참가비를 더 확인할 것')
+    park('조건', [{**c, 'hold': '더 확인: ' + ', '.join(c['uask'])} for c in full if c['uask'] and c['id'] in seen], '사이트에는 실었지만 지원 조건을 더 확인할 것')
     live.sort(key=lambda c: (c['end'], -c['pop']))
     names = {c['id'] for c in live}
     for f in POSTERS.glob('*.webp'):

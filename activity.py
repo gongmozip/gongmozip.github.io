@@ -1,6 +1,6 @@
 # 링커리어에서 접수 중인 대외활동을 모아 site/data/activities.json 과 작은 포스터를 만든다. collect.py 다음에 하루 두 번 돈다.
 # 국비지원 같은 교육 광고는 뺀다. 이미 아는 공고는 다시 열지 않는다. 실패하면 어제 자료를 그대로 두고 오류로 끝낸다.
-import io, json, re, sys, time
+import copy, io, json, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from difflib import SequenceMatcher
 
@@ -207,6 +207,23 @@ def checked(c, f):
             **{k: v for k, v in f.items() if k not in ('same', 'end', 'ends', 'of', 'ck', 'seen', 'why', 'memo', 'drop', 'start', 'at')}}
 
 
+def tidy(items, bad=None):
+    """collect.py 의 tidy 와 같다. 청소년이나 어린이만 되는 것은 뺀다. few 는 예술인처럼 특정한 사람만 되는 것"""
+    live = [c for c in merge(items) if c['can'] or c.get('thin') or c.get('few')]
+    held = [c for c in live if c['hold'] or c['whold']]
+    live = [c for c in live if not c['hold'] and not c['whold']]
+    with ThreadPoolExecutor(6) as ex:
+        list(ex.map(poster, live))
+    bad = K.lapsed(live) if bad is None else bad
+    for c in live:
+        c['at'], more = K.shown_at(c)
+        c['gask'] = c['gask'] + more
+        c['start'] = K.shown_start(c)
+        c['url'] = K.opens(c, bad)
+        c['host'] = '' if c['host'].strip() == '링커리어' else c['host']
+    return live, held, bad
+
+
 def main():
     POSTERS.mkdir(parents=True, exist_ok=True)
     old = {c['id']: c for c in json.loads(CACHE.read_text('utf8'))} if CACHE.exists() else {}
@@ -225,24 +242,15 @@ def main():
     items = [c for c in items if c['end'] >= K.TODAY and not re.search(K.SKIP, c['title'], re.I)]
     ids = {c['id'] for c in items} | {i for i, f in fix.items() if f.get('drop')}
     items = [c for c in items if fix.get(c['id'], {}).get('same') not in ids]
-    live = [c for c in merge(items) if c['can'] or c.get('thin') or c.get('few')]      # 청소년이나 어린이만 되는 것은 뺀다. few 는 예술인처럼 특정한 사람만 되는 것
-    K.park('대외활동', [c for c in live if c['hold'] or c['whold']])
-    live = [c for c in live if not c['hold'] and not c['whold']]
-    for c in live:
-        c['at'], more = K.shown_at(c)
-        c['gask'] = c['gask'] + more
-    K.park('혜택', [{**c, 'hold': '더 확인: ' + ', '.join(c['gask'])} for c in live if c['gask']], '사이트에는 실었지만 혜택이나 지원 조건을 더 확인할 것')
-    with ThreadPoolExecutor(6) as ex:
-        list(ex.map(poster, live))
+    seen = json.loads(K.SEEN.read_text('utf8'))
+    full, held, bad = tidy(copy.deepcopy(items))
+    K.park('대외활동', held)
+    live = K.looked('대외활동', tidy(K.known(items, seen, full), bad)[0], full, KEEP, seen, fix)
+    K.park('혜택', [{**c, 'hold': '더 확인: ' + ', '.join(c['gask'])} for c in full if c['gask'] and c['id'] in seen], '사이트에는 실었지만 혜택이나 지원 조건을 더 확인할 것')
     names = {c['id'] for c in live}
     for f in POSTERS.glob('*.webp'):
         if f.stem not in names:
             f.unlink()
-    bad = K.lapsed(live)
-    for c in live:
-        c['start'] = K.shown_start(c)
-        c['url'] = K.opens(c, bad)
-        c['host'] = '' if c['host'].strip() == '링커리어' else c['host']
     live.sort(key=lambda c: (c['end'], -c['pop']))
     when = json.loads(DATA.read_text('utf8'))['updated'] if '--다시정리' in sys.argv and DATA.exists() else K.NOW.strftime('%Y-%m-%d %H:%M')
     DATA.write_text(json.dumps(dict(updated=when, items=[{k: c[k] for k in KEEP if c.get(k) not in (None, '', 0)} for c in live]),
