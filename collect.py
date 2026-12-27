@@ -335,7 +335,7 @@ def look_forms(items, act=False):
 
 
 def page_says(u, c, ours):
-    """공식 화면을 열어 마감을 맞대 본다. (공고 칸의 마감이 그대로 적혀 있는지, 우리 마감(ours)은 안 보이고 다른 마감만 적혀 있으면 그 날, 참가비가 금액과 함께 적혀 있는지).
+    """공식 화면을 열어 마감을 맞대 본다. (공고 칸의 마감이 그대로 적혀 있는지, 우리 마감(ours)은 안 보이고 다른 마감만 적혀 있으면 그 날, 참가비가 금액과 함께 적혀 있는지, 글 안의 신청 화면, 마감 시각).
     발표나 행사 날짜로 적힌 것은 치지 않는다. 공고 글에 적힌 다른 마감까지 같이 있으면 어느 쪽인지 알 수 없으므로 맞다고 하지 않는다(공모 기간과 접수 기간이 따로 적힌 화면)"""
     try:
         t = notice.fetch(u)[1]
@@ -350,12 +350,13 @@ def page_says(u, c, ours):
         p = period(L, c.get('born') or TODAY, d)
         return p['till'] == d or bool(p['said']) and not p['till']          # 옆에 걸린 다른 행사 날짜를 마감으로 세지 않게, 화면의 모집 기간이 다르면 아니라고 본다
     ok = there(c['end']) and not (c.get('till') and c['till'] != c['end'] and there(c['till']))
-    till = period(L, c.get('born') or TODAY, ours)['till']
+    q = period(L, c.get('born') or TODAY, ours)
+    till, hrs = q['till'], [x for x in q['hrs'] if x[0] == ours]
     if not till or till == ours or any(re.search(dot(ours), x) for x in L):
-        return ok, '', cost, inner
+        return ok, '', cost, inner, hrs
     if days(ours, till) == 1 and any(re.search(dot(till) + r'.{0,8}(?<!\d)0?0\s*(:\s*00|시)', x) for x in L):       # 14일 0시 마감은 13일까지와 같은 말
-        return True, '', cost, inner
-    return ok, till, cost, inner
+        return True, '', cost, inner, hrs
+    return ok, till, cost, inner, hrs
 
 
 def confirm(items):
@@ -367,7 +368,7 @@ def confirm(items):
     with ThreadPoolExecutor(24) as ex:
         for c, r in zip(todo, ex.map(lambda c: page_says(goes(c), c, by_hand(c, F(c))[0]), todo)):
             if r:                                   # 못 열었으면 지난번에 본 것을 그대로 둔다
-                c['page'], c['moved'], c['pfee'], c['inner'] = c['end'] if r[0] else '', r[1], r[2], r[3][:6]
+                c['page'], c['moved'], c['pfee'], c['inner'], c['phr'] = c['end'] if r[0] else '', r[1], r[2], r[3][:6], r[4]
     print('공식 화면 열어 봄', len(todo), '마감이 그대로 보임', sum(bool(c.get('page')) for c in todo), '다른 마감이 보임', [c['id'] for c in todo if c.get('moved')])
 
 
@@ -565,8 +566,23 @@ def relisted(a, b):
 
 
 def starts(c, f):
-    """화면에 보일 접수 시작일을 정할 거리. spn 글, 포스터, 양식에서 읽은 접수 기간들, sfix fix.json 에 직접 적은 시작일(안 보이게 하려면 빈칸)"""
-    return dict(spn=[s for p in (c, c.get('pt') or {}, c.get('pg') or {}) for s in p.get('spans') or []], sfix=f.get('start'))
+    """화면에 보일 접수 시작일과 마감 시각을 정할 거리. spn 글, 포스터, 양식에서 읽은 접수 기간들, clk 거기에 공식 화면까지 보탠 마감 시각들,
+    sfix 와 afix 는 fix.json 에 직접 적은 시작일과 시각(안 보이게 하려면 빈칸)"""
+    P = (c, c.get('pt') or {}, c.get('pg') or {})
+    return dict(spn=[s for p in P for s in p.get('spans') or []], sfix=f.get('start'), clk=[h for p in P for h in p.get('hrs') or []] + (c.get('phr') or []),
+                afix=f.get('at') if f.get('of', c['end']) == c['end'] else None)
+
+
+def shown_at(c):
+    """화면에 보일 마감 시각과 더 확인할 것. 오후 6시에 닫는 공고를 날짜만 적으면 그날 밤에 헛걸음한다. 여러 곳에 다르게 적혀 있으면 가장 이른 시각을 보이고 직접 읽어 본다.
+    밤 11시 뒤에 닫으면 하루가 다 간 것이라 적지 않는다"""
+    if set('sb') & set(c['ck'] or ''):
+        return '', []
+    if c.get('afix') is not None:
+        return c['afix'], []
+    H = sorted({h for d, h in c['clk'] if d == c['end']})
+    sure = [h for h in H if '00:00' < h < '24:01']                          # '?06:00' 은 오전인지 오후인지 모르는 것, 00:00 은 전날 밤에 끝난다는 말일 수 있다
+    return sure[0] if sure and sure[0] < '23:00' else '', ['마감 시각'] * (len(sure) < len(H) or len({min(h, '23:00') for h in sure}) > 1)
 
 
 def shown_start(c):
@@ -598,7 +614,9 @@ def absorb(twin, c):
     if twin['src'] != c['src'] and c.get('start') and c['start'] == twin.get('start'):               # 글에 접수 기간이 없을 때만 쓴다. 공고를 낸 날을 똑같이 고른 곳이 있었다
         twin['both'] = c['start']
     twin['spn'] = twin['spn'] + c['spn']
-    twin['sfix'] = c['sfix'] if twin['sfix'] is None else twin['sfix']
+    twin['clk'] = twin['clk'] + c['clk']
+    for k in ('sfix', 'afix'):
+        twin[k] = c[k] if twin[k] is None else twin[k]
     if 'pzs' in twin:                    # 공모전만. 대외활동은 상금이 없다
         twin['pzs'], twin['pfix'] = twin['pzs'] + c['pzs'], c['pfix'] if twin['pfix'] is None else twin['pfix']
     if c.get('rank', 9) < twin.get('rank', 9):
@@ -754,7 +772,7 @@ def opens(c, bad):
 
 
 KEYS = ('title', 'etc', 'who', 'grad', 'only', 'lim', 'link', 'rank', 'poster_src', 'prize')             # fix.json 에서 그대로 덧씌우는 칸
-KEEP = ('id', 'title', 'host', 'url', 'who', 'few', 'lim', 'no', 'ck', 'memo', 'man', 'prize', 'start', 'end', 'born', 'field', 'pop', 'etc', 'img')
+KEEP = ('id', 'title', 'host', 'url', 'who', 'few', 'lim', 'no', 'ck', 'memo', 'man', 'prize', 'start', 'end', 'at', 'born', 'field', 'pop', 'etc', 'img')
 
 
 def who_hold(c):
@@ -900,6 +918,8 @@ def main():
             c.pop('etc', None)
         c['start'] = shown_start(c)
         c['prize'], c['pask'] = shown_prize(c)
+        c['at'], more = shown_at(c)
+        c['uask'] = c['uask'] + more
         c['url'] = opens(c, bad)
         if not c.get('born'):       # 올라온 날(NEW 표시와 최신순에 쓴다)을 모르면 칸을 비운다. 최신순에서는 맨 뒤로 간다
             c.pop('born', None)

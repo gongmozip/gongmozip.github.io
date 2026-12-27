@@ -154,7 +154,7 @@ def poster(c):
     c['img'] = path.exists()
 
 
-KEEP = ('id', 'title', 'host', 'url', 'can', 'no', 'few', 'lim', 'ck', 'memo', 'age', 'who', 'kind', 'gain', 'pay', 'where', 'run', 'start', 'end', 'born', 'pop', 'img')
+KEEP = ('id', 'title', 'host', 'url', 'can', 'no', 'few', 'lim', 'ck', 'memo', 'age', 'who', 'kind', 'gain', 'pay', 'where', 'run', 'start', 'end', 'at', 'born', 'pop', 'img')
 NAME = {'u': '대학생', 'g': '대학원생', 'j': '졸업생', 'a': '모두'}
 
 
@@ -204,7 +204,7 @@ def checked(c, f):
     got, (pay, cost) = gained(c, f), paid(c, f)
     return {**c, **K.starts(c, f), **got, **pay, **spent(c), 'gask': got['gask'] + K.unsure(c, f) + cost + K.costly(c, f), **{k: v for k, v in more.items() if v}, 'end': end, 'ck': ck, 'hold': hold, 'memo': memo or '',
             'whold': '' if {'can', 'few'} & f.keys() or '대상' in f.get('seen', '') else who_hold(c),
-            **{k: v for k, v in f.items() if k not in ('same', 'end', 'ends', 'of', 'ck', 'seen', 'why', 'memo', 'drop', 'start')}}
+            **{k: v for k, v in f.items() if k not in ('same', 'end', 'ends', 'of', 'ck', 'seen', 'why', 'memo', 'drop', 'start', 'at')}}
 
 
 def main():
@@ -228,6 +228,9 @@ def main():
     live = [c for c in merge(items) if c['can'] or c.get('thin') or c.get('few')]      # 청소년이나 어린이만 되는 것은 뺀다. few 는 예술인처럼 특정한 사람만 되는 것
     K.park('대외활동', [c for c in live if c['hold'] or c['whold']])
     live = [c for c in live if not c['hold'] and not c['whold']]
+    for c in live:
+        c['at'], more = K.shown_at(c)
+        c['gask'] = c['gask'] + more
     K.park('혜택', [{**c, 'hold': '더 확인: ' + ', '.join(c['gask'])} for c in live if c['gask']], '사이트에는 실었지만 혜택이나 지원 조건을 더 확인할 것')
     with ThreadPoolExecutor(6) as ex:
         list(ex.map(poster, live))

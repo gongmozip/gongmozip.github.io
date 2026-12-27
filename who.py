@@ -344,11 +344,34 @@ def glue(lines):
     return out
 
 
+CLOCK = re.compile(r"\s*[.일]?\s*(?:[(\[]\s*(?:[월화수목금토일](?:요일)?|(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*)\.?\s*[)\]]|[월화수목금토일]요일)?\s*[,.·|]?\s*[(]?\s*"
+                   r"(?:(?P<w>오전|오후|낮|밤|저녁|새벽|AM|PM)\s*)?(?:(?P<h>\d{1,2})\s*(?::\s*(?P<m>\d\d)(?:\s*:\s*\d\d)?|시(?!간)(?:\s*(?P<n>\d{1,2})\s*분)?)\s*(?P<z>am\b|pm\b)?|(?P<s>정오|자정))", re.I)
+
+
+def clock(t):
+    """날짜 바로 뒤에 적힌 시각을 '18:00' 처럼. 없으면 빈칸. '10:00 ~ 18:00'이면 뒤의 것. 자정과 밤 12시는 24:00, 오전인지 오후인지 모를 '6시'나 '12시'는 앞에 ? 를 붙인다"""
+    m = CLOCK.match(t)
+    if not m:
+        return ''
+    if later := re.match(r'\s*[~∼〜–-]\s*(?=(오전|오후|낮|밤|저녁)?\s*\d{1,2}\s*(:\s*\d\d|시))', t[m.end():]):
+        return clock(t[m.end() + later.end():])
+    if m['s']:
+        return '12:00' if m['s'] == '정오' else '24:00'
+    h, mi, w = int(m['h']), int(m['m'] or m['n'] or 0), (m['w'] or m['z'] or '').lower()
+    if h > 24 or mi > 59:
+        return ''
+    if w in ('오후', '저녁', 'pm') and h < 12 or w == '밤' and 5 < h < 13:
+        h += 12
+    elif w in ('오전', '새벽', 'am') and h == 12:
+        h = 0
+    return '?' * (not w and not m['m'] and (h < 8 or h == 12)) + f'{h:02d}:{mi:02d}'
+
+
 def period(lines, born, end, title=''):
     """모집 기간을 글에서 읽는다. end 는 공고 칸에 적힌 마감. 제목에 '(~12/31)'처럼 적힌 마감도 본다.
     till 글에 분명하게 적힌 모집 마감. 여럿이면 가장 이른 날(신청 마감이 작품 제출보다 먼저인 공모전), 추가 모집이나 연장이 적혀 있으면 그 날 / said 그런 줄은 없어도 end 가 마감처럼('~', '까지', '마감') 글에 적혀 있으면 1
-    last 글에 나오는 가장 늦은 날, held 그날이 행사나 활동을 하는 날이면 1(이미 지났으면 끝난 공고) / roll 's' 상시 모집, 'f' 선착순"""
-    got, said, last, held, roll = [], 0, '', 0, ''
+    last 글에 나오는 가장 늦은 날, held 그날이 행사나 활동을 하는 날이면 1(이미 지났으면 끝난 공고) / roll 's' 상시 모집, 'f' 선착순 / hrs 마감으로 적힌 날들의 시각 [[날짜, '18:00']]"""
+    got, said, last, held, roll, hrs = [], 0, '', 0, '', []
     if m := re.search(r'(?:^|[^\d.)일\s])\s*[~∼〜]\s*(\d{1,2}\s*[./월]\s*\d{1,2})', title):
         lines = ['모집 마감: ~ ' + m[1]] + lines
     lines = glue([plain_dates(x) if re.search('(?i)' + EN, x) else x for x in lines])
@@ -372,16 +395,25 @@ def period(lines, born, end, title=''):
         for m in re.finditer(r'(20\d\d)\s*[.년]\s*(1[0-2]|0?[1-9])\s*월?(?![\d월]|\s*[.월]?\s*\d)', x):          # '2027년 2월까지 활동'처럼 달만 적힌 것
             last = max(last, f'{m[1]}-{int(m[2]):02d}-28')
         fine = [g for g in good if not g[3]]
-        said = said or int(any(d == end and (t or re.search(r'([~∼〜]|(?i:\b(to|until|by)))\s*$', y[:a]) or re.match(r'[^~∼〜\n]{0,18}(까지|마감|접수분)', y[b:])
-                                             or re.search(LAST, y[max(0, a - 16):a] + ' ' + (lines[k - 1][-14:] if k and not re.search('[가-힣]', y[:a]) else '')))
-                               for d, a, b, off, t in good if not off))                    # 그냥 적힌 날짜는 행사하는 날일 수 있어서 치지 않는다
+        fits = [(d, b) for d, a, b, off, t in good if not off
+                and (t or re.search(r'([~∼〜]|(?i:\b(to|until|by)))\s*$', y[:a]) or re.match(r'[^~∼〜\n]{0,18}(까지|마감|접수분)', y[b:])
+                     or re.search(LAST, y[max(0, a - 16):a] + ' ' + (lines[k - 1][-14:] if k and not re.search('[가-힣]', y[:a]) else '')))]
+        said = said or int(any(d == end for d, _ in fits))                    # 그냥 적힌 날짜는 행사하는 날일 수 있어서 치지 않는다
         if head and fine and not only_start:
             d, a, b, _, _ = max(fine)                    # '~ 1/17 (1/3까지 지원하면 먼저 검토)'처럼 뒤에 이른 날이 더 적혀 있기도 하다
             if len(fine) > 1 and fine[0][0] <= d or re.search(r'[~∼〜]\s*$', y[:a]) or '까지' in y[b:b + 14] or re.search(LAST, x):
                 got.append((d, bool(re.search(r'추가\s*(모집|접수)|연장|재모집|[2-9]\s*차\s*(모집|접수|신청)', x))))
+                fits.append((d, b))
+        below = lines[k + 1] if y is x and k + 1 < len(lines) and re.match(CLOCK.pattern[CLOCK.pattern.index('(?:(?P<w>'):] + r'\s*(까지|마감)', lines[k + 1], re.I) else ''
+        # '12.31.(목) 18:00 마감'처럼 날짜로 시작하는 줄은 윗줄이 '발표공모'여도 마감이다
+        fits += [(d, b) for d, a, b, off, t in good if off and not re.search('[가-힣]', y[:a]) and re.match(CLOCK.pattern + r'\s*(까지|마감)', y[b:], re.I)]
+        for d, b in fits:
+            h = clock(y[b:] if re.search(r'\d|정오|자정', y[b:]) else y[b:] + ' ' + below)
+            if h and [d, h] not in hrs:
+                hrs.append([d, h])
     got = [g for g in got if g[0] >= born]
     more = [d for d, late in got if late]
-    return dict(till=max(more) if more else min(got)[0] if got else '', said=said, last=last if last >= born else '', held=held, roll=roll)
+    return dict(till=max(more) if more else min(got)[0] if got else '', said=said, last=last if last >= born else '', held=held, roll=roll, hrs=hrs)
 
 
 # ── 글에 적힌 접수 시작일 ────────────────────────────────
