@@ -26,7 +26,7 @@ jobs:
         run: |
           now=$(date '+%F %H:%M'); turn="$(date -d yesterday +%F) 09:40"
           for t in "$(date +%F) 05:40" "$(date +%F) 09:40"; do if [[ ! "$now" < "$t" ]]; then turn=$t; fi; done
-          last=$(curl -fsS --retry 3 -m 20 "https://gongmozip.github.io/data/contests.json?t=$(date +%s)" | grep -o '"updated":"[^"]*"' | cut -d'"' -f4) || true
+          last=$(curl -fsS --retry 3 -m 20 "https://gongmozip.github.io/data/contests.json" | grep -o '"updated":"[^"]*"' | cut -d'"' -f4) || true
           go=false; if [[ "$EVENT" != schedule || "$last" < "$turn" ]]; then go=true; fi
           echo "지금 $now / 이번 차례 $turn / 사이트에 적힌 시각 ${last:-모름} / 할 일 $go"
           echo "go=$go" >> "$GITHUB_OUTPUT"
@@ -55,3 +55,12 @@ jobs:
         with: { path: site }
       - id: d
         uses: actions/deploy-pages@v4
+      # 새 시각이 사이트에 보이는 것까지 확인하고 끝낸다(보통 1분 안). 바로 뒤에 도는 차례가 옛 시각을 보고 또 모으지 않게 하려는 것이다
+      - if: github.event_name != 'push'
+        run: |
+          new=$(grep -o '"updated":"[^"]*"' site/data/contests.json | head -1)
+          for i in $(seq 40); do
+            if curl -s -m 20 https://gongmozip.github.io/data/contests.json | grep -qF "$new"; then echo "사이트에 보임 $new"; exit 0; fi
+            sleep 15
+          done
+          echo "10분이 지나도 사이트가 안 바뀜 $new"; exit 1
