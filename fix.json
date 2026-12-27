@@ -16,12 +16,21 @@
  "lk358648": {"link": "http://www.modernhanok.org/default/", "rank": 0, "why": "적힌 글은 지워짐. 학회 홈페이지에 한옥디자인국제공모전 칸이 있음"},
  "lk370824": {"link": "https://institute.nps.or.kr/main.do", "rank": 0, "why": "적힌 주소는 서버 오류"},
  "lk361690": {"link": "https://www.knu39.org/bbs/board.php?bo_table=notice&wr_id=615", "rank": 0, "why": "본문에 적힌 공식 공지"},
- "lk368790": {"link": "https://bit.ly/OneKoreaYouthChallenge", "rank": 0, "why": "본문에 적힌 참가 신청서"},
+ "lk368790": {"link": "https://bit.ly/OneKoreaYouthChallenge", "rank": 0, "who": ["만 19~34세 누구나"], "why": "본문에 적힌 참가 신청서 / 만 19~34세 청년 누구나"},
  "lk360877": {"link": "https://www.tunein.kr/", "rank": 0, "why": "본문에 적힌 튠인 홈페이지"},
  "lk364821": {"link": "https://studiosine.babamstar.kr", "rank": 0, "why": "본문에 적힌 회사 홈페이지. 적힌 접수 주소는 카카오톡 채팅"},
  "lk369708": {"link": "", "rank": -1, "why": "적힌 인스타그램 글이 지워짐"},
  "lk369625": {"link": "", "rank": -1, "why": "적힌 행사 화면이 비어 있음"},
  "lk356960": {"link": "", "rank": -1, "why": "적힌 카페가 다른 문학지 카페라 확실하지 않음"},
  "tc110128": {"link": "", "rank": -1, "why": "연구원 홈페이지가 열리는 데 20초 넘게 걸림"},
- "lk366459": {"link": "https://artpiez.com/bbs/board.php?bo_table=journal&wr_id=9", "rank": 0, "why": "홈페이지 첫 화면 말고 공모전 글"}
+ "lk366459": {"link": "https://artpiez.com/bbs/board.php?bo_table=journal&wr_id=9", "rank": 0, "why": "홈페이지 첫 화면 말고 공모전 글"},
+ "lk371044": {"same": "lk371207", "why": "보라매청소년센터 유닛 1기. 같은 활동"},
+ "lk357957": {"same": "lk352199", "why": "서울관광플라자 크리에이티브 멤버십. 같은 활동"},
+ "lk371593": {"same": "lk372774", "why": "ARTFESTA 아트링커 7기. 같은 활동"},
+ "lk373381": {"can": "j", "why": "청년도전지원사업. 여섯 달 넘게 교육이나 취업 이력이 없는 청년만"},
+ "lk370873": {"can": "uj", "why": "문헌정보학과 재학생 또는 사서 자격증 소지자"},
+ "lk371288": {"age": "여성", "why": "대학생과 일반인 여성만"},
+ "lk358358": {"who": ["누구나"], "why": "중앙대 K-MOOC 강좌를 이수한 누구나"},
+ "lk369260": {"who": ["청소년", "대학생", "대학원생"], "why": "ZENprep. 만 14~26세면 학교에 다니는지와 상관없이 누구나"},
+ "lk371080": {"drop": 1, "why": "신한은행 대학생 홍보대사. 모집이 아니라 일정이 바뀐다는 안내"}
 }

@@ -39,7 +39,7 @@ h1,h2,h3,h4{font-size:inherit;line-height:inherit}
 .home h1 img{width:88px}
 .home h1 .spark{position:absolute;right:0;top:2px;width:26px}
 .home p{margin-top:12px;font-size:17px;font-weight:700}
-.folders{display:grid;grid-template-columns:repeat(2,minmax(0,220px));justify-content:center;margin-top:34px}
+.folders{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));margin-top:34px}
 .folders a{font-size:19px;font-weight:700;padding:4px 0 6px}
 .folders img{width:120px;margin:0 auto 10px}
 .folders a:active img{transform:translate(2px,2px)}
@@ -104,7 +104,7 @@ h1,h2,h3,h4{font-size:inherit;line-height:inherit}
 .row p{line-height:1.6}
 .top{color:var(--dim);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .won{color:#1b3a9c;font-weight:700}
-.unk,.per{color:var(--dim)}
+.unk,.per{color:var(--dim)}.pay{color:var(--red);font-weight:700}
 .per{font-size:14px}
 .fav{position:relative;z-index:1;width:44px;height:44px;border:0;background:none;cursor:pointer;padding:9px;align-self:start;margin-top:-6px}
 .fav svg{width:26px;fill:#fff;stroke:#55554f;stroke-width:1.600}
@@ -115,13 +115,36 @@ h1,h2,h3,h4{font-size:inherit;line-height:inherit}
 .status span:first-child{flex:1}
 
 /* 한눈에 보기 */
-.fields{display:flex;gap:4px;padding:0 0 10px;overflow-x:auto;scrollbar-width:none}
-.fields::-webkit-scrollbar{display:none}
+.fields{padding:0 0 10px}
+.fl::-webkit-scrollbar{display:none}
 .fields .btn{min-height:40px;padding:5px 13px 7px;flex:none}
 .fields [aria-pressed=true]{background:var(--navy);color:#fff}
 .fields[hidden]{display:none}
 .right .fields{flex:none}
 .hint{color:var(--dim);font-size:14px;padding:0 2px 10px}
+/* 대외활동 고르는 판: 누가 지원하나요?, 활동 종류 */
+.pick{display:none}
+.pick h4{font-weight:700}
+.opts button{border:0;background:var(--face);box-shadow:var(--up);cursor:pointer;touch-action:manipulation;white-space:nowrap;font-weight:700}
+.opts button b{margin-left:6px;font-size:.86em;font-weight:400;color:var(--dim)}
+.opts button:active{box-shadow:var(--down)}
+.opts button:disabled{color:#a3a396;cursor:default}
+.opts [data-k=NEW]{background:#ffc9e0;color:#a3124f}
+.opts [aria-pressed=true]{background:var(--navy);box-shadow:var(--down);color:#fff}.opts [aria-pressed=true] b{color:#fff}
+.opts [data-k=NEW][aria-pressed=true]{background:#dd2f80}
+/* 지원 대상 버튼과 줄에 붙는 대상 표시는 초록 */
+:is(.fields,.opts) [data-w]{background:#c9e6cb;color:#12492a}.opts [data-w][aria-pressed=false] b{color:#3d6a4b}
+:is(.fields,.opts) [data-w][aria-pressed=true]{background:#1c7a3e;color:#fff}
+:is(.fields,.opts) [data-w]:disabled{background:var(--face);color:#a3a396}
+#whos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+#whos button{min-height:46px;padding:4px 4px 7px;font-size:16px}
+/* 대외활동 줄에 붙는 대상 표시 */
+.tags{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-bottom:2px}
+.tag{padding:1px 8px 2px;background:#d6eed8;color:#12492a;font-size:14px;line-height:1.5;white-space:nowrap}
+.tag.no{background:#e9e9e1;color:#77776d;font-weight:500}
+.tag.ask{background:none;box-shadow:inset 0 0 0 1px #c3c3b6;color:#68685f;font-weight:400}
+.tags>span{font-size:14px;margin-left:3px}
+p>.tag:not(.tags>*){margin-left:7px;display:inline-block}
 /* 목록 순서: 목록 위에 붙은 머리글. 고른 것만 눌려 들어가 있다 */
 .sort{display:flex;flex:none}
 .sort button{border:0;background:var(--face);box-shadow:var(--up);min-height:38px;padding:3px 14px 6px;font-size:15px;font-weight:500;white-space:nowrap;cursor:pointer;touch-action:manipulation}
@@ -174,10 +197,16 @@ body[data-view=home] .app,body:not([data-view=home]) .home,body[data-view=cal] :
   .home .paper{padding:24px 8px 20px}
   .home h1{font-size:46px;gap:9px;padding-right:26px}.home h1 img{width:70px}.home h1 .spark{width:21px}
   .home p{margin-top:7px;font-size:16px}
-  .folders{margin-top:20px}.folders img{width:104px;margin-bottom:7px}.folders a{font-size:18px}
-  .tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;padding-inline:1px}.tabs .btn{flex-direction:column;gap:3px;min-height:56px;padding:6px 0 7px;font-size:14px;line-height:1.25}.tabs .btn img{width:25px;height:22px}.tabs .end{margin:0}.tabs i{display:none}
+  .folders{margin-top:20px}.folders img{width:min(96px,88%);margin-bottom:7px}.folders a{font-size:16px;letter-spacing:-.04em}
+  .tabs{gap:3px;padding-inline:1px}.tabs .btn{flex:1 1 auto;letter-spacing:-.04em;flex-direction:column;gap:3px;min-height:56px;padding:6px 0 7px;font-size:14px;line-height:1.25}.tabs .btn img{width:25px;height:22px}.tabs .end{margin:0}.tabs i{display:none}
   /* 상시·기타는 달을 고를 일이 없어서 폰에서는 목록부터 보인다 */
-  body[data-tab=etc] :is(.head,.left){display:none}
+  body:is([data-tab=etc],[data-tab=activity]) :is(.head,.left){display:none}
+  /* 대외활동: 대상 버튼 셋은 한 줄에 다 보이고, 종류는 옆으로 민다 */
+  body[data-tab=activity] .pick{display:block;margin-bottom:11px}.pick h4{display:none}
+  #kinds{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-top:8px}#kinds::-webkit-scrollbar{display:none}
+  .fields:not([hidden]){display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}.fl{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  .whos{order:-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.fields .whos .btn{min-height:46px;padding:4px 4px 7px;font-size:16px}
+  #kinds button{flex:none;min-height:40px;padding:4px 12px 7px}
   .cols{padding:9px 2px 0}
   .head{margin-bottom:10px;gap:8px}.ymt{font-size:19px}.left{margin-bottom:16px}
   .mini .days>*{height:50px;padding-top:4px;gap:2px}
@@ -195,8 +224,8 @@ body[data-view=home] .app,body:not([data-view=home]) .home,body[data-view=cal] :
   .ps{aspect-ratio:1/1.150;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,1fr);gap:2px}.ps img{aspect-ratio:auto;height:100%;min-height:0}
   .ps img:only-child,.ps img:first-child:nth-last-child(2),.ps img:first-child:nth-last-child(2)~img,.ps img:first-child:nth-last-child(3){grid-column:1/-1}
 }
-@media(max-width:374px){.tabs .btn{font-size:13px}.home h1{font-size:40px}.folders img{width:92px}.ymt{font-size:17px}.ymt i{display:none}.sq{width:40px}.swap{width:124px;font-size:14px;gap:5px}}
-@media(max-width:340px){.ymt{font-size:16px}.sq{width:36px}.wall .days>*{font-size:12px}.wall .days b{font-size:10px;white-space:nowrap}}
+@media(max-width:374px){.tabs .btn{font-size:13px}.home h1{font-size:40px}.folders a{font-size:14.5px}.ymt{font-size:17px}.ymt i{display:none}.sq{width:40px}.swap{width:124px;font-size:14px;gap:5px}}
+@media(max-width:340px){#whos button{font-size:15px;padding-inline:2px}#whos b{margin-left:4px}.ymt{font-size:16px}.sq{width:36px}.wall .days>*{font-size:12px}.wall .days b{font-size:10px;white-space:nowrap}}
 /* 컴퓨터: 바탕화면 위에 창이 떠 있고, 왼쪽 여백에 마감 창 두 개 */
 @media(min-width:860px){
   body{overflow:hidden}
@@ -219,10 +248,23 @@ body[data-view=home] .app,body:not([data-view=home]) .home,body[data-view=cal] :
   .full .grip{display:none}.app.full .status{margin-right:3px}
   .cols{flex:1;min-height:0;display:grid;grid-template:auto minmax(0,1fr)/383px minmax(0,1fr);gap:14px 16px;padding:16px 10px 0}
   .head{grid-area:1/1;align-self:start}.find,#fields{grid-area:1/2}.left{grid-area:2/1}.right{grid-area:2/2}.wall{grid-area:2/1/3/3}
+  /* 대외활동은 왼쪽에 달력 대신 고르는 판. 종류는 흰 목록 상자에서 고르고, 고른 줄이 남색이 된다 */
+  body[data-tab=activity] :is(.head,.left){display:none}
+  body[data-tab=activity] .pick{grid-area:1/1/3/2;display:flex;flex-direction:column;gap:16px;min-height:0}
+  .pick h4{font-size:17px;margin-bottom:9px}.pick section{flex:none}.pick section+section{flex:0 1 auto;min-height:0;display:flex;flex-direction:column}
+  #kinds{background:#fff;box-shadow:var(--well);padding:4px;overflow-y:auto;scrollbar-color:#c9c9bc #f1f1ea}
+  #kinds button{display:flex;width:100%;align-items:center;justify-content:space-between;min-height:39px;padding:0 12px;background:none;box-shadow:none;font-weight:500}
+  #kinds button[hidden]{display:none}
+  /* 여러 개 고를 수 있는 목록이라 칸마다 네모 표시가 있다 */
+  #kinds button:not([data-k=전체])::before{content:"";flex:none;width:13px;height:13px;margin-right:10px;background:#fff;box-shadow:0 0 0 1px #85857a,inset 1px 1px #c9c9bc}
+  #kinds [data-k][aria-pressed=true]:not([data-k=전체])::before{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 13 13'%3E%3Cpath d='M2.500 6.500l3 3 5-6' fill='none' stroke='%2310107a' stroke-width='2.200'/%3E%3C/svg%3E")}
+  #kinds button b{margin-left:auto}
+  #kinds [data-k=NEW]{color:#c21d68}#kinds button:not([aria-pressed=true]):not(:disabled):hover{background:#eef2ff}
+  #kinds [aria-pressed=true]{background:var(--navy);color:#fff;font-weight:700}#kinds [data-k=NEW][aria-pressed=true]{background:#dd2f80}
   /* 숫자 달력은 창 높이에 맞춰 칸이 늘어난다 */
   .left{display:flex;flex-direction:column;overflow-y:auto;scrollbar-width:none}.mini{flex:0 1 480px;min-height:292px;display:flex;flex-direction:column}.mini .days{flex:1;grid-auto-rows:minmax(0,1fr)}.mini .days>*{height:auto;min-height:0}
   .right{display:flex;flex-direction:column;min-height:0}
-  .fields{flex-wrap:wrap;overflow:visible}.fields .btn{padding-inline:9px}#fields{padding:0;align-self:center}
+  .fields:not([hidden]){display:flex;flex-wrap:wrap;gap:4px}.fl{display:contents}.fl .btn:last-child{margin-right:9px}.whos{display:flex;gap:4px}.fields .btn{padding-inline:9px}#fields{padding:0;align-self:center}
   .right .rows{flex:1;overflow-y:scroll;scrollbar-color:#c9c9bc #f1f1ea}
   .ps img:nth-child(4){display:none}
   .wall{min-height:0;overflow-y:auto;scrollbar-color:#c9c9bc #f1f1ea}

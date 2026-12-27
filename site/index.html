@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>석사탕.zip | 공모전 달력과 청년 혜택</title>
-<meta name="description" content="공고는 제가 읽어볼게요 :) 접수 중인 공모전을 마감일 달력으로 모았어요.">
+<title>석사탕.zip | 공모전 달력, 대외활동, 청년 혜택</title>
+<meta name="description" content="공고는 제가 읽어볼게요 :) 접수 중인 공모전과 대외활동을 모았어요. 대학원생이 되는 활동만 골라 볼 수도 있어요.">
 <meta name="theme-color" content="#1560c4">
 <meta property="og:title" content="석사탕.zip">
-<meta property="og:description" content="공고는 제가 읽어볼게요 :) 공모전 달력과 12월 청년 혜택">
+<meta property="og:description" content="공고는 제가 읽어볼게요 :) 공모전 달력, 대외활동, 12월 청년 혜택">
 <meta property="og:image" content="https://gongmozip.github.io/a/share.jpg">
 <meta property="og:url" content="https://gongmozip.github.io/">
 <link rel="icon" href="a/icon.png">
@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=1228a">
+<link rel="stylesheet" href="style.css?v=1228c">
 </head>
 <body data-view="home">
 <div class="sky" aria-hidden="true"></div>
@@ -28,6 +28,7 @@
       <p>공고는 제가 읽어볼게요 :)</p>
       <div class="folders">
         <a href="#all"><img src="a/folder-calendar.svg" alt="">공모전 달력</a>
+        <a href="#activity"><img src="a/folder-mega.svg" alt="">대외활동</a>
         <a href="https://gongmozip-benefits.blondescarf258.chatgpt.site/"><img src="a/folder-coin.svg" alt="">12월 청년 혜택</a>
       </div>
     </div>
@@ -53,6 +54,7 @@
     <header class="bar"><img src="a/calendar.svg" alt=""><h2 id="t-cal">공모전 달력.exe</h2><a class="cap min" href="#" aria-label="최소화"></a><button class="cap max" aria-label="크게 보기" aria-pressed="false"></button><a class="cap x" href="#" aria-label="닫기"></a></header>
     <nav class="tabs">
       <a class="btn" href="#all" data-tab="calendar"><img src="a/calendar.svg" alt="">공모전</a>
+      <a class="btn" href="#activity" data-tab="activity"><img src="a/mega.svg" alt="">대외활동</a>
       <a class="btn" href="#etc" data-tab="etc"><img src="a/memo.svg" alt="">상시·기타</a>
       <a class="btn" href="#favorites" data-tab="favorites"><img src="a/star.svg" alt="">즐겨찾기</a>
       <a class="btn end" href="https://gongmozip-benefits.blondescarf258.chatgpt.site/"><img src="a/folder.svg" alt=""><span><i>12월 </i>청년 지원금</span></a>
@@ -62,7 +64,7 @@
         <div class="ym"><button class="btn sq" data-go="-1" aria-label="이전 달">‹</button><h3 class="ymt" aria-live="polite"></h3><button class="btn sq" data-go="1" aria-label="다음 달">›</button></div>
         <a class="btn swap" id="swap" href="#calendar"><img src="a/calendar.svg" alt=""><span>달력으로 보기</span></a>
       </div>
-      <div class="fields" id="fields" role="group" aria-label="분야"></div>
+      <div class="fields" id="fields"></div>
       <div class="paper wall"><div class="week" aria-hidden="true"><i>일</i><i>월</i><i>화</i><i>수</i><i>목</i><i>금</i><i>토</i></div><div id="wall"></div></div>
       <div class="left">
         <div class="paper mini"><div class="week" aria-hidden="true"><i>일</i><i>월</i><i>화</i><i>수</i><i>목</i><i>금</i><i>토</i></div><div class="days" id="mini"></div></div>
@@ -70,7 +72,7 @@
       </div>
       <div class="find"><h3 id="lt" aria-live="polite"></h3><button class="btn" id="clear" hidden>전체 보기</button><input type="search" id="q" placeholder="공모전 검색" aria-label="공모전 검색" enterkeyhint="search" autocomplete="off"></div>
       <div class="right">
-        <div class="fields" id="lfields" role="group" aria-label="분야"></div>
+        <div class="fields" id="lfields"></div>
         <p class="hint" id="hint" hidden>장학생 모집, 콩쿠르, 마라톤과 상시 접수 공모전이에요.</p>
         <div class="paper rows" id="rows" tabindex="-1"></div>
       </div>
@@ -89,6 +91,7 @@
   <a href="#"><img src="a/pc.svg" alt="">첫 화면</a>
   <a href="#all"><img src="a/posters.svg" alt="">공모전 한눈에 보기</a>
   <a href="#calendar"><img src="a/calendar.svg" alt="">달력으로 보기</a>
+  <a href="#activity"><img src="a/mega.svg" alt="">대외활동</a>
   <a href="#etc"><img src="a/memo.svg" alt="">상시·기타</a>
   <a href="#favorites"><img src="a/star.svg" alt="">즐겨찾기</a>
   <a href="https://gongmozip-benefits.blondescarf258.chatgpt.site/"><img src="a/folder.svg" alt="">12월 청년 혜택</a>
@@ -97,8 +100,8 @@
 
 <dialog class="win" id="dayd" aria-labelledby="dayt"><header class="bar"><h2 id="dayt"></h2><button class="cap min" id="daymin" aria-label="최소화"></button><button class="cap x" data-close aria-label="닫기"></button></header><div class="paper rows" id="dayl" tabindex="-1"></div></dialog>
 <dialog class="win" id="helpd" aria-labelledby="helpt"><header class="bar"><h2 id="helpt">안내</h2><button class="cap x" data-close aria-label="닫기"></button></header>
-  <div class="note"><p>접수 중인 공모전을 매일 오전 6시와 10시쯤 새로 모아요. 제목을 누르면 공모전을 연 곳의 홈페이지나 접수 화면이 열려요. 공식 주소가 없으면 공고 글이 열려요.</p><p>장학생 모집, 콩쿠르, 마라톤처럼 작품이나 아이디어를 내는 공모전이 아닌 것은 '상시·기타'에 따로 모았어요.</p><p>분홍색 NEW는 올라온 지 3일이 안 지난 공모전이에요. 최신순도 공고가 올라온 날을 기준으로 세워요.</p><p>지원하기 전에 주최 측 공고를 꼭 한 번 더 확인해 주세요.</p><p>즐겨찾기는 지금 쓰는 기기에만 저장돼요.</p></div>
+  <div class="note"><p>접수 중인 공모전과 대외활동을 매일 오전 6시와 10시쯤 새로 모아요. 제목을 누르면 여는 곳의 홈페이지나 접수 화면이 열려요. 공식 주소가 없으면 공고 글이 열려요.</p><p>장학생 모집, 콩쿠르, 마라톤처럼 작품이나 아이디어를 내는 공모전이 아닌 것은 '상시·기타'에 따로 모았어요.</p><p>초록색 버튼을 누르면 그 사람이 지원할 수 있는 것만 나와요. 같이 누르면 고른 사람이 다 지원할 수 있는 것만 남고, '모두'는 직장인까지 되는 것이에요. 분야와 활동 종류도 여러 개를 같이 고를 수 있어요.</p><p>'대학원생은 안 적힘'은 공고에 대학원생 이야기가 없다는 뜻이에요.</p><p>분홍색 NEW는 올라온 지 3일이 안 지난 공고예요. 최신순도 공고가 올라온 날을 기준으로 세워요.</p><p>지원하기 전에 주최 측 공고를 꼭 한 번 더 확인해 주세요.</p><p>즐겨찾기는 지금 쓰는 기기에만 저장돼요.</p></div>
   <div class="pair one"><button class="btn" data-close>확인</button></div></dialog>
-<script src="app.js?v=1228a"></script>
+<script src="app.js?v=1228c"></script>
 </body>
 </html>

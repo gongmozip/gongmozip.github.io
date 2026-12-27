@@ -10,6 +10,8 @@ from urllib.parse import quote, urlsplit
 
 from PIL import Image
 
+from who import grad_of, students_only, text_of
+
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / 'site'
 DATA = SITE / 'data' / 'contests.json'
@@ -184,6 +186,14 @@ def choose_links(items):
     print('공식 주소 새로 확인', len(todo), '못 찾음', sum(not c['link'] for c in todo))
 
 
+WIDE = {'누구나', '일반인', '직장인/일반인'}
+
+
+def only_student(c):
+    """대상 칸에 대학생만 있는 공고. 대학원생이 되는지는 글을 읽어야 안다"""
+    return '대학생' in c['who'] and not (WIDE | {'대학원생'}) & set(c['who'])
+
+
 def day(ms):
     return datetime.fromtimestamp(ms / 1000, KST).strftime('%Y-%m-%d') if ms else None
 
@@ -213,12 +223,16 @@ def linkareer(old):
                     host=clean(a['organizationName']), who=[], man=0, prize='', start='', end=day(a['recruitCloseAt']),
                     field=fields_of([a['title']]), pop=a['scrapCount'], poster_src=a.get('thumb'), thin=True)
 
+    def known(prev):       # 다시 열지 않아도 되는 공고. 대상 칸이 글과 맞는지(대학생만이면 grad, 누구나면 stu)까지 읽었어야 한다
+        return (prev and not prev.get('thin') and ('grad' in prev or not only_student(prev))
+                and ('stu' in prev or not WIDE & set(prev['who']) or is_etc(prev)))
+
     def detail(a):
         prev = old.get('lk' + a['id'])
         end = datetime.fromtimestamp(a['recruitCloseAt'] / 1000, KST).strftime('%Y-%m-%d') if a['recruitCloseAt'] else None
         if not end:
             return None
-        if prev and not prev.get('thin') and prev['end'] == end and prev['title'] == clean(a['title']):
+        if known(prev) and prev['end'] == end and prev['title'] == clean(a['title']):
             return {**prev, 'pop': a['scrapCount']}
         st = next_data(get(f"{LK}/activity/{a['id']}"))
         d = st['Activity:' + a['id']]
@@ -230,19 +244,19 @@ def linkareer(old):
                        if st[st[f['__ref']]['type']['__ref']]['name'] == '포스터'), None)
         if not poster and d.get('thumbnailImage'):
             poster = st[d['thumbnailImage']['__ref']]['url']
-        return dict(id='lk' + a['id'], src='링커리어', url=f"{LK}/activity/{a['id']}", title=clean(a['title']),
+        text = (st.get((d.get('detailText') or {}).get('__ref')) or {}).get('text')
+        return dict(id='lk' + a['id'], src='링커리어', url=f"{LK}/activity/{a['id']}", title=clean(a['title']), grad=grad_of(clean(a['title']), text), stu=students_only(clean(a['title']), text_of(text)),
                     host=clean(a['organizationName']), who=who, man=man, prize=won_text(man) if man else '',
                     start=datetime.fromtimestamp(start / 1000, KST).strftime('%Y-%m-%d') if start else '',
                     end=end, field=fields_of(names('categories')), pop=a['scrapCount'], poster_src=poster, born=day(d.get('createdAt')),
-                    sig=marks((st.get((d.get('detailText') or {}).get('__ref')) or {}).get('text')),
-                    **links_of((st.get((d.get('detailText') or {}).get('__ref')) or {}).get('text'), d.get('applyDetail'), d.get('homepageURL')))
+                    sig=marks(text), **links_of(text, d.get('applyDetail'), d.get('homepageURL')))
 
     # 새 공고만 한 번에 하나씩, 쉬어 가며 연다. 잇달아 막히면 그날은 그만두고 나머지는 다음 날 이어서 받는다.
     # 마감이 가까운 것부터 읽고, 읽는 대로 cache.json 에 저장한다.
     out, blocked, opened = [], 0, 0
     for a in sorted(listed.values(), key=lambda a: a['recruitCloseAt'] or 9e15):
         prev = old.get('lk' + a['id'])
-        fresh = prev and not prev.get('thin') and prev['title'] == clean(a['title']) and prev['end'] == day(a['recruitCloseAt'])
+        fresh = known(prev) and prev['title'] == clean(a['title']) and prev['end'] == day(a['recruitCloseAt'])
         if not fresh and (blocked >= 3 or opened >= LK_MAX):
             if c := prev or basic(a):
                 out.append(c)
@@ -293,7 +307,7 @@ def thinkgood(old):
             out[r['contest_pk']] = dict(
                 id=f"tc{r['contest_pk']}", src='씽굿', title=clean(r['program_nm']), host=clean(r['host_company']),
                 url=f"{TC}/thinkgood/user/contest/view.do?contest_pk={r['contest_pk']}",
-                who=who, man=man, prize=won_text(man) if man else TC_SIZE.get(r['award_size'], ''),
+                who=who, grad=grad_of(clean(r['program_nm']), r['competition_syllabus']), stu=students_only(clean(r['program_nm']), text_of(r['competition_syllabus'])), man=man, prize=won_text(man) if man else TC_SIZE.get(r['award_size'], ''),
                 start=(r['accept_dt'] or '')[:10], end=r['finish_dt'][:10],
                 field=fields_of([TC_FIELD.get(c, '') for c in (r['contest_field'] or '').split(',')]),
                 pop=(r['hit'] or 0) // 40, sig=marks(r['competition_syllabus']), born=(r.get('putup_sdt') or '')[:10],
@@ -359,6 +373,10 @@ def merge(items):
         if twin:
             for f in ('prize', 'man', 'who', 'start', 'poster_src'):
                 twin[f] = twin[f] or c[f]
+            g = 1 if '대학원생' in c['who'] else c.get('grad')     # 씽굿에는 대학원생 칸이 따로 있어서, 한쪽에만 적혀 있어도 안다
+            if g is not None and not twin.get('grad'):
+                twin['grad'] = g
+            twin['stu'] = twin.get('stu') or c.get('stu') or ''
             absorb(twin, c)
             twin['ends'].append(c['end'])
         else:
@@ -468,20 +486,25 @@ def main():
 
     # 공고를 직접 열어 보고 바로잡은 값(마감일, 같은 공모전, 나누기, 누르면 열릴 주소)을 덧씌운다
     fix = json.loads((ROOT / 'fix.json').read_text('utf8'))
-    items = [{**c, **{k: v for k, v in fix.get(c['id'], {}).items() if k in ('end', 'etc', 'link', 'rank')}} for c in items]
+    items = [{**c, **{k: v for k, v in fix.get(c['id'], {}).items() if k in ('end', 'etc', 'who', 'grad', 'link', 'rank')}, **({'stu': ''} if 'who' in fix.get(c['id'], {}) else {})} for c in items]
     ids = {c['id'] for c in items if c['end'] >= TODAY}
     items = [c for c in items if fix.get(c['id'], {}).get('same') not in ids]
     # 끝난 옛 공고는 먼저 뺀다(합치면 접수를 연장한 공모전이 사라진다). 기획사 오디션은 싣지 않는다
     live = merge([c for c in items if TODAY <= c['end'] <= HORIZON and not re.search('오디션|슈퍼스타K', c['title'])])
     # 대학생이 낼 수 있는 것만. 대상이 비어 있으면 남긴다
     ok = {'누구나', '대학생', '대학원생', '일반인'}
-    live = [c for c in live if not c['who'] or ok & set(c['who']) or any('대학' in w for w in c['who'])]
+    live = [c for c in live if not c['who'] or ok & set(c['who']) or any('대학' in w or '누구나' in w for w in c['who'])]
     with ThreadPoolExecutor(6) as ex:
         list(ex.map(poster, live))
     live = merge_posters(live)
     for c in live:             # 주최 칸에 모은 사이트 이름만 적힌 공고는 비워 둔다
         if c['man'] > 100000:      # 10억 원이 넘으면 잘못 적힌 금액으로 보고 비운다(65억 원으로 적힌 작곡 공모전이 있었다)
             c['man'], c['prize'] = 0, ''
+        if c.get('stu') and WIDE & set(c['who']):     # 대상 칸은 '누구나'인데 글에는 학생만 된다고 적힌 공모전
+            c['who'] = ['대학생'] + ['대학원생'] * ('g' in c['stu'])
+        if only_student(c):         # 대학원생도 된다고 적혀 있으면 대상에 더하고, 학부생만 되면 no, 글을 아직 못 읽었으면 yet
+            g = c['grad'] if 'grad' in c else grad_of(c['title'], '') or None
+            c.update(dict(yet=1) if g is None else dict(who=c['who'] + ['대학원생']) if g > 0 else dict(no=1) if g else {})
         if is_etc(c):
             c['etc'] = 1
         else:
@@ -498,7 +521,7 @@ def main():
     # 새로 받지 않았으면 화면의 확인 시각도 그대로 둔다
     when = json.loads(DATA.read_text('utf8'))['updated'] if '--다시정리' in sys.argv and DATA.exists() else NOW.strftime('%Y-%m-%d %H:%M')
     DATA.write_text(json.dumps(dict(updated=when, stale=failed,
-        items=[{k: v for k, v in c.items() if k not in ('poster_src', 'thin', 'sig', 'links', 'more', 'link', 'rank')} for c in live]), ensure_ascii=False, separators=(',', ':')), 'utf8', newline='\n')
+        items=[{k: v for k, v in c.items() if k not in ('poster_src', 'thin', 'sig', 'grad', 'stu', 'links', 'more', 'link', 'rank')} for c in live]), ensure_ascii=False, separators=(',', ':')), 'utf8', newline='\n')
     print('공모전', sum('etc' not in c for c in live), '상시·기타', sum('etc' in c for c in live), '포스터 없음', sum(not c['img'] for c in live), '상금 모름', sum(not c['prize'] for c in live))
 
 

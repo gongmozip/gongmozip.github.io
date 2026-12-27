@@ -1,4 +1,4 @@
-# 매일 오전 6시와 10시쯤(한국 시간) 공모전을 다시 모아 사이트를 새로 올린다.
+# 매일 오전 6시와 10시쯤(한국 시간) 공모전과 대외활동을 다시 모아 사이트를 새로 올린다.
 # 깃허브 예약은 몇 시간씩 늦거나 아예 빠질 때가 있다(12월 27일 오전 9:47 예약이 오후 3:35에 돌았다).
 # 새로 만든 저장소에서는 8~14시간씩 늦었다는 글도 있다(github.com/orgs/community/discussions/201738).
 # 그래서 하루 종일 20분마다 걸어 두고, turn 이 "이번 차례를 아직 안 했을 때"만 모으게 한다.
@@ -45,10 +45,11 @@ jobs:
         run: |
           pip install -q pillow
           python collect.py
+          python activity.py || echo "::warning::대외활동을 못 모아서 지난 자료를 그대로 둡니다"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A cache.json site/data site/posters
-          git diff --cached --quiet || git commit -qm "공모전 갱신 $(TZ=Asia/Seoul date +%F)"
+          git add -A cache.json cache_act.json site/data site/posters
+          git diff --cached --quiet || git commit -qm "공고 갱신 $(TZ=Asia/Seoul date +%F)"
           git push
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
