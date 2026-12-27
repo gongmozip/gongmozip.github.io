@@ -568,7 +568,7 @@ def shown_prize(c):
         return c['pfix'], []
     s, sure = prize.shown(c['man'], c['pzs'])
     fee = any((p or {}).get('c') for p in c['pzs'])
-    return ', '.join(x for x in (s, '참가비 있음' * fee) if x), ['상금'] * (not sure or bool(c['prize']) and not c['man']) + ['참가비'] * (fee and 'etc' not in c)
+    return ', '.join(x for x in (s, '참가비 있음' * fee) if x), ['상금'] * (not sure or bool(c['prize']) and not c['man']) + ['참가비'] * fee
 
 
 def absorb(twin, c):

@@ -183,8 +183,10 @@ def unsure(c, f):
 def paid(c, f):
     """참가비 표시. 글이나 포스터에 금액까지 적혀 있으면 붙이고, 양식에만 있거나 보증금이면 직접 읽어 본다.
     fix.json 의 pay 는 화면에 나갈 말('참가비 45만원')이고, 0 이면 내는 돈이 없다는 뜻"""
-    if 'pay' in f or c.get('pay'):
+    if 'pay' in f:
         return {}, []
+    if c.get('pay'):                     # 올린 사람이 돈을 내는 활동이라고 골랐다. 금액은 읽고 적는다
+        return {}, ['참가비']
     F = [(p or {}).get('fee', 0) for p in (c, c.get('pt'), c.get('pg'))]
     return dict(pay=1) if 2 in F[:2] else {}, ['참가비'] * any(F)
 
