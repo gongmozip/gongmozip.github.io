@@ -734,7 +734,7 @@ def opens(c, bad):
     return c['link'] if c.get('link') and urlsplit(c['link']).hostname not in bad else c['url']
 
 
-KEYS = ('etc', 'who', 'grad', 'only', 'lim', 'link', 'rank', 'poster_src', 'prize')             # fix.json 에서 그대로 덧씌우는 칸
+KEYS = ('title', 'etc', 'who', 'grad', 'only', 'lim', 'link', 'rank', 'poster_src', 'prize')             # fix.json 에서 그대로 덧씌우는 칸
 KEEP = ('id', 'title', 'host', 'url', 'who', 'few', 'lim', 'no', 'ck', 'memo', 'man', 'prize', 'start', 'end', 'born', 'field', 'pop', 'etc', 'img')
 
 
