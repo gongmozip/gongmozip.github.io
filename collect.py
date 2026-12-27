@@ -500,7 +500,7 @@ def main():
     for c in live:             # 주최 칸에 모은 사이트 이름만 적힌 공고는 비워 둔다
         if c['man'] > 100000:      # 10억 원이 넘으면 잘못 적힌 금액으로 보고 비운다(65억 원으로 적힌 작곡 공모전이 있었다)
             c['man'], c['prize'] = 0, ''
-        if c.get('stu') and WIDE & set(c['who']):     # 대상 칸은 '누구나'인데 글에는 학생만 된다고 적힌 공모전
+        if c.get('stu') and {'누구나', '대학생'} & set(c['who']) and WIDE & set(c['who']):     # 대상 칸은 '누구나'인데 글에는 학생만 된다고 적힌 공모전
             c['who'] = ['대학생'] + ['대학원생'] * ('g' in c['stu'])
         if only_student(c):         # 대학원생도 된다고 적혀 있으면 대상에 더하고, 학부생만 되면 no, 글을 아직 못 읽었으면 yet
             g = c['grad'] if 'grad' in c else grad_of(c['title'], '') or None
