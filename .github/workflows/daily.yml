@@ -35,7 +35,7 @@ jobs:
     if: needs.turn.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 40
-    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
+    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url || steps.e.outputs.page_url }}' }
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -60,6 +60,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
       - id: d
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # 깃허브가 방금 올린 파일을 잠깐 못 찾아 실패한 적이 있다(12월 28일 새벽). 조금 기다렸다가 한 번 더 올린다
+      - if: steps.d.outcome == 'failure'
+        run: sleep 30
+      - id: e
+        if: steps.d.outcome == 'failure'
         uses: actions/deploy-pages@v4
       # 새 시각이 사이트에 보이는 것까지 확인하고 끝낸다(보통 1분 안). 바로 뒤에 도는 차례가 옛 시각을 보고 또 모으지 않게 하려는 것이다
       - if: github.event_name != 'push'
