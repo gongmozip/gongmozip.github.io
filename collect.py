@@ -193,6 +193,17 @@ def official(c):
     return (min(good)[3], 1) if good else ('', 9)
 
 
+def away(u):
+    """없어진 것이 아니라 지금 여기서만 안 열리는가. 깃허브는 외국에 있어서, 외국에서 오면 막는 기관 누리집이 있다"""
+    try:
+        t = notice.bare(notice.fetch(u)[1])
+    except urllib.error.HTTPError as e:
+        return e.code not in (404, 410)
+    except Exception as e:
+        return not re.search(r'getaddrinfo|Name or service|No address', str(e))          # 주소 자체가 없어졌으면 지운다
+    return not t or len(t) < 1500 and bool(re.search(r'차단|해외|access denied|forbidden|captcha|just a moment|robot', t, re.I))
+
+
 def choose_links(items):
     """아직 못 고른 공고를 열어 본다. 못 찾으면 비워 두고(원래 공고로 감) 다음 날 다시 해 본다.
     고른 주소도 첫 화면이나 목록은 날마다, 글은 사흘마다 다시 열어서 없어졌거나 내려갔으면 바꾼다"""
@@ -200,9 +211,12 @@ def choose_links(items):
     todo = [c for c in items if (c.get('links') or c.get('more')) and c['end'] >= TODAY and c.get('tried') != TODAY
             and not (c.get('link') and c.get('lr') == LR and c.get('rank') == 0 and c.get('tried', '') > old)]
     with ThreadPoolExecutor(24) as ex:
-        for c, (link, rank) in zip(todo, ex.map(official, todo)):
-            c.update(link=link, rank=rank, lr=LR, tried=TODAY)
-    print('공식 주소 새로 확인', len(todo), '못 찾음', sum(not c['link'] for c in todo))
+        got = list(ex.map(official, todo))
+        lost = [c for c, (_, rank) in zip(todo, got) if c.get('link') and c.get('lr') == LR and rank > c.get('rank', 9)]
+        kept = {c['id'] for c, up in zip(lost, ex.map(lambda c: away(c['link']), lost)) if up}      # 확인해 둔 주소가 여기서만 안 열리면 그대로 둔다
+    for c, (link, rank) in zip(todo, got):
+        c.update(dict(tried=TODAY) if c['id'] in kept else dict(link=link, rank=rank, lr=LR, tried=TODAY))
+    print('공식 주소 새로 확인', len(todo), '못 찾음', sum(not c.get('link') for c in todo), '여기서만 안 열려 그대로 둠', len(kept), '바뀜', len(lost) - len(kept))
 
 
 RULE = 2           # 글을 읽는 규칙(who.py)을 고치면 하나 올린다. 이미 읽은 링커리어 공고도 다음 갱신 때 다시 연다
