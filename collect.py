@@ -11,7 +11,7 @@ from urllib.parse import quote, urlsplit
 from PIL import Image
 
 import form, gain, notice, poster as ocr, stay
-from who import asked, campus, eligible, grad_of, grad_said, limit, narrow, only_for, period, students_only, text_of, told, who_of
+from who import asked, began, campus, eligible, grad_of, grad_said, limit, narrow, only_for, period, spans, students_only, text_of, told, who_of
 
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / 'site'
@@ -247,7 +247,7 @@ def read(title, body, born, end):
     L = text_of(body)
     school = campus(L)
     return dict(grad=grad_of(title, body), stu=students_only(title, L) or 'u' * bool(school), only=only_for(title, L), told=told(L),
-                lim=f'{school} 학생만' if school else limit(L), rule=RULE, read=TODAY, **period(L, born or TODAY, end, title))
+                lim=f'{school} 학생만' if school else limit(L), rule=RULE, read=TODAY, spans=spans(L, born or TODAY), **period(L, born or TODAY, end, title))
 
 
 def settle(c):
@@ -287,7 +287,7 @@ def settle(c):
 # ── 포스터와 접수 양식 ────────────────────────────────────
 def proof(c, lines, act, is_form=False):
     """포스터나 접수 양식에 적힌 글에서 마감과 대상만 뽑는다. 글에는 담당자 연락처가 섞여 있어서 저장하지 않는다"""
-    p = period(lines, c.get('born') or TODAY, c['end'])
+    p = dict(period(lines, c.get('born') or TODAY, c['end']), spans=spans(lines, c.get('born') or TODAY))
     if act:
         w = who_of('', [], asked(lines) if is_form else lines)
         p.update({k: w[k] for k in ('can', 'no', 'age') if k in w} if not w['why'].startswith('대상 칸') else {}, gs=gain.said(lines), nar=narrow(lines), fee=gain.fee(lines),
@@ -551,10 +551,23 @@ def relisted(a, b):
             and (SequenceMatcher(None, x, y).ratio() > .75 or bool(a['man']) and a['man'] == b['man']))
 
 
+def starts(c, f):
+    """화면에 보일 접수 시작일을 정할 거리. spn 글, 포스터, 양식에서 읽은 접수 기간들, sfix fix.json 에 직접 적은 시작일(안 보이게 하려면 빈칸)"""
+    return dict(spn=[s for p in (c, c.get('pt') or {}, c.get('pg') or {}) for s in p.get('spans') or []], sfix=f.get('start'))
+
+
+def shown_start(c):
+    """올린 사람이 고른 시작일은 글을 올린 날일 때가 많아서(적힌 것과 맞대 본 349개 중 99개가 달랐다), 글이나 포스터, 양식에 적힌 것만 보인다"""
+    return began(c.get('start') or '', c['end'], c['spn']) if c.get('sfix') is None else c['sfix']
+
+
 def absorb(twin, c):
     """두 곳에 올라온 공모전이면 더 알맞은 주소와 더 먼저 올라온 날을 남긴다(모르면 옛것으로 본다).
     fix.json 의 rank -1 은 원래 공고로 두라는 뜻"""
     twin['born'] = min(twin.get('born') or '', c.get('born') or '')
+    both = twin['src'] != c['src'] and c.get('start') and c['start'] == twin.get('start')            # 두 사이트의 칸에 같은 시작일이 적혀 있다
+    twin['spn'] = twin['spn'] + c['spn'] + [[c['start'], '']] * bool(both)
+    twin['sfix'] = c['sfix'] if twin['sfix'] is None else twin['sfix']
     if c.get('rank', 9) < twin.get('rank', 9):
         twin['link'], twin['rank'] = c['link'], c['rank']
 
@@ -715,7 +728,7 @@ def checked(c, f):
     hold = hold or shifted(c, f, end)
     whold = '' if {'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '') else who_hold(c)
     no = any((c.get(k) or {}).get('no') for k in ('pt', 'pg')) and c.get('grad', 0) in (0, None)
-    return {**c, 'end': end, 'ck': ck, 'hold': hold, 'whold': whold, 'memo': memo or '', 'hset': memo is not None, 'wset': not whold and bool({'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '')), **({'grad': -1} if no else {}),
+    return {**c, **starts(c, f), 'end': end, 'ck': ck, 'hold': hold, 'whold': whold, 'memo': memo or '', 'hset': memo is not None, 'wset': not whold and bool({'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '')), **({'grad': -1} if no else {}),
             **(dict(stu='', only='', lim='', set=1) if 'who' in f else {}), **{k: v for k, v in f.items() if k in KEYS}}
 
 
@@ -795,6 +808,7 @@ def main():
             c['etc'] = 1
         else:
             c.pop('etc', None)
+        c['start'] = shown_start(c)
         c['url'] = c.get('link') or c['url']         # 공식 모집 글이 없으면 원래 공고
         if not c.get('born'):       # 올라온 날(NEW 표시와 최신순에 쓴다)을 모르면 칸을 비운다. 최신순에서는 맨 뒤로 간다
             c.pop('born', None)

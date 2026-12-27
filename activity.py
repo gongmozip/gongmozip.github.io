@@ -8,7 +8,7 @@ from PIL import Image
 
 import collect as K
 import gain, stay
-from who import narrow, text_of, who_of
+from who import narrow, spans, text_of, who_of
 
 DATA = K.SITE / 'data' / 'activities.json'
 POSTERS = K.POSTERS / 'a'
@@ -76,7 +76,7 @@ def full(a, d):
     recruit, first, last, born = map(K.day, d['times'])
     c['start'], c['born'], c['rule'], c['read'] = recruit or '', born, K.RULE, K.TODAY
     c['told'] = int(not w['why'].startswith('대상 칸'))                  # 대상이 글에도 적혀 있다
-    c.update(K.period(L, born or K.TODAY, c['end'], c['title']))
+    c.update(K.period(L, born or K.TODAY, c['end'], c['title']), spans=spans(L, born or K.TODAY))
     if first and first[:7] >= max(recruit or '', K.TODAY)[:7] and (not last or first <= last and K.days(first, last) < 800):
         c['fld'] = [first[:7], last[:7] if last else '']          # 올린 사람이 고른 활동 기간. 모집보다 이르게 적힌 것은 해를 잘못 적은 것이다
     c['run'] = stay.stay(L, born or K.TODAY, c['end'])
@@ -203,9 +203,9 @@ def checked(c, f):
     if 'g' in c['can']:
         more.pop('no', None)
     got, (pay, cost) = gained(c, f), paid(c, f)
-    return {**c, **got, **pay, **spent(c), 'gask': got['gask'] + unsure(c, f) + cost, **{k: v for k, v in more.items() if v}, 'end': end, 'ck': ck, 'hold': hold, 'memo': memo or '',
+    return {**c, **K.starts(c, f), **got, **pay, **spent(c), 'gask': got['gask'] + unsure(c, f) + cost, **{k: v for k, v in more.items() if v}, 'end': end, 'ck': ck, 'hold': hold, 'memo': memo or '',
             'whold': '' if {'can', 'few'} & f.keys() or '대상' in f.get('seen', '') else who_hold(c),
-            **{k: v for k, v in f.items() if k not in ('same', 'end', 'ends', 'of', 'ck', 'seen', 'why', 'memo', 'drop')}}
+            **{k: v for k, v in f.items() if k not in ('same', 'end', 'ends', 'of', 'ck', 'seen', 'why', 'memo', 'drop', 'start')}}
 
 
 def main():
@@ -236,6 +236,7 @@ def main():
         if f.stem not in names:
             f.unlink()
     for c in live:
+        c['start'] = K.shown_start(c)
         c['url'] = c.get('link') or c['url']         # 공식 모집 글이 없으면 원래 공고
         c['host'] = '' if c['host'].strip() == '링커리어' else c['host']
     live.sort(key=lambda c: (c['end'], -c['pop']))

@@ -229,7 +229,6 @@ def campus(lines):
     return names.pop() if len(names) == 1 else ''
 
 
-
 LAND = r'서울|부산|대구|인천|광주|대전|울산|세종|경기|강원|충북|충남|충청|전북|전남|전라|경북|경남|경상|제주|수도권|부울경'
 
 
@@ -366,3 +365,44 @@ def period(lines, born, end, title=''):
     got = [g for g in got if g[0] >= born]
     more = [d for d, late in got if late]
     return dict(till=max(more) if more else min(got)[0] if got else '', said=said, last=last if last >= born else '', held=held, roll=roll)
+
+
+# ── 글에 적힌 접수 시작일 ────────────────────────────────
+CALL = r'모집|접수|신청|지원(?!금|사업|단|자)|응모|공모|투고|출품|서류|등록|(?:참여|참가)\s*(?=기간|신청|접수|방법)|(?i:apply|application|submission|entry|registration)'
+
+FROM = (r'\s*[.일]?\s*(\([^)]*\))?\s*((오전|오후)?\s*\d{1,2}\s*(:\s*\d\d|시)(\s*\d\d\s*분)?|자정|정오)?\s*(에\s*)?'
+        r'([~∼〜]|부터|((접수|공모|모집|응모)\s*)?(시작|오픈|개시))')
+
+
+def marks_in(t):
+    """글 속에서 모집이나 접수를 뜻하는 말은 yes, 활동이나 발표처럼 다른 날을 뜻하는 말은 no 로 차례대로"""
+    return [m.lastgroup for m in re.finditer(f'(?P<yes>{CALL})|(?P<no>{OFF})', t, re.I) if m[0] != '1차']
+
+
+def spans(lines, born):
+    """글에 적힌 모집·접수 기간들 [[시작, 끝]]. 활동이나 행사를 하는 기간은 뺀다. '12월 14일부터'처럼 끝이 없으면 끝은 빈칸.
+    올린 사람이 고른 접수 시작일은 글을 올린 날일 때가 많아서, 화면에는 여기서 읽은 것과 맞는 것만 보인다"""
+    out = []
+    lines = glue([plain_dates(x) if re.search('(?i)' + EN, x) else x for x in lines])
+    for k, x in enumerate(lines):
+        D, nth = dates(x, born), -1
+        for n, (d, a, b, tied) in enumerate(D):
+            to = D[n + 1][0] if n + 1 < len(D) and D[n + 1][3] else ''
+            if tied or not to and not re.match(FROM, x[b:]):
+                continue
+            nth += 1
+            word = (marks_in(x[max(0, a - 18):a]) or [None])[-1]
+            if word is None and k and len(re.sub('[^가-힣A-Za-z]', '', x[:a])) <= 16:            # 날짜로 시작하는 줄은 윗줄이 제목이다. '모집기간 활동기간'처럼 제목이 나란하면 차례대로 짝을 짓는다
+                head = marks_in(lines[k - 1][-24:])
+                word = head[nth] if len(head) > 1 and nth < len(head) and sum(t[3] for t in D) > 1 else head[-1] if head else 'yes'
+            if word == 'yes' and [d, to] not in out:
+                out.append([d, to])
+    return out[:12]
+
+
+def began(first, end, S):
+    """화면에 보일 접수 시작일. first 는 올린 사람이 고른 날, S 는 글, 포스터, 양식에서 읽은 기간들.
+    고른 날이 어디에든 시작일로 적혀 있으면 그날, 아니면 우리 마감과 끝이 같은 기간의 가장 이른 시작일, 둘 다 없으면 안 보인다"""
+    if first and first <= end and any(s == first for s, _ in S):
+        return first
+    return min((s for s, e in S if e == end and s <= end), default='')
