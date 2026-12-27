@@ -59,7 +59,8 @@ def one(t, word, born, end):
         return s, s
     k = re.search(r'(\d{1,2})\s*개월', rest[:44])
     if k and re.search(r'부터|[~,(/]', rest[:12]):
-        return s, add(y, m, int(k[1]) - 1)
+        late = re.match(r'\s*[월./-]?\s*(3[01]|[12]\d|0?[2-9])(?!\d)', rest)          # 1월 20일부터 6개월은 7월까지다
+        return s, add(y, m, int(k[1]) - (not late))
     if re.search(r'부터\s*(약\s*)?1년|1년\s*(간|동안)', rest[:30]):
         return s, add(y, m, 11)
     if re.search(TO + '|부터', rest[:16]):
