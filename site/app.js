@@ -51,7 +51,7 @@ const t=(n,k='')=>`<b class="tag ${k}">${n}</b>`,note=c=>(c.lim&&!c.few&&!c.who.
 const facts=c=>{   // 대외활동 줄의 대상과 혜택
   const has=k=>c.can.includes(k),money=(c.gain||[]).filter(x=>/비$|금$/.test(x)),rest=(c.gain||[]).filter(x=>!money.includes(x));
   return `<p class="tags">${c.few?t(esc(c.few)+'만','lim'):every(c)?t('모두 가능'):(has('u')?t('대학생'):'')+(has('g')?t('대학원생'):'')+(has('j')?t('졸업생'):'')+(has('a')?t('직장인·일반인'):'')+note(c)}${c.age?`<span>${esc(c.age)}</span>`:''}</p>
-<p>${[c.pay&&'<span class="pay">참가비 있음</span>',money.length&&`<span class="won">${esc(money.join(' · '))}</span>`,rest.length&&esc(rest.join(' · '))].filter(Boolean).join(' · ')}</p>`};
+<p>${[c.pay&&`<span class="pay">${c.pay===1?'참가비 있음':esc(c.pay)}</span>`,money.length&&`<span class="won">${esc(money.join(' · '))}</span>`,rest.length&&esc(rest.join(' · '))].filter(Boolean).join(' · ')}</p>`};
 const ran=([a,b])=>{   // 활동 기간. 꼭 1년이면 '1월 ~ 1월'이 되므로 '1월부터 1년'이라고 적고, 더 길면 끝나는 해를 붙인다
   const n=b?(b.slice(0,4)-a.slice(0,4))*12+ +b.slice(5,7)-a.slice(5,7):-1;
   return '활동 '+(n<0?mon(a)+'부터':!n?mon(a):n===12?mon(a)+'부터 1년':mon(a)+' ~ '+(n>12?b.slice(0,4)+'년 ':'')+mon(b));

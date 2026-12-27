@@ -57,3 +57,25 @@ def settle(box, kind, *saids):
         elif 1 in v or name in box and -1 not in v:
             ask.append(name)
     return out, ask
+
+
+FEE = r'(?<!\d차 )(참가|참여|신청|등록|가입|캠프|프로그램|멤버십|수강|교육|접수)\s*(비용|비|료|금액)(?![가-힣]*\s*[^:|]{0,6}(지급|지원|무료|면제))|참가\s*금|(?<![가-힣])연?회비|여행\s*대금'
+DEPOSIT = r'(?<!주거지원 )(출석\s*)?보증금|예치금|의지금|디파짓|(?<![a-z])deposit(?![a-z])|발급\s*(수수료|비용|비)(?!\s*(무료|없))|비용이?\s*(따로|별도로?|개별적으로)?\s*발생'
+WON = r'\d[\d,.]*\s*(만\s*(\d+\s*천)?|천)?\s*원|[\d,.]+\s*(만\s*)?(엔|달러|유로)|[￦₩$]\s*[\d,]+'
+FREE = r'무료|없|무상|면제|일절|받지\s*않|요구하지|제외|상당|(?<!일부 )지원|지급|절감|할인\s*쿠폰|(?<![\d,.])0\s*원|발생하지\s*않'
+
+
+def fee(lines):
+    """참가하는 사람이 내야 하는 돈. 2 참가비나 회비가 금액과 함께 적힘, 1 보증금이나 발급비처럼 직접 읽어 봐야 하는 것"""
+    r = 0
+    for i, x in enumerate(lines):
+        for m in re.finditer('(?i)' + FEE + '|' + DEPOSIT, x):
+            after = x[m.end():m.end() + 34] + (' ' + lines[i + 1][:34] if m.end() + 6 > len(x) and i + 1 < len(lines) else '')          # 제목만 있는 줄이면 다음 줄의 금액까지
+            won = re.search(WON, after)
+            near = x[max(0, m.start() - 12):m.start()] + after[:won.end() + 10 if won else 12]
+            if re.search(FREE, near) or re.search('수수료|결제액|판매', x[max(0, m.start() - 8):m.start()]):
+                continue
+            deposit = re.fullmatch('(?i)' + DEPOSIT, m[0])
+            if won or deposit and '발생' in m[0]:
+                r = max(r, 1 if deposit else 2)
+    return r

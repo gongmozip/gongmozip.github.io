@@ -8,7 +8,7 @@ from PIL import Image
 
 import collect as K
 import gain
-from who import text_of, who_of
+from who import narrow, text_of, who_of
 
 DATA = K.SITE / 'data' / 'activities.json'
 POSTERS = K.POSTERS / 'a'
@@ -67,6 +67,7 @@ def full(a, d):
     c['gain'] = list(dict.fromkeys(GAIN.get(g, g) for g in d['gains']))           # 올린 사람이 고른 칸. 활동비와 사은품은 checked 에서 글과 맞춰 본다
     c['gs'] = gain.said(L + [d['extra']])
     c['pic'] = int('<img' in d['body'] and not re.search(gain.TOLD, ' '.join(L)))      # 혜택이 글 속 그림에만 적혀 있을 수 있는 공고
+    c['nar'], c['fee'] = narrow(L), gain.fee(L)
     if '해외탐방-유료' in d['kinds']:
         c['pay'] = 1
     place = [x for x in d['districts'] if x and x != '전체'] if len(d['regions']) < 2 else []
@@ -173,6 +174,20 @@ def gained(c, f):
     return dict(gain=got, gask=ask + ['글 속 그림'] * bool(c.get('pic')))
 
 
+def unsure(c, f):
+    """대학생이어도 사는 곳, 학년, 전공이 맞아야 하는데 그 조건(lim)을 아직 안 적은 공고"""
+    return ['사는 곳·학년·전공 조건'] if not {'lim', 'few'} & f.keys() and any((p or {}).get('nar') for p in (c, c.get('pt'), c.get('pg'))) else []
+
+
+def paid(c, f):
+    """참가비 표시. 글이나 포스터에 금액까지 적혀 있으면 붙이고, 양식에만 있거나 보증금이면 직접 읽어 본다.
+    fix.json 의 pay 는 화면에 나갈 말('참가비 45만원')이고, 0 이면 내는 돈이 없다는 뜻"""
+    if 'pay' in f or c.get('pay'):
+        return {}, []
+    F = [(p or {}).get('fee', 0) for p in (c, c.get('pt'), c.get('pg'))]
+    return dict(pay=1) if 2 in F[:2] else {}, ['참가비'] * any(F)
+
+
 def checked(c, f):
     """collect.py 의 checked 와 같다. 대상은 can, few, age, lim 으로 바로잡는다"""
     end, ck, hold, memo = K.by_hand(c, f)
@@ -181,7 +196,8 @@ def checked(c, f):
     more = {k: next((p[k] for p in P if p.get(k)), None) for k in ('no', 'age') if not c.get(k)}
     if 'g' in c['can']:
         more.pop('no', None)
-    return {**c, **gained(c, f), **{k: v for k, v in more.items() if v}, 'end': end, 'ck': ck, 'hold': hold, 'memo': memo or '',
+    got, (pay, cost) = gained(c, f), paid(c, f)
+    return {**c, **got, **pay, 'gask': got['gask'] + unsure(c, f) + cost, **{k: v for k, v in more.items() if v}, 'end': end, 'ck': ck, 'hold': hold, 'memo': memo or '',
             'whold': '' if {'can', 'few'} & f.keys() or '대상' in f.get('seen', '') else who_hold(c),
             **{k: v for k, v in f.items() if k not in ('same', 'end', 'ends', 'of', 'ck', 'seen', 'why', 'memo', 'drop')}}
 
@@ -206,7 +222,7 @@ def main():
     live = [c for c in merge(items) if c['can'] or c.get('thin') or c.get('few')]      # 청소년이나 어린이만 되는 것은 뺀다. few 는 예술인처럼 특정한 사람만 되는 것
     K.park('대외활동', [c for c in live if c['hold'] or c['whold']])
     live = [c for c in live if not c['hold'] and not c['whold']]
-    K.park('혜택', [{**c, 'hold': '활동비·사은품 확인: ' + ', '.join(c['gask'])} for c in live if c.get('gask')], '사이트에는 실었지만 활동비나 사은품을 못 확인한 것')
+    K.park('혜택', [{**c, 'hold': '더 확인: ' + ', '.join(c['gask'])} for c in live if c['gask']], '사이트에는 실었지만 혜택이나 지원 조건을 더 확인할 것')
     with ThreadPoolExecutor(6) as ex:
         list(ex.map(poster, live))
     names = {c['id'] for c in live}

@@ -11,7 +11,7 @@ from urllib.parse import quote, urlsplit
 from PIL import Image
 
 import form, gain, notice, poster as ocr
-from who import asked, campus, eligible, grad_of, grad_said, limit, only_for, period, students_only, text_of, told, who_of
+from who import asked, campus, eligible, grad_of, grad_said, limit, narrow, only_for, period, students_only, text_of, told, who_of
 
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / 'site'
@@ -290,7 +290,7 @@ def proof(c, lines, act, is_form=False):
     p = period(lines, c.get('born') or TODAY, c['end'])
     if act:
         w = who_of('', [], asked(lines) if is_form else lines)
-        p.update({k: w[k] for k in ('can', 'no', 'age') if k in w} if not w['why'].startswith('대상 칸') else {}, gs=gain.said(lines))
+        p.update({k: w[k] for k in ('can', 'no', 'age') if k in w} if not w['why'].startswith('대상 칸') else {}, gs=gain.said(lines), nar=narrow(lines), fee=gain.fee(lines))
     else:
         school = campus(lines)
         p.update(stu=students_only('', lines) or 'u' * bool(school), only=only_for('', lines), lim=f'{school} 학생만' if school else limit(lines),
