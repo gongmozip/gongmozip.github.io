@@ -1,9 +1,9 @@
-# 접수 양식(구글, 네이버)을 열어 아직 받고 있는지와 거기 적힌 글을 읽는다. 답을 쓰거나 보내지 않는다.
+# 접수 양식(구글, 네이버, 마이크로소프트, 탈리)을 열어 아직 받고 있는지와 거기 적힌 글을 읽는다. 답을 쓰거나 보내지 않는다.
 # 화면에 숨어 있는 '마감되었습니다' 문구는 믿지 않는다. 주최 측이 미리 써 둔 것이라 받는 중에도 들어 있다(12월 28일 셀라듀에서 잘못 읽었다)
-import json, re, urllib.error, urllib.request
+import html, json, re, urllib.error, urllib.request
 
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; contest-calendar/1.0)'}
-FORM = (r'forms\.gle|docs\.google\.com/forms|form\.naver\.com|naver\.me'
+FORM = (r'forms\.gle|docs\.google\.com/forms|form\.naver\.com|naver\.me|forms\.(cloud\.microsoft|office\.com|microsoft\.com)|tally\.so/'
         r'|//(www\.)?(bit\.ly|buly\.kr|tinyurl\.com|url\.kr|me2\.do|han\.gl|abit\.ly|vo\.la|vvd\.bz|zrr\.kr|c11\.kr|m\.site\.naver\.com)/')          # 뒤의 것은 짧은 주소. 열어 보면 양식인 때가 많다(동양북스 스터디는 여기에만 도서 구매가 필수라고 적혀 있었다)
 
 
@@ -39,6 +39,41 @@ def naver(url):
     return False if re.search('CLOS|FINISH|END|COMPLET|EXPIR|STOP', d.get('status') or '') else True, [x for t in text for x in t.split('\n')]
 
 
+def plain(x):
+    return html.unescape(re.sub(r'<br ?/?>|</(p|div|li)>', '\n', x or '', flags=re.I)).replace('\xa0', ' ')
+
+
+def microsoft(page):
+    """다음 쪽에 숨은 물음까지 읽는다. 굿네이버스 활동은 매달 1만 원 후원이 필수라는 말이 둘째 쪽에만 있었다(12월 28일)"""
+    m = re.search(r'"prefetchFormWithResponsesUrl"\s*:\s*"([^"]+)"', page)
+    if not m:
+        return None, []
+    d = json.loads(fetch(json.loads(f'"{m[1]}"'))[1])
+    d = d.get('form') or d
+    text = [d.get('title'), d.get('description')]
+    for q in (d.get('descriptiveQuestions') or []) + sorted(d.get('questions') or [], key=lambda q: q.get('order') or 0):
+        pick = json.loads(q.get('questionInfo') or '{}').get('Choices') or []
+        text += [q.get('title'), q.get('subtitle')] + [c.get('Description') for c in pick]
+    return d.get('status') == 'Active', [re.sub('<[^>]+>', '', x) for t in text for x in plain(t).split('\n')]
+
+
+def tally(page):
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
+    if not m:
+        return None, []
+    d = json.loads(m[1])['props']['pageProps']
+    text = []
+    def walk(v):
+        if isinstance(v, str):
+            if re.search('[가-힣]', v):
+                text.append(re.sub('<[^>]+>', '', v))
+        elif isinstance(v, (list, dict)):
+            for x in v if isinstance(v, list) else v.values():
+                walk(x)
+    walk(d.get('blocks') or [])
+    return (False if d.get('isClosed') or d.get('closed') else True) if text else None, [x for t in text for x in t.split('\n')]
+
+
 def read(u):
     """양식이면 dict(open=받고 있는지(모르면 None), lines=적힌 글). 양식이 아니거나 못 열면 None"""
     if not re.search(FORM, u):
@@ -48,7 +83,8 @@ def read(u):
         m = re.search(r'forms(?:/|%2F)d(?:/|%2F)([\w-]{20,})(?:/|%2F)edit', url)          # 고치는 주소를 잘못 걸어 둔 공고. 답하는 주소로 바꿔 연다
         if m:
             url, page = fetch(f'https://docs.google.com/forms/d/{m[1]}/viewform')
-        ok, lines = google(url, page) if 'docs.google.com/forms' in url else naver(url)
+        ok, lines = (google(url, page) if 'docs.google.com/forms' in url else microsoft(page) if re.search(r'forms\.(cloud\.microsoft|office\.com|microsoft\.com)', url)
+                     else tally(page) if 'tally.so/' in url else naver(url))
     except Exception:
         return None
     return None if ok is None else dict(open=ok, lines=[re.sub(r'\s+', ' ', x).strip() for x in lines if x and x.strip()])
