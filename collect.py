@@ -1,7 +1,7 @@
 # 링커리어, 씽굿에서 접수 중인 공모전을 모아 site/data/contests.json 과 작은 포스터를 만든다.
 # 매일 한 번 실행. 이미 아는 공고의 상세 화면과 포스터는 다시 받지 않는다.
 # 한쪽 사이트가 실패하면 그쪽은 어제 자료를 그대로 쓴다. 둘 다 실패하면 파일을 건드리지 않고 오류로 끝낸다.
-import html, io, json, re, sys, time, urllib.error, urllib.request
+import html, io, json, re, socket, ssl, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from difflib import SequenceMatcher
 from datetime import datetime, timedelta, timezone
@@ -704,6 +704,31 @@ def merge_posters(live):
     return kept
 
 
+def lapsed(items):
+    """보안 인증서 날짜가 지난 누리집들. 누르면 '연결이 비공개로 설정되어 있지 않습니다' 경고가 뜨므로, 그 기관이 고칠 때까지 원래 공고로 보낸다"""
+    def old(host):
+        for _ in range(2):
+            try:
+                with socket.create_connection((host, 443), 6) as s, ssl.create_default_context().wrap_socket(s, server_hostname=host):
+                    return False
+            except ssl.SSLCertVerificationError as e:
+                return e.verify_code == 10       # 10 은 날짜가 지났다는 뜻. 다른 까닭(중간 인증서 빠짐)은 브라우저가 알아서 찾아 연다
+            except Exception:
+                pass                             # 여기서만 안 열리는 곳일 수 있으니 그대로 둔다
+        return False
+    hosts = sorted({urlsplit(c['link']).hostname for c in items if (c.get('link') or '').startswith('https')} - {None})
+    with ThreadPoolExecutor(24) as ex:
+        out = {h for h, bad in zip(hosts, ex.map(old, hosts)) if bad}
+    if out:
+        print('보안 인증서가 끝나서 원래 공고로 보내는 곳', ', '.join(sorted(out)))
+    return out
+
+
+def opens(c, bad):
+    """누르면 열릴 주소. 공식 모집 글이 없거나 그 누리집에 경고가 뜨면 원래 공고"""
+    return c['link'] if c.get('link') and urlsplit(c['link']).hostname not in bad else c['url']
+
+
 KEYS = ('etc', 'who', 'grad', 'only', 'lim', 'link', 'rank', 'poster_src', 'prize')             # fix.json 에서 그대로 덧씌우는 칸
 KEEP = ('id', 'title', 'host', 'url', 'who', 'few', 'lim', 'no', 'ck', 'memo', 'man', 'prize', 'start', 'end', 'born', 'field', 'pop', 'etc', 'img')
 
@@ -805,6 +830,7 @@ def main():
     live = merge_posters(live)
     park('공모전', [c for c in live if c['hold'] or c['whold']])
     live = [c for c in live if not c['hold'] and not c['whold']]
+    bad = lapsed(live)
     for c in live:             # 주최 칸에 모은 사이트 이름만 적힌 공고는 비워 둔다
         if c['man'] > 100000:      # 10억 원이 넘으면 잘못 적힌 금액으로 보고 비운다(65억 원으로 적힌 작곡 공모전이 있었다)
             c['man'], c['prize'] = 0, ''
@@ -823,7 +849,7 @@ def main():
             c.pop('etc', None)
         c['start'] = shown_start(c)
         c['prize'], c['pask'] = shown_prize(c)
-        c['url'] = c.get('link') or c['url']         # 공식 모집 글이 없으면 원래 공고
+        c['url'] = opens(c, bad)
         if not c.get('born'):       # 올라온 날(NEW 표시와 최신순에 쓴다)을 모르면 칸을 비운다. 최신순에서는 맨 뒤로 간다
             c.pop('born', None)
         c['host'] = '' if c['host'].strip() in ('링커리어', '씽굿') else c['host']

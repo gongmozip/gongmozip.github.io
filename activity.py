@@ -237,9 +237,10 @@ def main():
     for f in POSTERS.glob('*.webp'):
         if f.stem not in names:
             f.unlink()
+    bad = K.lapsed(live)
     for c in live:
         c['start'] = K.shown_start(c)
-        c['url'] = c.get('link') or c['url']         # 공식 모집 글이 없으면 원래 공고
+        c['url'] = K.opens(c, bad)
         c['host'] = '' if c['host'].strip() == '링커리어' else c['host']
     live.sort(key=lambda c: (c['end'], -c['pop']))
     when = json.loads(DATA.read_text('utf8'))['updated'] if '--다시정리' in sys.argv and DATA.exists() else K.NOW.strftime('%Y-%m-%d %H:%M')
