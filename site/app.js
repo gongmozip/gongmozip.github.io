@@ -59,12 +59,14 @@ const ran=([a,b])=>{   // 활동 기간. 꼭 1년이면 '1월 ~ 1월'이 되므�
 };
 // 날짜 줄. 마감일이 없는 것은 첫 줄에 이미 적혀 있으므로 활동 기간과 장소만 적는다
 const per=(c,when)=>[c.memo&&esc(c.memo),c.day&&(far(c.end)?c.end.replaceAll('-','.')+'까지':c.start?dot(c.start)+' ~ '+dot(c.end):dot(c.end)+'까지')+(ck(c,'f')?' 선착순':''),c.run&&ran(c.run),c.where&&esc(c.where),when&&c.born&&posted(c.born)].filter(Boolean).join(' · ');
+// 금액으로 시작하는 말에만 '상금'을 붙인다. '대상 상금 300만 원', '문화상품권 총 100만 원', '12명에게 원고료 30만 원씩'에는 붙이지 않는다
+const cash=s=>/^((총|최대|약) )*[\d,]+(억|천만|만|천)?( [\d,]+(만|천)?)? ?((대만|홍콩|호주|캐나다) ?)?(원|달러|엔|유로)/.test(s)?'상금 ':'';
 const row=(c,when)=>{
   const w=c.kind?'':who(c);
   return `<article class="row"><span class="pic">${c.img?`<img src="posters/${c.kind?'a/':''}${c.id}.webp" alt="" loading="lazy">`:''}${fresh(c)?'<em class="new">NEW</em>':''}</span><div>
 <p class="top"><b class="dd${c.day?'':' off'}">${dl(c)}</b>${esc(c.host)}</p>
 <h4><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a></h4>
-${c.kind?facts(c):(w?`<p>${esc(w)+note(c)}</p>`:'')+(c.prize?`<p class="won">${/^(대상 )?[\d총최약]/.test(c.prize)?'상금 ':''}${esc(c.prize)}</p>`:'')}
+${c.kind?facts(c):(w?`<p>${esc(w)+note(c)}</p>`:'')+(c.prize?`<p class="won">${cash(c.prize)}${esc(c.prize)}</p>`:'')}
 <p class="per">${per(c,when)}</p></div>
 <button class="fav" data-fav="${c.id}" aria-pressed="${fav.has(c.id)}" aria-label="${esc(c.title)} 즐겨찾기"><svg viewBox="0 0 24 24"><path d="M12 2.6l2.7 6.500 7 .5-5.400 4.500 1.700 6.800L12 17.200l-6 3.700 1.700-6.800L2.300 9.600l7-.5z"/></svg></button></article>`;
 };

@@ -10,7 +10,7 @@ from urllib.parse import quote, urlsplit
 
 from PIL import Image
 
-import form, gain, notice, poster as ocr, stay
+import form, gain, notice, poster as ocr, prize, stay
 from who import asked, began, campus, eligible, grad_of, grad_said, limit, narrow, only_for, period, spans, students_only, text_of, told, who_of
 
 ROOT = Path(__file__).resolve().parent
@@ -68,13 +68,6 @@ def clean(s):
 def fields_of(names):
     joined = ' '.join(names)
     return [f for f, pat in FIELDS if re.search(pat, joined)] or ['기타']
-
-
-def won_text(man):
-    if man >= 10000:
-        rest = man % 10000
-        return f'{man // 10000}억' + (f' {rest:,}만' if rest else '') + ' 원'
-    return f'{man:,}만 원'
 
 
 def won_parse(s):
@@ -247,7 +240,7 @@ def read(title, body, born, end):
     L = text_of(body)
     school = campus(L)
     return dict(grad=grad_of(title, body), stu=students_only(title, L) or 'u' * bool(school), only=only_for(title, L), told=told(L),
-                lim=f'{school} 학생만' if school else limit(L), rule=RULE, read=TODAY, spans=spans(L, born or TODAY), **period(L, born or TODAY, end, title))
+                lim=f'{school} 학생만' if school else limit(L), rule=RULE, read=TODAY, spans=spans(L, born or TODAY), pz=prize.money(L), **period(L, born or TODAY, end, title))
 
 
 def settle(c):
@@ -295,7 +288,7 @@ def proof(c, lines, act, is_form=False):
     else:
         school = campus(lines)
         p.update(stu=students_only('', lines) or 'u' * bool(school), only=only_for('', lines), lim=f'{school} 학생만' if school else limit(lines),
-                 no=int(grad_said(eligible(lines))[0] < 0), told=told(lines))
+                 no=int(grad_said(eligible(lines))[0] < 0), told=told(lines), pz=prize.money(lines))
     return {k: v for k, v in p.items() if v}
 
 
@@ -443,7 +436,7 @@ def linkareer(old):
             poster = st[d['thumbnailImage']['__ref']]['url']
         text = (st.get((d.get('detailText') or {}).get('__ref')) or {}).get('text')
         return keep_links(dict(id='lk' + a['id'], src='링커리어', url=f"{LK}/activity/{a['id']}", title=clean(a['title']), **read(clean(a['title']), text, day(d.get('createdAt')), end),
-                    host=clean(a['organizationName']), who=who, man=man, prize=won_text(man) if man else '',
+                    host=clean(a['organizationName']), who=who, man=man, prize=prize.won(man) if man else '',
                     start=datetime.fromtimestamp(start / 1000, KST).strftime('%Y-%m-%d') if start else '',
                     end=end, field=fields_of(names('categories')), pop=a['scrapCount'], rt=a.get('recruitType'), poster_src=poster, born=day(d.get('createdAt')),
                     sig=marks(text), **links_of(text, d.get('applyDetail'), d.get('homepageURL'))), prev)
@@ -504,7 +497,7 @@ def thinkgood(old):
             out[r['contest_pk']] = dict(
                 id=f"tc{r['contest_pk']}", src='씽굿', title=clean(r['program_nm']), host=clean(r['host_company']),
                 url=f"{TC}/thinkgood/user/contest/view.do?contest_pk={r['contest_pk']}",
-                who=who, **read(clean(r['program_nm']), r['competition_syllabus'], (r.get('putup_sdt') or '')[:10], r['finish_dt'][:10]), man=man, prize=won_text(man) if man else TC_SIZE.get(r['award_size'], ''),
+                who=who, **read(clean(r['program_nm']), r['competition_syllabus'], (r.get('putup_sdt') or '')[:10], r['finish_dt'][:10]), man=man, prize=prize.won(man) if man else TC_SIZE.get(r['award_size'], ''),
                 start=(r['accept_dt'] or '')[:10], end=r['finish_dt'][:10],
                 field=fields_of([TC_FIELD.get(c, '') for c in (r['contest_field'] or '').split(',')]),
                 pop=(r['hit'] or 0) // 40, sig=marks(r['competition_syllabus']), born=(r.get('putup_sdt') or '')[:10],
@@ -558,16 +551,36 @@ def starts(c, f):
 
 def shown_start(c):
     """올린 사람이 고른 시작일은 글을 올린 날일 때가 많아서(적힌 것과 맞대 본 349개 중 99개가 달랐다), 글이나 포스터, 양식에 적힌 것만 보인다"""
-    return began(c.get('start') or '', c['end'], c['spn']) if c.get('sfix') is None else c['sfix']
+    if c.get('sfix') is not None:
+        return c['sfix']
+    return began(c.get('start') or '', c['end'], c['spn']) or (c['start'] if c.get('both') and c['both'] == c.get('start') <= c['end'] else '')
+
+
+def prizes(c, f):
+    """화면에 보일 상금을 정할 거리. pzs 글, 포스터, 양식에서 읽은 상금과 참가비, pfix fix.json 에 직접 적은 말(안 보이게 하려면 빈칸)"""
+    return dict(pzs=[c.get('pz'), *((c.get(k) or {}).get('pz') for k in ('pt', 'pg'))], pfix=f.get('prize'))
+
+
+def shown_prize(c):
+    """화면에 보일 상금과 참가비, 더 확인할 것. 올린 사람이 고른 상금 칸은 글이나 포스터에 적힌 것과 맞을 때만 쓴다(맞대 본 172개 중 65개가 달랐다).
+    직접 읽고 적은 것이 있으면 그 말을 그대로 쓴다"""
+    if c.get('pfix') is not None:
+        return c['pfix'], []
+    s, sure = prize.shown(c['man'], c['pzs'])
+    fee = any((p or {}).get('c') for p in c['pzs'])
+    return ', '.join(x for x in (s, '참가비 있음' * fee) if x), ['상금'] * (not sure or bool(c['prize']) and not c['man']) + ['참가비'] * (fee and 'etc' not in c)
 
 
 def absorb(twin, c):
     """두 곳에 올라온 공모전이면 더 알맞은 주소와 더 먼저 올라온 날을 남긴다(모르면 옛것으로 본다).
     fix.json 의 rank -1 은 원래 공고로 두라는 뜻"""
     twin['born'] = min(twin.get('born') or '', c.get('born') or '')
-    both = twin['src'] != c['src'] and c.get('start') and c['start'] == twin.get('start')            # 두 사이트의 칸에 같은 시작일이 적혀 있다
-    twin['spn'] = twin['spn'] + c['spn'] + [[c['start'], '']] * bool(both)
+    if twin['src'] != c['src'] and c.get('start') and c['start'] == twin.get('start'):               # 글에 접수 기간이 없을 때만 쓴다. 공고를 낸 날을 똑같이 고른 곳이 있었다
+        twin['both'] = c['start']
+    twin['spn'] = twin['spn'] + c['spn']
     twin['sfix'] = c['sfix'] if twin['sfix'] is None else twin['sfix']
+    if 'pzs' in twin:                    # 공모전만. 대외활동은 상금이 없다
+        twin['pzs'], twin['pfix'] = twin['pzs'] + c['pzs'], c['pfix'] if twin['pfix'] is None else twin['pfix']
     if c.get('rank', 9) < twin.get('rank', 9):
         twin['link'], twin['rank'] = c['link'], c['rank']
 
@@ -728,7 +741,7 @@ def checked(c, f):
     hold = hold or shifted(c, f, end)
     whold = '' if {'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '') else who_hold(c)
     no = any((c.get(k) or {}).get('no') for k in ('pt', 'pg')) and c.get('grad', 0) in (0, None)
-    return {**c, **starts(c, f), 'end': end, 'ck': ck, 'hold': hold, 'whold': whold, 'memo': memo or '', 'hset': memo is not None, 'wset': not whold and bool({'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '')), **({'grad': -1} if no else {}),
+    return {**c, **starts(c, f), **prizes(c, f), 'end': end, 'ck': ck, 'hold': hold, 'whold': whold, 'memo': memo or '', 'hset': memo is not None, 'wset': not whold and bool({'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '')), **({'grad': -1} if no else {}),
             **(dict(stu='', only='', lim='', set=1) if 'who' in f else {}), **{k: v for k, v in f.items() if k in KEYS}}
 
 
@@ -794,7 +807,7 @@ def main():
     live = [c for c in live if not c['hold'] and not c['whold']]
     for c in live:             # 주최 칸에 모은 사이트 이름만 적힌 공고는 비워 둔다
         if c['man'] > 100000:      # 10억 원이 넘으면 잘못 적힌 금액으로 보고 비운다(65억 원으로 적힌 작곡 공모전이 있었다)
-            c['man'], c['prize'] = 0, fix.get(c['id'], {}).get('prize', '')
+            c['man'], c['prize'] = 0, ''
         if c.get('only'):           # 환자 가족이나 어느 한 대학 학생처럼 특정한 사람만 되는 공모전. '전체'에는 두고 대상 버튼에서는 뺀다
             c.update(who=[c['only']], few=1)
         elif c.get('grad') == 2:    # 로스쿨처럼 대학원에 다니는 사람만
@@ -809,10 +822,12 @@ def main():
         else:
             c.pop('etc', None)
         c['start'] = shown_start(c)
+        c['prize'], c['pask'] = shown_prize(c)
         c['url'] = c.get('link') or c['url']         # 공식 모집 글이 없으면 원래 공고
         if not c.get('born'):       # 올라온 날(NEW 표시와 최신순에 쓴다)을 모르면 칸을 비운다. 최신순에서는 맨 뒤로 간다
             c.pop('born', None)
         c['host'] = '' if c['host'].strip() in ('링커리어', '씽굿') else c['host']
+    park('상금', [{**c, 'hold': '더 확인: ' + ', '.join(c['pask'])} for c in live if c['pask']], '사이트에는 실었지만 상금이나 참가비를 더 확인할 것')
     live.sort(key=lambda c: (c['end'], -c['pop']))
     names = {c['id'] for c in live}
     for f in POSTERS.glob('*.webp'):
