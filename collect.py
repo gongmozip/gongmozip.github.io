@@ -341,6 +341,7 @@ def page_says(u, c, ours):
         t = notice.fetch(u)[1]
     except Exception:
         return None
+    inner = form.inside(t)
     L = text_of(re.sub(r'(?s)<(script|style)\b.*?</\1>', ' ', t))
     cost = gain.fee(L) == 2
     dot = lambda d: r'(?<!\d)0?{}\s*[./월-]\s*0?{}(?!\d)'.format(*(int(x) for x in d[5:].split('-')))
@@ -351,10 +352,10 @@ def page_says(u, c, ours):
     ok = there(c['end']) and not (c.get('till') and c['till'] != c['end'] and there(c['till']))
     till = period(L, c.get('born') or TODAY, ours)['till']
     if not till or till == ours or any(re.search(dot(ours), x) for x in L):
-        return ok, '', cost
+        return ok, '', cost, inner
     if days(ours, till) == 1 and any(re.search(dot(till) + r'.{0,8}(?<!\d)0?0\s*(:\s*00|시)', x) for x in L):       # 14일 0시 마감은 13일까지와 같은 말
-        return True, '', cost
-    return ok, till, cost
+        return True, '', cost, inner
+    return ok, till, cost, inner
 
 
 def confirm(items):
@@ -366,8 +367,26 @@ def confirm(items):
     with ThreadPoolExecutor(24) as ex:
         for c, r in zip(todo, ex.map(lambda c: page_says(goes(c), c, by_hand(c, F(c))[0]), todo)):
             if r:                                   # 못 열었으면 지난번에 본 것을 그대로 둔다
-                c['page'], c['moved'], c['pfee'] = c['end'] if r[0] else '', r[1], r[2]
+                c['page'], c['moved'], c['pfee'], c['inner'] = c['end'] if r[0] else '', r[1], r[2], r[3][:6]
     print('공식 화면 열어 봄', len(todo), '마감이 그대로 보임', sum(bool(c.get('page')) for c in todo), '다른 마감이 보임', [c['id'] for c in todo if c.get('moved')])
+
+
+
+def look_inner(items, act=False):
+    """공식 글 안에만 걸린 접수 양식을 읽어 지원 조건과 내는 돈이 적혀 있는지만 본다(기자단 가입비 48만 원, 간호대 활동의 매달 후원이 여기에만 있었다).
+    다른 행사의 양식이 섞여 있어서 제목이 닮은 것만 읽고, 마감이나 대상을 정하는 데는 쓰지 않는다"""
+    def one(c):
+        had = {(c.get('pg') or {}).get('u'), *c.get('links', [])}
+        for u in [u for u in c.get('inner') or [] if u not in had][:4]:
+            r = form.read(u)
+            if r and r['open'] and notice.score(c['title'], ' '.join(r['lines'][:8]), c['host']) >= .3:
+                return dict(u=u, **{k: v for k, v in dict(nar=narrow(r['lines']), fee=gain.fee(r['lines']), buy=gain.buy(r['lines'])).items() if v})
+        return {}
+    L = [c for c in items if c['end'] >= TODAY and c.get('inner')]
+    with ThreadPoolExecutor(12) as ex:
+        for c, r in zip(L, ex.map(one, L)):
+            c['pi'] = r
+    print('공식 글 안의 접수 양식', sum(bool(c.get('pi')) for c in L), '/', len(L))
 
 
 def shifted(c, f, end):
@@ -756,7 +775,7 @@ def unsure(c, f):
     if {'lim', 'only', 'few'} & f.keys() or '대상' in f.get('seen', ''):
         return []
     P = [p for p in (c, c.get('pt'), c.get('pg')) if p]
-    out = ['지역·학년·전공·경력·팀 조건'] * any(p.get('nar') for p in P) + ['대상이 글에 안 적혀 있음. 공식 화면을 볼 것'] * (not any(p.get('told') or p.get('can') for p in P))
+    out = ['지역·학년·전공·경력·팀 조건'] * any(p.get('nar') for p in P + [c.get('pi') or {}]) + ['대상이 글에 안 적혀 있음. 공식 화면을 볼 것'] * (not any(p.get('told') or p.get('can') for p in P))
     if 'can' in c:
         young = re.search(r'(1\d|2[0-4])세( 이하)?$', c.get('age') or '')                 # 스물네 살까지만 받는 청소년 활동은 대학원생이나 직장인이 있을 수 없다
         more = {k for p in P[1:] if p.get('told') for k in p.get('can') or ''} - set(c['can']) if c.get('told') and 'can' not in f and not young else ()
@@ -767,10 +786,11 @@ def unsure(c, f):
 def costly(c, f):
     """책이나 제품을 사야 하는지, 공식 화면에만 참가비가 적혀 있는지 직접 읽어 봐야 하는 까닭. 읽어 봤으면 seen 에 참가비를 적는다"""
     P = [c, c.get('pt') or {}, c.get('pg') or {}]
+    inner = c.get('pi') or {}
     known = any(p.get('fee') or (p.get('pz') or {}).get('c') for p in P) or 'pay' in f or c.get('pay') or re.search('참가비|회비|출품료|기금|구매', f.get('prize') or '')
     if known or '참가비' in f.get('seen', ''):
         return []
-    return ['참가비나 사야 할 것이 있는지 볼 것'] if any(p.get('buy') for p in P) else ['공식 화면에 참가비가 적혀 있음'] * bool(c.get('pfee'))
+    return ['참가비나 사야 할 것이 있는지 볼 것'] if any(p.get('buy') for p in P + [inner]) or inner.get('fee') else ['공식 화면에 참가비가 적혀 있음'] * bool(c.get('pfee'))
 
 
 def by_hand(c, f):
@@ -843,6 +863,7 @@ def main():
         look_posters(items)
         look_forms(items)
         confirm(items)
+        look_inner(items)
     CACHE.write_text(json.dumps(items, ensure_ascii=False, indent=0), 'utf8', newline='\n')
 
     # 공고를 직접 열어 보고 바로잡은 값(마감일, 같은 공모전, 나누기, 누르면 열릴 주소)을 덧씌운다

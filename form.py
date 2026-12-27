@@ -6,6 +6,14 @@ UA = {'User-Agent': 'Mozilla/5.0 (compatible; contest-calendar/1.0)'}
 FORM = (r'forms\.gle|docs\.google\.com/forms|form\.naver\.com|naver\.me|forms\.(cloud\.microsoft|office\.com|microsoft\.com)|tally\.so/'
         r'|//(www\.)?(bit\.ly|buly\.kr|tinyurl\.com|url\.kr|me2\.do|han\.gl|abit\.ly|vo\.la|vvd\.bz|zrr\.kr|c11\.kr|m\.site\.naver\.com)/')          # 뒤의 것은 짧은 주소. 열어 보면 양식인 때가 많다(동양북스 스터디는 여기에만 도서 구매가 필수라고 적혀 있었다)
 
+LINK = (r'https?://(?:www\.)?(?:forms\.gle|docs\.google\.com/forms|form\.naver\.com|naver\.me|forms\.(?:cloud\.microsoft|office\.com|microsoft\.com)|tally\.so'
+        r'|bit\.ly|buly\.kr|tinyurl\.com|url\.kr|me2\.do|han\.gl|abit\.ly|vo\.la|vvd\.bz|zrr\.kr|c11\.kr|m\.site\.naver\.com)/[\w\-./?=&%]+')
+
+
+def inside(page):
+    """공식 글 안에 걸린 접수 양식 주소들. 공고 글에는 주소가 없고 여기에만 걸려 있는 곳이 많다"""
+    t = html.unescape(page.replace('\\/', '/').replace('\\u002F', '/'))
+    return list(dict.fromkeys(u.rstrip('.&') for u in re.findall(LINK, t)))
 
 def fetch(u, n=1500000):
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=15) as r:

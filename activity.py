@@ -216,6 +216,7 @@ def main():
         K.look_posters(items, True)
         K.look_forms(items, True)
         K.confirm(items)
+        K.look_inner(items, True)
     CACHE.write_text(json.dumps(items, ensure_ascii=False, indent=0), 'utf8', newline='\n')
 
     # 공고를 직접 열어 보고 바로잡은 값을 덧씌운다(대상, 대학원생 안 됨, 나이, 종류, 마감, 주소, 같은 활동)
