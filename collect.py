@@ -26,7 +26,7 @@ UA = {'User-Agent': 'Mozilla/5.0 (compatible; contest-calendar/1.0)'}
 CACHE = ROOT / 'cache.json'                        # 합치기 전 원자료
 HOLD = ROOT / 'hold.json'                          # 확인이 안 끝나서 사이트에 싣지 않은 공고와 그 까닭
 SEEN = ROOT / 'seen.json'                          # 직접 읽고 원문과 맞대 본 공고와 그때 화면에 보이던 값. 확인도구/적기.py 가 적고, 갱신은 읽기만 한다
-LK_MAX, LK_WAIT, LK_AGAIN = 400, 2, 120           # 한 번에 열 공고 수, 사이 쉬는 초, 그중 다시 읽어 볼 공고 수
+LK_MAX, LK_WAIT, LK_AGAIN = 400, 2, 0           # 한 번에 열 공고 수, 사이 쉬는 초, 그중 다시 읽어 볼 공고 수(0 = 이미 실은 공고는 다시 읽지 않고 새 공고만 연다. 12월 28일 결정)
 GONE_MAX, OFF = 40, '원래 공고가 내려감: '           # 한 번에 이만큼 넘게 사라지면 사이트 모양이 바뀐 것으로 보고 지난 자료를 지킨다
 LK = 'https://linkareer.com'
 TC = 'https://www.thinkcontest.com'

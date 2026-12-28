@@ -13,7 +13,7 @@ from who import narrow, spans, text_of, who_of
 DATA = K.SITE / 'data' / 'activities.json'
 POSTERS = K.POSTERS / 'a'
 CACHE = K.ROOT / 'cache_act.json'                    # 합치기 전 원자료. 공고 본문은 담지 않는다(담당자 전화나 메일이 섞여 있다)
-MAX, WAIT, AGAIN = 400, 2, 140                     # 한 번에 열 공고 수, 사이 쉬는 초, 그중 다시 읽어 볼 공고 수
+MAX, WAIT, AGAIN = 400, 2, 0                     # 한 번에 열 공고 수, 사이 쉬는 초, 그중 다시 읽어 볼 공고 수(0 = 이미 실은 공고는 다시 읽지 않고 새 공고만 연다. 12월 28일 결정)
 LIST = (K.LK + '/list/activity?filterBy_activityTypeID=1&filterBy_status=OPEN&orderBy_direction=DESC&orderBy_field=CREATED_AT'
         '&excludeEducation=true&page=')
 KIND = {'해외탐방-무료': '해외탐방', '해외탐방-유료': '해외탐방', '봉사단-해외': '봉사단', '봉사단-국내': '봉사단'}
