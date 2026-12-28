@@ -17,6 +17,13 @@ MAX, WAIT, AGAIN = 300, 1.2, 200                     # 한 번에 열 공고 수
 LIST = (K.LK + '/list/activity?filterBy_activityTypeID=1&filterBy_status=OPEN&orderBy_direction=DESC&orderBy_field=CREATED_AT'
         '&excludeEducation=true&page=')
 KIND = {'해외탐방-무료': '해외탐방', '해외탐방-유료': '해외탐방', '봉사단-해외': '봉사단', '봉사단-국내': '봉사단'}
+# 종류도 올린 사람이 고른 칸이라 자주 틀린다(봉사자를 뽑는데 '기타', 금융 교육인데 '서포터즈'). 글과 제목에 그 말이 있는지 견준다
+WORD = {'봉사단': r'봉사|자원활동|volunteer|나눔', '기자단': r'기자|취재|기사 ?(작성|를|쓰)|에디터|필진|편집위원|리포터|방송국', '멘토링': r'멘토|멘티|코칭|튜터|강사|선생님|피드백|교사',
+        '강연': r'강연|특강|세미나|컨퍼런스|콘퍼런스|아카데미|강의|스쿨|교육|포럼|보고회', '해외탐방': r'해외|일본|중국|미국|캐나다|호주|유럽|이탈리아|베트남|라오스|필리핀|몽골|캄보디아|영국|조지아|싱가포르',
+        '체험단': r'체험단|리뷰|후기|제품 ?(을 )?(제공|사용|체험)|베타|테스터', '마케터': r'마케팅|마케터|홍보|콘텐츠|크리에이터|숏폼|광고|SNS',
+        '서포터즈': r'서포터|앰[배버]서더|엠[배버]서더|홍보대사|홍보단|크루|기획단|위원|단원|자문단|알림단|프렌즈|메이트|크리에이터|모니터'}
+NAMED = {'봉사단': r'봉사|나누미|자원활동', '기자단': r'기자단|리포터|편집위원', '멘토링': r'멘토|멘티|튜터', '강연': r'강연|특강|세미나|컨퍼런스|콘퍼런스|아카데미', '체험단': r'체험단|리뷰단|베타',
+         '마케터': r'마케팅|마케터', '서포터즈': r'서포터|앰[배버]서더|엠[배버]서더|홍보대사'}
 GAIN = {'수료증 및 인증서': '수료증', '인턴쉽 기회': '인턴 기회', '봉사활동시간': '봉사시간', '전문가/임직원 멘토링': '멘토링',
         '사은품 지급': '사은품', '입사시 혜택': '입사 우대'}
 
@@ -64,6 +71,8 @@ def full(a, d):
     if not w['can']:
         c['who'] = '·'.join(d['targets'])
     c['kind'] = list(dict.fromkeys(KIND.get(k, k) for k in d['kinds'])) or c['kind']
+    if len(t := c['title'] + ' ' + ' '.join(L)) > 400:            # 글이 짧은 공고는 포스터에만 적혀 있어서 견줄 수 없다
+        c['kw'] = [k for k, pat in WORD.items() if re.search(pat, t, re.I)]
     c['gain'] = list(dict.fromkeys(GAIN.get(g, g) for g in d['gains']))           # 올린 사람이 고른 칸. 활동비와 사은품은 checked 에서 글과 맞춰 본다
     c['gs'], c['bw'] = gain.said(L + [d['extra']]), gain.named(L + [d['extra']])
     c['pic'] = int('<img' in d['body'] and not re.search(gain.TOLD, ' '.join(L)))      # 혜택이 글 속 그림에만 적혀 있을 수 있는 공고
@@ -196,6 +205,15 @@ def spent(c):
     return dict(run=stay.settle(c.get('fld'), *((p or {}).get('run') for p in (c, c.get('pt'), c.get('pg')))))
 
 
+def sorts(c, f):
+    """활동 종류 버튼이 글이나 제목과 다르면 글을 보고 fix.json 의 kind 로 정한다. 실제로 무엇을 하는 활동인지가 기준이다"""
+    if 'kind' in f:
+        return []
+    more = [k for k, pat in NAMED.items() if k not in c['kind'] and re.search(pat, c['title'], re.I)]
+    less = [k for k in c['kind'] if k != '기타' and k not in c.get('kw', WORD)] + ['기타'] * (len(c['kind']) > 1 and '기타' in c['kind'])
+    return [f"종류: 지금 {', '.join(c['kind'])}" + f" / 제목에는 {', '.join(more)}" * bool(more) + f" / 글에 없는 것 {', '.join(less)}" * bool(less)] if more or less else []
+
+
 def checked(c, f):
     """collect.py 의 checked 와 같다. 대상은 can, few, age, lim 으로 바로잡는다"""
     end, ck, hold, memo = K.by_hand(c, f)
@@ -205,7 +223,7 @@ def checked(c, f):
     if 'g' in c['can']:
         more.pop('no', None)
     got, (pay, cost) = gained(c, f), paid(c, f)
-    return {**c, **K.starts(c, f), **got, **pay, **spent(c), 'gask': got['gask'] + K.unsure(c, f) + cost + K.costly(c, f), **{k: v for k, v in more.items() if v}, 'end': end, 'ck': ck, 'hold': hold, 'memo': memo or '',
+    return {**c, **K.starts(c, f), **got, **pay, **spent(c), 'gask': got['gask'] + K.unsure(c, f) + cost + K.costly(c, f) + sorts(c, f), **{k: v for k, v in more.items() if v}, 'end': end, 'ck': ck, 'hold': hold, 'memo': memo or '',
             'whold': '' if {'can', 'few'} & f.keys() or '대상' in f.get('seen', '') else who_hold(c),
             **{k: v for k, v in f.items() if k not in ('same', 'end', 'ends', 'of', 'ck', 'seen', 'why', 'memo', 'drop', 'start', 'at')}}
 

@@ -38,6 +38,14 @@ FIELDS = [
     ('글·논문', r'문학|수기|논문|학술|시나리오|리포트'),
     ('IT·과학', r'게임|소프트웨어|과학|공학|IT|데이터'),
 ]
+# 올린 사람이 고른 칸은 자주 틀린다(제목은 '영상·사진 공모전'인데 기획만 고른 것). 제목에 적힌 것과 견줘 다르면 읽는 사람에게 알린다
+TOLD = [
+    ('영상·사진', r'영상|사진|숏폼|쇼츠|영화|UCC|뮤직비디오|music video|필름|다큐|드라마'),
+    ('디자인', r'디자인|design|캐릭터|로고|포스터|웹툰|만화|일러스트|그림|미술|공예|마스코트|상징물'),
+    ('기획·마케팅', r'아이디어|명칭|교명|네이밍|슬로건|문구|창업|기획|마케팅|광고|홍보'),
+    ('글·논문', r'수기|문학|논문|소설|신춘문예|신인상|에세이|동화|극본|희곡|시나리오|백일장|독후감|스토리'),
+    ('IT·과학', r'해커톤|데이터|소프트웨어|메이커톤|게임 ?개발|개발 ?공모'),
+]
 TC_FIELD = dict(zip([f'CCFD{i:03}' for i in range(1, 19)],
     '건축 게임/소프트웨어 과학 광고/마케팅 기획/아이디어 네이밍/슬로건 논문 대회 디자인 만화/캐릭터 문학/수기 미술 사진 영상/UCC 음악 이벤트 취업/창업 해외'.split()))
 TC_TARGET = {1: '어린이', 2: '초등학생', 3: '중학생', 4: '고등학생', 5: '청소년', 6: '대학생', 7: '대학원생',
@@ -66,8 +74,9 @@ def clean(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 
-def fields_of(names):
-    joined = ' '.join(names)
+def fields_of(names, title=''):
+    # '캐릭터/만화/게임'은 한 칸이라, 제목에 게임이 있으면 게임만, 없으면 캐릭터와 만화만 본다
+    joined = ' '.join(re.sub('캐릭터|만화' if '게임' in title else '게임', '', n) if re.search('캐릭터|만화', n) else n for n in names)
     return [f for f, pat in FIELDS if re.search(pat, joined)] or ['기타']
 
 
@@ -460,7 +469,7 @@ def linkareer(old):
         return keep_links(dict(id='lk' + a['id'], src='링커리어', url=f"{LK}/activity/{a['id']}", title=clean(a['title']), **read(clean(a['title']), text, day(d.get('createdAt')), end),
                     host=clean(a['organizationName']), who=who, man=man, prize=prize.won(man) if man else '',
                     start=datetime.fromtimestamp(start / 1000, KST).strftime('%Y-%m-%d') if start else '',
-                    end=end, field=fields_of(names('categories')), pop=a['scrapCount'], rt=a.get('recruitType'), poster_src=poster, born=day(d.get('createdAt')),
+                    end=end, field=fields_of(names('categories'), a['title']), pop=a['scrapCount'], rt=a.get('recruitType'), poster_src=poster, born=day(d.get('createdAt')),
                     sig=marks(text), **links_of(text, d.get('applyDetail'), d.get('homepageURL'))), prev)
 
     # 새 공고만 한 번에 하나씩, 쉬어 가며 연다. 잇달아 막히면 그날은 그만두고 나머지는 다음 날 이어서 받는다.
@@ -521,7 +530,7 @@ def thinkgood(old):
                 url=f"{TC}/thinkgood/user/contest/view.do?contest_pk={r['contest_pk']}",
                 who=who, **read(clean(r['program_nm']), r['competition_syllabus'], (r.get('putup_sdt') or '')[:10], r['finish_dt'][:10]), man=man, prize=prize.won(man) if man else TC_SIZE.get(r['award_size'], ''),
                 start=(r['accept_dt'] or '')[:10], end=r['finish_dt'][:10],
-                field=fields_of([TC_FIELD.get(c, '') for c in (r['contest_field'] or '').split(',')]),
+                field=fields_of([TC_FIELD.get(c, '') for c in (r['contest_field'] or '').split(',')], r['program_nm']),
                 pop=(r['hit'] or 0) // 40, sig=marks(r['competition_syllabus']), born=(r.get('putup_sdt') or '')[:10],
                 poster_src=f"{TC}/thinkgood/common/display.do?filepath={r['poster_path']}&filename={r['poster_name']}&filegubun=poster"
                 if r['poster_name'] else None, **links_of(r['competition_syllabus'], r.get('hompage_url')))
@@ -773,7 +782,7 @@ def opens(c, bad):
     return c['link'] if c.get('link') and urlsplit(c['link']).hostname not in bad else c['url']
 
 
-KEYS = ('title', 'etc', 'who', 'grad', 'only', 'lim', 'link', 'rank', 'poster_src', 'prize', 'where', 'by')       # fix.json 에서 그대로 덧씌우는 칸. by 는 원문에 적힌 주최
+KEYS = ('title', 'etc', 'field', 'who', 'grad', 'only', 'lim', 'link', 'rank', 'poster_src', 'prize', 'where', 'by')       # fix.json 에서 그대로 덧씌우는 칸. by 는 원문에 적힌 주최
 KEEP = ('id', 'title', 'host', 'url', 'who', 'few', 'lim', 'no', 'ck', 'memo', 'man', 'prize', 'start', 'end', 'at', 'where', 'born', 'field', 'pop', 'etc', 'img')
 
 
@@ -801,6 +810,12 @@ def unsure(c, f):
         more = {k for p in P[1:] if p.get('told') for k in p.get('can') or ''} - set(c['can']) if c.get('told') and 'can' not in f and not young else ()
         return out + [f"포스터나 양식에는 {'·'.join({'u': '대학생', 'g': '대학원생', 'j': '졸업생', 'a': '모두'}[k] for k in sorted(more))}도 됨"] * bool(more)
     return out + ['글에는 누구나로 적혀 있음'] * (any(p.get('wide') for p in P) and bool(c.get('who')) and not (WIDE | {'대상 제한 없음'}) & set(c['who']) and 'who' not in f)
+
+
+def sorts(c):
+    """분야 버튼이 제목과 다르면 글을 보고 fix.json 의 field 로 정한다. 무엇을 내는 대회인지가 기준이다"""
+    t = [n for n, pat in TOLD if re.search(pat, c['title'], re.I)]
+    return [f"분야: 제목은 {', '.join(t)} / 고른 칸은 {', '.join(c['field'])}"] if t and set(t) != set(c['field']) and not c.get('fset') and not c.get('etc') else []
 
 
 def costly(c, f):
@@ -836,7 +851,7 @@ def checked(c, f):
     whold = '' if {'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '') else who_hold(c)
     no = any((c.get(k) or {}).get('no') for k in ('pt', 'pg')) and c.get('grad', 0) in (0, None)
     ask = unsure(c, f) + costly(c, f)
-    return {**c, **starts(c, f), **prizes(c, f), 'end': end, 'ck': ck, 'hold': hold, 'whold': whold, 'uask': ask, 'cset': '참가비' in f.get('seen', ''), 'memo': memo or '', 'hset': memo is not None, 'wset': not whold and bool({'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '')), **({'grad': -1} if no else {}),
+    return {**c, **starts(c, f), **prizes(c, f), 'end': end, 'ck': ck, 'hold': hold, 'whold': whold, 'uask': ask, 'cset': '참가비' in f.get('seen', ''), 'fset': 'field' in f, 'memo': memo or '', 'hset': memo is not None, 'wset': not whold and bool({'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '')), **({'grad': -1} if no else {}),
             **(dict(stu='', only='', lim='', set=1) if 'who' in f else {}), **{k: v for k, v in f.items() if k in KEYS}}
 
 
@@ -887,7 +902,7 @@ def tidy(items, bad=None):
         c['start'] = shown_start(c)
         c['prize'], c['pask'] = shown_prize(c)
         c['at'], more = shown_at(c)
-        c['uask'] = c['uask'] + more
+        c['uask'] = c['uask'] + more + sorts(c)
         c['url'] = opens(c, bad)
         if not c.get('born'):       # 올라온 날(NEW 표시와 최신순에 쓴다)을 모르면 칸을 비운다. 최신순에서는 맨 뒤로 간다
             c.pop('born', None)
