@@ -13,7 +13,7 @@ from who import narrow, spans, text_of, who_of
 DATA = K.SITE / 'data' / 'activities.json'
 POSTERS = K.POSTERS / 'a'
 CACHE = K.ROOT / 'cache_act.json'                    # 합치기 전 원자료. 공고 본문은 담지 않는다(담당자 전화나 메일이 섞여 있다)
-MAX, WAIT, AGAIN = 300, 1.2, 200                     # 한 번에 열 공고 수, 사이 쉬는 초, 그중 다시 읽어 볼 공고 수
+MAX, WAIT, AGAIN = 400, 2, 140                     # 한 번에 열 공고 수, 사이 쉬는 초, 그중 다시 읽어 볼 공고 수
 LIST = (K.LK + '/list/activity?filterBy_activityTypeID=1&filterBy_status=OPEN&orderBy_direction=DESC&orderBy_field=CREATED_AT'
         '&excludeEducation=true&page=')
 KIND = {'해외탐방-무료': '해외탐방', '해외탐방-유료': '해외탐방', '봉사단-해외': '봉사단', '봉사단-국내': '봉사단'}
@@ -85,7 +85,7 @@ def full(a, d):
     elif place and not re.fullmatch('중구|동구|서구|남구|북구|강서구|고성군', place[0]):          # 시·도는 안 고르고 구만 고른 공고. 여러 시에 있는 구 이름은 쓰지 않는다
         c['where'] = '·'.join(place[:3])
     recruit, first, last, born = map(K.day, d['times'])
-    c['start'], c['born'], c['rule'], c['read'] = recruit or '', born, K.RULE, K.TODAY
+    c['start'], c['born'], c['rule'], c['read'], c['fp'] = recruit or '', born, K.RULE, K.TODAY, K.finger(L + [d['extra']])
     c['told'] = int(not w['why'].startswith('대상 칸'))                  # 대상이 글에도 적혀 있다
     c.update(K.period(L, born or K.TODAY, c['end'], c['title']), spans=spans(L, born or K.TODAY))
     if first and first[:7] >= max(recruit or '', K.TODAY)[:7] and (not last or first <= last and K.days(first, last) < 800):
@@ -102,11 +102,13 @@ def collect(old):
     out, blocked, opened, L = [], 0, 0, listed()
     if len(L) < max(1, len(old) // 4):                     # 갑자기 반의반으로 줄면 사이트 모양이 바뀐 것으로 본다
         raise RuntimeError(f'{len(L)}개뿐')
-    more = K.again([c for i, c in old.items() if i[2:] in L], AGAIN)
-    for a in sorted(L.values(), key=lambda a: a['recruitCloseAt']):
+    back, shut = K.vanished(old, L, 1)
+    L.update(back)
+    more = K.again([c for i, c in old.items() if i[2:] in L], AGAIN) | {'lk' + i for i, a in back.items() if a.get('off')}
+    for a in sorted(L.values(), key=lambda a: (K.calm(old.get('lk' + a['id']), a), a['recruitCloseAt'])):          # 새것과 바뀐 것부터
         prev, now = old.get('lk' + a['id']), basic(a)
         if prev and not prev.get('thin') and prev.get('rule') == K.RULE and prev['id'] not in more and (prev['title'], prev['end']) == (now['title'], now['end']):
-            out.append({**prev, 'pop': now['pop'], 'rt': now['rt']})
+            out.append({**{k: v for k, v in prev.items() if k != 'late'}, 'pop': now['pop'], 'rt': now['rt']})
             continue
         if blocked < 3 and opened < MAX:
             opened += 1
@@ -117,9 +119,9 @@ def collect(old):
                 blocked += 1
                 time.sleep(4)
             time.sleep(WAIT)
-        out.append(prev if prev and now.get('thin') and prev['end'] == now['end'] else now)
+        out.append(K.kept(prev, now) if now.get('thin') else now)
     print('대외활동 연 공고', opened, '그중 다시 읽은 것', len(more), '목록', len(L), '막힘' if blocked >= 3 else '')
-    return out
+    return K.marked(out, L) + shut
 
 
 # ── 정리 ────────────────────────────────────────────────
@@ -267,6 +269,7 @@ def main():
     full, held, bad = tidy(copy.deepcopy(items))
     K.park('대외활동', held)
     live = K.looked('대외활동', tidy(K.known(items, seen, full), bad)[0], full, KEEP, seen, fix)
+    K.park('가려진 대외활동', [{**c, 'hold': K.hidden(c)} for c in live if c.get('off') or c.get('late')], '사이트에는 그대로 두고 공식 화면을 볼 것')
     K.park('혜택', [{**c, 'hold': '더 확인: ' + ', '.join(c['gask'])} for c in full if c['gask'] and c['id'] in seen], '사이트에는 실었지만 혜택이나 지원 조건을 더 확인할 것')
     names = {c['id'] for c in live}
     for f in POSTERS.glob('*.webp'):

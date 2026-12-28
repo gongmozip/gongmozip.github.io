@@ -24,8 +24,8 @@ jobs:
       - id: t
         env: { EVENT: '${{ github.event_name }}', TZ: Asia/Seoul }
         run: |
-          now=$(date '+%F %H:%M'); turn="$(date -d yesterday +%F) 09:30"
-          for t in "$(date +%F) 05:30" "$(date +%F) 09:30"; do if [[ ! "$now" < "$t" ]]; then turn=$t; fi; done
+          now=$(date '+%F %H:%M'); turn="$(date -d yesterday +%F) 09:20"
+          for t in "$(date +%F) 05:20" "$(date +%F) 09:20"; do if [[ ! "$now" < "$t" ]]; then turn=$t; fi; done
           last=$(curl -fsS --retry 3 -m 20 "https://gongmozip.github.io/data/contests.json" | grep -o '"updated":"[^"]*"' | cut -d'"' -f4) || true
           go=false; if [[ "$EVENT" != schedule || "$last" < "$turn" ]]; then go=true; fi
           echo "지금 $now / 이번 차례 $turn / 사이트에 적힌 시각 ${last:-모름} / 할 일 $go"

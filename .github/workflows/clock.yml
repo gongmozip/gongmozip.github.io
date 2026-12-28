@@ -1,4 +1,4 @@
-# 매일 오전 5시 30분과 9시 30분이 지났는데 아직 안 모았으면 daily 를 한 번 돌리는 시계. 그래서 사이트는 6시와 10시쯤 새로 바뀌어 있다.
+# 매일 오전 5시 20분과 9시 20분이 지났는데 아직 안 모았으면 daily 를 한 번 돌리는 시계. 깨어나기까지 길어야 20분, 모으는 데 15분쯤이라 6시와 10시에는 새로 바뀌어 있다.
 # 깃허브 예약(schedule)은 이 저장소에서 거의 안 돈다. 20분마다 걸어 뒀는데 12월 27일 밤부터 28일 아침까지 25번 중 1번만 돌았다.
 # 그래서 시계가 끝날 때마다 다음 시계를 스스로 부른다(12월 28일 사용자 승인). 20분 기다리는 것은 저장소 설정의 환경 clock(wait timer)이 맡고, 그동안은 깃허브 컴퓨터를 쓰지 않는다.
 # 줄이 끊기면 아래 예약이 돌 때 다시 이어진다. 여러 개가 겹쳐도 concurrency 때문에 하나씩만 남는다. 끄려면 gh workflow disable clock.yml
@@ -18,8 +18,8 @@ jobs:
     env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}', TZ: Asia/Seoul }
     steps:
       - run: |
-          now=$(date '+%F %H:%M'); turn="$(date -d yesterday +%F) 09:30"
-          for t in "$(date +%F) 05:30" "$(date +%F) 09:30"; do if [[ ! "$now" < "$t" ]]; then turn=$t; fi; done
+          now=$(date '+%F %H:%M'); turn="$(date -d yesterday +%F) 09:20"
+          for t in "$(date +%F) 05:20" "$(date +%F) 09:20"; do if [[ ! "$now" < "$t" ]]; then turn=$t; fi; done
           last=$(curl -fsS --retry 3 -m 20 "https://gongmozip.github.io/data/contests.json" | grep -o '"updated":"[^"]*"' | cut -d'"' -f4) || true
           since=$(date -u -d "$turn +0900" +%FT%TZ)
           busy=$(gh run list -w daily.yml -L 10 --json status --jq '[.[]|select(.status!="completed")]|length')

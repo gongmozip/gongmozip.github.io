@@ -17,16 +17,42 @@
 "start": "2026-12-24",
 "end": "2026-12-28",
 "pop": 41,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022605",
+"kw": [
+"멘토링",
+"마케터",
+"서포터즈"
+],
+"gs": {},
+"bw": [
+"수료증"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-24",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "6f63804929",
 "told": 1,
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-01-18",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-24",
+"2026-12-28"
+]
+],
+"run": [
+"2027-01",
+"2027-01"
+],
 "links": [
 "https://forms.cloud.microsoft/r/0xmtKBegM7"
 ],
@@ -42,24 +68,7 @@
 "u": "https://forms.cloud.microsoft/r/0xmtKBegM7",
 "open": true,
 "buy": 1
-},
-"gs": {},
-"rt": "NORMAL",
-"fld": null,
-"run": [
-"2027-01",
-"2027-01"
-],
-"spans": [
-[
-"2026-12-24",
-"2026-12-28"
-]
-],
-"hrs": [],
-"bw": [
-"수료증"
-]
+}
 },
 {
 "id": "lk373427",
@@ -79,16 +88,41 @@
 "start": "2026-12-24",
 "end": "2026-12-28",
 "pop": 32,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022595",
+"kw": [
+"해외탐방",
+"마케터"
+],
+"gs": {},
+"bw": [
+"수료증"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-24",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "3bd5925aa0",
 "told": 1,
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-01-18",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-24",
+"2026-12-28"
+]
+],
+"run": [
+"2026-01",
+"2027-01"
+],
 "links": [
 "https://forms.cloud.microsoft/r/90Z4rtTzDK"
 ],
@@ -113,24 +147,7 @@
 "u": "https://forms.cloud.microsoft/r/90Z4rtTzDK",
 "open": true,
 "buy": 1
-},
-"gs": {},
-"rt": "NORMAL",
-"fld": null,
-"run": [
-"2026-01",
-"2027-01"
-],
-"spans": [
-[
-"2026-12-24",
-"2026-12-28"
-]
-],
-"hrs": [],
-"bw": [
-"수료증"
-]
+}
 },
 {
 "id": "lk372704",
@@ -149,17 +166,39 @@
 "start": "2026-12-21",
 "end": "2026-12-28",
 "pop": 13,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019820",
+"gs": {
+"p": 1
+},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "where": "서울",
 "born": "2026-12-21",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "45c2dbdeab",
 "told": 0,
 "till": "2026-12-28",
 "said": 1,
 "last": "2026-12-30",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-11",
+"2026-12-28"
+]
+],
+"fld": [
+"2027-01",
+"2027-12"
+],
+"run": null,
 "links": [
 "https://blog.naver.com/gh2019youth/224512183548"
 ],
@@ -178,26 +217,9 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {
-"p": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-12"
-],
-"run": null,
-"spans": [
-[
-"2026-12-11",
-"2026-12-28"
-]
-],
-"hrs": [],
 "pfee": false,
 "inner": [],
-"phr": [],
-"bw": []
+"phr": []
 },
 {
 "id": "lk372333",
@@ -216,16 +238,45 @@
 "start": "2026-12-18",
 "end": "2026-12-28",
 "pop": 32,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1018284",
+"kw": [
+"봉사단"
+],
+"gs": {},
+"bw": [
+"봉사시간"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "종로구",
 "born": "2026-12-18",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "8f33fe131d",
 "told": 0,
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-02-26",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-15",
+"2026-12-28"
+]
+],
+"fld": [
+"2027-01",
+"2027-02"
+],
+"run": [
+"2027-01",
+"2027-02"
+],
 "links": [
 "https://savingearthu.org/volunteer",
 "https://savingearthu.org/"
@@ -259,29 +310,9 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-02"
-],
-"run": [
-"2027-01",
-"2027-02"
-],
-"spans": [
-[
-"2026-12-15",
-"2026-12-28"
-]
-],
-"hrs": [],
 "pfee": false,
 "inner": [],
-"phr": [],
-"bw": [
-"봉사시간"
-]
+"phr": []
 },
 {
 "id": "lk371781",
@@ -300,16 +331,52 @@
 "start": "2026-12-16",
 "end": "2026-12-28",
 "pop": 17,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1015759",
+"age": "만 19세 이상",
+"kw": [
+"봉사단",
+"기자단",
+"강연",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"봉사시간",
+"수료증"
+],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-17",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "707a2611c5",
 "told": 1,
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-12-28",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-16",
+"2026-12-28"
+]
+],
+"fld": [
+"2027-01",
+"2027-12"
+],
+"run": [
+"2027-01",
+"2027-12"
+],
 "links": [
 "https://naver.me/xXnV6G8l",
 "https://www.shc.or.kr/"
@@ -358,30 +425,7 @@
 "2027-01",
 "2027-12"
 ]
-},
-"gs": {
-"f": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-12"
-],
-"run": [
-"2027-01",
-"2027-12"
-],
-"spans": [
-[
-"2026-12-16",
-"2026-12-28"
-]
-],
-"hrs": [],
-"bw": [
-"봉사시간",
-"수료증"
-]
+}
 },
 {
 "id": "lk371734",
@@ -399,17 +443,43 @@
 "start": "2026-12-16",
 "end": "2026-12-28",
 "pop": 9,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1015353",
 "age": "만 19~39세",
+"gs": {
+"p": 1
+},
+"bw": [],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
+"where": "오산시",
 "born": "2026-12-16",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "7d4c2e4aef",
 "told": 1,
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-12-31",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-11-25",
+"2026-12-28"
+]
+],
+"fld": [
+"2027-01",
+"2027-12"
+],
+"run": [
+"",
+"2027-12"
+],
 "links": [
 "https://www.osan.go.kr/portal/saeol/gosi/view.do?notAncmtMgtNo=53313&mId=0302010000"
 ],
@@ -443,26 +513,9 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {
-"p": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-12"
-],
-"run": [
-"",
-"2027-12"
-],
-"spans": [
-[
-"2026-11-25",
-"2026-12-28"
-]
-],
-"hrs": [],
-"bw": []
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371313",
@@ -480,16 +533,32 @@
 "start": "2026-12-11",
 "end": "2026-12-28",
 "pop": 10,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1013590",
+"gs": {},
+"bw": [],
+"pic": 1,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "은평구",
 "born": "2026-12-15",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "ec6254bd37",
 "told": 0,
 "till": "",
 "said": 0,
 "last": "",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [],
+"fld": [
+"2027-01",
+"2027-12"
+],
+"run": null,
 "links": [
 "https://www.instagram.com/p/DgymbC6lJpA/?img_index=7",
 "https://www.instagram.com/ghyouthcenter/"
@@ -509,19 +578,9 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-12"
-],
-"run": null,
-"spans": [],
-"hrs": [],
 "pfee": false,
 "inner": [],
-"phr": [],
-"bw": []
+"phr": []
 },
 {
 "id": "lk371110",
@@ -541,16 +600,42 @@
 "start": "2026-12-14",
 "end": "2026-12-28",
 "pop": 70,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012863",
+"kw": [
+"해외탐방",
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"p": 1,
+"f": 1
+},
+"bw": [
+"활동 확인서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-14",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "153fdc523b",
 "told": 1,
 "till": "",
 "said": 0,
 "last": "",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [],
+"fld": [
+"2026-12",
+"2027-01"
+],
+"run": null,
 "links": [
 "https://bibimsnack.com"
 ],
@@ -563,22 +648,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"gs": {
-"p": 1,
-"f": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2026-12",
-"2027-01"
-],
-"run": null,
-"spans": [],
-"hrs": [],
-"bw": [
-"활동 확인서"
-]
+"pg": {}
 },
 {
 "id": "lk371105",
@@ -597,16 +667,50 @@
 "start": "2026-12-09",
 "end": "2026-12-28",
 "pop": 88,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012834",
+"kw": [
+"강연",
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"교육",
+"수료증"
+],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-14",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "48ec829dd8",
 "told": 1,
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-02-01",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-09",
+"2026-12-28"
+]
+],
+"fld": [
+"2027-01",
+"2027-02"
+],
+"run": [
+"2027-01",
+"2027-02"
+],
 "links": [
 "https://hackerslive.co.kr/contents/landing/toeic_live_friends"
 ],
@@ -644,32 +748,9 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {
-"f": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-02"
-],
-"run": [
-"2027-01",
-"2027-02"
-],
-"spans": [
-[
-"2026-12-09",
-"2026-12-28"
-]
-],
-"hrs": [],
 "pfee": false,
 "inner": [],
-"phr": [],
-"bw": [
-"교육",
-"수료증"
-]
+"phr": []
 },
 {
 "id": "lk370976",
@@ -687,17 +768,47 @@
 "start": "2026-12-14",
 "end": "2026-12-28",
 "pop": 13,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012279",
 "who": "대학생·직장인/일반인",
+"kw": [
+"해외탐방",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"p": 1
+},
+"bw": [],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-14",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "5f1a3625e3",
 "told": 1,
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-05-28",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-14",
+"2026-12-28"
+]
+],
+"fld": [
+"2027-01",
+"2027-05"
+],
+"run": [
+"2027-01",
+"2027-05"
+],
 "links": [
 "https://forms.gle/4Q3Vt4SbUufcNfy7A",
 "https://jaminkyung.kr/"
@@ -719,27 +830,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"gs": {
-"p": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-05"
-],
-"run": [
-"2027-01",
-"2027-05"
-],
-"spans": [
-[
-"2026-12-14",
-"2026-12-28"
-]
-],
-"hrs": [],
-"bw": []
+"pg": {}
 },
 {
 "id": "lk370813",
@@ -758,17 +849,54 @@
 "start": "2026-12-11",
 "end": "2026-12-28",
 "pop": 21,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1011198",
+"kw": [
+"기자단",
+"강연",
+"마케터"
+],
+"gs": {},
+"bw": [
+"교통비",
+"위촉장",
+"활동 증명서"
+],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
 "where": "전라",
 "born": "2026-12-11",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "d410656db9",
 "told": 1,
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-01-19",
 "held": 0,
 "roll": "",
+"hrs": [
+[
+"2026-12-28",
+"17:00"
+]
+],
+"spans": [
+[
+"2026-12-07",
+"2026-12-28"
+]
+],
+"fld": [
+"2027-01",
+"2027-12"
+],
+"run": [
+"2027-01",
+"2027-12"
+],
 "links": [
 "https://jeonju.museum.go.kr/board.es?mid=a10105010000&bid=0001&act=view&list_no=9012"
 ],
@@ -806,28 +934,6 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-12"
-],
-"run": [
-"2027-01",
-"2027-12"
-],
-"spans": [
-[
-"2026-12-07",
-"2026-12-28"
-]
-],
-"hrs": [
-[
-"2026-12-28",
-"17:00"
-]
-],
 "pfee": false,
 "inner": [],
 "phr": [
@@ -835,11 +941,6 @@
 "2026-12-28",
 "17:00"
 ]
-],
-"bw": [
-"교통비",
-"위촉장",
-"활동 증명서"
 ]
 },
 {
@@ -859,17 +960,49 @@
 "start": "2026-12-01",
 "end": "2026-12-28",
 "pop": 13,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1001096",
+"age": "만 18세 이상",
+"kw": [
+"봉사단",
+"강연"
+],
+"gs": {
+"p": 1
+},
+"bw": [
+"봉사시간"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "where": "부산",
 "born": "2026-12-01",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "6851e47cbc",
 "told": 1,
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-12-28",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-11-23",
+"2026-12-28"
+]
+],
+"fld": [
+"2027-01",
+"2027-12"
+],
+"run": [
+"2027-01",
+"2027-12"
+],
 "links": [
 "https://www.busan.go.kr/sea/intro31/1764064?curPage=&srchBeginDt=2025-11-29&srchEndDt=2026-11-29&searchKey=&searchText="
 ],
@@ -889,29 +1022,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"gs": {
-"p": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-12"
-],
-"run": [
-"2027-01",
-"2027-12"
-],
-"spans": [
-[
-"2026-11-23",
-"2026-12-28"
-]
-],
-"hrs": [],
-"bw": [
-"봉사시간"
-]
+"pg": {}
 },
 {
 "id": "lk367265",
@@ -931,16 +1042,55 @@
 "start": "2026-12-03",
 "end": "2026-12-28",
 "pop": 1582,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/998276",
+"kw": [
+"봉사단",
+"멘토링",
+"강연"
+],
+"gs": {
+"p": 1,
+"f": 1
+},
+"bw": [
+"멘토링",
+"수료증"
+],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
 "born": "2026-11-26",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "e5bbfe5fd8",
 "told": 1,
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-02-16",
 "held": 0,
 "roll": "",
+"hrs": [
+[
+"2026-12-28",
+"14:00"
+]
+],
+"spans": [
+[
+"2026-12-03",
+"2026-12-28"
+]
+],
+"fld": [
+"2027-02",
+"2027-11"
+],
+"run": [
+"2027-02",
+"2027-12"
+],
 "links": [
 "https://www.withedumentor.or.kr/",
 "https://www.kidsfuture.or.kr"
@@ -974,38 +1124,9 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {
-"p": 1,
-"f": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-02",
-"2027-11"
-],
-"run": [
-"2027-02",
-"2027-12"
-],
-"spans": [
-[
-"2026-12-03",
-"2026-12-28"
-]
-],
-"hrs": [
-[
-"2026-12-28",
-"14:00"
-]
-],
 "pfee": false,
 "inner": [],
-"phr": [],
-"bw": [
-"멘토링",
-"수료증"
-]
+"phr": []
 },
 {
 "id": "lk366436",
@@ -1022,17 +1143,38 @@
 ],
 "start": "2026-11-23",
 "end": "2026-12-28",
-"pop": 4,
+"pop": 5,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/995475",
+"kw": [
+"멘토링",
+"강연",
+"체험단",
+"서포터즈"
+],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-11-23",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "0c2fe0575b",
 "told": 1,
 "till": "2026-12-28",
 "said": 1,
 "last": "2027-04-11",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [],
+"fld": [
+"2026-12",
+"2026-12"
+],
+"run": null,
 "links": [
 "https://docs.google.com/forms/d/e/1FAIpQLSe3ynthNqXLxRWVB5C8TY-Dt6mgcq-ADn-Nwn7Bf2SfAo1KZg/viewform",
 "https://environmentalplatform.com/schedule/environment-talktalk-december-2026/"
@@ -1057,22 +1199,12 @@
 "last": "2027-01-12",
 "told": 1
 },
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2026-12",
-"2026-12"
-],
-"run": null,
-"spans": [],
-"hrs": [],
 "pfee": false,
 "inner": [
 "https://docs.google.com/forms/d/e/1FAIpQLSe3ynthNqXLxRWVB5C8TY-Dt6mgcq-ADn-Nwn7Bf2SfAo1KZg/viewform"
 ],
 "phr": [],
-"pi": {},
-"bw": []
+"pi": {}
 },
 {
 "id": "lk353427",
@@ -1092,16 +1224,38 @@
 "start": "2026-09-29",
 "end": "2026-12-28",
 "pop": 4,
+"rt": "ASAP",
 "poster_src": "https://api.linkareer.com/attachments/949777",
+"kw": [
+"봉사단",
+"서포터즈"
+],
+"gs": {},
+"bw": [
+"봉사시간",
+"수료증"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "경산시",
 "born": "2026-09-29",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "d0a906cb3c",
 "told": 1,
 "till": "",
 "said": 0,
 "last": "2026-10-28",
 "held": 0,
 "roll": "s",
+"hrs": [],
+"spans": [],
+"run": [
+"2026-10",
+"2026-12"
+],
 "links": [
 "https://forms.gle/HwTjpuXvivLkT5yD6",
 "https://gsswc.or.kr/"
@@ -1131,20 +1285,7 @@
 "2026-10",
 "2026-12"
 ]
-},
-"gs": {},
-"rt": "ASAP",
-"fld": null,
-"run": [
-"2026-10",
-"2026-12"
-],
-"spans": [],
-"hrs": [],
-"bw": [
-"봉사시간",
-"수료증"
-]
+}
 },
 {
 "id": "lk372433",
@@ -1162,16 +1303,48 @@
 "start": "2026-12-18",
 "end": "2026-12-29",
 "pop": 88,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1018862",
+"kw": [
+"강연",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"수료증"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-21",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "8536a0c20e",
 "told": 0,
 "till": "2026-12-29",
 "said": 1,
 "last": "2027-02-26",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-18",
+"2026-12-29"
+]
+],
+"fld": [
+"2027-01",
+"2027-02"
+],
+"run": [
+"2027-01",
+"2027-02"
+],
 "links": [
 "https://www.instagram.com/hackersjob_official/"
 ],
@@ -1201,29 +1374,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"gs": {
-"f": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-02"
-],
-"run": [
-"2027-01",
-"2027-02"
-],
-"spans": [
-[
-"2026-12-18",
-"2026-12-29"
-]
-],
-"hrs": [],
-"bw": [
-"수료증"
-]
+"pg": {}
 },
 {
 "id": "lk372194",
@@ -1242,16 +1393,49 @@
 "start": "2026-12-18",
 "end": "2026-12-29",
 "pop": 249,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1018102",
+"kw": [
+"강연",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"수료증",
+"입사 우대"
+],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 1,
 "born": "2026-12-18",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "18e70a9381",
 "told": 1,
 "till": "2026-12-29",
 "said": 1,
 "last": "2027-02-26",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-18",
+"2026-12-29"
+]
+],
+"fld": [
+"2027-01",
+"2027-02"
+],
+"run": [
+"2027-01",
+"2027-02"
+],
 "links": [
 "https://www.instagram.com/hackersenglish_official/"
 ],
@@ -1290,32 +1474,9 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {
-"f": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-02"
-],
-"run": [
-"2027-01",
-"2027-02"
-],
-"spans": [
-[
-"2026-12-18",
-"2026-12-29"
-]
-],
-"hrs": [],
 "pfee": false,
 "inner": [],
-"phr": [],
-"bw": [
-"수료증",
-"입사 우대"
-]
+"phr": []
 },
 {
 "id": "lk371073",
@@ -1334,46 +1495,31 @@
 "start": "2026-12-14",
 "end": "2026-12-29",
 "pop": 31,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012707",
+"kw": [
+"멘토링",
+"강연"
+],
+"gs": {
+"p": 1
+},
+"bw": [],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-14",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "09a9d3b775",
 "told": 1,
 "till": "2026-12-27",
 "said": 0,
 "last": "2027-02-10",
 "held": 0,
 "roll": "",
-"links": [
-"https://forms.gle/em2H526GCgYpUhSQ7"
-],
-"more": [],
-"pt": {
-"u": "https://api.linkareer.com/attachments/1012707",
-"r": 2,
-"till": "2026-12-27",
-"last": "2027-02-10",
-"can": "u",
-"gs": {
-"p": 1
-},
-"run": null,
-"spans": []
-},
-"tried": "2026-12-28",
-"pg": {
-"u": "https://forms.gle/em2H526GCgYpUhSQ7",
-"open": false
-},
-"gs": {
-"p": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-02"
-],
-"run": null,
+"hrs": [],
 "spans": [
 [
 "2026-11-30",
@@ -1400,8 +1546,32 @@
 ""
 ]
 ],
-"hrs": [],
-"bw": []
+"fld": [
+"2027-01",
+"2027-02"
+],
+"run": null,
+"links": [
+"https://forms.gle/em2H526GCgYpUhSQ7"
+],
+"more": [],
+"pt": {
+"u": "https://api.linkareer.com/attachments/1012707",
+"r": 2,
+"till": "2026-12-27",
+"last": "2027-02-10",
+"can": "u",
+"gs": {
+"p": 1
+},
+"run": null,
+"spans": []
+},
+"tried": "2026-12-28",
+"pg": {
+"u": "https://forms.gle/em2H526GCgYpUhSQ7",
+"open": false
+}
 },
 {
 "id": "lk370046",
@@ -1420,16 +1590,48 @@
 "start": "2026-12-09",
 "end": "2026-12-29",
 "pop": 23,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1008177",
+"kw": [
+"봉사단",
+"멘토링"
+],
+"gs": {
+"p": 1
+},
+"bw": [
+"봉사시간",
+"수료증"
+],
+"pic": 1,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-09",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "7b4c0d4649",
 "told": 1,
 "till": "2026-12-29",
 "said": 1,
 "last": "2027-01-28",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-08",
+"2026-12-29"
+]
+],
+"fld": [
+"2027-01",
+"2027-12"
+],
+"run": [
+"2027-01",
+"2027-12"
+],
 "links": [
 "https://www.phyf.or.kr/notice/detail/BNN_6b17c24bd469d"
 ],
@@ -1466,32 +1668,9 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {
-"p": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-12"
-],
-"run": [
-"2027-01",
-"2027-12"
-],
-"spans": [
-[
-"2026-12-08",
-"2026-12-29"
-]
-],
-"hrs": [],
 "pfee": false,
 "inner": [],
-"phr": [],
-"bw": [
-"봉사시간",
-"수료증"
-]
+"phr": []
 },
 {
 "id": "lk369196",
@@ -1510,16 +1689,50 @@
 "start": "2026-12-03",
 "end": "2026-12-29",
 "pop": 94,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1005089",
+"age": "만 19세 이상",
+"kw": [
+"해외탐방",
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"p": 1
+},
+"bw": [
+"수료증"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-04",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "9a9a4b48e0",
 "told": 1,
 "till": "2026-12-29",
 "said": 1,
 "last": "2027-01-28",
 "held": 0,
 "roll": "",
+"hrs": [
+[
+"2026-12-29",
+"23:59"
+]
+],
+"spans": [],
+"fld": [
+"2027-01",
+"2027-06"
+],
+"run": [
+"2027-01",
+"2027-06"
+],
 "links": [
 "https://forms.gle/Jj7vvnSatyYrUmB2A",
 "https://www.themoin.com/"
@@ -1586,25 +1799,6 @@
 },
 "page": "2026-12-29",
 "moved": "",
-"gs": {
-"p": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-06"
-],
-"run": [
-"2027-01",
-"2027-06"
-],
-"spans": [],
-"hrs": [
-[
-"2026-12-29",
-"23:59"
-]
-],
 "pfee": false,
 "inner": [
 "https://forms.gle/DfUKAvXkQRVfVaxe8"
@@ -1617,10 +1811,7 @@
 ],
 "pi": {
 "u": "https://forms.gle/DfUKAvXkQRVfVaxe8"
-},
-"bw": [
-"수료증"
-]
+}
 },
 {
 "id": "lk352287",
@@ -1640,16 +1831,36 @@
 "start": "2026-09-30",
 "end": "2026-12-29",
 "pop": 8,
+"rt": "ALWAYS",
 "poster_src": "https://api.linkareer.com/attachments/945373",
+"kw": [
+"마케터"
+],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "창원시",
 "born": "2026-09-21",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "39d97ca777",
 "told": 0,
 "till": "",
 "said": 0,
 "last": "2026-10-02",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-09-30",
+"2026-10-02"
+]
+],
+"run": null,
 "links": [],
 "more": [
 "https://bit.ly/k-playground인스타카드뉴스"
@@ -1668,19 +1879,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"gs": {},
-"rt": "ALWAYS",
-"fld": null,
-"run": null,
-"spans": [
-[
-"2026-09-30",
-"2026-10-02"
-]
-],
-"hrs": [],
-"bw": []
+"pg": {}
 },
 {
 "id": "lk373706",
@@ -1699,16 +1898,36 @@
 "start": "2026-12-01",
 "end": "2026-12-30",
 "pop": 5,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1023500",
+"kw": [
+"봉사단",
+"강연"
+],
+"gs": {},
+"bw": [
+"봉사시간"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-26",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "84834367e7",
 "told": 1,
 "till": "2026-12-30",
 "said": 1,
 "last": "2027-01-12",
 "held": 1,
 "roll": "",
+"hrs": [],
+"spans": [],
+"run": [
+"2027-01",
+""
+],
 "links": [
 "https://buly.kr/3CNU4x1"
 ],
@@ -1729,19 +1948,10 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": null,
-"run": [
-"2027-01",
-""
-],
-"spans": [],
-"hrs": [],
-"bw": [
-"봉사시간"
-]
+"pg": {
+"u": "https://buly.kr/3CNU4x1",
+"open": true
+}
 },
 {
 "id": "lk373634",
@@ -1761,16 +1971,46 @@
 "start": "2026-12-21",
 "end": "2026-12-30",
 "pop": 36,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1023194",
+"kw": [
+"강연",
+"체험단",
+"마케터"
+],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 1,
 "born": "2026-12-24",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "37651ce4ef",
 "told": 1,
 "till": "2026-12-30",
 "said": 1,
 "last": "2027-01-11",
 "held": 0,
 "roll": "",
+"hrs": [
+[
+"2026-12-30",
+"23:59"
+]
+],
+"spans": [
+[
+"2026-12-21",
+"2026-12-30"
+]
+],
+"fld": [
+"2027-01",
+"2027-02"
+],
+"run": null,
 "links": [
 "https://www.bdai.co.kr/regular/project-intro/",
 "https://bdai.co.kr/dashboard/"
@@ -1792,25 +2032,6 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-02"
-],
-"run": null,
-"spans": [
-[
-"2026-12-21",
-"2026-12-30"
-]
-],
-"hrs": [
-[
-"2026-12-30",
-"23:59"
-]
-],
 "pfee": false,
 "inner": [],
 "phr": [
@@ -1818,8 +2039,7 @@
 "2026-12-30",
 "23:59"
 ]
-],
-"bw": []
+]
 },
 {
 "id": "lk373483",
@@ -1837,17 +2057,38 @@
 ],
 "start": "2026-12-25",
 "end": "2026-12-30",
-"pop": 14,
+"pop": 15,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022697",
+"kw": [
+"봉사단"
+],
+"gs": {},
+"bw": [
+"봉사시간",
+"수료증"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-24",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "ea4b41ccc8",
 "told": 0,
 "till": "",
 "said": 0,
 "last": "",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [],
+"fld": [
+"2027-01",
+"2027-01"
+],
+"run": null,
 "links": [
 "https://forms.cloud.microsoft/r/CZgVbWbmF8"
 ],
@@ -1866,20 +2107,7 @@
 "수료증"
 ],
 "buy": 1
-},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-01"
-],
-"run": null,
-"spans": [],
-"hrs": [],
-"bw": [
-"봉사시간",
-"수료증"
-]
+}
 },
 {
 "id": "lk373481",
@@ -1898,16 +2126,37 @@
 "start": "2026-12-25",
 "end": "2026-12-30",
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022685",
+"kw": [
+"마케터",
+"서포터즈"
+],
+"gs": {},
+"bw": [
+"수료증"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-24",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "404384a9f9",
 "told": 0,
 "till": "",
 "said": 0,
 "last": "",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [],
+"fld": [
+"2027-01",
+"2027-01"
+],
+"run": null,
 "links": [
 "https://forms.cloud.microsoft/r/w2LcVTRPxi"
 ],
@@ -1926,19 +2175,7 @@
 "수료증"
 ],
 "buy": 1
-},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-01"
-],
-"run": null,
-"spans": [],
-"hrs": [],
-"bw": [
-"수료증"
-]
+}
 },
 {
 "id": "lk373478",
@@ -1958,16 +2195,37 @@
 "start": "2026-12-25",
 "end": "2026-12-30",
 "pop": 14,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022678",
+"kw": [
+"봉사단"
+],
+"gs": {},
+"bw": [
+"봉사시간",
+"수료증"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-24",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "485a9d73b0",
 "told": 0,
 "till": "",
 "said": 0,
 "last": "",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [],
+"fld": [
+"2027-01",
+"2027-01"
+],
+"run": null,
 "links": [
 "https://forms.cloud.microsoft/r/kRRYpC18aY"
 ],
@@ -1986,20 +2244,7 @@
 "수료증"
 ],
 "buy": 1
-},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-01"
-],
-"run": null,
-"spans": [],
-"hrs": [],
-"bw": [
-"봉사시간",
-"수료증"
-]
+}
 },
 {
 "id": "lk373476",
@@ -2019,16 +2264,38 @@
 "start": "2026-12-25",
 "end": "2026-12-30",
 "pop": 9,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022669",
+"kw": [
+"봉사단",
+"체험단"
+],
+"gs": {},
+"bw": [
+"봉사시간",
+"수료증"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-24",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "cee2e396b4",
 "told": 0,
 "till": "",
 "said": 0,
 "last": "",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [],
+"fld": [
+"2027-01",
+"2027-01"
+],
+"run": null,
 "links": [
 "https://forms.cloud.microsoft/r/Mm4NpbjkcT"
 ],
@@ -2047,20 +2314,7 @@
 "수료증"
 ],
 "buy": 1
-},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-01"
-],
-"run": null,
-"spans": [],
-"hrs": [],
-"bw": [
-"봉사시간",
-"수료증"
-]
+}
 },
 {
 "id": "lk372823",
@@ -2080,16 +2334,48 @@
 "start": "2026-12-22",
 "end": "2026-12-30",
 "pop": 63,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020190",
+"kw": [
+"강연",
+"마케터"
+],
+"gs": {},
+"bw": [],
+"pic": 1,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-22",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "5fa44f33d8",
 "told": 1,
 "till": "2026-12-30",
 "said": 1,
 "last": "2027-01-07",
 "held": 0,
 "roll": "",
+"hrs": [
+[
+"2026-12-30",
+"22:00"
+]
+],
+"spans": [
+[
+"2026-12-22",
+"2026-12-30"
+]
+],
+"fld": [
+"2027-01",
+"2027-01"
+],
+"run": [
+"2027-01",
+"2027-01"
+],
 "links": [
 "https://sfp-seoul-academy-2027.authenticflamingo16.chatgpt.site/r/f831cf5da09a662fc49cbf2741931099"
 ],
@@ -2111,32 +2397,9 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-01"
-],
-"run": [
-"2027-01",
-"2027-01"
-],
-"spans": [
-[
-"2026-12-22",
-"2026-12-30"
-]
-],
-"hrs": [
-[
-"2026-12-30",
-"22:00"
-]
-],
 "pfee": false,
 "inner": [],
-"phr": [],
-"bw": []
+"phr": []
 },
 {
 "id": "lk372769",
@@ -2155,16 +2418,58 @@
 "start": "2026-12-22",
 "end": "2026-12-30",
 "pop": 8,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020010",
+"age": "20세 이상",
+"kw": [
+"멘토링",
+"강연"
+],
+"gs": {
+"p": 1
+},
+"bw": [
+"활동 증명서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "무주군",
 "born": "2026-12-22",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "a6f58e7028",
 "told": 1,
 "till": "2026-12-30",
 "said": 1,
 "last": "2027-02-01",
 "held": 0,
 "roll": "",
+"hrs": [
+[
+"2026-12-30",
+"17:00"
+],
+[
+"2027-01-04",
+"17:00"
+]
+],
+"spans": [
+[
+"2027-01-08",
+"2027-02-01"
+]
+],
+"fld": [
+"2027-01",
+""
+],
+"run": [
+"2027-01",
+"2027-02"
+],
 "links": [
 "https://www.nyit.or.kr/user/index.asp"
 ],
@@ -2200,38 +2505,7 @@
 "rank": 1,
 "lr": 2,
 "tried": "2026-12-28",
-"pg": {},
-"gs": {
-"p": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-""
-],
-"run": [
-"2027-01",
-"2027-02"
-],
-"spans": [
-[
-"2027-01-08",
-"2027-02-01"
-]
-],
-"hrs": [
-[
-"2026-12-30",
-"17:00"
-],
-[
-"2027-01-04",
-"17:00"
-]
-],
-"bw": [
-"활동 증명서"
-]
+"pg": {}
 },
 {
 "id": "lk372612",
@@ -2249,16 +2523,40 @@
 "start": "2026-12-16",
 "end": "2026-12-30",
 "pop": 3,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019463",
+"kw": [
+"기자단",
+"마케터"
+],
+"gs": {},
+"bw": [],
+"pic": 1,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-21",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "cddd348c9e",
 "told": 0,
 "till": "2026-12-30",
 "said": 1,
 "last": "2027-01-11",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-16",
+"2026-12-30"
+]
+],
+"fld": [
+"2027-01",
+"2027-12"
+],
+"run": null,
 "links": [
 "https://www.goryeong.go.kr/kor/"
 ],
@@ -2278,22 +2576,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-12"
-],
-"run": null,
-"spans": [
-[
-"2026-12-16",
-"2026-12-30"
-]
-],
-"hrs": [],
-"bw": []
+"pg": {}
 },
 {
 "id": "lk372532",
@@ -2312,16 +2595,41 @@
 "start": "2026-12-18",
 "end": "2026-12-30",
 "pop": 41,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019178",
+"kw": [
+"체험단"
+],
+"gs": {
+"f": 1
+},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-21",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "00ce2b151f",
 "told": 1,
 "till": "2026-12-30",
 "said": 1,
 "last": "2026-12-31",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-18",
+"2026-12-30"
+]
+],
+"fld": [
+"2027-01",
+"2027-01"
+],
+"run": null,
 "links": [
 "https://naver.me/5NeIICEr"
 ],
@@ -2334,24 +2642,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"gs": {
-"f": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-01"
-],
-"run": null,
-"spans": [
-[
-"2026-12-18",
-"2026-12-30"
-]
-],
-"hrs": [],
-"bw": []
+"pg": {}
 },
 {
 "id": "lk372330",
@@ -2370,16 +2661,35 @@
 "start": "2026-12-18",
 "end": "2026-12-30",
 "pop": 21,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1018278",
+"kw": [
+"마케터",
+"서포터즈"
+],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-18",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "e407be998a",
 "told": 1,
 "till": "",
 "said": 0,
 "last": "",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [],
+"fld": [
+"2027-01",
+"2027-02"
+],
+"run": null,
 "links": [
 "https://docs.google.com/forms/d/e/1FAIpQLSeNz13LQNQlqhAiXLjSb7BdcGl1IHiXSmUzh4zolGadEac63A/viewform?usp=header",
 "https://www.saligner.com/"
@@ -2423,17 +2733,7 @@
 "2027-01",
 "2027-02"
 ]
-},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-02"
-],
-"run": null,
-"spans": [],
-"hrs": [],
-"bw": []
+}
 },
 {
 "id": "lk371720",
@@ -2451,18 +2751,41 @@
 "start": "2026-12-16",
 "end": "2026-12-30",
 "pop": 0,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1015291",
 "who": "청소년",
+"gs": {},
+"bw": [
+"봉사시간",
+"위촉장"
+],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
 "where": "경기",
 "born": "2026-12-16",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "d11618238d",
 "told": 1,
 "till": "2026-12-30",
 "said": 1,
 "last": "2026-12-30",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-02",
+"2026-12-30"
+]
+],
+"fld": [
+"2027-01",
+"2027-12"
+],
+"run": null,
 "links": [],
 "more": [],
 "pt": {
@@ -2483,25 +2806,7 @@
 "위촉장"
 ]
 },
-"pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-12"
-],
-"run": null,
-"spans": [
-[
-"2026-12-02",
-"2026-12-30"
-]
-],
-"hrs": [],
-"bw": [
-"봉사시간",
-"위촉장"
-]
+"pg": {}
 },
 {
 "id": "lk371606",
@@ -2509,7 +2814,7 @@
 "url": "https://linkareer.com/activity/371606",
 "title": "2027년 제11대 도봉구 어린이,청소년의회 의원 보좌관(멘토) 모집",
 "host": "도봉청소년누리터위드",
-"can": "u",
+"can": "uga",
 "kind": [
 "서포터즈",
 "봉사단"
@@ -2521,17 +2826,40 @@
 "start": "2026-12-16",
 "end": "2026-12-30",
 "pop": 15,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1014713",
 "age": "만 20~24세",
+"gs": {},
+"bw": [
+"위촉장"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "도봉구",
 "born": "2026-12-16",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "9890247f3b",
 "told": 1,
 "till": "2026-12-30",
 "said": 1,
 "last": "2026-12-30",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-16",
+"2026-12-30"
+]
+],
+"fld": [
+"2026-12",
+""
+],
+"run": null,
 "links": [
 "http://withdobong.org/notice/1018606",
 "https://www.withdobong.org"
@@ -2564,7 +2892,7 @@
 "link": "http://withdobong.org/notice/1018606",
 "rank": 0,
 "lr": 2,
-"page": "",
+"page": "2026-12-30",
 "moved": "",
 "tried": "2026-12-28",
 "pg": {
@@ -2576,26 +2904,12 @@
 "nar": 1,
 "told": 1
 },
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2026-12",
-""
-],
-"run": null,
-"spans": [
-[
-"2026-12-16",
-"2026-12-30"
-]
-],
-"hrs": [],
 "pfee": false,
-"inner": [],
+"inner": [
+"https://naver.me/5wrYxjtm"
+],
 "phr": [],
-"bw": [
-"위촉장"
-]
+"pi": {}
 },
 {
 "id": "lk369694",
@@ -2614,17 +2928,38 @@
 "start": "2026-12-07",
 "end": "2026-12-30",
 "pop": 4,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1006905",
 "who": "청소년",
+"kw": [
+"강연"
+],
+"gs": {},
+"bw": [
+"수료증"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "평창군",
 "born": "2026-12-07",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "457f61879a",
 "told": 0,
 "till": "",
 "said": 0,
 "last": "2027-02-12",
 "held": 0,
 "roll": "f",
+"hrs": [],
+"spans": [],
+"fld": [
+"2027-01",
+"2027-01"
+],
+"run": null,
 "links": [
 "https://daehwa-camp.vercel.app/"
 ],
@@ -2649,21 +2984,9 @@
 "moved": "2026-12-31",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-01"
-],
-"run": null,
-"spans": [],
-"hrs": [],
 "pfee": false,
 "inner": [],
-"phr": [],
-"bw": [
-"수료증"
-]
+"phr": []
 },
 {
 "id": "lk368929",
@@ -2682,17 +3005,41 @@
 "start": "2026-12-03",
 "end": "2026-12-30",
 "pop": 19,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1004209",
 "age": "만 20~24세",
+"kw": [
+"강연",
+"서포터즈"
+],
+"gs": {
+"p": 1
+},
+"bw": [
+"봉사시간",
+"수료증",
+"인증서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-03",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "68b10756a4",
 "told": 1,
 "till": "2026-12-30",
 "said": 1,
 "last": "2027-02-28",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [],
+"run": [
+"2027-02",
+"2027-12"
+],
 "links": [
 "https://forms.gle/1uA2vbPkcfjfZkuaA",
 "https://www.gcyf.or.kr/td/"
@@ -2738,25 +3085,9 @@
 "2027-12"
 ]
 },
-"gs": {
-"p": 1
-},
-"rt": "NORMAL",
-"fld": null,
-"run": [
-"2027-02",
-"2027-12"
-],
-"spans": [],
-"hrs": [],
 "pfee": false,
 "inner": [],
-"phr": [],
-"bw": [
-"봉사시간",
-"수료증",
-"인증서"
-]
+"phr": []
 },
 {
 "id": "lk368863",
@@ -2775,17 +3106,47 @@
 "start": "2026-12-03",
 "end": "2026-12-30",
 "pop": 37,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1003991",
 "age": "만 20~24세",
+"kw": [
+"멘토링",
+"강연",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"p": 1
+},
+"bw": [
+"수료증",
+"활동 증명서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "고양시",
 "born": "2026-12-03",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "26b8a0ad6c",
 "told": 1,
 "till": "2026-12-30",
 "said": 1,
 "last": "2027-12-28",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [],
+"fld": [
+"2027-01",
+"2027-12"
+],
+"run": [
+"2027-01",
+"2027-12"
+],
 "links": [
 "https://forms.gle/UdefAyquS44FBC1Q7",
 "https://www.gcyf.or.kr/td/bbs/board.php?bo_table=notice&wr_id=4353"
@@ -2838,30 +3199,12 @@
 "2027-12"
 ]
 },
-"gs": {
-"p": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-12"
-],
-"run": [
-"2027-01",
-"2027-12"
-],
-"spans": [],
-"hrs": [],
 "pfee": false,
 "inner": [
 "https://forms.gle/UdefAyquS44FBC1Q7"
 ],
 "phr": [],
-"pi": {},
-"bw": [
-"수료증",
-"활동 증명서"
-]
+"pi": {}
 },
 {
 "id": "lk368318",
@@ -2880,16 +3223,40 @@
 "start": "2026-12-04",
 "end": "2026-12-30",
 "pop": 431,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022787",
+"gs": {},
+"bw": [
+"수료증",
+"인턴 기회",
+"추천서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 2,
+"buy": 0,
 "born": "2026-12-02",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "c86a51e42a",
 "told": 0,
 "till": "2026-12-30",
 "said": 1,
 "last": "2026-12-31",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-04",
+"2026-12-30"
+]
+],
+"fld": [
+"2027-01",
+"2027-02"
+],
+"run": null,
 "links": [
 "https://www.facademy.co.kr/",
 "http://www.facademy.co.kr/"
@@ -2927,20 +3294,6 @@
 "pg": {},
 "page": "2026-12-30",
 "moved": "",
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-02"
-],
-"run": null,
-"spans": [
-[
-"2026-12-04",
-"2026-12-30"
-]
-],
-"hrs": [],
 "pfee": true,
 "inner": [],
 "phr": [
@@ -2948,11 +3301,6 @@
 "2026-12-30",
 "22:00"
 ]
-],
-"bw": [
-"수료증",
-"인턴 기회",
-"추천서"
 ]
 },
 {
@@ -2971,16 +3319,44 @@
 "start": "2026-12-01",
 "end": "2026-12-30",
 "pop": 41,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1000758",
+"kw": [
+"봉사단",
+"멘토링",
+"강연"
+],
+"gs": {},
+"bw": [
+"수료증",
+"활동 증명서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 2,
+"buy": 1,
 "born": "2026-11-30",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "51d5a45681",
 "told": 1,
 "till": "2026-12-31",
 "said": 0,
 "last": "2026-12-31",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-01",
+"2026-12-31"
+]
+],
+"fld": [
+"2026-12",
+"2027-12"
+],
+"run": null,
 "links": [
 "https://naver.me/xvCkEfXV",
 "https://www.mindnmanual.com/"
@@ -3013,30 +3389,12 @@
 },
 "page": "",
 "moved": "",
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2026-12",
-"2027-12"
-],
-"run": null,
-"spans": [
-[
-"2026-12-01",
-"2026-12-31"
-]
-],
-"hrs": [],
 "pfee": false,
 "inner": [
 "https://naver.me/Fn2mzguz"
 ],
 "phr": [],
-"pi": {},
-"bw": [
-"수료증",
-"활동 증명서"
-]
+"pi": {}
 },
 {
 "id": "lk365380",
@@ -3054,16 +3412,35 @@
 "start": "2026-11-18",
 "end": "2026-12-30",
 "pop": 13,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/991545",
+"kw": [
+"봉사단"
+],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "송파구",
 "born": "2026-11-18",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "5cda0e62bb",
 "told": 1,
 "till": "",
 "said": 0,
 "last": "",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [],
+"fld": [
+"2026-12",
+"2026-12"
+],
+"run": null,
 "links": [
 "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3552834"
 ],
@@ -3082,16 +3459,9 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2026-12",
-"2026-12"
-],
-"run": null,
-"spans": [],
-"hrs": [],
-"bw": []
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk359121",
@@ -3109,16 +3479,40 @@
 "start": "2026-10-01",
 "end": "2026-12-30",
 "pop": 9,
+"rt": "ALWAYS",
 "poster_src": "https://api.linkareer.com/attachments/969591",
+"kw": [
+"강연"
+],
+"gs": {
+"f": 1
+},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-10-23",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "eb5fcc86fe",
 "told": 0,
 "till": "2026-10-25",
 "said": 0,
 "last": "2026-10-28",
 "held": 1,
 "roll": "",
+"hrs": [
+[
+"2026-10-25",
+"24:00"
+]
+],
+"spans": [],
+"run": [
+"2026-10",
+"2026-10"
+],
 "links": [
 "https://forms.gle/caZ1jRSH9HyBu9Pp9",
 "https://www.seoulfuture.co.kr/"
@@ -3136,24 +3530,7 @@
 "pg": {
 "u": "https://forms.gle/caZ1jRSH9HyBu9Pp9",
 "open": false
-},
-"gs": {
-"f": 1
-},
-"rt": "ALWAYS",
-"fld": null,
-"run": [
-"2026-10",
-"2026-10"
-],
-"spans": [],
-"hrs": [
-[
-"2026-10-25",
-"24:00"
-]
-],
-"bw": []
+}
 },
 {
 "id": "lk197916",
@@ -3173,38 +3550,32 @@
 "start": "2025-01-06",
 "end": "2026-12-30",
 "pop": 885,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/424113",
+"kw": [
+"봉사단",
+"멘토링",
+"강연",
+"해외탐방",
+"체험단"
+],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
 "born": "2024-08-27",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "a0179005ef",
 "told": 0,
 "till": "",
 "said": 0,
 "last": "2027-02-28",
 "held": 0,
 "roll": "",
-"links": [
-"https://cafe.naver.com/whvisa/51789",
-"https://cafe.naver.com/whvisa"
-],
-"more": [
-"https://cafe.naver.com/whvisa/88162",
-"https://cafe.naver.com/whvisa/72222",
-"https://cafe.naver.com/whvisa/51889",
-"https://cafe.naver.com/whvisa/75290"
-],
-"pt": {
-"u": "https://api.linkareer.com/attachments/424113",
-"r": 2,
-"run": null,
-"spans": []
-},
-"tried": "2026-12-28",
-"pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": null,
-"run": null,
+"hrs": [],
 "spans": [
 [
 "2024-06-30",
@@ -3223,8 +3594,25 @@
 "2024-08-30"
 ]
 ],
-"hrs": [],
-"bw": []
+"run": null,
+"links": [
+"https://cafe.naver.com/whvisa/51789",
+"https://cafe.naver.com/whvisa"
+],
+"more": [
+"https://cafe.naver.com/whvisa/88162",
+"https://cafe.naver.com/whvisa/72222",
+"https://cafe.naver.com/whvisa/51889",
+"https://cafe.naver.com/whvisa/75290"
+],
+"pt": {
+"u": "https://api.linkareer.com/attachments/424113",
+"r": 2,
+"run": null,
+"spans": []
+},
+"tried": "2026-12-28",
+"pg": {}
 },
 {
 "id": "lk37398",
@@ -3248,17 +3636,43 @@
 "start": "2026-03-01",
 "end": "2026-12-30",
 "pop": 1303,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/377548",
 "age": "만 18~35세",
+"kw": [
+"봉사단",
+"해외탐방",
+"체험단",
+"마케터"
+],
+"gs": {
+"p": 1
+},
+"bw": [
+"인턴 기회"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2020-04-17",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "937b24f21c",
 "told": 1,
 "till": "",
 "said": 0,
 "last": "2026-01-30",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2025-07-01",
+"2026-01-30"
+]
+],
+"run": null,
 "links": [
 "https://cafe.naver.com/whvisa"
 ],
@@ -3276,23 +3690,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"gs": {
-"p": 1
-},
-"rt": "NORMAL",
-"fld": null,
-"run": null,
-"spans": [
-[
-"2025-07-01",
-"2026-01-30"
-]
-],
-"hrs": [],
-"bw": [
-"인턴 기회"
-]
+"pg": {}
 },
 {
 "id": "lk373297",
@@ -3310,17 +3708,35 @@
 "start": "2026-12-23",
 "end": "2026-12-31",
 "pop": 2,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022110",
+"age": "만 19세 이상",
+"gs": {
+"f": 1
+},
+"bw": [],
+"pic": 1,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "where": "경기",
 "born": "2026-12-23",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "88daf7bba5",
 "told": 1,
 "till": "",
 "said": 0,
 "last": "",
 "held": 0,
 "roll": "s",
+"hrs": [],
+"spans": [],
+"fld": [
+"2026-12",
+"2026-12"
+],
+"run": null,
 "links": [
 "https://www.suwon.re.kr/board/board.php?bo_table=notice&wr_id=882"
 ],
@@ -3342,21 +3758,9 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {
-"f": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2026-12",
-"2026-12"
-],
-"run": null,
-"spans": [],
-"hrs": [],
 "pfee": false,
 "inner": [],
-"phr": [],
-"bw": []
+"phr": []
 },
 {
 "id": "lk373175",
@@ -3376,16 +3780,51 @@
 "start": "2026-12-19",
 "end": "2026-12-31",
 "pop": 98,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1021676",
+"kw": [
+"강연",
+"마케터",
+"서포터즈"
+],
+"gs": {},
+"bw": [
+"수료증"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-23",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "1178c9e60e",
 "told": 1,
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-04-30",
 "held": 0,
 "roll": "",
+"hrs": [
+[
+"2026-12-31",
+"23:59"
+]
+],
+"spans": [
+[
+"2026-12-19",
+"2026-12-31"
+]
+],
+"fld": [
+"2027-01",
+"2027-04"
+],
+"run": [
+"2027-01",
+"2027-04"
+],
 "links": [
 "https://docs.google.com/forms/d/e/1FAIpQLScDAOICzwFq-TfGIjYLAcfGbjHaNGIBzmb7oytlpLINTFDraw/viewform",
 "https://www.instagram.com/p/DhIELdwtLdx/"
@@ -3442,28 +3881,6 @@
 "2027-04"
 ]
 },
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-04"
-],
-"run": [
-"2027-01",
-"2027-04"
-],
-"spans": [
-[
-"2026-12-19",
-"2026-12-31"
-]
-],
-"hrs": [
-[
-"2026-12-31",
-"23:59"
-]
-],
 "pfee": false,
 "inner": [
 "https://docs.google.com/forms/d/e/1FAIpQLScDAOICzwFq-TfGIjYLAcfGbjHaNGIBzmb7oytlpLINTFDraw/viewform?usp=dialog"
@@ -3476,10 +3893,7 @@
 ],
 "pi": {
 "u": "https://docs.google.com/forms/d/e/1FAIpQLScDAOICzwFq-TfGIjYLAcfGbjHaNGIBzmb7oytlpLINTFDraw/viewform?usp=dialog"
-},
-"bw": [
-"수료증"
-]
+}
 },
 {
 "id": "lk372928",
@@ -3498,17 +3912,47 @@
 "start": "2026-12-21",
 "end": "2026-12-31",
 "pop": 81,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020594",
+"kw": [
+"기자단",
+"강연",
+"서포터즈"
+],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "where": "서울",
 "born": "2026-12-22",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "e74a2e334e",
 "told": 1,
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-02-28",
 "held": 0,
 "roll": "",
+"hrs": [
+[
+"2026-12-31",
+"23:59"
+]
+],
+"spans": [
+[
+"2026-12-21",
+"2026-12-31"
+]
+],
+"fld": [
+"2027-02",
+"2028-01"
+],
+"run": null,
 "links": [
 "https://renewableenergyfollowers.org/"
 ],
@@ -3532,25 +3976,6 @@
 "pg": {},
 "page": "2026-12-31",
 "moved": "",
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-02",
-"2028-01"
-],
-"run": null,
-"spans": [
-[
-"2026-12-21",
-"2026-12-31"
-]
-],
-"hrs": [
-[
-"2026-12-31",
-"23:59"
-]
-],
 "pfee": false,
 "inner": [],
 "phr": [
@@ -3558,8 +3983,7 @@
 "2026-12-31",
 "23:59"
 ]
-],
-"bw": []
+]
 },
 {
 "id": "lk372925",
@@ -3577,17 +4001,47 @@
 "start": "2026-12-21",
 "end": "2026-12-31",
 "pop": 3,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020588",
+"kw": [
+"멘토링",
+"강연",
+"해외탐방",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"p": 1
+},
+"bw": [
+"수료증"
+],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
 "where": "대전",
 "born": "2026-12-22",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "3e9a734d22",
 "told": 1,
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-01-28",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-22",
+"2026-12-31"
+]
+],
+"run": [
+"2027-01",
+"2027-06"
+],
 "links": [
 "https://docs.google.com/forms/d/e/1FAIpQLSfN6EWbz9_ObYAQjo7dISrmc6pBse067T-8Wzht-Bw2CtgyAw/viewform"
 ],
@@ -3636,26 +4090,7 @@
 "2027-01",
 "2027-06"
 ]
-},
-"gs": {
-"p": 1
-},
-"rt": "NORMAL",
-"fld": null,
-"run": [
-"2027-01",
-"2027-06"
-],
-"spans": [
-[
-"2026-12-22",
-"2026-12-31"
-]
-],
-"hrs": [],
-"bw": [
-"수료증"
-]
+}
 },
 {
 "id": "lk372890",
@@ -3674,16 +4109,51 @@
 "start": "2026-12-22",
 "end": "2026-12-31",
 "pop": 1,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020475",
+"kw": [
+"멘토링",
+"강연"
+],
+"gs": {},
+"bw": [
+"멘토링"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "아산시",
 "born": "2026-12-22",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "24aecf20eb",
 "told": 0,
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-01-28",
 "held": 0,
 "roll": "",
+"hrs": [
+[
+"2026-12-31",
+"18:00"
+]
+],
+"spans": [
+[
+"2026-12-31",
+"2027-01-04"
+]
+],
+"fld": [
+"2026-12",
+"2027-01"
+],
+"run": [
+"2026-12",
+"2027-01"
+],
 "links": [
 "https://tally.so/r/Ge1JLz",
 "https://www.alphabrothers.co.kr/"
@@ -3715,32 +4185,7 @@
 "2027-02",
 ""
 ]
-},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2026-12",
-"2027-01"
-],
-"run": [
-"2026-12",
-"2027-01"
-],
-"spans": [
-[
-"2026-12-31",
-"2027-01-04"
-]
-],
-"hrs": [
-[
-"2026-12-31",
-"18:00"
-]
-],
-"bw": [
-"멘토링"
-]
+}
 },
 {
 "id": "lk372868",
@@ -3759,16 +4204,49 @@
 "start": "2026-12-21",
 "end": "2026-12-31",
 "pop": 17,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020299",
+"kw": [
+"기자단",
+"강연",
+"마케터",
+"서포터즈"
+],
+"gs": {},
+"bw": [
+"교통비",
+"추천서",
+"활동 증명서"
+],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-22",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "bfc03371ea",
 "told": 1,
 "till": "2026-12-31",
 "said": 1,
 "last": "2028-02-28",
 "held": 0,
 "roll": "",
+"hrs": [
+[
+"2026-12-31",
+"17:00"
+]
+],
+"spans": [],
+"fld": [
+"2027-03",
+"2028-02"
+],
+"run": [
+"2027-03",
+"2028-02"
+],
 "links": [
 "https://www.kmer.or.kr/popup/popup_20261203_contents.html"
 ],
@@ -3803,23 +4281,6 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-03",
-"2028-02"
-],
-"run": [
-"2027-03",
-"2028-02"
-],
-"spans": [],
-"hrs": [
-[
-"2026-12-31",
-"17:00"
-]
-],
 "pfee": false,
 "inner": [],
 "phr": [
@@ -3827,11 +4288,6 @@
 "2026-12-31",
 "17:00"
 ]
-],
-"bw": [
-"교통비",
-"추천서",
-"활동 증명서"
 ]
 },
 {
@@ -3852,16 +4308,50 @@
 "start": "2026-12-21",
 "end": "2026-12-31",
 "pop": 4,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019823",
+"kw": [
+"멘토링",
+"강연",
+"해외탐방",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"p": 1
+},
+"bw": [
+"수료증"
+],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-21",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "94a038af58",
 "told": 1,
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-01-28",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-22",
+"2026-12-31"
+]
+],
+"fld": [
+"2026-12",
+""
+],
+"run": [
+"2027-01",
+"2027-06"
+],
 "links": [
 "https://forms.gle/1GX86pNwiKTgD9B36",
 "https://www.youtube.com/@Shuffleselection"
@@ -3910,29 +4400,7 @@
 "2027-01",
 "2027-06"
 ]
-},
-"gs": {
-"p": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2026-12",
-""
-],
-"run": [
-"2027-01",
-"2027-06"
-],
-"spans": [
-[
-"2026-12-22",
-"2026-12-31"
-]
-],
-"hrs": [],
-"bw": [
-"수료증"
-]
+}
 },
 {
 "id": "lk372698",
@@ -3951,16 +4419,45 @@
 "start": "2026-12-21",
 "end": "2026-12-31",
 "pop": 122,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019796",
+"kw": [
+"기자단",
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-21",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "8bb120beab",
 "told": 0,
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-12-31",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-01",
+"2026-12-31"
+]
+],
+"fld": [
+"2027-02",
+"2027-12"
+],
+"run": [
+"2027-02",
+"2027-12"
+],
 "links": [
 "https://www.yeogi.com/event/6625/%ED%8A%B8%EB%A6%BD%ED%99%80%EB%A6%AD%20%EC%8B%9C%EC%A6%8C7%20%EB%AA%A8%EC%A7%91/https%3A%2F%2Fevent.yeogi.com%2Fpages%2F6625%2Findex.html%3Faevno%3D6625"
 ],
@@ -3978,27 +4475,9 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-02",
-"2027-12"
-],
-"run": [
-"2027-02",
-"2027-12"
-],
-"spans": [
-[
-"2026-12-01",
-"2026-12-31"
-]
-],
-"hrs": [],
 "pfee": false,
 "inner": [],
-"phr": [],
-"bw": []
+"phr": []
 },
 {
 "id": "lk372683",
@@ -4017,18 +4496,39 @@
 "start": "2026-12-21",
 "end": "2026-12-31",
 "pop": 7,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019738",
 "age": "20대",
+"kw": [],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
 "where": "서울",
 "born": "2026-12-21",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "8c4be16750",
 "told": 1,
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-21",
+"2026-12-31"
+]
+],
+"fld": [
+"2026-12",
+"2027-03"
+],
+"run": null,
 "links": [
 "https://docs.google.com/forms/d/e/1FAIpQLSc2g-8H0qEnNMTYUuZO1dwONliwhAC2hXEazUnINLv_QR5z5A/viewform?entry.1144841373=wevity"
 ],
@@ -4050,20 +4550,6 @@
 },
 "page": "",
 "moved": "",
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2026-12",
-"2027-03"
-],
-"run": null,
-"spans": [
-[
-"2026-12-21",
-"2026-12-31"
-]
-],
-"hrs": [],
 "pfee": false,
 "inner": [
 "https://forms.gle/5iaQ6zPTf2GNGfqQ8"
@@ -4071,8 +4557,7 @@
 "phr": [],
 "pi": {
 "u": "https://forms.gle/5iaQ6zPTf2GNGfqQ8"
-},
-"bw": []
+}
 },
 {
 "id": "lk372680",
@@ -4091,16 +4576,48 @@
 "start": "2026-12-21",
 "end": "2026-12-31",
 "pop": 73,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019723",
+"kw": [
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"수료증"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-21",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "4dd21ed88b",
 "told": 1,
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-02-26",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-21",
+"2026-12-31"
+]
+],
+"fld": [
+"2027-01",
+"2027-02"
+],
+"run": [
+"2027-01",
+"2027-02"
+],
 "links": [
 "https://forms.gle/16c9YF8DV3kYHgn49"
 ],
@@ -4154,29 +4671,7 @@
 "2027-01",
 "2027-02"
 ]
-},
-"gs": {
-"f": 1
-},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-02"
-],
-"run": [
-"2027-01",
-"2027-02"
-],
-"spans": [
-[
-"2026-12-21",
-"2026-12-31"
-]
-],
-"hrs": [],
-"bw": [
-"수료증"
-]
+}
 },
 {
 "id": "lk372530",
@@ -4194,17 +4689,38 @@
 "start": "2026-12-02",
 "end": "2026-12-31",
 "pop": 2,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019157",
 "age": "만 29세 이하",
+"kw": [
+"봉사단",
+"멘토링"
+],
+"gs": {},
+"bw": [
+"활동 증명서"
+],
+"pic": 1,
+"nar": 1,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-21",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "976f4e8172",
 "told": 1,
 "till": "2026-12-31",
 "said": 1,
 "last": "2026-12-31",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [],
+"fld": [
+"2027-01",
+"2027-11"
+],
+"run": null,
 "links": [
 "https://www.ilsanwelfare.or.kr/community/participantView.html?uid=80"
 ],
@@ -4235,21 +4751,9 @@
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-11"
-],
-"run": null,
-"spans": [],
-"hrs": [],
 "pfee": false,
 "inner": [],
-"phr": [],
-"bw": [
-"활동 증명서"
-]
+"phr": []
 },
 {
 "id": "lk372516",
@@ -4267,16 +4771,44 @@
 "start": "2026-12-21",
 "end": "2026-12-31",
 "pop": 17,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019131",
+"kw": [
+"기자단",
+"멘토링",
+"마케터",
+"서포터즈"
+],
+"gs": {},
+"bw": [
+"멘토링",
+"수료증",
+"활동 경력 증명서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-21",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "cdcfc9c657",
 "told": 1,
 "till": "2026-12-31",
 "said": 1,
 "last": "2027-03-06",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [],
+"fld": [
+"2027-01",
+"2027-03"
+],
+"run": [
+"2027-01",
+"2027-03"
+],
 "links": [
 "https://forms.gle/nyQhFXMsho9yoH4Z6"
 ],
@@ -4322,29 +4854,12 @@
 },
 "page": "2026-12-31",
 "moved": "",
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-03"
-],
-"run": [
-"2027-01",
-"2027-03"
-],
-"spans": [],
-"hrs": [],
 "pfee": false,
 "inner": [
 "https://forms.gle/nyQhFXMsho9yoH4Z6"
 ],
 "phr": [],
-"pi": {},
-"bw": [
-"멘토링",
-"수료증",
-"활동 경력 증명서"
-]
+"pi": {}
 },
 {
 "id": "lk372344",
@@ -4362,16 +4877,48 @@
 "start": "2026-12-18",
 "end": "2026-12-31",
 "pop": 9,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1018310",
+"kw": [
+"해외탐방",
+"체험단",
+"마케터"
+],
+"gs": {
+"p": -1
+},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "born": "2026-12-18",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "3a839fd7c9",
 "told": 0,
 "till": "2027-01-20",
 "said": 1,
 "last": "2027-01-20",
 "held": 0,
 "roll": "s",
+"hrs": [
+[
+"2026-12-31",
+"23:59"
+]
+],
+"spans": [
+[
+"2026-12-18",
+"2026-12-31"
+]
+],
+"fld": [
+"2026-12",
+"2027-01"
+],
+"run": null,
 "links": [
 "https://microwave.ai.kr/campaigns/?auth=signup&project=883c9de8-cb18-4e71-9c6e-43fa4e606d7a&lang=ko&market=global",
 "https://microwave.ai.kr/"
@@ -4391,29 +4938,7 @@
 "spans": []
 },
 "tried": "2026-12-28",
-"pg": {},
-"gs": {
-"p": -1
-},
-"rt": "NORMAL",
-"fld": [
-"2026-12",
-"2027-01"
-],
-"run": null,
-"spans": [
-[
-"2026-12-18",
-"2026-12-31"
-]
-],
-"hrs": [
-[
-"2026-12-31",
-"23:59"
-]
-],
-"bw": []
+"pg": {}
 },
 {
 "id": "lk372305",
@@ -4432,16 +4957,39 @@
 "start": "2026-12-18",
 "end": "2026-12-31",
 "pop": 35,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1018192",
+"kw": [
+"강연",
+"마케터",
+"서포터즈"
+],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 1,
 "born": "2026-12-18",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "4e36d1f78c",
 "told": 0,
 "till": "",
 "said": 0,
 "last": "2027-02-28",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [],
+"fld": [
+"2027-01",
+"2027-02"
+],
+"run": [
+"2027-01",
+"2027-02"
+],
 "links": [],
 "more": [
 "https://docs.google.com/forms/d/e/1FAIpQLScmZFYqYq3Lt_xo1MM0umHDqbBe4_UxkkAuFqYn3FHYHRPwCA/viewform?usp=publish-editor"
@@ -4463,20 +5011,7 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-01",
-"2027-02"
-],
-"run": [
-"2027-01",
-"2027-02"
-],
-"spans": [],
-"hrs": [],
-"bw": []
+"pg": {}
 },
 {
 "id": "lk372240",
@@ -4495,17 +5030,28 @@
 "start": "2026-12-18",
 "end": "2026-12-31",
 "pop": 36,
+"rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1017969",
+"gs": {},
+"bw": [],
+"pic": 1,
+"nar": 0,
+"fee": 0,
+"buy": 0,
 "pay": 1,
 "born": "2026-12-18",
 "rule": 2,
 "read": "2026-12-28",
+"fp": "62b2f6988f",
 "told": 0,
 "till": "",
 "said": 0,
 "last": "",
 "held": 0,
 "roll": "",
+"hrs": [],
+"spans": [],
+"run": null,
 "links": [
 "https://hmm.da-sh.io/real-spec/programs/e07b342a-5dcf-410b-9c97-c154419bc4c2"
 ],
@@ -4521,12 +5067,6 @@
 "pg": {},
 "page": "2026-12-31",
 "moved": "",
-"gs": {},
-"rt": "NORMAL",
-"fld": null,
-"run": null,
-"spans": [],
-"hrs": [],
 "pfee": false,
 "inner": [],
 "phr": [
@@ -4534,8 +5074,7 @@
 "2026-12-31",
 "23:59"
 ]
-],
-"bw": []
+]
 },
 {
 "id": "lk372157",
@@ -5858,7 +6397,10 @@
 "bw": [
 "교육",
 "활동 증명서"
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk369515",
@@ -6714,7 +7256,10 @@
 "hrs": [],
 "bw": [
 "봉사시간"
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk365922",
@@ -6950,7 +7495,15 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://buly.kr/DwFc8Xf",
+"open": true,
+"said": 1,
+"roll": "s",
+"gs": {
+"f": 1
+}
+},
 "gs": {
 "f": 1
 },
@@ -7801,6 +8354,64 @@
 "bw": []
 },
 {
+"id": "lk371114",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/371114",
+"title": "[피카클립] 영상 자동화 미리 체험해보기! AI 영상 크리에이터 서포터즈 1기 모집",
+"host": "피카디주식회사",
+"can": "uga",
+"kind": [
+"서포터즈"
+],
+"gain": [
+"활동비"
+],
+"start": "2027-01-01",
+"end": "2027-04-01",
+"pop": 37,
+"rt": "ALWAYS",
+"poster_src": "https://api.linkareer.com/attachments/1012930",
+"gs": {
+"p": 1
+},
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"born": "2026-12-14",
+"rule": 2,
+"read": "2026-12-28",
+"told": 0,
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
+"fld": [
+"2027-01",
+"2027-01"
+],
+"run": null,
+"links": [
+"https://www.fikad.boo"
+],
+"more": [],
+"pt": {
+"u": "https://api.linkareer.com/attachments/1012930",
+"r": 2,
+"run": null,
+"spans": []
+},
+"tried": "2026-12-28",
+"pg": {},
+"spans": [],
+"hrs": [],
+"bw": [
+"활동 확인서"
+],
+"late": "2026-12-31",
+"off": "PENDING"
+},
+{
 "id": "lk373484",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/373484",
@@ -8094,7 +8705,10 @@
 ]
 ],
 "hrs": [],
-"bw": []
+"bw": [],
+"pfee": true,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk354893",
@@ -8813,7 +9427,7 @@
 "link": "https://artfesta.co.kr/?vid=112",
 "rank": 0,
 "lr": 2,
-"page": "",
+"page": "2027-01-03",
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
@@ -9790,7 +10404,7 @@
 "link": "https://artfesta.co.kr/?vid=112",
 "rank": 0,
 "lr": 2,
-"page": "",
+"page": "2027-01-03",
 "moved": "",
 "tried": "2026-12-28",
 "pg": {},
@@ -10063,7 +10677,17 @@
 "bw": [
 "봉사시간",
 "수료증"
-]
+],
+"page": "2027-01-03",
+"moved": "",
+"pfee": false,
+"inner": [
+"https://forms.gle/4YrVFjprdjwYq3acA"
+],
+"phr": [],
+"pi": {
+"u": "https://forms.gle/4YrVFjprdjwYq3acA"
+}
 },
 {
 "id": "lk371044",
@@ -10760,6 +11384,14 @@
 "bw": [
 "위촉장",
 "활동 증명서"
+],
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-04",
+"18:00"
+]
 ]
 },
 {
@@ -11939,7 +12571,10 @@
 ],
 "spans": [],
 "hrs": [],
-"bw": []
+"bw": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk354829",
@@ -13124,6 +13759,86 @@
 "pi": {},
 "bw": [
 "교육"
+]
+},
+{
+"id": "lk372869",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/372869",
+"title": "인천공항 가치점프 7기 장학샘 모집",
+"host": "인천공항 가치점프 운영사무국",
+"can": "ug",
+"kind": [
+"멘토링"
+],
+"gain": [
+"활동비",
+"멘토링"
+],
+"start": "2026-12-24",
+"end": "2027-01-07",
+"pop": 152,
+"poster_src": "https://api.linkareer.com/attachments/1022002",
+"born": "2026-12-22",
+"rule": 2,
+"read": "2026-12-28",
+"told": 1,
+"till": "2027-01-07",
+"said": 1,
+"last": "2027-03-28",
+"held": 0,
+"roll": "",
+"links": [
+"https://www.value-jump.org"
+],
+"more": [],
+"pt": {
+"u": "https://api.linkareer.com/attachments/1022002",
+"r": 2,
+"last": "2027-03-28",
+"held": 1,
+"can": "ug",
+"gs": {
+"p": 1
+},
+"run": [
+"2027-03",
+"2027-12"
+],
+"spans": [],
+"bw": [
+"멘토링"
+]
+},
+"link": "https://www.value-jump.org/notice/view/31",
+"rank": 0,
+"lr": 2,
+"page": "2027-01-07",
+"moved": "",
+"tried": "2026-12-28",
+"pg": {},
+"gs": {},
+"rt": "NORMAL",
+"fld": [
+"2027-03",
+"2027-12"
+],
+"run": [
+"2027-03",
+"2027-12"
+],
+"spans": [
+[
+"2026-12-24",
+"2027-01-07"
+]
+],
+"hrs": [],
+"pfee": false,
+"inner": [],
+"phr": [],
+"bw": [
+"멘토링"
 ]
 },
 {
@@ -14397,7 +15112,10 @@
 ],
 "bw": [
 "인턴 기회"
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371715",
@@ -18339,7 +19057,10 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://buly.kr/3CNU4x1",
+"open": true
+},
 "fld": [
 "2027-02",
 "2027-02"
@@ -18402,7 +19123,10 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://buly.kr/3CNU4x1",
+"open": true
+},
 "fld": [
 "2027-02",
 "2027-02"
@@ -18466,7 +19190,10 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://buly.kr/3CNU4x1",
+"open": true
+},
 "fld": [
 "2027-02",
 "2027-02"
@@ -18529,7 +19256,10 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://buly.kr/3CNU4x1",
+"open": true
+},
 "fld": null,
 "run": [
 "",
@@ -18790,7 +19520,10 @@
 ]
 },
 "tried": "2026-12-28",
-"pg": {},
+"pg": {
+"u": "https://buly.kr/3CNU4x1",
+"open": true
+},
 "fld": null,
 "run": [
 "2027-02",
@@ -19189,7 +19922,13 @@
 ],
 "bw": [
 "활동 확인증"
-]
+],
+"pfee": false,
+"inner": [
+"https://forms.gle/ZSNN9wPb3bKpfKCD6"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk373507",
@@ -19324,7 +20063,10 @@
 "hrs": [],
 "bw": [
 "봉사시간"
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372682",
@@ -19400,7 +20142,15 @@
 ]
 ],
 "hrs": [],
-"bw": []
+"bw": [],
+"page": "",
+"moved": "",
+"pfee": false,
+"inner": [
+"https://forms.gle/jsMERi39n4XpHvG89"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk371691",
@@ -21056,7 +21806,10 @@
 "hrs": [],
 "bw": [
 "봉사시간"
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk373557",
@@ -23231,7 +23984,10 @@
 "run": null,
 "spans": [],
 "hrs": [],
-"bw": []
+"bw": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk360459",
@@ -23351,7 +24107,10 @@
 "run": null,
 "spans": [],
 "hrs": [],
-"bw": []
+"bw": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk371601",
@@ -23436,7 +24195,10 @@
 "멘토링",
 "봉사시간",
 "인증서"
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372650",
@@ -24098,7 +24860,13 @@
 "bw": [
 "봉사시간",
 "위촉장"
-]
+],
+"pfee": false,
+"inner": [
+"https://naver.me/5jXSKkZZ"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk363327",
@@ -24249,7 +25017,10 @@
 ]
 ],
 "hrs": [],
-"bw": []
+"bw": [],
+"pfee": true,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372548",
@@ -25328,7 +26099,10 @@
 "run": null,
 "spans": [],
 "hrs": [],
-"bw": []
+"bw": [],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk369025",
@@ -25972,7 +26746,10 @@
 "hrs": [],
 "bw": [
 "봉사시간"
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk365880",
@@ -26894,7 +27671,10 @@
 "hrs": [],
 "bw": [
 "봉사시간"
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk367187",
@@ -29631,7 +30411,12 @@
 "hrs": [],
 "bw": [
 "봉사시간"
-]
+],
+"page": "",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372476",
@@ -29699,7 +30484,10 @@
 "hrs": [],
 "bw": [
 "봉사시간"
-]
+],
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372950",
@@ -29806,7 +30594,12 @@
 "hrs": [],
 "bw": [
 "봉사시간"
-]
+],
+"page": "",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk373381",
@@ -30256,62 +31049,6 @@
 "bw": [
 "봉사시간",
 "활동 증명서"
-]
-},
-{
-"id": "lk371114",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/371114",
-"title": "[피카클립] 영상 자동화 미리 체험해보기! AI 영상 크리에이터 서포터즈 1기 모집",
-"host": "피카디주식회사",
-"can": "uga",
-"kind": [
-"서포터즈"
-],
-"gain": [
-"활동비"
-],
-"start": "2027-01-01",
-"end": "2027-04-01",
-"pop": 37,
-"rt": "ALWAYS",
-"poster_src": "https://api.linkareer.com/attachments/1012930",
-"gs": {
-"p": 1
-},
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"born": "2026-12-14",
-"rule": 2,
-"read": "2026-12-28",
-"told": 0,
-"till": "",
-"said": 0,
-"last": "",
-"held": 0,
-"roll": "",
-"fld": [
-"2027-01",
-"2027-01"
-],
-"run": null,
-"links": [
-"https://www.fikad.boo"
-],
-"more": [],
-"pt": {
-"u": "https://api.linkareer.com/attachments/1012930",
-"r": 2,
-"run": null,
-"spans": []
-},
-"tried": "2026-12-28",
-"pg": {},
-"spans": [],
-"hrs": [],
-"bw": [
-"활동 확인서"
 ]
 },
 {
