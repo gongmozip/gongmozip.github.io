@@ -348,15 +348,15 @@
 "gs": {
 "f": 1
 },
+"bw": [
+"봉사시간",
+"활동 확인서"
+],
 "nar": 1,
 "told": 1,
 "run": [
 "2027-01",
 "2027-12"
-],
-"bw": [
-"봉사시간",
-"활동 확인서"
 ]
 },
 "gs": {
@@ -757,7 +757,7 @@
 ],
 "start": "2026-12-11",
 "end": "2026-12-28",
-"pop": 22,
+"pop": 21,
 "poster_src": "https://api.linkareer.com/attachments/1011198",
 "where": "전라",
 "born": "2026-12-11",
@@ -930,7 +930,7 @@
 ],
 "start": "2026-12-03",
 "end": "2026-12-28",
-"pop": 1580,
+"pop": 1582,
 "poster_src": "https://api.linkareer.com/attachments/998276",
 "born": "2026-11-26",
 "rule": 2,
@@ -1123,6 +1123,10 @@
 "open": true,
 "till": "2026-10-04",
 "last": "2026-10-28",
+"bw": [
+"봉사시간",
+"수료증"
+],
 "run": [
 "2026-10",
 "2026-12"
@@ -1157,7 +1161,7 @@
 ],
 "start": "2026-12-18",
 "end": "2026-12-29",
-"pop": 89,
+"pop": 88,
 "poster_src": "https://api.linkareer.com/attachments/1018862",
 "born": "2026-12-21",
 "rule": 2,
@@ -1359,41 +1363,7 @@
 "tried": "2026-12-28",
 "pg": {
 "u": "https://forms.gle/em2H526GCgYpUhSQ7",
-"open": true,
-"till": "2026-12-27",
-"last": "2027-05-05",
-"spans": [
-[
-"2026-11-30",
-"2026-12-27"
-],
-[
-"2027-01-05",
-""
-],
-[
-"2027-01-08",
-""
-],
-[
-"2027-01-09",
-""
-],
-[
-"2027-01-11",
-"2027-02-02"
-],
-[
-"2027-02-03",
-""
-]
-],
-"can": "uga",
-"gs": {
-"p": 1
-},
-"nar": 1,
-"told": 1
+"open": false
 },
 "gs": {
 "p": 1
@@ -1539,7 +1509,7 @@
 ],
 "start": "2026-12-03",
 "end": "2026-12-29",
-"pop": 95,
+"pop": 94,
 "poster_src": "https://api.linkareer.com/attachments/1005089",
 "born": "2026-12-04",
 "rule": 2,
@@ -1606,12 +1576,12 @@
 "2027-02-20"
 ]
 ],
+"bw": [
+"수료증"
+],
 "run": [
 "2027-01",
 "2027-06"
-],
-"bw": [
-"수료증"
 ]
 },
 "page": "2026-12-29",
@@ -1892,6 +1862,9 @@
 "pg": {
 "u": "https://forms.cloud.microsoft/r/CZgVbWbmF8",
 "open": true,
+"bw": [
+"수료증"
+],
 "buy": 1
 },
 "gs": {},
@@ -1949,6 +1922,9 @@
 "pg": {
 "u": "https://forms.cloud.microsoft/r/w2LcVTRPxi",
 "open": true,
+"bw": [
+"수료증"
+],
 "buy": 1
 },
 "gs": {},
@@ -2006,6 +1982,9 @@
 "pg": {
 "u": "https://forms.cloud.microsoft/r/kRRYpC18aY",
 "open": true,
+"bw": [
+"수료증"
+],
 "buy": 1
 },
 "gs": {},
@@ -2039,7 +2018,7 @@
 ],
 "start": "2026-12-25",
 "end": "2026-12-30",
-"pop": 8,
+"pop": 9,
 "poster_src": "https://api.linkareer.com/attachments/1022669",
 "born": "2026-12-24",
 "rule": 2,
@@ -2064,6 +2043,9 @@
 "pg": {
 "u": "https://forms.cloud.microsoft/r/Mm4NpbjkcT",
 "open": true,
+"bw": [
+"수료증"
+],
 "buy": 1
 },
 "gs": {},
@@ -2097,7 +2079,7 @@
 ],
 "start": "2026-12-22",
 "end": "2026-12-30",
-"pop": 64,
+"pop": 63,
 "poster_src": "https://api.linkareer.com/attachments/1020190",
 "born": "2026-12-22",
 "rule": 2,
@@ -2434,12 +2416,12 @@
 "2026-12-30"
 ]
 ],
+"bw": [
+"수료증"
+],
 "run": [
 "2027-01",
 "2027-02"
-],
-"bw": [
-"수료증"
 ]
 },
 "gs": {},
@@ -2589,7 +2571,7 @@
 "u": "https://naver.me/5wrYxjtm",
 "open": true,
 "last": "2026-12-16",
-"can": "u",
+"can": "uga",
 "age": "만 20~24세",
 "nar": 1,
 "told": 1
@@ -2846,14 +2828,14 @@
 "gs": {
 "p": 1
 },
+"bw": [
+"수료증",
+"활동 증명서"
+],
 "told": 1,
 "run": [
 "2027-01",
 "2027-12"
-],
-"bw": [
-"수료증",
-"활동 증명서"
 ]
 },
 "gs": {
@@ -3023,11 +3005,11 @@
 "u": "https://naver.me/xvCkEfXV",
 "open": true,
 "can": "u",
-"told": 1,
-"fee": 2,
 "bw": [
 "수료증"
-]
+],
+"told": 1,
+"fee": 2
 },
 "page": "",
 "moved": "",
@@ -3265,7 +3247,7 @@
 ],
 "start": "2026-03-01",
 "end": "2026-12-30",
-"pop": 1302,
+"pop": 1303,
 "poster_src": "https://api.linkareer.com/attachments/377548",
 "age": "만 18~35세",
 "born": "2020-04-17",
@@ -3393,7 +3375,7 @@
 ],
 "start": "2026-12-19",
 "end": "2026-12-31",
-"pop": 97,
+"pop": 98,
 "poster_src": "https://api.linkareer.com/attachments/1021676",
 "born": "2026-12-23",
 "rule": 2,
@@ -3968,7 +3950,7 @@
 ],
 "start": "2026-12-21",
 "end": "2026-12-31",
-"pop": 121,
+"pop": 122,
 "poster_src": "https://api.linkareer.com/attachments/1019796",
 "born": "2026-12-21",
 "rule": 2,
@@ -4108,7 +4090,7 @@
 ],
 "start": "2026-12-21",
 "end": "2026-12-31",
-"pop": 71,
+"pop": 73,
 "poster_src": "https://api.linkareer.com/attachments/1019723",
 "born": "2026-12-21",
 "rule": 2,
@@ -4164,13 +4146,13 @@
 "gs": {
 "f": 1
 },
+"bw": [
+"수료증"
+],
 "told": 1,
 "run": [
 "2027-01",
 "2027-02"
-],
-"bw": [
-"수료증"
 ]
 },
 "gs": {
@@ -4328,14 +4310,14 @@
 ]
 ],
 "can": "uga",
+"bw": [
+"수료증",
+"활동 경력 증명서"
+],
 "told": 1,
 "run": [
 "2027-01",
 "2027-03"
-],
-"bw": [
-"수료증",
-"활동 경력 증명서"
 ]
 },
 "page": "2026-12-31",
@@ -4615,14 +4597,14 @@
 ]
 ],
 "can": "uga",
+"bw": [
+"수료증"
+],
 "nar": 1,
 "told": 1,
 "run": [
 "2027-01",
 "2027-02"
-],
-"bw": [
-"수료증"
 ]
 },
 "gs": {},
@@ -4661,7 +4643,7 @@
 ],
 "start": "2026-12-16",
 "end": "2026-12-31",
-"pop": 26,
+"pop": 27,
 "poster_src": "https://api.linkareer.com/attachments/1015296",
 "born": "2026-12-16",
 "rule": 2,
@@ -5586,7 +5568,7 @@
 ],
 "start": "2026-12-11",
 "end": "2026-12-31",
-"pop": 59,
+"pop": 60,
 "poster_src": "https://api.linkareer.com/attachments/1011201",
 "born": "2026-12-11",
 "rule": 2,
@@ -5656,7 +5638,7 @@
 ],
 "start": "2026-12-09",
 "end": "2026-12-31",
-"pop": 474,
+"pop": 478,
 "poster_src": "https://api.linkareer.com/attachments/1009783",
 "born": "2026-12-10",
 "rule": 2,
@@ -5939,6 +5921,9 @@
 "open": true,
 "said": 1,
 "last": "2026-12-31",
+"bw": [
+"봉사시간"
+],
 "buy": 1
 },
 "gs": {},
@@ -6291,7 +6276,7 @@
 ],
 "start": "2026-12-01",
 "end": "2026-12-31",
-"pop": 615,
+"pop": 614,
 "poster_src": "https://api.linkareer.com/attachments/1000674",
 "born": "2026-11-30",
 "rule": 2,
@@ -7121,12 +7106,12 @@
 "gs": {
 "p": -1
 },
-"told": 1,
-"fee": 1,
 "bw": [
 "위촉장",
 "활동 증명서"
-]
+],
+"told": 1,
+"fee": 1
 },
 "gs": {},
 "rt": "NORMAL",
@@ -7856,6 +7841,9 @@
 "pg": {
 "u": "https://forms.cloud.microsoft/r/qmxM6XmDBb",
 "open": true,
+"bw": [
+"수료증"
+],
 "buy": 1
 },
 "gs": {},
@@ -8153,6 +8141,9 @@
 "u": "https://naver.me/GmpOrHUy",
 "open": false,
 "last": "2026-12-01",
+"bw": [
+"수료증"
+],
 "run": [
 "2026-10",
 ""
@@ -8548,7 +8539,7 @@
 ],
 "start": "2026-12-24",
 "end": "2027-01-03",
-"pop": 33,
+"pop": 34,
 "poster_src": "https://api.linkareer.com/attachments/1022462",
 "born": "2026-12-24",
 "rule": 2,
@@ -8615,7 +8606,7 @@
 ],
 "start": "2026-12-22",
 "end": "2027-01-03",
-"pop": 74,
+"pop": 75,
 "poster_src": "https://api.linkareer.com/attachments/1021215",
 "born": "2026-12-23",
 "rule": 2,
@@ -8707,7 +8698,7 @@
 ],
 "start": "2026-12-23",
 "end": "2027-01-03",
-"pop": 807,
+"pop": 811,
 "poster_src": "https://api.linkareer.com/attachments/1020202",
 "no": 1,
 "born": "2026-12-22",
@@ -8906,13 +8897,13 @@
 ]
 ],
 "can": "uga",
+"bw": [
+"교통비"
+],
 "told": 1,
 "run": [
 "2027-02",
 "2027-11"
-],
-"bw": [
-"교통비"
 ]
 },
 "gs": {},
@@ -8987,11 +8978,11 @@
 "last": "2027-01-03",
 "can": "uga",
 "age": "19세 이상",
-"nar": 1,
-"told": 1,
 "bw": [
 "위촉장"
-]
+],
+"nar": 1,
+"told": 1
 },
 "gs": {},
 "rt": "NORMAL",
@@ -9080,11 +9071,11 @@
 "gs": {
 "p": 1
 },
-"told": 1,
 "bw": [
 "추천서",
 "활동 인증서"
-]
+],
+"told": 1
 },
 "gs": {
 "p": 1
@@ -9343,7 +9334,7 @@
 ],
 "start": "2026-12-18",
 "end": "2027-01-03",
-"pop": 139,
+"pop": 140,
 "poster_src": "https://api.linkareer.com/attachments/1017973",
 "age": "20~30대",
 "born": "2026-12-18",
@@ -9438,7 +9429,7 @@
 ],
 "start": "2026-12-18",
 "end": "2027-01-03",
-"pop": 161,
+"pop": 162,
 "poster_src": "https://api.linkareer.com/attachments/1017452",
 "age": "만 19~34세",
 "where": "인천",
@@ -9531,7 +9522,7 @@
 ],
 "start": "2026-12-17",
 "end": "2027-01-03",
-"pop": 181,
+"pop": 182,
 "poster_src": "https://api.linkareer.com/attachments/1016529",
 "born": "2026-12-17",
 "rule": 2,
@@ -9599,7 +9590,7 @@
 ],
 "start": "2026-12-17",
 "end": "2027-01-03",
-"pop": 95,
+"pop": 96,
 "poster_src": "https://api.linkareer.com/attachments/1015814",
 "born": "2026-12-17",
 "rule": 2,
@@ -9775,7 +9766,7 @@
 ],
 "start": "2026-12-15",
 "end": "2027-01-03",
-"pop": 85,
+"pop": 86,
 "poster_src": "https://api.linkareer.com/attachments/1014642",
 "born": "2026-12-16",
 "rule": 2,
@@ -10251,7 +10242,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-03",
-"pop": 1656,
+"pop": 1658,
 "poster_src": "https://api.linkareer.com/attachments/1010001",
 "no": 1,
 "born": "2026-12-10",
@@ -10413,14 +10404,14 @@
 ]
 ],
 "can": "ug",
+"bw": [
+"수료증",
+"입사 우대"
+],
 "told": 1,
 "run": [
 "2027-01",
 "2027-03"
-],
-"bw": [
-"수료증",
-"입사 우대"
 ]
 },
 "gs": {},
@@ -10648,13 +10639,13 @@
 "2027-02-09"
 ]
 ],
-"run": [
-"2027-01",
-"2027-02"
-],
 "bw": [
 "교통비",
 "수료증"
+],
+"run": [
+"2027-01",
+"2027-02"
 ]
 },
 "gs": {},
@@ -10847,7 +10838,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-04",
-"pop": 354,
+"pop": 356,
 "poster_src": "https://api.linkareer.com/attachments/1019400",
 "born": "2026-12-21",
 "rule": 2,
@@ -11035,14 +11026,14 @@
 "gs": {
 "f": 1
 },
+"bw": [
+"교육",
+"수료증"
+],
 "told": 1,
 "run": [
 "2027-01",
 "2027-05"
-],
-"bw": [
-"교육",
-"수료증"
 ]
 },
 "gs": {
@@ -12025,7 +12016,7 @@
 ],
 "start": "2026-12-23",
 "end": "2027-01-06",
-"pop": 102,
+"pop": 103,
 "poster_src": "https://api.linkareer.com/attachments/1022836",
 "born": "2026-12-24",
 "rule": 2,
@@ -12266,16 +12257,16 @@
 "2027-07-10"
 ]
 ],
+"bw": [
+"수료증",
+"활동 인증서"
+],
 "nar": 1,
 "fee": 1,
 "buy": 1,
 "run": [
 "2027-01",
 "2027-07"
-],
-"bw": [
-"수료증",
-"활동 인증서"
 ]
 },
 "page": "2027-01-06",
@@ -12912,7 +12903,7 @@
 ],
 "start": "2026-12-28",
 "end": "2027-01-07",
-"pop": 106,
+"pop": 110,
 "poster_src": "https://api.linkareer.com/attachments/1021987",
 "born": "2026-12-23",
 "rule": 2,
@@ -13136,86 +13127,6 @@
 ]
 },
 {
-"id": "lk372869",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/372869",
-"title": "인천공항 가치점프 7기 장학샘 모집",
-"host": "인천공항 가치점프 운영사무국",
-"can": "ug",
-"kind": [
-"멘토링"
-],
-"gain": [
-"활동비",
-"멘토링"
-],
-"start": "2026-12-24",
-"end": "2027-01-07",
-"pop": 152,
-"poster_src": "https://api.linkareer.com/attachments/1022002",
-"born": "2026-12-22",
-"rule": 2,
-"read": "2026-12-28",
-"told": 1,
-"till": "2027-01-07",
-"said": 1,
-"last": "2027-03-28",
-"held": 0,
-"roll": "",
-"links": [
-"https://www.value-jump.org"
-],
-"more": [],
-"pt": {
-"u": "https://api.linkareer.com/attachments/1022002",
-"r": 2,
-"last": "2027-03-28",
-"held": 1,
-"can": "ug",
-"gs": {
-"p": 1
-},
-"run": [
-"2027-03",
-"2027-12"
-],
-"spans": [],
-"bw": [
-"멘토링"
-]
-},
-"link": "https://www.value-jump.org/notice/view/31",
-"rank": 0,
-"lr": 2,
-"page": "2027-01-07",
-"moved": "",
-"tried": "2026-12-28",
-"pg": {},
-"gs": {},
-"rt": "NORMAL",
-"fld": [
-"2027-03",
-"2027-12"
-],
-"run": [
-"2027-03",
-"2027-12"
-],
-"spans": [
-[
-"2026-12-24",
-"2027-01-07"
-]
-],
-"hrs": [],
-"pfee": false,
-"inner": [],
-"phr": [],
-"bw": [
-"멘토링"
-]
-},
-{
 "id": "lk371344",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/371344",
@@ -13316,7 +13227,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-07",
-"pop": 284,
+"pop": 286,
 "poster_src": "https://api.linkareer.com/attachments/1012545",
 "no": 1,
 "born": "2026-12-14",
@@ -13624,7 +13535,7 @@
 ],
 "start": "2026-12-24",
 "end": "2027-01-08",
-"pop": 118,
+"pop": 119,
 "poster_src": "https://api.linkareer.com/attachments/1022712",
 "born": "2026-12-24",
 "rule": 2,
@@ -13734,7 +13645,7 @@
 ],
 "start": "2026-12-24",
 "end": "2027-01-08",
-"pop": 14,
+"pop": 15,
 "poster_src": "https://api.linkareer.com/attachments/1022438",
 "born": "2026-12-24",
 "rule": 2,
@@ -13816,7 +13727,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-08",
-"pop": 31,
+"pop": 32,
 "poster_src": "https://api.linkareer.com/attachments/1022367",
 "born": "2026-12-24",
 "rule": 2,
@@ -14048,6 +13959,128 @@
 "위촉장",
 "활동 증명서"
 ]
+},
+{
+"id": "lk372625",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/372625",
+"title": "오모떼 앰버서더 1기 모집",
+"host": "효제",
+"can": "uga",
+"kind": [
+"서포터즈"
+],
+"gain": [
+"활동비",
+"수료증"
+],
+"start": "2026-12-28",
+"end": "2027-01-08",
+"pop": 1,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1019510",
+"age": "2002~1972년생",
+"kw": [
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"교통비",
+"활동 확인서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"born": "2026-12-21",
+"rule": 2,
+"read": "2026-12-28",
+"told": 1,
+"till": "2027-01-08",
+"said": 1,
+"last": "2027-02-13",
+"held": 0,
+"roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-28",
+"2027-01-08"
+]
+],
+"fld": [
+"2027-02",
+"2027-11"
+],
+"run": null,
+"links": [
+"https://docs.google.com/forms/d/e/1FAIpQLSecXIEklCJfn5N8-vCyU8mIz2hUkbdthw0JCmk0xRVhkf0pvg/viewform?usp=publish-editor"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2026-12-28",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1019510",
+"r": 2,
+"till": "2027-01-08",
+"said": 1,
+"last": "2027-11-28",
+"spans": [
+[
+"2026-12-28",
+"2027-01-08"
+]
+],
+"can": "uga",
+"age": "1972~2002년생",
+"gs": {
+"f": 1
+},
+"bw": [
+"교통비",
+"활동 확인서"
+],
+"told": 1,
+"run": [
+"2027-02",
+"2027-11"
+]
+},
+"pg": {
+"u": "https://docs.google.com/forms/d/e/1FAIpQLSecXIEklCJfn5N8-vCyU8mIz2hUkbdthw0JCmk0xRVhkf0pvg/viewform?usp=publish-editor",
+"open": true,
+"till": "2027-01-08",
+"said": 1,
+"last": "2027-02-13",
+"held": 1,
+"spans": [
+[
+"2026-12-28",
+"2027-01-08"
+]
+],
+"can": "uga",
+"age": "2002~1972년생",
+"gs": {
+"f": 1
+},
+"bw": [
+"교통비",
+"수료증"
+],
+"nar": 1,
+"told": 1,
+"run": [
+"2027-02",
+"2027-11"
+]
+}
 },
 {
 "id": "lk372606",
@@ -14291,7 +14324,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-08",
-"pop": 1346,
+"pop": 1349,
 "poster_src": "https://api.linkareer.com/attachments/1015942",
 "age": "만 34세 이하",
 "born": "2026-12-17",
@@ -14645,7 +14678,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-08",
-"pop": 76,
+"pop": 77,
 "poster_src": "https://api.linkareer.com/attachments/1012108",
 "born": "2026-12-14",
 "rule": 2,
@@ -15491,7 +15524,7 @@
 ],
 "start": "2026-12-01",
 "end": "2027-01-08",
-"pop": 80,
+"pop": 81,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1004166",
 "gs": {},
@@ -15581,7 +15614,7 @@
 ],
 "start": "2026-11-20",
 "end": "2027-01-09",
-"pop": 68,
+"pop": 69,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1023506",
 "gs": {},
@@ -15886,7 +15919,7 @@
 ],
 "start": "2026-12-24",
 "end": "2027-01-10",
-"pop": 208,
+"pop": 212,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022510",
 "gs": {
@@ -16080,7 +16113,7 @@
 ],
 "start": "2026-12-22",
 "end": "2027-01-10",
-"pop": 755,
+"pop": 757,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020631",
 "gs": {
@@ -16523,7 +16556,7 @@
 ],
 "start": "2026-12-01",
 "end": "2027-01-10",
-"pop": 99,
+"pop": 98,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1001587",
 "gs": {},
@@ -16766,6 +16799,10 @@
 "gs": {
 "p": 1
 },
+"bw": [
+"봉사시간",
+"활동 증명서"
+],
 "told": 1
 },
 "fld": null,
@@ -16969,6 +17006,10 @@
 ]
 ],
 "can": "uga",
+"bw": [
+"교육",
+"봉사시간"
+],
 "told": 1,
 "run": [
 "2026-10",
@@ -17120,12 +17161,12 @@
 "last": "2027-02-28",
 "can": "u",
 "age": "만 19~39세",
-"nar": 1,
-"told": 1,
 "bw": [
 "봉사시간",
 "활동 인증서"
-]
+],
+"nar": 1,
+"told": 1
 },
 "fld": null,
 "run": null,
@@ -17393,15 +17434,15 @@
 "gs": {
 "p": 1
 },
-"told": 1,
-"run": [
-"2027-01",
-"2027-12"
-],
 "bw": [
 "멘토링",
 "수료증",
 "활동 증명서"
+],
+"told": 1,
+"run": [
+"2027-01",
+"2027-12"
 ]
 },
 "fld": [
@@ -18142,14 +18183,14 @@
 ]
 ],
 "can": "uga",
+"bw": [
+"인증서",
+"참가 인증서"
+],
 "told": 1,
 "run": [
 "2027-01",
 "2027-01"
-],
-"bw": [
-"인증서",
-"참가 인증서"
 ]
 },
 "fld": [
@@ -18517,7 +18558,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-13",
-"pop": 177,
+"pop": 178,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012274",
 "gs": {},
@@ -18837,10 +18878,10 @@
 ],
 "can": "uga",
 "age": "만 16~24세",
-"told": 1,
 "bw": [
 "봉사시간"
-]
+],
+"told": 1
 },
 "fld": [
 "2027-03",
@@ -18886,7 +18927,7 @@
 ],
 "start": "2026-12-22",
 "end": "2027-01-14",
-"pop": 22,
+"pop": 23,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020150",
 "age": "만 19~24세",
@@ -18939,10 +18980,10 @@
 ],
 "can": "u",
 "age": "만 19~24세",
-"told": 1,
 "bw": [
 "봉사시간"
-]
+],
+"told": 1
 },
 "fld": [
 "2027-03",
@@ -19076,7 +19117,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-14",
-"pop": 749,
+"pop": 755,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012448",
 "gs": {
@@ -19436,14 +19477,14 @@
 "said": 1,
 "last": "2028-02-28",
 "can": "uga",
+"bw": [
+"봉사시간",
+"활동 증명서"
+],
 "told": 1,
 "run": [
 "2027-02",
 "2028-02"
-],
-"bw": [
-"봉사시간",
-"활동 증명서"
 ]
 },
 "fld": [
@@ -20218,7 +20259,7 @@
 "inner": [],
 "phr": [
 [
-"2027-01-15",
+"2027-01-17",
 "18:00"
 ]
 ],
@@ -21073,14 +21114,14 @@
 "last": "2027-02-12",
 "can": "uga",
 "age": "만 19~39세",
+"bw": [
+"수료증"
+],
 "nar": 1,
 "told": 1,
 "run": [
 "2027-01",
 "2027-02"
-],
-"bw": [
-"수료증"
 ]
 },
 "fld": [
@@ -21275,7 +21316,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-21",
-"pop": 28,
+"pop": 29,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020782",
 "gs": {},
@@ -23853,15 +23894,15 @@
 ]
 ],
 "can": "u",
+"bw": [
+"봉사시간",
+"위촉장"
+],
 "nar": 1,
 "told": 1,
 "run": [
 "2027-02",
 "2027-12"
-],
-"bw": [
-"봉사시간",
-"위촉장"
 ]
 },
 "fld": [
@@ -24226,7 +24267,7 @@
 ],
 "start": "2026-12-16",
 "end": "2027-02-01",
-"pop": 97,
+"pop": 98,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019218",
 "gs": {},
@@ -26963,7 +27004,7 @@
 ],
 "start": "2026-11-16",
 "end": "2027-02-28",
-"pop": 1759,
+"pop": 1764,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/997351",
 "gs": {
@@ -28615,11 +28656,11 @@
 "pg": {
 "u": "https://form.naver.com/response/BEfW0oUMZAE",
 "open": true,
-"fee": 2,
-"buy": 1,
 "bw": [
 "위촉장"
-]
+],
+"fee": 2,
+"buy": 1
 },
 "fld": [
 "2026-12",
@@ -29391,12 +29432,12 @@
 "u": "https://naver.me/x2YCPVeL",
 "open": true,
 "last": "2027-02-26",
+"bw": [
+"봉사시간"
+],
 "run": [
 "2027-01",
 "2027-02"
-],
-"bw": [
-"봉사시간"
 ]
 },
 "fld": [
@@ -29676,7 +29717,7 @@
 ],
 "start": "2026-12-22",
 "end": "2027-03-22",
-"pop": 10,
+"pop": 11,
 "rt": "ALWAYS",
 "poster_src": "https://api.linkareer.com/attachments/1020742",
 "gs": {
@@ -30290,7 +30331,7 @@
 ],
 "start": "2027-01-01",
 "end": "2027-04-01",
-"pop": 2406,
+"pop": 2409,
 "rt": "ALWAYS",
 "poster_src": "https://api.linkareer.com/attachments/1012733",
 "gs": {},

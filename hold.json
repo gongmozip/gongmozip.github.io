@@ -1,11 +1,112 @@
 {
  "공모전": [],
- "대외활동": [],
+ "대외활동": [
+  {
+   "id": "lk371073",
+   "end": "2026-12-29",
+   "why": "접수 양식이 닫힘",
+   "title": "「2026 지역밀착형 사회문제 해결지원 프로젝트」 참여자 모집",
+   "url": "https://linkareer.com/activity/371073"
+  },
+  {
+   "id": "lk372625",
+   "end": "2027-01-08",
+   "why": "대상 확인: 포스터에는 1972~2002년생",
+   "title": "오모떼 앰버서더 1기 모집",
+   "url": "https://linkareer.com/activity/372625"
+  }
+ ],
  "혜택": [],
  "상금": [],
  "조건": [],
- "새 공모전": [],
- "바뀐 공모전": [],
+ "새 공모전": [
+  {
+   "id": "tc113860",
+   "end": "2027-04-02",
+   "why": "새 공고",
+   "title": "Prisma Art Prize – 21st Edition (Year 6)",
+   "url": "http://www.prismaartprize.com",
+   "v": {
+    "title": "Prisma Art Prize – 21st Edition (Year 6)",
+    "host": "Il Varco srl (IL VARCO)",
+    "url": "http://www.prismaartprize.com",
+    "who": [
+     "누구나"
+    ],
+    "end": "2027-04-02",
+    "born": "2026-12-28",
+    "field": [
+     "디자인"
+    ],
+    "etc": 1
+   },
+   "ask": [
+    "대상이 글에 안 적혀 있음. 공식 화면을 볼 것",
+    "상금"
+   ]
+  }
+ ],
+ "바뀐 공모전": [
+  {
+   "id": "lk361174",
+   "end": "2026-12-31",
+   "why": "읽어 본 뒤에 바뀜: prize",
+   "title": "제47회 《문명 그 화려한 역설》 69개의 표지비밀 풀기 프로젝트 공모 (1억고료 문학상 수상작)",
+   "url": "https://cafe.daum.net/_c21_/bbs_read?grpid=TGZy&fldid=Ngp5&contentval=0000ezzzzzzzzzzzzzzzzzzzzzzzzz",
+   "v": {
+    "prize": [
+     "5,000만 원",
+     "총 5,000만 원"
+    ]
+   },
+   "ids": [
+    "tc112502"
+   ]
+  },
+  {
+   "id": "lk371158",
+   "end": "2027-01-18",
+   "why": "읽어 본 뒤에 바뀜: prize",
+   "title": "2027년 천만문화재단 CHUNMAN ART for YOUNG 공모",
+   "url": "https://chunman.or.kr/art/contest",
+   "v": {
+    "prize": [
+     "1억 2,000만 원",
+     "총 1억 2,000만 원"
+    ]
+   },
+   "ids": [
+    "tc113546"
+   ]
+  }
+ ],
  "새 대외활동": [],
- "바뀐 대외활동": []
+ "바뀐 대외활동": [
+  {
+   "id": "lk366088",
+   "end": "2026-12-31",
+   "why": "읽어 본 뒤에 바뀜: url",
+   "title": "2027년도 안양시청소년재단 청소년운영위원회 신규위원 모집",
+   "url": "https://www.ayf.or.kr/manan/bbs/B0000011/view.do?nttId=7993&menuNo=300092&pageIndex=",
+   "v": {
+    "url": [
+     "https://linkareer.com/activity/366088",
+     "https://www.ayf.or.kr/manan/bbs/B0000011/view.do?nttId=7993&menuNo=300092&pageIndex="
+    ]
+   }
+  },
+  {
+   "id": "lk371601",
+   "end": "2027-01-28",
+   "why": "읽어 본 뒤에 바뀜: url",
+   "title": "안양시청소년재단 만안청소년수련관 대학생서포터즈 모집(대외 공모전, 취업 준비 정보 공유, 전문교육 지원 등)",
+   "url": "https://www.ayf.or.kr/manan/bbs/B0000011/view.do?nttId=8386&menuNo=300092&pageIndex=1",
+   "v": {
+    "url": [
+     "https://linkareer.com/activity/371601",
+     "https://www.ayf.or.kr/manan/bbs/B0000011/view.do?nttId=8386&menuNo=300092&pageIndex=1"
+    ]
+   }
+  }
+ ]
 }
