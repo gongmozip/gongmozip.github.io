@@ -1072,6 +1072,17 @@ def astray(name, seen, fix, live, act):
                         and ('kind' in s) == act and i not in have and not {'drop', 'same'} & fix.get(i, {}).keys()], '있으면 안 되는 것. 까닭을 찾을 것')
 
 
+def sound(c):
+    """화면이 읽을 수 있는 모양인지. 하나만 어긋나도 목록 전체가 안 뜨므로 그 공고만 뺀다. 빠진 것은 '빠진 …' 목록에 뜬다(astray)"""
+    text = lambda x: isinstance(x, str) and bool(x)
+    many = lambda x: isinstance(x, list) and all(map(text, x))
+    run = c.get('run') or ['-', '']
+    return (all(text(c.get(k)) for k in ('id', 'title', 'url', 'end')) and c['url'].startswith('http') and bool(re.fullmatch(r'20\d\d-\d\d-\d\d', c['end']))
+            and all(isinstance(c.get(k) or '', str) for k in ('host', 'start', 'at', 'ck', 'memo', 'where', 'lim', 'born', 'prize'))
+            and (many(c['kind']) and bool(c['kind']) and isinstance(c.get('can') or '', str) and many(c.get('gain') or []) and isinstance(run, (list, tuple)) and len(run) == 2 and text(run[0]) and isinstance(run[1], str)
+                 if 'kind' in c else many(c.get('field')) and bool(c['field']) and many(c.get('who'))))
+
+
 def looked(name, live, full, keep, seen, fix):
     """읽어 본 공고 live 를 그때 본 값으로 맞춘다. 그 뒤에 값이 달라진 것과 처음 보는 공고는 hold.json 에 적어 다음 확인 때 읽는다.
     달라진 값은 읽을 때까지 보이지 않고, 마감이 앞당겨졌으면 바로 내린다. 여러 번 여는 대회가 직접 적어 둔 다음 마감으로 넘어가는 것은 괜찮다.
@@ -1100,7 +1111,7 @@ def looked(name, live, full, keep, seen, fix):
                 if v['end'] < s['end']:
                     continue
                 c = {**c, **{k: s.get(k, type(v.get(k))()) for k in diff}}
-        if c['end'] >= TODAY:
+        if c['end'] >= TODAY and sound(c):
             out.append(c)
     if wrote:
         SEEN.write_text('{\n' + ',\n'.join(f' "{i}": {json.dumps(seen[i], ensure_ascii=False, separators=(",", ":"))}' for i in sorted(seen)) + '\n}\n', 'utf8', newline='\n')
