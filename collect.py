@@ -284,7 +284,7 @@ def proof(c, lines, act, is_form=False):
     p = dict(period(lines, c.get('born') or TODAY, c['end']), spans=spans(lines, c.get('born') or TODAY))
     if act:
         w = who_of('', [], asked(lines) if is_form else lines)
-        p.update({k: w[k] for k in ('can', 'no', 'age') if k in w} if not w['why'].startswith('대상 칸') else {}, gs=gain.said(lines), nar=narrow(lines), told=told(lines), fee=gain.fee(lines), buy=gain.buy(lines),
+        p.update({k: w[k] for k in ('can', 'no', 'age') if k in w} if not w['why'].startswith('대상 칸') else {}, gs=gain.said(lines), bw=gain.named(lines), nar=narrow(lines), told=told(lines), fee=gain.fee(lines), buy=gain.buy(lines),
                  run=stay.stay(lines, c.get('born') or TODAY, c['end']))
     else:
         school = campus(lines)
@@ -587,10 +587,11 @@ def shown_at(c):
 
 
 def shown_start(c):
-    """올린 사람이 고른 시작일은 글을 올린 날일 때가 많아서(적힌 것과 맞대 본 349개 중 99개가 달랐다), 글이나 포스터, 양식에 적힌 것만 보인다"""
+    """올린 사람이 고른 시작일은 글을 올린 날일 때가 많아서(적힌 것과 맞대 본 349개 중 99개가 달랐다), 글이나 포스터, 양식에 적힌 것만 보인다.
+    두 사이트의 칸이 같아도 쓰지 않는다. 둘 다 글을 올린 날이나 1월 1일을 골라 둔 곳이 있었다"""
     if c.get('sfix') is not None:
         return c['sfix']
-    return began(c.get('start') or '', c['end'], c['spn']) or (c['start'] if c.get('both') and c['both'] == c.get('start') <= c['end'] else '')
+    return began(c.get('start') or '', c['end'], c['spn'])
 
 
 def prizes(c, f):
@@ -613,8 +614,6 @@ def absorb(twin, c):
     fix.json 의 rank -1 은 원래 공고로 두라는 뜻"""
     twin['born'] = min(twin.get('born') or '', c.get('born') or '')
     twin['ids'] = twin.get('ids', []) + [c['id']] + c.get('ids', [])
-    if twin['src'] != c['src'] and c.get('start') and c['start'] == twin.get('start'):               # 글에 접수 기간이 없을 때만 쓴다. 공고를 낸 날을 똑같이 고른 곳이 있었다
-        twin['both'] = c['start']
     twin['spn'] = twin['spn'] + c['spn']
     twin['clk'] = twin['clk'] + c['clk']
     for k in ('sfix', 'afix'):
@@ -773,8 +772,8 @@ def opens(c, bad):
     return c['link'] if c.get('link') and urlsplit(c['link']).hostname not in bad else c['url']
 
 
-KEYS = ('title', 'etc', 'who', 'grad', 'only', 'lim', 'link', 'rank', 'poster_src', 'prize')             # fix.json 에서 그대로 덧씌우는 칸
-KEEP = ('id', 'title', 'host', 'url', 'who', 'few', 'lim', 'no', 'ck', 'memo', 'man', 'prize', 'start', 'end', 'at', 'born', 'field', 'pop', 'etc', 'img')
+KEYS = ('title', 'etc', 'who', 'grad', 'only', 'lim', 'link', 'rank', 'poster_src', 'prize', 'where', 'by')       # fix.json 에서 그대로 덧씌우는 칸. by 는 원문에 적힌 주최
+KEEP = ('id', 'title', 'host', 'url', 'who', 'few', 'lim', 'no', 'ck', 'memo', 'man', 'prize', 'start', 'end', 'at', 'where', 'born', 'field', 'pop', 'etc', 'img')
 
 
 def who_hold(c):
@@ -797,7 +796,7 @@ def unsure(c, f):
     P = [p for p in (c, c.get('pt'), c.get('pg')) if p]
     out = ['지역·학년·전공·경력·팀 조건'] * any(p.get('nar') for p in P + [c.get('pi') or {}]) + ['대상이 글에 안 적혀 있음. 공식 화면을 볼 것'] * (not any(p.get('told') or p.get('can') for p in P))
     if 'can' in c:
-        young = re.search(r'(1\d|2[0-4])세( 이하)?$', c.get('age') or '')                 # 스물네 살까지만 받는 청소년 활동은 대학원생이나 직장인이 있을 수 없다
+        young = re.search(r'(1\d|2[01])세( 이하)?$', c.get('age') or '')                 # 스물한 살까지만 받는 활동은 대학원생이 있을 수 없다
         more = {k for p in P[1:] if p.get('told') for k in p.get('can') or ''} - set(c['can']) if c.get('told') and 'can' not in f and not young else ()
         return out + [f"포스터나 양식에는 {'·'.join({'u': '대학생', 'g': '대학원생', 'j': '졸업생', 'a': '모두'}[k] for k in sorted(more))}도 됨"] * bool(more)
     return out + ['글에는 누구나로 적혀 있음'] * (any(p.get('wide') for p in P) and bool(c.get('who')) and not (WIDE | {'대상 제한 없음'}) & set(c['who']) and 'who' not in f)
@@ -891,7 +890,7 @@ def tidy(items, bad=None):
         c['url'] = opens(c, bad)
         if not c.get('born'):       # 올라온 날(NEW 표시와 최신순에 쓴다)을 모르면 칸을 비운다. 최신순에서는 맨 뒤로 간다
             c.pop('born', None)
-        c['host'] = '' if c['host'].strip() in ('링커리어', '씽굿') else c['host']
+        c['host'] = c.get('by') or ('' if c['host'].strip() in ('링커리어', '씽굿') else c['host'])      # 올린 사람(대행사)이 아니라 원문의 주최
     return live, held, bad
 
 

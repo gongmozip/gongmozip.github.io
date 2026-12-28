@@ -36,9 +36,9 @@ def gift_of(x, a, b, end):
 
 
 def money(lines):
-    """글에 적힌 상금. t 전체 상금이라고 적힌 금액, u '총 330만 원 상당'처럼 총이 붙은 금액, s 상마다 인원과 금액을 곱해 더한 값,
+    """글에 적힌 상금. t 전체 상금이라고 적힌 금액, u '총 330만 원 상당'처럼 총이 붙은 금액, s 상마다 인원과 금액을 곱해 더한 값, m 그 가운데 한 사람(팀)이 받는 가장 큰 금액,
     b 가장 큰 상의 이름과 금액, g 상금을 모두 상품권이나 이용권으로 주면 그 이름, c 참가비가 있음"""
-    t, u, s, best, gifts, cash = [], [], 0, {}, [], 0
+    t, u, s, best, gifts, cash, most = [], [], 0, {}, [], 0, 0
     for k, x in enumerate(lines):
         if re.search(PAID, x):
             continue
@@ -57,13 +57,14 @@ def money(lines):
                 c = int(pre[-1]) if pre else int(post[0]) if post else 1
                 if c <= 300 and v >= 1:
                     s += c * v
+                    most = max(most, v)
                     cash += not gift
                 if m := re.search(BEST, seg):
                     best.setdefault(m[1], set()).add((v, bool(gift) or '상당' in x[b:b + 5]))
             last = b
     top = next((w for w in RANK if w in best), None)
     one = [top, *best[top].copy().pop()] if top and len(best[top]) == 1 else None
-    return {k: v for k, v in dict(t=sorted(set(t))[-3:], u=sorted(set(u))[-3:], s=round(s, 1), b=one, g=max(set(gifts), key=gifts.count) if gifts and not cash else '', c=cost(lines)).items() if v}
+    return {k: v for k, v in dict(t=sorted(set(t))[-3:], u=sorted(set(u))[-3:], s=round(s, 1), m=most, b=one, g=max(set(gifts), key=gifts.count) if gifts and not cash else '', c=cost(lines)).items() if v}
 
 
 def cost(lines):
@@ -100,8 +101,10 @@ def shown(man, reads):
         good = others == {man} or any(sum(r.get('t') or []) == man for r in rest)
     else:
         good = any(man == r.get('s') or man in (r.get('u') or []) or man == sum(r.get('u') or []) for r in R)
-    if man and good:
-        return (f'{word}총 {won(man)}' if word else won(man)), True
+    if man and good:                     # 여러 상을 더한 것이면 '총 300만 원', 한 사람이 받는 것이면 '300만 원'
+        most = [m for r in R if (m := r.get('m') or (r.get('b') or [0, 0])[1])]                         # 가장 큰 상 하나의 금액
+        many = own or others or any(man in (r.get('u') or []) or man == sum(r.get('u') or []) for r in R) or most and man not in most
+        return f"{word}{'총 ' if many else ''}{won(man)}", True
     if a.get('b'):
         w, v, gift = a['b']
         return f'{w} {won(v)} 상당' if gift else f'{w} 상금 {won(v)}', False

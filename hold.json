@@ -84,58 +84,5 @@
  "새 공모전": [],
  "바뀐 공모전": [],
  "새 대외활동": [],
- "바뀐 대외활동": [
-  {
-   "id": "lk366088",
-   "end": "2026-12-31",
-   "why": "읽어 본 뒤에 바뀜: url",
-   "title": "2027년도 안양시청소년재단 청소년운영위원회 신규위원 모집",
-   "url": "https://www.ayf.or.kr/manan/bbs/B0000011/view.do?nttId=7993&menuNo=300092&pageIndex=",
-   "v": {
-    "url": [
-     "https://linkareer.com/activity/366088",
-     "https://www.ayf.or.kr/manan/bbs/B0000011/view.do?nttId=7993&menuNo=300092&pageIndex="
-    ]
-   }
-  },
-  {
-   "id": "lk371601",
-   "end": "2027-01-28",
-   "why": "읽어 본 뒤에 바뀜: url",
-   "title": "안양시청소년재단 만안청소년수련관 대학생서포터즈 모집(대외 공모전, 취업 준비 정보 공유, 전문교육 지원 등)",
-   "url": "https://www.ayf.or.kr/manan/bbs/B0000011/view.do?nttId=8386&menuNo=300092&pageIndex=1",
-   "v": {
-    "url": [
-     "https://linkareer.com/activity/371601",
-     "https://www.ayf.or.kr/manan/bbs/B0000011/view.do?nttId=8386&menuNo=300092&pageIndex=1"
-    ]
-   }
-  },
-  {
-   "id": "lk373381",
-   "end": "2027-02-22",
-   "why": "읽어 본 뒤에 바뀜: at",
-   "title": "[고용노동부｜칠곡군] 청년도전지원사업 참여자 사전 모집",
-   "url": "https://www.chilkok.com/events/2027-chilgok-youth-challenge",
-   "v": {
-    "at": [
-     null,
-     "18:30"
-    ]
-   }
-  },
-  {
-   "id": "lk366959",
-   "end": "2027-02-28",
-   "why": "읽어 본 뒤에 바뀜: at",
-   "title": "[UNIQLO] GLOBAL MANAGEMENT PROGRAM 2027",
-   "url": "https://www.fastretailing.com/employment/en/uniqlo/graduate/gmp/",
-   "v": {
-    "at": [
-     null,
-     "09:00"
-    ]
-   }
-  }
- ]
+ "바뀐 대외활동": []
 }

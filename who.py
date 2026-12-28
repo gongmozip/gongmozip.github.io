@@ -95,10 +95,11 @@ def who_of(title, targets, lines):
     if E and not any(re.search('|'.join((STUDENT, GRAD, ANY, AFTER, LOOSE, '외국인')), x) for x in E):
         E = [x for x in lines if re.search(r'(성인|일반인|직장인|시민|주민)[^\n]{0,8}대학생|대학생[^\n]{0,8}(성인|일반인|직장인|시민|주민)', x)][:2] or E
     young = teen(targets, E)
-    if young or targets == ['청소년']:                                      # 만 24세까지면 대학생도 된다
+    if young or targets == ['청소년']:
         if not young or young[1] < 19:
             return dict(can='', why=young[2][:160] if young else '대상 칸 청소년')
-        return dict(can='u', age=f'만 {young[0]}~{young[1]}세' if young[0] >= 15 else f'만 {young[1]}세 이하', why=young[2][:160])
+        every = young[1] > 21 and not re.search(STUDENT, young[2])          # 9~24세처럼 나이만 맞으면 되는 것은 대학원생과 직장인도 된다. 대학생이라고 적혀 있으면 대학생만(12월 28일에 정함)
+        return dict(can='uga' if every else 'u', age=f'만 {young[0]}~{young[1]}세' if young[0] >= 15 else f'만 {young[1]}세 이하', why=young[2][:160])
     said, where = grad_said(E)
     if not said:
         said, where = grad_said([x for x in lines if '대학원생' in x or '대학(원)' in x])

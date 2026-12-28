@@ -65,7 +65,7 @@ def full(a, d):
         c['who'] = '·'.join(d['targets'])
     c['kind'] = list(dict.fromkeys(KIND.get(k, k) for k in d['kinds'])) or c['kind']
     c['gain'] = list(dict.fromkeys(GAIN.get(g, g) for g in d['gains']))           # 올린 사람이 고른 칸. 활동비와 사은품은 checked 에서 글과 맞춰 본다
-    c['gs'] = gain.said(L + [d['extra']])
+    c['gs'], c['bw'] = gain.said(L + [d['extra']]), gain.named(L + [d['extra']])
     c['pic'] = int('<img' in d['body'] and not re.search(gain.TOLD, ' '.join(L)))      # 혜택이 글 속 그림에만 적혀 있을 수 있는 공고
     c['nar'], c['fee'], c['buy'] = narrow(L), gain.fee(L), gain.buy(L)
     if '해외탐방-유료' in d['kinds']:
@@ -73,6 +73,8 @@ def full(a, d):
     place = [x for x in d['districts'] if x and x != '전체'] if len(d['regions']) < 2 else []
     if d['regions'] and not any('제한' in r for r in d['regions']):
         c['where'] = ' '.join(['·'.join(d['regions'][:3]) + (' 등' if len(d['regions']) > 3 else '')] + place[:1])
+    elif place and not re.fullmatch('중구|동구|서구|남구|북구|강서구|고성군', place[0]):          # 시·도는 안 고르고 구만 고른 공고. 여러 시에 있는 구 이름은 쓰지 않는다
+        c['where'] = '·'.join(place[:3])
     recruit, first, last, born = map(K.day, d['times'])
     c['start'], c['born'], c['rule'], c['read'] = recruit or '', born, K.RULE, K.TODAY
     c['told'] = int(not w['why'].startswith('대상 칸'))                  # 대상이 글에도 적혀 있다
@@ -170,10 +172,11 @@ def who_hold(c):
 
 
 def gained(c, f):
-    """활동비와 사은품은 칸만 믿지 않고 글, 포스터, 양식에도 적힌 것만 쓴다. gask 는 직접 열어 봐야 하는 것이고, fix.json 에 gain 을 적으면 끝난다"""
+    """혜택은 칸만 믿지 않고 글, 포스터, 양식에도 적힌 것만 쓴다. gask 는 직접 열어 봐야 하는 것이고, fix.json 에 gain 을 적으면 끝난다"""
     if 'gain' in f or 'gs' not in c:
         return {'gask': []}
     got, ask = gain.settle(c['gain'], c['kind'], c['gs'], *((c.get(k) or {}).get('gs') for k in ('pt', 'pg')))
+    got = gain.backed(got, {n for p in (c, c.get('pt'), c.get('pg')) for n in (p or {}).get('bw') or ()})
     return dict(gain=got, gask=ask + ['글 속 그림'] * bool(c.get('pic')))
 
 
@@ -220,7 +223,7 @@ def tidy(items, bad=None):
         c['gask'] = c['gask'] + more
         c['start'] = K.shown_start(c)
         c['url'] = K.opens(c, bad)
-        c['host'] = '' if c['host'].strip() == '링커리어' else c['host']
+        c['host'] = c.get('by') or ('' if c['host'].strip() == '링커리어' else c['host'])
     return live, held, bad
 
 
