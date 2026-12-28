@@ -136,8 +136,8 @@ def merge(items):
     """두 번 넘게 올라온 활동은 가장 나중에 올라온 것 하나만 남긴다. 올라온 날은 처음 것을 써서 NEW 가 또 붙지 않게 한다.
     마감은 다시 올린 글이 맞으므로, 그 글이 확인이 안 됐고 옛 글의 확인된 마감도 다르면 싣지 않는다"""
     kept = []
-    for c in sorted(items, key=lambda c: c.get('born') or '', reverse=True):
-        twin = next((o for o in kept if twins(o, c)), None)
+    for c in sorted(sorted(items, key=lambda c: c.get('born') or '', reverse=True), key=lambda c: 'mate' in c):
+        twin = next((o for o in kept if c.get('mate') == o['id'] or twins(o, c)), None)
         if twin:
             K.absorb(twin, c)
             twin['pop'] = max(twin['pop'], c['pop'])
@@ -233,6 +233,7 @@ def checked(c, f):
 def tidy(items, bad=None):
     """collect.py 의 tidy 와 같다. 청소년이나 어린이만 되는 것은 뺀다. few 는 예술인처럼 특정한 사람만 되는 것"""
     live = [c for c in merge(items) if c['can'] or c.get('thin') or c.get('few')]
+    K.trusted(live)
     held = [c for c in live if c['hold'] or c['whold']]
     live = [c for c in live if not c['hold'] and not c['whold']]
     with ThreadPoolExecutor(6) as ex:
@@ -266,10 +267,12 @@ def main():
     ids = {c['id'] for c in items} | {i for i, f in fix.items() if f.get('drop')}
     items = [c for c in items if fix.get(c['id'], {}).get('same') not in ids]
     seen = json.loads(K.SEEN.read_text('utf8'))
+    items = K.mates(items, seen)
     full, held, bad = tidy(copy.deepcopy(items))
-    K.park('대외활동', held)
     live = K.looked('대외활동', tidy(K.known(items, seen, full), bad)[0], full, KEEP, seen, fix)
-    K.park('가려진 대외활동', [{**c, 'hold': K.hidden(c)} for c in live if c.get('off') or c.get('late')], '사이트에는 그대로 두고 공식 화면을 볼 것')
+    K.park('대외활동', [c for c in held if c['id'] not in {x['id'] for x in live}])
+    K.park('가려진 대외활동', [{**c, 'hold': K.hidden(c)} for c in live if K.hidden(c)], '사이트에는 그대로 두고 공식 화면을 볼 것')
+    K.astray('대외활동', seen, fix, live, True)
     K.park('혜택', [{**c, 'hold': '더 확인: ' + ', '.join(c['gask'])} for c in full if c['gask'] and c['id'] in seen], '사이트에는 실었지만 혜택이나 지원 조건을 더 확인할 것')
     names = {c['id'] for c in live}
     for f in POSTERS.glob('*.webp'):
@@ -277,7 +280,7 @@ def main():
             f.unlink()
     live.sort(key=lambda c: (c['end'], -c['pop']))
     when = json.loads(DATA.read_text('utf8'))['updated'] if '--다시정리' in sys.argv and DATA.exists() else K.NOW.strftime('%Y-%m-%d %H:%M')
-    DATA.write_text(json.dumps(dict(updated=when, items=[{k: c[k] for k in KEEP if c.get(k) not in (None, '', 0)} for c in live]),
+    DATA.write_text(json.dumps(dict(updated=when, items=[{k: c[k] for k in KEEP if c.get(k) not in (None, '', 0, [])} for c in live]),
                                ensure_ascii=False, separators=(',', ':')), 'utf8', newline='\n')
     n = lambda k: sum(k in c['can'] for c in live)
     print('대외활동', len(live), '대학생', n('u'), '대학원생', n('g'), '모두', n('a'),

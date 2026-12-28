@@ -38,7 +38,9 @@ def naver(url):
         return None, []
     try:
         d = json.loads(fetch(f'https://survey-api.naver.com/api/form/surveys/{m[1]}/access?ignoreCount=true')[1])
-    except urllib.error.HTTPError:                       # 로그인해야 보이는 양식은 401. 받고 있는지 알 수 없다
+    except urllib.error.HTTPError as e:                  # 로그인해야 보이는 양식은 401. 받고 있는지 알 수 없다
+        if e.code == 429 or e.code >= 500:
+            raise
         return None, []
     said = lambda o: ''.join(x['insert'] for x in o.get('richDescription') or [] if isinstance(x.get('insert'), str)) or ('' if 'SNS 체험단을 모집합니다.\n▶활동 내용 :\n' in (o.get('description') or '') else o.get('description') or '')
     text = [d.get('title') or '', said(d)]
@@ -82,6 +84,9 @@ def tally(page):
     return (False if d.get('isClosed') or d.get('closed') else True) if text else None, [x for t in text for x in t.split('\n')]
 
 
+LOST = set()       # 이번에 잠깐 못 연 주소(끊김, 너무 많이 열어서 막힘, 서버 오류). 지워진 것(404)과 로그인해야 보이는 것은 넣지 않는다
+
+
 def read(u):
     """양식이면 dict(open=받고 있는지(모르면 None), lines=적힌 글). 양식이 아니거나 못 열면 None"""
     if not re.search(FORM, u):
@@ -93,6 +98,8 @@ def read(u):
             url, page = fetch(f'https://docs.google.com/forms/d/{m[1]}/viewform')
         ok, lines = (google(url, page) if 'docs.google.com/forms' in url else microsoft(page) if re.search(r'forms\.(cloud\.microsoft|office\.com|microsoft\.com)', url)
                      else tally(page) if 'tally.so/' in url else naver(url))
-    except Exception:
+    except Exception as e:
+        if not isinstance(e, urllib.error.HTTPError) or e.code in (403, 408, 425, 429) or e.code >= 500:
+            LOST.add(u)
         return None
     return None if ok is None else dict(open=ok, lines=[re.sub(r'\s+', ' ', x).strip() for x in lines if x and x.strip()])

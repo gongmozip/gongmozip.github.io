@@ -244,7 +244,14 @@ def kept(prev, now):
 
 
 def hidden(c):
-    return '원래 사이트에서 가려짐: ' + c['off'] if c.get('off') else '제목이나 마감이 바뀌었는데 글을 못 엶: ' + c['late']
+    """사이트에는 전에 확인한 값 그대로 두되 한 번 볼 까닭. 없으면 빈칸"""
+    if c.get('off'):
+        return '원래 사이트에서 가려짐: ' + c['off']
+    if c.get('late'):
+        return '제목이나 마감이 바뀌었는데 글을 못 엶: ' + c['late']
+    if c.get('weak'):
+        return '확인할 때 본 근거가 지금 안 열림: ' + c['weak']
+    return '접수 양식이 사흘째 안 열림: ' + c['pg']['u'] if (c.get('pg') or {}).get('miss', 0) >= 6 else ''
 
 
 def calm(prev, a):
@@ -293,7 +300,9 @@ def keep_links(new, prev):
     if prev and prev.get('pt') and prev['pt'].get('u') == new.get('poster_src') and prev['end'] == new['end']:
         new['pt'] = prev['pt']
     if prev and prev.get('links') == new.get('links') and prev.get('link'):
-        new.update({k: prev[k] for k in ('link', 'rank', 'lr', 'page', 'moved') if k in prev})
+        new.update({k: prev[k] for k in ('link', 'rank', 'lr', 'page', 'moved', 'pfee', 'inner', 'phr') if k in prev})
+    if prev and prev.get('links') == new.get('links') and prev['end'] == new['end']:          # 양식은 갱신 때마다 새로 읽는다. 그때 안 열리면 이것을 쓴다(look_forms)
+        new.update({k: prev[k] for k in ('pg', 'pi') if prev.get(k)})
     if prev and prev.get('links') == new.get('links') and prev.get('tried'):
         new['tried'] = prev['tried']
     return new
@@ -325,13 +334,10 @@ def settle(c):
     e, first = c['end'], c.get('start') or c.get('born') or ''
     if c.get('off', 'PENDING') != 'PENDING':
         return e, '', OFF + c['off']
-    if c.get('rule') != RULE or c.get('thin'):
-        return e, '', '글을 아직 못 읽음'
-    if c.get('poster_src') and (c.get('pt') or {}).get('r') != RULE:
-        return e, '', '포스터를 아직 못 읽음'
     form_ = c.get('pg') or {}
     if form_.get('open') is False:
         return e, '', '접수 양식이 닫힘'
+    unread = '글을 아직 못 읽음' if c.get('rule') != RULE or c.get('thin') else '포스터를 아직 못 읽음' if c.get('poster_src') and (c.get('pt') or {}).get('r') != RULE else ''
     # 올릴 때 '상시모집'(ALWAYS)이나 '모집 시 마감'(ASAP)을 고르면 마감 칸은 시작일에서 꼭 90일 뒤로 저절로 채워진다. 이 날짜는 믿지 않는다
     blank = c['rt'] != 'NORMAL' if c.get('rt') else c['src'] == '링커리어' and bool(first) and days(first, e) in ((90,) if c.get('start') else (89, 90))
     P = [c] + [p for p in (c.get('pt'), form_) if p]
@@ -339,9 +345,11 @@ def settle(c):
     other = [p['till'] for p in P if p.get('till') and p['till'] != e and not (p.get('said') and p['till'] > e)]
     roll, last = {p.get('roll') for p in P}, max(p.get('last') or '' for p in P)
     f = 'f' * ('f' in roll)
+    if unread and not other:                      # 다른 날이 적힌 것을 이미 봤으면 그 까닭이 먼저다. 못 읽은 것은 다음에 읽으면 되지만 서로 다른 것은 직접 봐야 한다
+        return e, '', unread
     if same and not other:
         return e, f, ''
-    if other and not same and len(set(other)) == 1 and (len(other) > 1 or blank):              # 글과 포스터가 같은 다른 날을 말한다. 칸이 비어 있었으면 글에 적힌 날
+    if not unread and other and not same and len(set(other)) == 1 and (len(other) > 1 or blank):              # 글과 포스터가 같은 다른 날을 말한다. 칸이 비어 있었으면 글에 적힌 날
         return other[0], f, ''
     if other:
         return e, '', '마감이 서로 다름: ' + ', '.join(f"{n} {d[5:].replace('-', '/')}" for n, d in [('칸', e)] * (not blank) + [(n, p.get('till')) for n, p in (('글', c), ('포스터', c.get('pt') or {}), ('양식', form_))] if d)
@@ -378,12 +386,14 @@ def look_posters(items, act=False, limit_s=720):
     def fetch(c):
         try:
             return get(c['poster_src'], tries=2)
-        except Exception:
-            return b''
+        except Exception as e:                  # 지워진 그림만 빈 것으로 친다. 잠깐 못 받은 것은 다음 갱신 때 다시 읽는다
+            return b'' if isinstance(e, urllib.error.HTTPError) and e.code in (400, 404, 410) else None
     with ThreadPoolExecutor(6) as ex:
         for c, raw in zip(todo, ex.map(fetch, todo)):
             if time.time() - t > limit_s:
                 break
+            if raw is None:
+                continue
             try:
                 L = ocr.lines(raw) if raw else []
             except Exception as e:
@@ -403,6 +413,9 @@ def look_forms(items, act=False):
         U = [u for u in dict.fromkeys([fix.get(c['id'], {}).get('form', '')] + c.get('links', []) + c.get('more', [])) if re.search(form.FORM, u)][:4]
         R = [(u, r) for u, r in ((u, form.read(u)) for u in U) if r]
         good = next((x for x in R if x[1]['open']), R[0] if R else None)
+        was = c.get('pg') or {}                 # 지난번에 본 양식이 잠깐 안 열리면 그때 본 것을 그대로 둔다. 잇달아 여섯 번(사흘) 안 열리면 직접 볼 목록에 뜬다(hidden)
+        if was.get('u') in U and was['u'] in form.LOST:
+            return {**was, 'miss': was.get('miss', 0) + 1}
         return dict(u=good[0], open=good[1]['open'], **proof(c, good[1]['lines'], act, True)) if good else None
     L = [c for c in items if c['end'] >= TODAY and not c.get('thin')]
     with ThreadPoolExecutor(12) as ex:
@@ -459,6 +472,8 @@ def look_inner(items, act=False):
             r = form.read(u)
             if r and r['open'] and notice.score(c['title'], ' '.join(r['lines'][:8]), c['host']) >= .3:
                 return dict(u=u, **{k: v for k, v in dict(nar=narrow(r['lines']), fee=gain.fee(r['lines']), buy=gain.buy(r['lines'])).items() if v})
+            if u in form.LOST and (c.get('pi') or {}).get('u') == u:          # 잠깐 못 열었으면 지난번에 본 것
+                return c['pi']
         return {}
     L = [c for c in items if c['end'] >= TODAY and c.get('inner')]
     with ThreadPoolExecutor(12) as ex:
@@ -736,8 +751,8 @@ def merge(items):
     """같은 공모전이 두 번 있으면 하나로. 정보가 빈 칸은 서로 채운다.
     마감일은 확인된 쪽을 쓴다. 어느 쪽도 글에서는 확인이 안 됐지만 두 사이트의 칸이 같으면 확인된 것으로 본다"""
     kept = []
-    for c in sorted(items, key=lambda c: c['src'] != '링커리어'):
-        twin = next((o for o in kept if o['end'] == c['end'] and same(o, c) or relisted(o, c)), None)
+    for c in sorted(items, key=lambda c: ('mate' in c, c['src'] != '링커리어')):
+        twin = next((o for o in kept if o['end'] == c['end'] and (c.get('mate') == o['id'] or same(o, c)) or relisted(o, c)), None)
         if twin:
             for f in ('prize', 'man', 'who', 'start', 'poster_src'):
                 twin[f] = twin[f] or c[f]
@@ -814,12 +829,14 @@ def shape(c):
 
 
 def merge_posters(live):
-    """제목은 다르게 적혔어도 포스터와 마감일이 같으면 같은 공모전이다."""
+    """제목은 다르게 적혔어도 포스터와 마감일이 같으면 같은 공모전이다.
+    포스터가 닮기만 한 다른 공모전이 합쳐져 하나가 안 보인 적이 있어서(12월 28일), 주최가 같거나 제목도 어느 정도 닮아야 한다"""
+    akin = lambda a, b: same_host(a['host'], b['host']) or SequenceMatcher(None, key(a['title']), key(b['title'])).ratio() > .4
     kept, marks = [], {}
     for c in live:
         m = shape(c) if c['img'] else []
         # 거의 빈 그림(40칸 미만)은 서로 닮아 보이므로 견주지 않는다
-        twin = next((o for o in kept if sum(m) > 40 and o['end'] == c['end'] and marks[o['id']]
+        twin = next((o for o in kept if sum(m) > 40 and o['end'] == c['end'] and marks[o['id']] and akin(o, c)
                      and sum(x != y for x, y in zip(m, marks[o['id']])) <= 12), None)
         if twin:
             for f in ('prize', 'man', 'who', 'start'):
@@ -973,6 +990,7 @@ def tidy(items, bad=None):
     with ThreadPoolExecutor(6) as ex:
         list(ex.map(poster, live))
     live = merge_posters(live)
+    trusted(live)
     held = [c for c in live if c['hold'] or c['whold']]
     live = [c for c in live if not c['hold'] and not c['whold']]
     bad = lapsed(live) if bad is None else bad
@@ -1019,10 +1037,39 @@ def just(s):
     return s is not None and (not isinstance(s, dict) or bool(s.get('again')))
 
 
+def mates(items, seen):
+    """읽을 때 하나로 합쳐져 있던 짝에 대표 번호를 적어 둔다. 짝은 늘 대표 뒤에 온다.
+    받은 순서가 바뀌거나 포스터를 못 받아서 짝이 갈라지면, 읽은 공고가 '새 공고'로 바뀌어 사이트에서 빠졌다(12월 28일에 흉내 내 보고 찾음)"""
+    own = {i: r for r, s in seen.items() if isinstance(s, dict) for i in s.get('with', []) if i != r and i not in seen}
+    return [{**c, 'mate': own[c['id']]} if c['id'] in own else c for c in items]
+
+
+WEAK = r'글을 아직 못 읽음|포스터를 아직 못 읽음|마감일이 (공고 칸에만 있음|어디에도 없음)'          # 다른 말이 적힌 것이 아니라, 볼 것이 지금 없는 것
+
+
 def known(items, seen, full):
-    """읽어 본 공고와, 그때 하나로 합쳐져 있던 공고. 방금 읽은 것은 지금 합쳐져 있는 공고까지"""
+    """읽어 본 공고와, 그때 하나로 합쳐져 있던 공고. 방금 읽은 것은 지금 합쳐져 있는 공고까지.
+    직접 확인한 공고에는 그때의 마감과 표시를 sure 에 적어 둔다(trusted 가 쓴다)"""
+    def trust(c):
+        s = seen.get(c['id'])
+        return {**c, 'sure': [s['end'], s.get('ck', '')]} if isinstance(s, dict) and s.get('end') else c
     ids = set(seen) | {i for s in seen.values() if isinstance(s, dict) for i in s.get('with', [])} | {i for c in full if just(seen.get(c['id'])) for i in c.get('ids', [])}
-    return [c for c in items if c['id'] in ids]
+    return [trust(c) for c in items if c['id'] in ids]
+
+
+def trusted(live):
+    """직접 확인한 공고는 마감이 그대로면 근거가 잠깐 안 열린다고 빼지 않는다. 까닭은 weak 에 남겨 직접 볼 목록에 뜨게 한다"""
+    for c in live:
+        if c.get('sure') and c['sure'][0] == c['end'] and re.fullmatch(WEAK, c['hold']):
+            c['weak'], c['hold'], c['ck'] = c['hold'], '', c['sure'][1]
+
+
+def astray(name, seen, fix, live, act):
+    """읽고 실었던 공고가 마감 전인데 사이트에도, 어느 목록에도 없으면 '빠진 …'에 적는다. 늘 0이어야 한다. 까닭 없이 사라지는 것을 놓치지 않으려는 것이다"""
+    all_ = json.loads(HOLD.read_text('utf8')) if HOLD.exists() else {}
+    have = {i for c in live for i in (c['id'], *c.get('ids', []))} | {c['id'] for k in ('', '새 ', '바뀐 ', '고친 ') for c in all_.get(k + name, [])}
+    park('빠진 ' + name, [dict(id=i, end=s['end'], hold='읽고 실었던 공고가 까닭 없이 빠짐', title=s.get('title', ''), url=s.get('url', '')) for i, s in seen.items() if isinstance(s, dict) and s.get('end', '') >= TODAY
+                        and ('kind' in s) == act and i not in have and not {'drop', 'same'} & fix.get(i, {}).keys()], '있으면 안 되는 것. 까닭을 찾을 것')
 
 
 def looked(name, live, full, keep, seen, fix):
@@ -1101,10 +1148,12 @@ def main():
     ids = {c['id'] for c in items if c['end'] >= TODAY} | {i for i, f in fix.items() if f.get('drop')}
     items = [c for c in items if fix.get(c['id'], {}).get('same') not in ids]
     seen = json.loads(SEEN.read_text('utf8'))      # 없으면 여기서 멈추고 사이트는 지난 모습 그대로 남는다
+    items = mates(items, seen)
     full, held, bad = tidy(copy.deepcopy(items))
-    park('공모전', held)
     live = looked('공모전', tidy(known(items, seen, full), bad)[0], full, KEEP, seen, fix)
-    park('가려진 공모전', [{**c, 'hold': hidden(c)} for c in live if c.get('off') or c.get('late')], '사이트에는 그대로 두고 공식 화면을 볼 것')
+    park('공모전', [c for c in held if c['id'] not in {x['id'] for x in live}])
+    park('가려진 공모전', [{**c, 'hold': hidden(c)} for c in live if hidden(c)], '사이트에는 그대로 두고 공식 화면을 볼 것')
+    astray('공모전', seen, fix, live, False)
     park('상금', [{**c, 'hold': '더 확인: ' + ', '.join(c['pask'])} for c in full if c['pask'] and c['id'] in seen], '사이트에는 실었지만 상금이나 참가비를 더 확인할 것')
     park('조건', [{**c, 'hold': '더 확인: ' + ', '.join(c['uask'])} for c in full if c['uask'] and c['id'] in seen], '사이트에는 실었지만 지원 조건을 더 확인할 것')
     live.sort(key=lambda c: (c['end'], -c['pop']))
