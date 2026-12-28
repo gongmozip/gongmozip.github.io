@@ -629,7 +629,8 @@ def join_who(twin, c):
     twin['whold'] = '' if twin.get('wset') or c.get('wset') else twin['whold'] or c['whold']
     twin['wset'] = twin.get('wset') or c.get('wset')
     both = twin.get('uask') or c.get('uask') or []          # 안 보이게 되는 쪽 글에만 적힌 조건도 읽어 본다. 참가비는 대상과 따로 확인한다
-    twin['uask'] = [x for x in both if '참가비' in x] if twin['wset'] else both
+    twin['cset'] = twin.get('cset') or c.get('cset')                      # 참가비를 직접 확인한 쪽이 있으면 참가비는 다시 묻지 않는다
+    twin['uask'] = [x for x in both if not (twin['cset'] if '참가비' in x else twin['wset'])]
 
 
 def join_end(o, L):
@@ -835,7 +836,7 @@ def checked(c, f):
     whold = '' if {'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '') else who_hold(c)
     no = any((c.get(k) or {}).get('no') for k in ('pt', 'pg')) and c.get('grad', 0) in (0, None)
     ask = unsure(c, f) + costly(c, f)
-    return {**c, **starts(c, f), **prizes(c, f), 'end': end, 'ck': ck, 'hold': hold, 'whold': whold, 'uask': ask, 'memo': memo or '', 'hset': memo is not None, 'wset': not whold and bool({'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '')), **({'grad': -1} if no else {}),
+    return {**c, **starts(c, f), **prizes(c, f), 'end': end, 'ck': ck, 'hold': hold, 'whold': whold, 'uask': ask, 'cset': '참가비' in f.get('seen', ''), 'memo': memo or '', 'hset': memo is not None, 'wset': not whold and bool({'who', 'only', 'lim', 'grad'} & f.keys() or '대상' in f.get('seen', '')), **({'grad': -1} if no else {}),
             **(dict(stu='', only='', lim='', set=1) if 'who' in f else {}), **{k: v for k, v in f.items() if k in KEYS}}
 
 
