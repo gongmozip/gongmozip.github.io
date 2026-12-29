@@ -21,7 +21,7 @@ KST = timezone(timedelta(hours=9))
 NOW = datetime.now(KST)
 TODAY = NOW.strftime('%Y-%m-%d')
 SOON = (NOW + timedelta(days=14)).strftime('%Y-%m-%d')
-HORIZON = (NOW + timedelta(days=200)).strftime('%Y-%m-%d')  # 이보다 먼 상시 모집은 달력에 넣지 않는다
+HORIZON = (NOW + timedelta(days=400)).strftime('%Y-%m-%d')  # 마감이 이보다 먼 공고는 자리만 차지하는 상시 모집으로 보고 넣지 않는다(200일이던 때는 내년 가을에 닫는 문학상과 사진 공모전이 빠졌다)
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; contest-calendar/1.0)'}
 CACHE = ROOT / 'cache.json'                        # 합치기 전 원자료
 HOLD = ROOT / 'hold.json'                          # 확인이 안 끝나서 사이트에 싣지 않은 공고와 그 까닭
@@ -1121,7 +1121,8 @@ def tidy(items, bad=None):
     # 끝난 옛 공고는 먼저 뺀다(합치면 접수를 연장한 공모전이 사라진다)
     live = merge([c for c in items if TODAY <= c['end'] <= HORIZON and not re.search(SKIP, c['title'], re.I)])
     # 대학생이 낼 수 있는 것만. 대상이 비어 있으면 남긴다
-    ok = {'누구나', '대학생', '대학원생', '일반인'}
+    # 올린 사람이 고른 칸이 '직장인/일반인'이나 '지역 제한'뿐이어도 글에는 누구나 된다고 적힌 공고가 있어서, 빼지 않고 읽어 본 뒤에 정한다(12월 29일에 스무 개 가운데 여섯 개가 그랬다)
+    ok = {'누구나', '대학생', '대학원생', '일반인', '직장인/일반인', '지역 제한'}
     live = [c for c in live if not c['who'] or ok & set(c['who']) or any('대학' in w or '누구나' in w for w in c['who'])]
     with ThreadPoolExecutor(6) as ex:
         list(ex.map(poster, live))
