@@ -1,4 +1,4 @@
-# 링커리어, 씽굿에서 접수 중인 공모전을 모아 site/data/contests.json 과 작은 포스터를 만든다.
+# 링커리어, 씽굿, 위비티에서 접수 중인 공모전을 모아 site/data/contests.json 과 작은 포스터를 만든다.
 # 매일 한 번 실행. 이미 아는 공고의 상세 화면과 포스터는 다시 받지 않는다.
 # 한쪽 사이트가 실패하면 그쪽은 어제 자료를 그대로 쓴다. 둘 다 실패하면 파일을 건드리지 않고 오류로 끝낸다.
 import copy, hashlib, html, io, json, re, socket, ssl, sys, time, urllib.error, urllib.request
@@ -30,6 +30,7 @@ LK_MAX, LK_WAIT, LK_AGAIN = 400, 2, 0           # 한 번에 열 공고 수, 사
 GONE_MAX, OFF = 40, '원래 공고가 내려감: '           # 한 번에 이만큼 넘게 사라지면 사이트 모양이 바뀐 것으로 보고 지난 자료를 지킨다
 LK = 'https://linkareer.com'
 TC = 'https://www.thinkcontest.com'
+WV = 'https://www.wevity.com'
 
 # 화면에 보일 분야 여섯 개로 묶는다
 FIELDS = [
@@ -51,6 +52,7 @@ TC_FIELD = dict(zip([f'CCFD{i:03}' for i in range(1, 19)],
     '건축 게임/소프트웨어 과학 광고/마케팅 기획/아이디어 네이밍/슬로건 논문 대회 디자인 만화/캐릭터 문학/수기 미술 사진 영상/UCC 음악 이벤트 취업/창업 해외'.split()))
 TC_TARGET = {1: '어린이', 2: '초등학생', 3: '중학생', 4: '고등학생', 5: '청소년', 6: '대학생', 7: '대학원생',
              8: '일반인', 9: '기업', 10: '누구나', 11: '지역 제한'}
+WV_WHO = ('제한없음', '일반인', '대학생', '대학원생', '청소년', '어린이')               # '기타'는 아무것도 알려 주지 않아서 버린다
 TC_SIZE = {'AWSZ001': '1억 원 이상', 'AWSZ002': '5천만 원 이상', 'AWSZ003': '3천만 원 이상',
            'AWSZ004': '1천만 원 이상', 'AWSZ005': '1천만 원 미만'}
 
@@ -634,6 +636,137 @@ def thinkgood(old):
     return [*out.values(), *({**c, 'off': '목록에서 사라짐'} for c in lost)]
 
 
+# ── 위비티 ──────────────────────────────────────────────
+WV_MAX, WV_WAIT = 90, 2                    # 한 번에 열 공고 수, 사이 쉬는 초
+
+
+def wv_text(s):
+    return clean(re.sub(r'<[^>]+>', ' ', s or ''))
+
+
+def wv_list():
+    """접수 중이거나 곧 여는 공고를 {번호: 목록에 보이는 것}으로. 목록에는 날짜 대신 D-숫자만 있다(마감 당일이 D-1)"""
+    out = {}
+    for n in range(1, 80):
+        page = get(f'{WV}/?c=find&s=1&gub=1&gp={n}').decode('utf8', 'replace')
+        rows = [x for x in re.split(r'<li\b', page.split('<ul class="list">')[1].split('</ul>')[0]) if 'gbn=view' in x]
+        if not rows:
+            raise RuntimeError('목록 모양이 바뀜')
+        more = False
+        for x in rows:
+            part = lambda k: wv_text((re.search(rf'<div class="{k}">(.*?)</div>', x, re.S) or ['', ''])[1])
+            left = re.search(r'D-(\d+|day)', part('day'), re.I)
+            if not left:                       # 'D+3 마감'
+                continue
+            more, i = True, re.search(r'ix=(\d+)', x)[1]
+            out[i] = dict(id=i, title=wv_text(re.sub(r'<span.*?</span>', '', re.search(r'<a [^>]*gbn=view[^>]*>(.*?)</a>', x, re.S)[1], flags=re.S)), host=part('organ'),
+                          kinds=re.sub(r'^분야\s*:\s*', '', part('sub-tit')).split(', '), read=int(re.sub(r'\D', '', part('read')) or 0),
+                          end=(NOW + timedelta(days=max(int(left[1]) - 1, 0) if left[1].isdigit() else 0)).strftime('%Y-%m-%d'))
+        if not more:                           # 여기부터는 지난 공고뿐이다
+            return out
+        time.sleep(1)
+    raise RuntimeError('목록이 끝나지 않음')
+
+
+def wv_side(r):
+    """공모전이 아니라 서포터즈나 봉사단처럼 활동할 사람을 뽑는 글. 대외활동 쪽(activity.py)에서 모은다"""
+    t = re.sub(r'\[[^\]]*\]', ' ', r['title'])          # 앞에 붙은 주최 이름은 빼고 본다. '[방송미디어통신위원회] …영상대전'
+    return not re.search(CONTEST + '|' + WORK, t, re.I) and (bool(re.search(JOIN + r'|봉사|앰버서더|자문단|위원(?=.*모집)|멘토|동아리|패널|운영진|단원', t)) or bool({'대외활동/서포터즈', '봉사활동'} & set(r['kinds'])))
+
+
+def wv_twin(r, pool):
+    """다른 곳에서 이미 모은 공고면 (그 공고, 닮은 정도), 없으면 (None, 0). 마감이 하루 안쪽으로 같거나 주최가 같은 것만 견준다.
+    둘 다 같으면 제목이 반쯤만 닮아도 같은 것으로 보되, 0.9 가 안 되면 '비슷한 …' 목록에 적어 눈으로 한 번 본다"""
+    low = lambda t: re.sub(r'[^0-9a-z가-힣]', '', re.sub(r'20\d\d년?|제?\s*\d+\s*회|공모전|경진대회|참가자|모집|개최', '', t.lower()))
+    ratio = lambda x, y: SequenceMatcher(None, x, y).ratio()
+
+    def bare(c):                               # 제목에 든 주최 이름을 뺀 것. 같은 곳이 여는 두 대회를 이름 때문에 같다고 보지 않게
+        x, h = low(c['title']), low(re.sub(r'\([^)]*\)|㈜|주식회사|재단법인|사단법인', '', c['host']))
+        return y if len(h) > 1 and len(y := x.replace(h, '')) > 2 else x
+    best, a, b = (None, 0), key(r['title']), low(r['title'])
+    for o in pool:
+        near, host = abs(days(o['end'], r['end'])) <= 1, same_host(o['host'], r['host'])
+        if not (near or host):
+            continue
+        v = max((ratio(x, y) for x, y in ((a, key(o['title'])), (b, low(o['title']))) if min(len(x), len(y)) > 3 or x == y), default=0)
+        v = v if v > .84 else 0
+        if near and host:
+            x, y = bare(r), bare(o)
+            w = max(ratio(x, y), .86 if min(len(x), len(y)) > 3 and (x in y or y in x) else 0)
+            v = max(v, w if w > .5 else 0)
+        if v > best[1]:
+            best = o, v
+    return best
+
+
+def wv_open(i):
+    url = f'{WV}/?c=find&s=1&gub=1&gbn=view&gp=1&ix={i}'
+    t = get(url).decode('utf8', 'replace')
+    info = {wv_text(k): v for k, v in re.findall(r'<li\b[^>]*>\s*<span class="tit">(.*?)</span>(.*?)</li>', t.split('<ul class="cd-info-list">')[1].split('</ul>')[0], re.S)}
+    body = t.split('id="viewContents">')[1].split('<a name="interview">')[0]
+    term = re.findall(r'20\d\d-\d\d-\d\d', info['접수기간'])
+    pics = [WV + u if u.startswith('/') else u for u in re.findall(r'<img[^>]+src="([^"]+)"', body) + re.findall(r'<div class="thumb">\s*<img src="([^"]+)"', t)]          # 글 속 그림이 크고 또렷하다. 옆의 작은 그림은 마지막
+    born = re.search(r'/upload/contest/(20\d\d)(\d\d)(\d\d)\d{6}_', ' '.join(pics))          # 그림 이름에 올린 때가 적혀 있다
+    val = lambda k: wv_text(info.get(k))
+    return dict(url=url, title=wv_text(re.search(r'<h6 class="tit">(.*?)</h6>', t, re.S)[1]), host=val('주최/주관'), start=term[0], end=term[-1], born='-'.join(born.groups()) if born else TODAY, body=body, pics=pics,
+                home=html.unescape((re.search(r'href="([^"]+)"', info.get('홈페이지') or '') or ['', ''])[1]), who=[w.strip() for w in val('응모대상').split(',') if w.strip()], first=val('1등 상금'), total=val('총 상금'))
+
+
+def wv_new(name, old, pool, make):
+    """다른 곳에 없는 공고만 연다. 한 번 읽은 공고는 목록에 있는 동안 그대로 쓴다. name 은 '공모전' 이나 '대외활동'.
+    fix.json 에 same: 번호 가 있으면 그 공고와 같은 것이라 안 열고, same: 0 이면 비슷해 보여도 다른 것이라 연다"""
+    out, opened, like, mine = {}, 0, {}, {i: c for i, c in old.items() if i[:2] == 'wv'}
+    fix = json.loads((ROOT / 'fix.json').read_text('utf8'))
+    pool = [c for c in pool if c['id'][:2] != 'wv' and not c.get('off')]
+    for turn in range(2):                      # 넘겨 보는 사이에 자리가 밀려 놓친 공고가 있으면 한 번 더 본다
+        listed = wv_list()
+        for i, r in listed.items():
+            prev = mine.get('wv' + i)
+            if 'wv' + i in out or not prev and wv_side(r) != (name == '대외활동'):
+                continue
+            if not prev and (tell := fix.get('wv' + i, {}).get('same')) != 0:
+                o, v = (1, 1) if tell else wv_twin(r, pool)
+                if o:
+                    if v < .9:
+                        like[i] = dict(id='wv' + i, end=r['end'], hold=f"{o['id']} {o['title']} | {o['host']} | {o['end']} 와 같은 것으로 봄", title=f"{r['title']} | {r['host']}", url=f'{WV}/?c=find&s=1&gub=1&gbn=view&gp=1&ix={i}')
+                    continue
+            if prev and prev['lt'] == r['title'] and abs(days(prev['end'], r['end'])) <= 1 and prev.get('rule') == RULE:
+                out['wv' + i] = {k: v for k, v in prev.items() if k != 'off'}
+                continue
+            if opened < WV_MAX:
+                opened += 1
+                time.sleep(WV_WAIT)
+                try:
+                    d = wv_open(i)
+                    out['wv' + i] = keep_links({**make(r, d), 'id': 'wv' + i, 'src': '위비티', 'url': d['url'], 'lt': r['title']}, prev)
+                    continue
+                except Exception as e:         # 못 열면 있던 그대로 두고, 새 공고는 다음 갱신 때 다시 연다
+                    print('위비티 상세 실패', i, type(e).__name__, e)
+            if prev:
+                out['wv' + i] = prev
+        lost = [c for i, c in mine.items() if i not in out and c['end'] >= TODAY]
+        if not lost:
+            break
+    print('위비티 목록', len(listed), '연 공고', opened, name, len(out), '사라짐', len(lost))
+    park('비슷한 ' + name, [*like.values()], '이미 있는 공고와 같은 것으로 보고 안 연 것. 눈으로 볼 것')
+    if len(lost) > GONE_MAX:
+        raise RuntimeError(f'목록에서 {len(lost)}개가 한꺼번에 사라짐')
+    return [*out.values(), *({**c, 'off': '목록에서 사라짐'} for c in lost)]
+
+
+def wevity(old):
+    """링커리어와 씽굿에 없는 공모전. 누리집과 포스터는 있지만 글은 비어 있는 공고가 많다"""
+    act = ROOT / 'cache_act.json'
+
+    def make(r, d):
+        man, song = won_parse(d['first']), re.search(r'음악|작곡|노래|가요|댄스|무용|연주', d['title'])
+        who = [w for w in d['who'] if w in WV_WHO]
+        return dict(title=d['title'], host=r['host'], who=['누구나'] if '제한없음' in who else who, **read(d['title'], d['body'], d['born'], d['end']), man=man, prize=prize.won(man) if man else '', start=d['start'], end=d['end'],
+                    field=fields_of([k.replace('예체능/미술/음악', '음악' if song else '미술') for k in r['kinds']], d['title']), pop=r['read'] // 200, sig=marks(d['body']), born=d['born'],
+                    poster_src=d['pics'][0] if d['pics'] else None, **links_of(d['body'], d['home']))
+    return wv_new('공모전', old, [*old.values(), *(json.loads(act.read_text('utf8')) if act.exists() else [])], make)
+
+
 # ── 정리 ────────────────────────────────────────────────
 def key(title):
     t = re.sub(r'\[[^\]]*\]|\([^)]*\)|〈|〉|20\d\d년?|제?\s*\d+\s*회|공모전|작품\s*공모|공모$', '', title)
@@ -1020,7 +1153,7 @@ def tidy(items, bad=None):
         c['url'] = opens(c, bad)
         if not c.get('born'):       # 올라온 날(NEW 표시와 최신순에 쓴다)을 모르면 칸을 비운다. 최신순에서는 맨 뒤로 간다
             c.pop('born', None)
-        c['host'] = c.get('by') or ('' if c['host'].strip() in ('링커리어', '씽굿') else c['host'])      # 올린 사람(대행사)이 아니라 원문의 주최
+        c['host'] = c.get('by') or ('' if c['host'].strip() in ('링커리어', '씽굿', '위비티') else c['host'])      # 올린 사람(대행사)이 아니라 원문의 주최
     return live, held, bad
 
 
@@ -1110,7 +1243,7 @@ def looked(name, live, full, keep, seen, fix):
                 if isinstance(s, dict):
                     print('   고친 값', c['id'], c['title'][:24], {k: [s.get(k), v.get(k)] for k in keep if k not in LOOSE and s.get(k) != v.get(k)})
         else:
-            free = {'url'} if v['url'].startswith((LK, TC)) or v['url'] == f.get('link') else set()
+            free = {'url'} if v['url'].startswith((LK, TC, WV)) or v['url'] == f.get('link') else set()
             if v['end'] != s['end'] and v['end'] in f.get('ends', []):
                 free |= {'end', 'ck', 'memo', 'at', 'start'}
             diff = [k for k in keep if v.get(k) != s.get(k) and k not in free and k not in LOOSE]
@@ -1135,13 +1268,13 @@ def main():
     DATA.parent.mkdir(parents=True, exist_ok=True)
     old = {c['id']: c for c in json.loads(CACHE.read_text('utf8'))} if CACHE.exists() else {}
     items, failed = [], []
-    for name, fn, pre in (('링커리어', linkareer, 'lk'), ('씽굿', thinkgood, 'tc')):
+    for name, fn, pre in (('링커리어', linkareer, 'lk'), ('씽굿', thinkgood, 'tc'), ('위비티', wevity, 'wv')):       # 위비티는 앞의 두 곳에 없는 것만 더한다
         before = [c for i, c in old.items() if i.startswith(pre)]
         if '--다시정리' in sys.argv:       # 새로 받지 않고 지난 자료로 화면 자료만 다시 만든다
             items += before
             continue
         try:
-            got = fn(old)
+            got = fn({**old, **{c['id']: c for c in items}})
             # 갑자기 반의반으로 줄면 사이트 모양이 바뀐 것으로 보고 어제 자료를 지킨다
             if len(got) < max(1, len(before) // 4):
                 raise RuntimeError(f'{len(got)}개뿐')
@@ -1151,8 +1284,8 @@ def main():
             got = before
         print(name, len(got))
         items += got
-    if len(failed) == 2:
-        sys.exit('두 사이트 모두 실패해서 아무것도 바꾸지 않았습니다.')
+    if {'링커리어', '씽굿'} <= set(failed):
+        sys.exit('큰 두 곳이 모두 실패해서 아무것도 바꾸지 않았습니다.')
     if '--다시정리' not in sys.argv:
         choose_links(items)
         look_posters(items)

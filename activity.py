@@ -1,6 +1,7 @@
-# 링커리어에서 접수 중인 대외활동을 모아 site/data/activities.json 과 작은 포스터를 만든다. collect.py 다음에 하루 두 번 돈다.
+# 링커리어와 위비티에서 접수 중인 대외활동을 모아 site/data/activities.json 과 작은 포스터를 만든다. collect.py 다음에 하루 두 번 돈다.
 # 국비지원 같은 교육 광고는 뺀다. 이미 아는 공고는 다시 열지 않는다. 실패하면 어제 자료를 그대로 두고 오류로 끝낸다.
 import copy, io, json, re, sys, time
+from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor
 from difflib import SequenceMatcher
 
@@ -122,6 +123,19 @@ def collect(old):
         out.append(K.kept(prev, now) if now.get('thin') else now)
     print('대외활동 연 공고', opened, '그중 다시 읽은 것', len(more), '목록', len(L), '막힘' if blocked >= 3 else '')
     return K.marked(out, L) + shut
+
+
+# ── 위비티 ──────────────────────────────────────────────
+def wevity(old):
+    """링커리어에 없는 대외활동. 혜택, 장소, 활동 기간 칸이 따로 없어서 글과 포스터에서만 읽는다"""
+    ms = lambda d: int(datetime.strptime(d + ' 23:59 +0900', '%Y-%m-%d %H:%M %z').timestamp() * 1000)
+
+    def make(r, d):
+        a = dict(id=r['id'], title=d['title'], organizationName=r['host'], recruitCloseAt=ms(d['end']), scrapCount=r['read'] // 200, recruitType='NORMAL', thumb=None)
+        return full(a, dict(body=d['body'], targets=[w for w in d['who'] if w in K.WV_WHO], kinds=[], gains=[], regions=[], districts=[], extra='', apply='', home=d['home'], poster=(d['pics'] or [None])[0],
+                            times=[ms(d['start']), None, None, ms(d['born'])]))
+    both = K.ROOT / 'cache.json'
+    return K.wv_new('대외활동', old, [*old.values(), *(json.loads(both.read_text('utf8')) if both.exists() else [])], make)
 
 
 # ── 정리 ────────────────────────────────────────────────
@@ -252,6 +266,13 @@ def main():
     POSTERS.mkdir(parents=True, exist_ok=True)
     old = {c['id']: c for c in json.loads(CACHE.read_text('utf8'))} if CACHE.exists() else {}
     items = list(old.values()) if '--다시정리' in sys.argv else collect(old)
+    if '--다시정리' not in sys.argv:
+        try:
+            items += wevity({**old, **{c['id']: c for c in items}})
+        except Exception as e:
+            back = [c for i, c in old.items() if i[:2] == 'wv']
+            print(f'위비티 실패: {type(e).__name__} {e} → 지난 자료 {len(back)}개 사용')
+            items += back
     if '--다시정리' not in sys.argv:
         K.choose_links(items)
         K.look_posters(items, True)
