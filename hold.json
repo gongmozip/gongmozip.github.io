@@ -127,8 +127,43 @@
   }
  ],
  "상금": [],
- "조건": [],
- "새 공모전": [],
+ "조건": [
+  {
+   "id": "lk366215",
+   "end": "2026-12-31",
+   "why": "더 확인: 분야: 제목은 디자인 / 고른 칸은 기획·마케팅",
+   "title": "제3.5회 올해의 미술 수업 공모전",
+   "url": "https://www.hnedu-contest.co.kr/about/about.php",
+   "ids": [
+    "lk366084",
+    "tc113160"
+   ]
+  }
+ ],
+ "새 공모전": [
+  {
+   "id": "tc108996",
+   "end": "2027-01-31",
+   "why": "새 공고",
+   "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화)",
+   "url": "https://www.da-ho.com.tw/",
+   "v": {
+    "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화)",
+    "host": "Da-Ho Construction",
+    "url": "https://www.da-ho.com.tw/",
+    "start": "2026-08-01",
+    "end": "2027-01-31",
+    "born": "2026-08-03",
+    "field": [
+     "영상·사진"
+    ]
+   },
+   "ask": [
+    "대상이 글에 안 적혀 있음. 공식 화면을 볼 것",
+    "상금"
+   ]
+  }
+ ],
  "바뀐 공모전": [
   {
    "id": "lk368182",
