@@ -266,17 +266,22 @@ def vanished(old, listed, kind):
     (12월 28일 10시 갱신에서 모집 중인 공고 두 개가 이렇게 빠졌다). (목록에 도로 넣을 것, 닫혔거나 지워진 것)을 준다.
     닫힌 것도 마감까지는 자료에 남겨 hold.json 에 올린다. 공식 화면에서 아직 받고 있으면 fix.json 의 seen 에 '내려감'을 적어 살린다"""
     lost, back, shut = [c for i, c in old.items() if i[:2] == 'lk' and i[2:] not in listed and c['end'] >= TODAY], {}, []
+    blocked = 0                                      # 잇달아 세 번 막히면 그 사이트가 멈춘 것이다. 더 두드리지 않고 나머지는 있던 그대로 둔다
     if len(lost) > GONE_MAX:
         raise RuntimeError(f'목록에서 {len(lost)}개가 한꺼번에 사라짐')
     for c in lost:
         i = c['id'][2:]
         a = dict(id=i, title=c['title'], organizationName=c['host'], scrapCount=c.get('pop') or 0, recruitType=c.get('rt'),
                  recruitCloseAt=int(datetime.strptime(c['end'] + ' 23:59 +0900', '%Y-%m-%d %H:%M %z').timestamp() * 1000))
-        time.sleep(LK_WAIT)
-        try:
-            d = next_data(get(f'{LK}/activity/{i}')).get('Activity:' + i) or {}
-        except Exception as e:                       # 못 열었으면 있던 그대로 둔다
-            print('목록에서 사라진 공고를 못 엶', i, type(e).__name__)
+        d = None
+        if blocked < 3:
+            time.sleep(LK_WAIT)
+            try:
+                d, blocked = next_data(get(f'{LK}/activity/{i}')).get('Activity:' + i) or {}, 0
+            except Exception as e:
+                print('목록에서 사라진 공고를 못 엶', i, type(e).__name__)
+                blocked += 1
+        if d is None:                                # 못 열었으면 있던 그대로 둔다
             if c.get('off', 'PENDING') != 'PENDING':  # 닫혔거나 반려된 것을 이미 봤으면 그것도 그대로. 안 그러면 내려간 공고가 사이트에 다시 실린다
                 shut.append(c)
             else:
