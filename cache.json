@@ -1,5 +1,380 @@
 [
 {
+"id": "lk374129",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374129",
+"title": "[대전청년내일재단 외] 대전 청년 I×R LAB 참가팀 모집 (팀 활동비 60만 원)",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"nar": 1,
+"wide": 0,
+"buy": 0,
+"lim": "만 19~39세",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "5f3a448594",
+"spans": [
+[
+"2026-12-29",
+"2008-12-28"
+],
+[
+"2026-12-28",
+"2027-01-07"
+]
+],
+"pz": {
+"u": [
+60.0
+],
+"s": 200.0,
+"m": 100.0,
+"b": [
+"대상",
+100.0,
+false
+]
+},
+"till": "2027-01-07",
+"said": 1,
+"last": "2027-01-27",
+"held": 0,
+"roll": "",
+"hrs": [
+[
+"2027-01-07",
+"18:00"
+]
+],
+"host": "지역과인재주식회사",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 200,
+"prize": "200만 원",
+"start": "2026-12-29",
+"end": "2027-01-07",
+"field": [
+"기획·마케팅"
+],
+"pop": 0,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1025089",
+"born": "2026-12-29",
+"sig": "상",
+"links": [
+"https://www.지역과인재.net"
+],
+"more": [
+"https://m.site.naver.com/2nMQm"
+],
+"link": "https://daejeonyouthportal.kr/board/BBSMSTR_000000000251/articleView.do?searchSeq=18099&commonMenuNo=180_35",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1025089",
+"r": 2,
+"said": 1,
+"last": "2027-01-27",
+"spans": [
+[
+"2026-12-28",
+"2027-01-07"
+],
+[
+"2027-01-13",
+"2027-01-22"
+]
+],
+"pz": {
+"s": 260.0,
+"m": 100.0,
+"b": [
+"대상",
+100.0,
+false
+]
+}
+},
+"pg": {},
+"page": "2027-01-07",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-07",
+"18:00"
+]
+]
+},
+{
+"id": "lk374112",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374112",
+"title": "대구국제개발협력센터 2026 대구·경북 SDGs 영상공모전",
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"nar": 0,
+"wide": 1,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "050f249dad",
+"spans": [
+[
+"2026-12-29",
+"2027-01-17"
+]
+],
+"pz": {
+"s": 180.0,
+"m": 60.0,
+"b": [
+"대상",
+60.0,
+false
+]
+},
+"till": "2027-01-17",
+"said": 1,
+"last": "2027-01-29",
+"held": 0,
+"roll": "",
+"hrs": [],
+"host": "대국국제개발협력센터",
+"who": [
+"누구나"
+],
+"man": 180,
+"prize": "180만 원",
+"start": "2026-12-29",
+"end": "2027-01-17",
+"field": [
+"영상·사진"
+],
+"pop": 2,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1025068",
+"born": "2026-12-29",
+"sig": "상",
+"links": [
+"https://dgidcc-mo2.imweb.me/index"
+],
+"more": [],
+"link": "https://dgidcc-mo2.imweb.me/index",
+"rank": 1,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1025068",
+"r": 2,
+"till": "2027-01-17",
+"said": 1,
+"last": "2027-01-22",
+"hrs": [
+[
+"2027-01-17",
+"23:59"
+]
+],
+"spans": [
+[
+"2026-12-29",
+"2027-01-17"
+]
+],
+"pz": {
+"s": 180.0,
+"m": 60.0,
+"b": [
+"대상",
+60.0,
+false
+]
+}
+},
+"pg": {},
+"page": "",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": []
+},
+{
+"id": "lk374151",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374151",
+"title": "[세계책나라축제위원회] 2027 나미 루키즈 대학생(대학원생) 일러스트레이션 공모전",
+"grad": 1,
+"stu": "",
+"only": "",
+"told": 1,
+"nar": 1,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "508015f0df",
+"spans": [
+[
+"2027-01-01",
+"2027-02-12"
+]
+],
+"pz": {},
+"till": "2027-02-12",
+"said": 1,
+"last": "2027-05-08",
+"held": 0,
+"roll": "",
+"hrs": [],
+"host": "세계책나라축제위원회",
+"who": [
+"대학생",
+"직장인/일반인"
+],
+"man": 0,
+"prize": "",
+"start": "2027-01-01",
+"end": "2027-02-12",
+"field": [
+"디자인"
+],
+"pop": 1,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1025141",
+"born": "2026-12-29",
+"sig": "공상",
+"links": [
+"https://forms.gle/tjFaWkWbfw6H5FzS7",
+"https://sites.google.com/view/naenami/남이섬세계책나라축제"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1025141",
+"r": 2,
+"till": "2027-02-12",
+"said": 1,
+"last": "2027-05-08",
+"spans": [
+[
+"2027-01-01",
+"2027-02-12"
+]
+],
+"told": 1,
+"nar": 1
+},
+"pg": {
+"u": "https://forms.gle/tjFaWkWbfw6H5FzS7",
+"open": true,
+"till": "2027-01-31",
+"last": "2027-05-08",
+"spans": [
+[
+"2027-01-01",
+"2027-01-31"
+]
+],
+"told": 1
+}
+},
+{
+"id": "lk374133",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374133",
+"title": "[2027 남이섬세계책나라축제] 대학생(대학원생) 일러스트레이션 공모전 - 2027 나미 루키즈 공모전",
+"grad": 1,
+"stu": "",
+"only": "",
+"told": 1,
+"nar": 1,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "0c4ac8b7ab",
+"spans": [
+[
+"2027-01-01",
+"2027-02-12"
+]
+],
+"pz": {},
+"till": "2027-02-12",
+"said": 1,
+"last": "2027-05-08",
+"held": 0,
+"roll": "",
+"hrs": [],
+"host": "남이섬교육문화그룹",
+"who": [
+"대학생"
+],
+"man": 0,
+"prize": "",
+"start": "2027-01-01",
+"end": "2027-02-12",
+"field": [
+"디자인"
+],
+"pop": 0,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1025094",
+"born": "2026-12-29",
+"sig": "공상",
+"links": [],
+"more": [
+"https://forms.gle/tjFaWkWbfw6H5FzS7"
+],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1025094",
+"r": 2,
+"till": "2027-02-12",
+"said": 1,
+"last": "2027-05-08",
+"spans": [
+[
+"2027-01-01",
+"2027-02-12"
+]
+],
+"told": 1,
+"nar": 1
+},
+"pg": {
+"u": "https://forms.gle/tjFaWkWbfw6H5FzS7",
+"open": true,
+"till": "2027-01-31",
+"last": "2027-05-08",
+"spans": [
+[
+"2027-01-01",
+"2027-01-31"
+]
+],
+"told": 1
+}
+},
+{
 "id": "lk371143",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/371143",
@@ -331,7 +706,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 109,
+"pop": 110,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1009088",
 "born": "2026-12-09",
@@ -661,7 +1036,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 36,
+"pop": 37,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019765",
 "born": "2026-12-21",
@@ -1280,7 +1655,7 @@ false
 "기획·마케팅",
 "글·논문"
 ],
-"pop": 38,
+"pop": 39,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/990549",
 "born": "2026-11-17",
@@ -2998,7 +3373,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 24,
+"pop": 23,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1011238",
 "born": "2026-12-11",
@@ -3296,7 +3671,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 529,
+"pop": 532,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1008406",
 "born": "2026-12-09",
@@ -3445,7 +3820,7 @@ false
 "영상·사진",
 "디자인"
 ],
-"pop": 39,
+"pop": 40,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1006632",
 "born": "2026-12-07",
@@ -3509,7 +3884,7 @@ false
 "디자인",
 "글·논문"
 ],
-"pop": 47,
+"pop": 48,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1005331",
 "born": "2026-12-04",
@@ -7848,7 +8223,7 @@ false
 "기획·마케팅",
 "IT·과학"
 ],
-"pop": 97,
+"pop": 95,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1010664",
 "born": "2026-12-11",
@@ -7939,7 +8314,7 @@ true
 "기획·마케팅",
 "IT·과학"
 ],
-"pop": 203,
+"pop": 204,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1008720",
 "born": "2026-12-09",
@@ -8344,7 +8719,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 47,
+"pop": 48,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1018667",
 "born": "2026-12-17",
@@ -8944,7 +9319,7 @@ false
 "field": [
 "IT·과학"
 ],
-"pop": 130,
+"pop": 131,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1002608",
 "born": "2026-12-02",
@@ -10184,7 +10559,7 @@ false
 "글·논문",
 "IT·과학"
 ],
-"pop": 121,
+"pop": 123,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1013972",
 "born": "2026-12-15",
@@ -10332,7 +10707,7 @@ false
 "field": [
 "IT·과학"
 ],
-"pop": 125,
+"pop": 126,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012247",
 "born": "2026-12-14",
@@ -10722,7 +11097,7 @@ false
 "기획·마케팅",
 "글·논문"
 ],
-"pop": 75,
+"pop": 77,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1018106",
 "born": "2026-12-18",
@@ -10821,7 +11196,7 @@ false
 "field": [
 "IT·과학"
 ],
-"pop": 66,
+"pop": 68,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1017783",
 "born": "2026-12-18",
@@ -11154,7 +11529,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 6,
+"pop": 7,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1024955",
 "born": "2026-12-29",
@@ -11237,7 +11612,7 @@ true
 "field": [
 "디자인"
 ],
-"pop": 24,
+"pop": 25,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022936",
 "born": "2026-12-24",
@@ -11321,7 +11696,7 @@ false
 "기획·마케팅",
 "IT·과학"
 ],
-"pop": 32,
+"pop": 34,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022415",
 "born": "2026-12-24",
@@ -12061,7 +12436,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 21,
+"pop": 20,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012643",
 "born": "2026-12-14",
@@ -13173,7 +13548,7 @@ false
 "영상·사진",
 "IT·과학"
 ],
-"pop": 32,
+"pop": 33,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1016715",
 "born": "2026-12-17",
@@ -13928,7 +14303,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 12,
+"pop": 15,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1023116",
 "born": "2026-12-24",
@@ -14739,7 +15114,7 @@ true
 "field": [
 "디자인"
 ],
-"pop": 103,
+"pop": 104,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1017756",
 "born": "2026-12-18",
@@ -15081,7 +15456,7 @@ false
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 187,
+"pop": 190,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1011042",
 "born": "2026-12-11",
@@ -15230,7 +15605,7 @@ true
 "field": [
 "기획·마케팅"
 ],
-"pop": 881,
+"pop": 882,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/989459",
 "born": "2026-11-16",
@@ -15311,7 +15686,7 @@ true
 "field": [
 "기획·마케팅"
 ],
-"pop": 109,
+"pop": 110,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/989077",
 "born": "2026-11-16",
@@ -15699,7 +16074,7 @@ false
 "디자인",
 "글·논문"
 ],
-"pop": 30,
+"pop": 31,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1021808",
 "born": "2026-12-23",
@@ -16532,7 +16907,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 47,
+"pop": 48,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1006945",
 "born": "2026-12-07",
@@ -17272,7 +17647,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 27,
+"pop": 26,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1000487",
 "born": "2026-11-30",
@@ -17520,7 +17895,7 @@ false
 "기획·마케팅",
 "IT·과학"
 ],
-"pop": 410,
+"pop": 416,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1016293",
 "born": "2026-12-15",
@@ -18033,7 +18408,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 4,
+"pop": 7,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1024902",
 "born": "2026-12-28",
@@ -18299,7 +18674,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 63,
+"pop": 64,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1017439",
 "born": "2026-12-18",
@@ -19031,7 +19406,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 52,
+"pop": 54,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1024231",
 "born": "2026-12-28",
@@ -19057,7 +19432,12 @@ false
 ]
 ]
 },
-"pg": {}
+"pg": {},
+"page": "",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk372893",
@@ -19364,7 +19744,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 156,
+"pop": 155,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1004778",
 "born": "2026-12-04",
@@ -19711,7 +20091,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 27,
+"pop": 29,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1024532",
 "born": "2026-12-28",
@@ -19937,7 +20317,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 18,
+"pop": 19,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1021219",
 "born": "2026-12-23",
@@ -20347,7 +20727,7 @@ false
 "field": [
 "IT·과학"
 ],
-"pop": 61,
+"pop": 62,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1013044",
 "born": "2026-12-14",
@@ -20666,7 +21046,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 42,
+"pop": 43,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1003779",
 "born": "2026-12-03",
@@ -20763,7 +21143,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 69,
+"pop": 70,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1002414",
 "born": "2026-12-02",
@@ -22009,7 +22389,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 8,
+"pop": 9,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022807",
 "born": "2026-12-24",
@@ -22092,7 +22472,7 @@ false
 "디자인",
 "글·논문"
 ],
-"pop": 22,
+"pop": 21,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1021573",
 "born": "2026-12-23",
@@ -22255,7 +22635,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 14,
+"pop": 13,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1011267",
 "born": "2026-12-11",
@@ -22428,7 +22808,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 737,
+"pop": 738,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1004841",
 "born": "2026-12-04",
@@ -23051,7 +23431,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 81,
+"pop": 83,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020458",
 "born": "2026-12-22",
@@ -23523,7 +23903,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 246,
+"pop": 247,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1002085",
 "born": "2026-12-01",
@@ -24123,7 +24503,12 @@ false
 "last": "2027-02-27",
 "told": 1
 },
-"pg": {}
+"pg": {},
+"page": "",
+"moved": "",
+"pfee": true,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk373677",
@@ -25197,7 +25582,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 248,
+"pop": 251,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/959666",
 "born": "2026-10-13",
@@ -25534,7 +25919,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 115,
+"pop": 117,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1001741",
 "born": "2026-12-01",
@@ -26257,7 +26642,7 @@ false
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 8,
+"pop": 9,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1023159",
 "born": "2026-12-24",
@@ -26411,7 +26796,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 42,
+"pop": 43,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1004089",
 "born": "2026-12-03",
@@ -26579,7 +26964,7 @@ false
 "글·논문",
 "IT·과학"
 ],
-"pop": 81,
+"pop": 82,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1014746",
 "born": "2026-12-16",
@@ -27191,7 +27576,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 136,
+"pop": 135,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/982085",
 "born": "2026-11-06",
@@ -27618,7 +28003,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 20,
+"pop": 19,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1005903",
 "born": "2026-12-07",
@@ -29805,7 +30190,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 7,
+"pop": 8,
 "sig": "",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=d10fae1d81b3430d9287c141cea81076.jpg&filegubun=poster",
@@ -30172,7 +30557,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 45,
+"pop": 46,
 "sig": "상",
 "born": "2026-12-03",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=0001dd91353a4278b40a228a3a3171f2.jpg&filegubun=poster",
@@ -30274,7 +30659,7 @@ false
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 21,
+"pop": 22,
 "sig": "상",
 "born": "2026-12-24",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=06a4adb8fd2e49558105eaab34291a23.png&filegubun=poster",
@@ -30804,7 +31189,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 95,
+"pop": 96,
 "sig": "상",
 "born": "2026-12-11",
 "poster_src": null,
@@ -31819,7 +32204,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 49,
+"pop": 50,
 "sig": "상",
 "born": "2026-12-13",
 "poster_src": null,
@@ -32110,7 +32495,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 25,
+"pop": 26,
 "sig": "상",
 "born": "2026-12-22",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=e6388e6809d04906bb1324f8a28f720f.jpg&filegubun=poster",
@@ -32729,7 +33114,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 19,
+"pop": 20,
 "sig": "",
 "born": "2026-12-24",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=f42815547e864b96a1564260eaedcedf.png&filegubun=poster",
@@ -32815,7 +33200,7 @@ false
 "기획·마케팅",
 "글·논문"
 ],
-"pop": 28,
+"pop": 29,
 "sig": "상",
 "born": "2026-12-23",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=b31edd21805d436ebe57e9d34c7f2a6c.jpg&filegubun=poster",
@@ -33130,7 +33515,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 5,
+"pop": 6,
 "sig": "공상",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=68c1e202221c4849a00691431e6760f2.jpg&filegubun=poster",
@@ -33290,7 +33675,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 29,
+"pop": 30,
 "sig": "상",
 "born": "2026-12-22",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=cd2e0813dbc74fceade6c8cf4a8e8883.jpg&filegubun=poster",
@@ -33367,7 +33752,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 22,
+"pop": 23,
 "sig": "상",
 "born": "2026-12-21",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=aea8e22e7f3440d59c6be0b6f6ac1ebc.png&filegubun=poster",
@@ -33587,7 +33972,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 51,
+"pop": 52,
 "sig": "상",
 "born": "2026-12-18",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=307389b59037416592d40caf862c4da3.jpg&filegubun=poster",
@@ -33659,7 +34044,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 40,
+"pop": 41,
 "sig": "상",
 "born": "2026-12-15",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=b6a79c1b67cf4649892dc86c3a161748.jpg&filegubun=poster",
@@ -33752,7 +34137,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 89,
+"pop": 90,
 "sig": "상",
 "born": "2026-12-15",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=faf49f69a73f4dec847936775d3701ef.jpg&filegubun=poster",
@@ -33897,7 +34282,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 198,
+"pop": 199,
 "sig": "상",
 "born": "2026-12-01",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=9b00e3dfcc8043d3840a5d93cc17936a.jpg&filegubun=poster",
@@ -33976,7 +34361,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 1083,
+"pop": 1084,
 "sig": "상",
 "born": "2026-12-01",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=e943152a11b74019b0799b661cf9ebff.jpg&filegubun=poster",
@@ -34062,7 +34447,7 @@ false
 "디자인",
 "기획·마케팅"
 ],
-"pop": 37,
+"pop": 38,
 "sig": "상",
 "born": "2026-11-27",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=fd1bc266132e4ab5a65ba17538e95411.jpg&filegubun=poster",
@@ -34238,7 +34623,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 88,
+"pop": 89,
 "sig": "상",
 "born": "2026-10-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=1d022f249974438d9e746128ecba27c1.jpg&filegubun=poster",
@@ -34404,7 +34789,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 91,
+"pop": 92,
 "sig": "상",
 "born": "2026-10-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=d7aec6fd3f894317bb5d4328b02f8e1a.jpg&filegubun=poster",
@@ -34712,7 +35097,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 72,
+"pop": 73,
 "sig": "상",
 "born": "2026-10-31",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=5b3a0ab8778e430ca205b261a18c1b2a.png&filegubun=poster",
@@ -34816,7 +35201,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 6,
+"pop": 7,
 "sig": "상",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=042ff90d50b84b33a6fd4cb56c05b198.jpg&filegubun=poster",
@@ -35057,7 +35442,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 37,
+"pop": 38,
 "sig": "상",
 "born": "2026-12-14",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=716c9f401c0e436eb0dbe0c80eb3d34f.jpg&filegubun=poster",
@@ -35223,7 +35608,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 67,
+"pop": 68,
 "sig": "상",
 "born": "2026-11-24",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=b11d87bb4b2343b893b3b10e99a40ed1.jpg&filegubun=poster",
@@ -35602,7 +35987,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 14,
+"pop": 15,
 "sig": "상",
 "born": "2026-12-24",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=1de71690990f4ae2a9fe4ffe131b28ac.jpg&filegubun=poster",
@@ -35695,7 +36080,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 41,
+"pop": 42,
 "sig": "상",
 "born": "2026-12-21",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=0b647467f8fb47128cd07ef2acb92b10.jpg&filegubun=poster",
@@ -35792,7 +36177,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 32,
+"pop": 33,
 "sig": "상",
 "born": "2026-11-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=bd1fc4328d994215ac5d2ff29e4468b3.jpg&filegubun=poster",
@@ -35952,7 +36337,7 @@ false
 "영상·사진",
 "디자인"
 ],
-"pop": 77,
+"pop": 78,
 "sig": "상",
 "born": "2026-11-09",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=cee963df5fd3429fad3a5825dd445b05.jpg&filegubun=poster",
@@ -36043,7 +36428,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 5,
+"pop": 6,
 "sig": "상",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=e48c8579912d499dbcd1cddc5251bc30.jpg&filegubun=poster",
@@ -36860,7 +37245,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 38,
+"pop": 39,
 "sig": "상",
 "born": "2026-12-22",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=3d538318a8b441d1aebe0bd25ddda358.png&filegubun=poster",
@@ -36956,7 +37341,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 63,
+"pop": 64,
 "sig": "상",
 "born": "2026-12-14",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=64429a7239a2474cb2080d0717ac71d8.jpg&filegubun=poster",
@@ -37100,7 +37485,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 3,
+"pop": 4,
 "sig": "상",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=c78d550410674df184e159069e18df53.jpg&filegubun=poster",
@@ -37305,7 +37690,7 @@ true
 "field": [
 "글·논문"
 ],
-"pop": 55,
+"pop": 56,
 "sig": "상",
 "born": "2026-12-16",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=347709332bf948c89b53a7324add1a8b.jpg&filegubun=poster",
@@ -37453,7 +37838,7 @@ true
 "field": [
 "글·논문"
 ],
-"pop": 116,
+"pop": 117,
 "sig": "상",
 "born": "2026-12-11",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=d0473566615c4ef98f2b22adc50528d5.png&filegubun=poster",
@@ -37602,7 +37987,7 @@ true
 "field": [
 "기획·마케팅"
 ],
-"pop": 71,
+"pop": 72,
 "sig": "상",
 "born": "2026-10-01",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=215b5eaadfe348c3a00e5165bb0310b1.jpg&filegubun=poster",
@@ -38157,7 +38542,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 5,
+"pop": 6,
 "sig": "상",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=c9b06f087a0841408e143a17507c2b3b.jpg&filegubun=poster",
@@ -38411,7 +38796,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 36,
+"pop": 37,
 "sig": "상",
 "born": "2026-12-21",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=29a169e6b395482b9d095225fe234f91.png&filegubun=poster",
@@ -38503,7 +38888,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 20,
+"pop": 21,
 "sig": "상",
 "born": "2026-12-21",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=1d4cc046d27c44b3a5fdc0eda9b1886b.png&filegubun=poster",
@@ -38656,7 +39041,7 @@ false
 "영상·사진",
 "디자인"
 ],
-"pop": 9,
+"pop": 11,
 "sig": "상",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=911c621c184b4fe590a9abf5fd3b06fc.jpg&filegubun=poster",
@@ -38747,7 +39132,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 5,
+"pop": 6,
 "sig": "상",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=b2e0daad4c344d7d995474c0e8c0cb83.jpg&filegubun=poster",
@@ -38832,7 +39217,7 @@ true
 "field": [
 "디자인"
 ],
-"pop": 6,
+"pop": 7,
 "sig": "상",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=7070c6c939f84aff9ef7d59b3e9111dd.png&filegubun=poster",
@@ -38991,7 +39376,7 @@ false
 "기획·마케팅",
 "글·논문"
 ],
-"pop": 83,
+"pop": 84,
 "sig": "상",
 "born": "2026-12-18",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=312835a8cfeb4bb3ae293b311459b4b1.jpg&filegubun=poster",
@@ -39069,7 +39454,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 27,
+"pop": 28,
 "sig": "상",
 "born": "2026-12-17",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=e6e10415c2754866a58aa45eeccb82da.jpg&filegubun=poster",
@@ -39162,7 +39547,7 @@ false
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 48,
+"pop": 49,
 "sig": "상",
 "born": "2026-12-15",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=f3928b0b1e4142c586ead538e1f986ba.png&filegubun=poster",
@@ -39435,7 +39820,7 @@ false
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 120,
+"pop": 121,
 "sig": "상",
 "born": "2026-12-07",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=d4d9bca76c024729bfc71ced7d16d912.jpg&filegubun=poster",
@@ -39604,7 +39989,7 @@ false
 "기획·마케팅",
 "글·논문"
 ],
-"pop": 307,
+"pop": 309,
 "sig": "상",
 "born": "2026-11-13",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=a5f2f86199204717abb4a695a98708e8.png&filegubun=poster",
@@ -40233,7 +40618,7 @@ false
 "글·논문",
 "IT·과학"
 ],
-"pop": 48,
+"pop": 49,
 "sig": "공상",
 "born": "2026-12-15",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=f3844be876cc47e49ff2a520255d887e.jpg&filegubun=poster",
@@ -40643,7 +41028,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 33,
+"pop": 34,
 "sig": "상",
 "born": "2026-12-17",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=5b5c00c3862e4c6fb749ca4abcfdbbc4.jpg&filegubun=poster",
@@ -40912,7 +41297,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 58,
+"pop": 59,
 "sig": "상",
 "born": "2026-11-23",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=97c55850c572459bb2a00a49399c2986.jpg&filegubun=poster",
@@ -40991,7 +41376,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 100,
+"pop": 101,
 "sig": "상",
 "born": "2026-04-16",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=5017948df62148b0ad405784a0c5141a.jpg&filegubun=poster",
@@ -41082,7 +41467,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 4,
+"pop": 6,
 "sig": "공상",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=d280c8a80eb84ca58b486aecf44844ae.jpg&filegubun=poster",
@@ -41302,7 +41687,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 42,
+"pop": 44,
 "sig": "상",
 "born": "2026-12-23",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=1682767edce14c2b9412b5c61e1baa2a.png&filegubun=poster",
@@ -41376,7 +41761,7 @@ false
 "pz": {
 "s": 450.0,
 "m": 200.0,
-"g": "상품권"
+"g": "백화점상품권"
 },
 "till": "2027-01-03",
 "said": 1,
@@ -41491,7 +41876,7 @@ true
 "field": [
 "기획·마케팅"
 ],
-"pop": 132,
+"pop": 133,
 "sig": "공상",
 "born": "2026-12-09",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=1530f267a8f24d2da10bf88b653b31e5.jpg&filegubun=poster",
@@ -41723,7 +42108,7 @@ false
 "기획·마케팅",
 "글·논문"
 ],
-"pop": 3,
+"pop": 4,
 "sig": "상",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=2fc847dd573f4999b6735a1c694147da.jpg&filegubun=poster",
@@ -42183,7 +42568,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 51,
+"pop": 52,
 "sig": "공상",
 "born": "2026-12-15",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=24bd340ceb97489ab06db89dcc2995f2.jpg&filegubun=poster",
@@ -42288,7 +42673,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 47,
+"pop": 48,
 "sig": "상",
 "born": "2026-12-15",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=a9345a1f406943adbef9e4b5f8dfa6e9.jpg&filegubun=poster",
@@ -43234,7 +43619,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 149,
+"pop": 150,
 "sig": "상",
 "born": "2026-12-01",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=a17be558a1254c8d9a89f702ce31628f.jpg&filegubun=poster",
@@ -43536,7 +43921,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 490,
+"pop": 491,
 "sig": "상",
 "born": "2026-11-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=3baadc71dc7f43b5b6fa2b74bf788546.png&filegubun=poster",
@@ -44218,7 +44603,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 30,
+"pop": 31,
 "sig": "상",
 "born": "2026-11-03",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=91120b0c5100416a91fce0226ea8d03f.jpg&filegubun=poster",
@@ -44607,7 +44992,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 267,
+"pop": 268,
 "sig": "상",
 "born": "2026-10-02",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=6aa30e5b987d4a9fb47eab619c267fca.jpg&filegubun=poster",
@@ -44727,7 +45112,7 @@ false
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 53,
+"pop": 54,
 "sig": "상",
 "born": "2026-09-11",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=ff03ddc00bde479eaa249b5c3af973ac.jpg&filegubun=poster",
@@ -44813,7 +45198,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 53,
+"pop": 54,
 "sig": "상",
 "born": "2026-09-11",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=f96e93275c944b67b9d60ed6ada7f61f.jpg&filegubun=poster",
@@ -45331,7 +45716,7 @@ false
 "영상·사진",
 "디자인"
 ],
-"pop": 56,
+"pop": 57,
 "sig": "상",
 "born": "2026-02-13",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=00dd73e33ffd4636b579025424b0425b.jpg&filegubun=poster",
@@ -45449,7 +45834,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 47,
+"pop": 48,
 "sig": "상",
 "born": "2026-12-22",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=0c79e17258574de49ea754a1cd8c476f.jpg&filegubun=poster",
@@ -45684,7 +46069,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 89,
+"pop": 90,
 "sig": "상",
 "born": "2026-12-15",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=882fba9fd08446af9e5aebc5b15728ad.jpg&filegubun=poster",
@@ -45938,7 +46323,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 69,
+"pop": 70,
 "sig": "상",
 "born": "2026-11-23",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=fd25b2912adb4fb9aa4fb6d8c1990514.jpg&filegubun=poster",
@@ -46314,7 +46699,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 93,
+"pop": 94,
 "sig": "상",
 "born": "2026-12-14",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=d62bda14771d40b4961a32b4ca2bdf53.jpg&filegubun=poster",
@@ -46412,7 +46797,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 534,
+"pop": 536,
 "sig": "상",
 "born": "2026-12-11",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=7f41f75a6f2247e5b6327b9ff9e42320.jpg&filegubun=poster",
@@ -46483,7 +46868,7 @@ false
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 53,
+"pop": 54,
 "sig": "상",
 "born": "2026-12-02",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=6ab2b27cdda840bb9f47223503b6bb57.jpg&filegubun=poster",
@@ -46533,5 +46918,1218 @@ false
 "tried": "2026-12-28",
 "pg": {},
 "pi": {}
+},
+{
+"title": "외국어 자격증 취득하고 취업·진학 경쟁력 높이자! 대교랭귀지스퀘어 외국어 자격증 준비",
+"host": "대교랭귀지스퀘어",
+"who": [
+"누구나"
+],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"nar": 0,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "153650b299",
+"spans": [],
+"pz": {},
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
+"hrs": [],
+"man": 0,
+"prize": "",
+"start": "2026-12-21",
+"end": "2027-01-20",
+"field": [
+"디자인",
+"기획·마케팅",
+"IT·과학"
+],
+"pop": 404,
+"sig": "",
+"born": "2026-12-20",
+"poster_src": "https://www.wevity.com/upload/contest/20261220214856_415039c1.jpg",
+"links": [
+"https://vo.la/qxM67hr"
+],
+"more": [],
+"id": "wv113010",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113010",
+"lt": "외국어 자격증 취득하고 취업·진학 경쟁력 높이자! 대교랭귀지스퀘어 외국어 자격증 준비",
+"link": "https://caihong.daekyo.com/?utm_source=wevity&utm_medium=w2banner&utm_campaign=",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20261220214856_415039c1.jpg",
+"r": 2
+},
+"pg": {},
+"page": "",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": []
+},
+{
+"title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
+"host": "창업천재단 주식회사",
+"who": [
+"대학생",
+"청소년"
+],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"nar": 1,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "4ce0b1f89c",
+"spans": [
+[
+"2026-12-01",
+"2026-12-31"
+]
+],
+"pz": {
+"s": 90000.0,
+"m": 30000.0
+},
+"till": "2026-12-31",
+"said": 1,
+"last": "2026-12-31",
+"held": 0,
+"roll": "",
+"hrs": [
+[
+"2026-12-31",
+"23:59"
+]
+],
+"man": 0,
+"prize": "",
+"start": "2026-12-01",
+"end": "2026-12-31",
+"field": [
+"기획·마케팅",
+"IT·과학"
+],
+"pop": 615,
+"sig": "",
+"born": "2026-11-26",
+"poster_src": "https://www.wevity.com/upload/contest/20261126180736_c6197dfc.jpg",
+"links": [
+"https://startupgenius.xyz/audition"
+],
+"more": [],
+"id": "wv112588",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112588",
+"lt": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
+"link": "https://startupgenius.xyz/audition",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20261126180736_c6197dfc.jpg",
+"r": 2,
+"last": "2027-02-03",
+"lim": "만 25세 이하",
+"told": 1,
+"nar": 1,
+"pz": {
+"s": 60000.0,
+"m": 30000.0
+}
+},
+"pg": {},
+"page": "2026-12-31",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2026-12-31",
+"23:59"
+]
+]
+},
+{
+"title": "스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)",
+"host": "스마트플레이",
+"who": [
+"일반인",
+"대학생",
+"청소년"
+],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"nar": 0,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "44e60d612e",
+"spans": [
+[
+"2026-12-18",
+"2026-12-31"
+]
+],
+"pz": {
+"s": 1000.0,
+"m": 500.0,
+"b": [
+"1위",
+500.0,
+false
+]
+},
+"till": "2026-12-31",
+"said": 1,
+"last": "2027-12-31",
+"held": 0,
+"roll": "",
+"hrs": [
+[
+"2026-12-31",
+"23:59"
+]
+],
+"man": 0,
+"prize": "",
+"start": "2026-12-18",
+"end": "2026-12-31",
+"field": [
+"IT·과학"
+],
+"pop": 6,
+"sig": "상",
+"born": "2026-12-28",
+"poster_src": "https://www.wevity.com/upload/contest/20261228163724_13b29501.jpg",
+"links": [
+"https://www.roboost.gg/winterjam/"
+],
+"more": [],
+"id": "wv113113",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113113",
+"lt": "스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)",
+"link": "https://www.roboost.gg/winterjam/",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20261228163724_13b29501.jpg",
+"r": 2
+},
+"pg": {},
+"page": "2026-12-31",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2026-12-31",
+"23:59"
+]
+]
+},
+{
+"title": "2027년 제3회 나의 브라보! 순간 수기 공모전",
+"host": "이투데이피엔씨",
+"who": [],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"nar": 0,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "da1b076397",
+"spans": [],
+"pz": {},
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
+"hrs": [],
+"man": 300,
+"prize": "300만 원",
+"start": "2027-01-04",
+"end": "2027-02-19",
+"field": [
+"글·논문"
+],
+"pop": 3,
+"sig": "",
+"born": "2026-12-28",
+"poster_src": "https://www.wevity.com/upload/contest/20261228195842_c352da39.jpg",
+"links": [
+"https://bravo.etoday.co.kr/view/atc_view/20831"
+],
+"more": [],
+"id": "wv113067",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113067",
+"lt": "2027년 제3회 나의 브라보! 순간 수기 공모전",
+"link": "https://bravo.etoday.co.kr/view/atc_view/20831",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20261228195842_c352da39.jpg",
+"r": 2,
+"till": "2027-02-19",
+"said": 1,
+"last": "2027-04-09",
+"held": 1,
+"spans": [
+[
+"2027-01-04",
+"2027-02-19"
+]
+],
+"told": 1,
+"nar": 1,
+"wide": 1,
+"pz": {
+"u": [
+100.0
+],
+"s": 900.0,
+"m": 300.0
+}
+},
+"pg": {},
+"page": "2027-02-19",
+"moved": "",
+"pfee": false,
+"inner": [
+"https://docs.google.com/forms/d/e/1FAIpQLSceoDmgRkaLIZO9NlZgKi9xhdM3k9xHrwk145tLYteroicmVw/viewform?usp=sharing&ouid=106135883074650050866"
+],
+"phr": [],
+"pi": {}
+},
+{
+"title": "제 1회 AI 숏폼 페스타",
+"host": "전남광주통합특별시",
+"who": [],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 1,
+"nar": 1,
+"wide": 1,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "9418b2e4d3",
+"spans": [],
+"pz": {
+"s": 800.0,
+"m": 200.0,
+"b": [
+"대상",
+200.0,
+false
+]
+},
+"till": "2026-12-30",
+"said": 1,
+"last": "2026-12-30",
+"held": 0,
+"roll": "",
+"hrs": [
+[
+"2026-12-30",
+"18:00"
+]
+],
+"man": 200,
+"prize": "200만 원",
+"start": "2026-12-21",
+"end": "2026-12-30",
+"field": [
+"영상·사진"
+],
+"pop": 10,
+"sig": "공상",
+"born": "2026-12-27",
+"poster_src": "https://www.wevity.com/upload/contest/20261227224049_5448f666.jpg",
+"links": [
+"https://ai.vision337.com/"
+],
+"more": [],
+"id": "wv113051",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113051",
+"lt": "제 1회 AI 숏폼 페스타",
+"link": "https://ai.vision337.com/",
+"rank": 1,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20261227224049_5448f666.jpg",
+"r": 2,
+"till": "2026-12-30",
+"said": 1,
+"last": "2027-01-22",
+"hrs": [
+[
+"2026-12-30",
+"18:00"
+]
+],
+"lim": "만 18세 이상",
+"told": 1,
+"wide": 1,
+"pz": {
+"t": [
+1000.0
+]
+}
+},
+"pg": {},
+"page": "",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": []
+},
+{
+"title": "Kstory.ai AI 동화책 만들기 공모전",
+"host": "틸론소프트",
+"who": [
+"누구나"
+],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"nar": 0,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "cec9908f64",
+"spans": [
+[
+"2026-12-17",
+"2026-12-31"
+],
+[
+"2027-01-20",
+""
+]
+],
+"pz": {},
+"till": "2026-12-31",
+"said": 1,
+"last": "2027-01-20",
+"held": 0,
+"roll": "",
+"hrs": [
+[
+"2026-12-31",
+"23:59"
+]
+],
+"man": 0,
+"prize": "",
+"start": "2026-12-17",
+"end": "2026-12-31",
+"field": [
+"글·논문"
+],
+"pop": 16,
+"sig": "",
+"born": "2026-12-24",
+"poster_src": "https://www.wevity.com/upload/contest/20261224021105_4a392c92.jpg",
+"links": [
+"https://kstory.ai/event/challenge"
+],
+"more": [],
+"id": "wv113030",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113030",
+"lt": "Kstory.ai AI 동화책 만들기 공모전",
+"link": "https://kstory.ai/event/challenge",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20261224021105_4a392c92.jpg",
+"r": 2,
+"till": "2026-12-31",
+"said": 1,
+"last": "2027-01-20",
+"spans": [
+[
+"2026-12-17",
+"2026-12-31"
+],
+[
+"2027-01-20",
+""
+]
+]
+},
+"pg": {},
+"page": "2026-12-31",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2026-12-31",
+"23:59"
+]
+]
+},
+{
+"title": "제24회 서울국제환경영화제 출품 공모",
+"host": "환경재단",
+"who": [],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"nar": 0,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "23fb5b49d3",
+"spans": [],
+"pz": {
+"t": [
+2600.0
+],
+"s": 2600.0,
+"m": 1000.0
+},
+"till": "",
+"said": 1,
+"last": "2027-06-30",
+"held": 0,
+"roll": "",
+"hrs": [],
+"man": 1000,
+"prize": "1,000만 원",
+"start": "2026-12-17",
+"end": "2027-02-01",
+"field": [
+"영상·사진"
+],
+"pop": 23,
+"sig": "상",
+"born": "2026-12-23",
+"poster_src": "https://www.wevity.com/upload/contest/20261223234654_8c335687.jpg",
+"links": [
+"https://greenfund.org/announcement/db057e80-1f33-4cb8-a1ad-fca03a399f8c"
+],
+"more": [],
+"id": "wv113019",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113019",
+"lt": "제24회 서울국제환경영화제 출품 공모",
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20261223234654_8c335687.jpg",
+"r": 2,
+"said": 1,
+"last": "2027-02-01"
+},
+"pg": {}
+},
+{
+"title": "한전KPS Interesting KPS - 윤리·인권 아이디어 공모전",
+"host": "한전KPS",
+"who": [
+"누구나"
+],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"nar": 0,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "a9331ede94",
+"spans": [],
+"pz": {},
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
+"hrs": [],
+"man": 30,
+"prize": "30만 원",
+"start": "2026-12-14",
+"end": "2026-12-31",
+"field": [
+"기획·마케팅"
+],
+"pop": 35,
+"sig": "",
+"born": "2026-12-21",
+"poster_src": "https://www.wevity.com/upload/contest/20261221155125_69ba41c9.jpg",
+"links": [
+"https://www.kps.co.kr/web/Board/49414/detailView.do?pageIndex=1&menu=2467"
+],
+"more": [],
+"id": "wv112988",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112988",
+"lt": "한전KPS Interesting KPS - 윤리·인권 아이디어 공모전",
+"link": "https://www.kps.co.kr/web/Board/49414/detailView.do?pageIndex=1&menu=2467",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20261221155125_69ba41c9.jpg",
+"r": 2,
+"till": "2026-12-31",
+"said": 1,
+"last": "2026-12-31",
+"spans": [
+[
+"2026-12-14",
+"2026-12-31"
+]
+],
+"told": 1,
+"pz": {
+"s": 41.0,
+"m": 30.0,
+"g": "기프티콘"
+}
+},
+"pg": {},
+"page": "",
+"moved": "",
+"pfee": false,
+"inner": [
+"https://naver.me/xtNCiSFJ"
+],
+"phr": [],
+"pi": {}
+},
+{
+"title": "2027 YG AUDITION TOUR",
+"host": "YG ENTERTAINMENT",
+"who": [
+"청소년"
+],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"nar": 0,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "3e65f6a196",
+"spans": [],
+"pz": {},
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
+"hrs": [],
+"man": 0,
+"prize": "",
+"start": "2026-12-07",
+"end": "2027-01-18",
+"field": [
+"기타"
+],
+"pop": 48,
+"sig": "",
+"born": "2026-12-10",
+"poster_src": "https://www.wevity.com/upload/contest/20261210183551_a95df392.jpg",
+"links": [
+"https://www.yg-audition.com/kr/auditions/ongoing"
+],
+"more": [],
+"id": "wv112828",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112828",
+"lt": "2027 YG AUDITION TOUR",
+"link": "https://www.yg-audition.com/kr/auditions/ongoing",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20261210183551_a95df392.jpg",
+"r": 2,
+"last": "2027-01-24",
+"spans": [
+[
+"2027-01-17",
+"2027-01-24"
+]
+]
+},
+"pg": {},
+"page": "2027-01-18",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-18",
+"12:00"
+]
+]
+},
+{
+"title": "2026 KSDC DB 활용 사례 공모전",
+"host": "한국사회과학데이터센터",
+"who": [],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"nar": 0,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "4c5ea2fbf8",
+"spans": [
+[
+"2026-11-16",
+"2026-12-31"
+]
+],
+"pz": {
+"t": [
+120.0
+]
+},
+"till": "2026-12-31",
+"said": 1,
+"last": "2027-01-29",
+"held": 0,
+"roll": "",
+"hrs": [
+[
+"2026-12-31",
+"18:00"
+]
+],
+"man": 0,
+"prize": "",
+"start": "2026-11-16",
+"end": "2026-12-31",
+"field": [
+"기타"
+],
+"pop": 25,
+"sig": "상",
+"born": "2026-12-04",
+"poster_src": "https://www.wevity.com/upload/contest/20261204013711_000a316e.jpg",
+"links": [
+"https://www.ksdcdb.kr/support/noticeView.do?newsNo=241"
+],
+"more": [],
+"id": "wv112664",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112664",
+"lt": "2026 KSDC DB 활용 사례 공모전",
+"link": "https://www.ksdcdb.kr/support/noticeView.do?newsNo=241",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20261204013711_000a316e.jpg",
+"r": 2,
+"last": "2027-01-29",
+"pz": {
+"s": 120.0,
+"m": 120.0
+}
+},
+"pg": {},
+"page": "2026-12-31",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2026-12-31",
+"18:00"
+]
+]
+},
+{
+"title": "[동성케미컬] 신입사원 채용 일정 공개! 현직자 1:1 상담부터 자소서 피드백까지",
+"host": "동성케미컬",
+"who": [
+"대학생"
+],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"nar": 0,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "b941fbb738",
+"spans": [],
+"pz": {},
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
+"hrs": [],
+"man": 0,
+"prize": "",
+"start": "2027-01-05",
+"end": "2027-01-18",
+"field": [
+"기획·마케팅"
+],
+"pop": 22,
+"sig": "",
+"born": "2026-11-04",
+"poster_src": "https://www.wevity.com/upload/contest/20261104103331_e5c12536.png",
+"links": [
+"https://dongsung.career.greetinghr.com/ko/impact"
+],
+"more": [],
+"id": "wv112151",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112151",
+"lt": "[동성케미컬] 신입사원 채용 일정 공개! 현직자 1:1 상담부터 자소서 피드백까지",
+"link": "https://dongsung.career.greetinghr.com/ko/impact",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20261104103331_e5c12536.png",
+"r": 2,
+"till": "2027-01-18",
+"said": 1,
+"last": "2027-01-18",
+"hrs": [
+[
+"2027-01-18",
+"23:59"
+]
+],
+"spans": [
+[
+"2027-01-05",
+"2027-01-18"
+]
+]
+},
+"pg": {},
+"page": "2027-01-18",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-18",
+"23:59"
+]
+]
+},
+{
+"title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
+"host": "교정의 신",
+"who": [
+"일반인",
+"대학생"
+],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"nar": 0,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "54414081de",
+"spans": [],
+"pz": {},
+"till": "",
+"said": 1,
+"last": "2026-12-31",
+"held": 0,
+"roll": "",
+"hrs": [],
+"man": 0,
+"prize": "",
+"start": "2026-10-20",
+"end": "2026-12-31",
+"field": [
+"디자인",
+"기획·마케팅",
+"글·논문"
+],
+"pop": 1884,
+"sig": "",
+"born": "2026-10-21",
+"poster_src": "https://www.wevity.com/upload/contest/20261021024158_14531ad0.jpg",
+"links": [
+"https://edit.modupub.com"
+],
+"more": [],
+"id": "wv111812",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=111812",
+"lt": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20261021024158_14531ad0.jpg",
+"r": 2,
+"said": 1,
+"last": "2026-12-31",
+"pz": {
+"s": 94.0,
+"m": 90.0
+}
+},
+"pg": {}
+},
+{
+"title": "[방송미디어통신위원회] 제12회 한국문화AI영상대전",
+"host": "방송미디어통신위원회",
+"who": [
+"청소년",
+"어린이"
+],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"nar": 0,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "1463aedf6f",
+"spans": [],
+"pz": {},
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
+"hrs": [],
+"man": 0,
+"prize": "",
+"start": "2026-10-12",
+"end": "2027-01-06",
+"field": [
+"영상·사진"
+],
+"pop": 87,
+"sig": "",
+"born": "2026-10-21",
+"poster_src": "https://www.wevity.com/upload/contest/20261021043628_b80f5b9d.jpg",
+"links": [
+"https://sotong.go.kr/front/epilogue/epilogueNewViewPage.do?menu_id=527&bbs_id=adc1f1357b9341c29b608ef08f46cc4e&pagetype=bbs"
+],
+"more": [],
+"id": "wv111713",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=111713",
+"lt": "[방송미디어통신위원회] 제12회 한국문화AI영상대전",
+"link": "https://sotong.go.kr/front/epilogue/epilogueNewViewPage.do?menu_id=527&bbs_id=adc1f1357b9341c29b608ef08f46cc4e&pagetype=bbs",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20261021043628_b80f5b9d.jpg",
+"r": 2,
+"till": "2027-01-06",
+"said": 1,
+"last": "2027-01-30",
+"roll": "f",
+"hrs": [
+[
+"2027-01-06",
+"18:00"
+],
+[
+"2027-01-20",
+"18:00"
+]
+],
+"only": "초등학생",
+"told": 1,
+"nar": 1
+},
+"pg": {},
+"page": "",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": []
+},
+{
+"title": "농어촌 기본소득 연계 지방정부 사회연대경제 활성화 공모전",
+"host": "농림축산식품부",
+"who": [],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"nar": 0,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "da4bc9e0b1",
+"spans": [
+[
+"2026-09-30",
+"2026-12-31"
+]
+],
+"pz": {
+"u": [
+10000.0
+],
+"s": 10000.0,
+"m": 5000.0
+},
+"till": "2026-12-31",
+"said": 1,
+"last": "2026-12-31",
+"held": 0,
+"roll": "",
+"hrs": [
+[
+"2026-12-31",
+"23:59"
+]
+],
+"man": 0,
+"prize": "",
+"start": "2026-09-30",
+"end": "2026-12-31",
+"field": [
+"기타"
+],
+"pop": 34,
+"sig": "",
+"born": "2026-10-12",
+"poster_src": "https://www.wevity.com/upload/contest/20261012122149_0e84f135.jpg",
+"links": [
+"https://www.mafra.go.kr/home/index.do"
+],
+"more": [],
+"id": "wv111489",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=111489",
+"lt": "농어촌 기본소득 연계 지방정부 사회연대경제 활성화 공모전",
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20261012122149_0e84f135.jpg",
+"r": 2,
+"last": "2026-12-31",
+"told": 1,
+"nar": 1,
+"pz": {
+"s": 10000.0,
+"m": 5000.0
+}
+},
+"pg": {}
+},
+{
+"title": "[CPU AI 설교연구소 x 미주복음방송(KGBC)] AI와 신학 논문 공모전",
+"host": "CPU AI 설교연구소 x 미주복음방송(KGBC)",
+"who": [],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"nar": 0,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "5479cd9681",
+"spans": [],
+"pz": {},
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
+"hrs": [],
+"man": 0,
+"prize": "",
+"start": "2026-09-01",
+"end": "2026-12-31",
+"field": [
+"글·논문"
+],
+"pop": 44,
+"sig": "",
+"born": "2026-09-20",
+"poster_src": "https://www.wevity.com/upload/contest/20260920033406_57362700.jpg",
+"links": [
+"https://cpuai.org/"
+],
+"more": [],
+"id": "wv111065",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=111065",
+"lt": "[CPU AI 설교연구소 x 미주복음방송(KGBC)] AI와 신학 논문 공모전",
+"link": "https://cpuai.org/bbs/notice/8",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20260920033406_57362700.jpg",
+"r": 2,
+"till": "2026-12-31",
+"said": 1,
+"last": "2027-03-28",
+"spans": [
+[
+"2026-09-01",
+"2026-12-31"
+]
+],
+"told": 1,
+"nar": 1
+},
+"pg": {},
+"page": "",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": []
+},
+{
+"title": "제25회 사계절문학상 공모",
+"host": "사계절출판사",
+"who": [
+"누구나"
+],
+"grad": 0,
+"stu": "",
+"only": "",
+"told": 0,
+"nar": 0,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-29",
+"fp": "b4d2a21d1a",
+"spans": [],
+"pz": {},
+"till": "",
+"said": 0,
+"last": "",
+"held": 0,
+"roll": "",
+"hrs": [],
+"man": 2000,
+"prize": "2,000만 원",
+"start": "2026-03-04",
+"end": "2026-12-31",
+"field": [
+"글·논문"
+],
+"pop": 54,
+"sig": "",
+"born": "2026-09-18",
+"poster_src": "https://www.wevity.com/upload/contest/20260918210741_81b35e46.jpg",
+"links": [
+"https://www.sakyejul.net/bbs/m/mcb_data_view.php?type=mcb&ep=ep993587793575e55ff04653&gp=all&item=md7521927669a7ea24b6b98"
+],
+"more": [],
+"id": "wv111023",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=111023",
+"lt": "제25회 사계절문학상 공모",
+"link": "https://www.sakyejul.net/bbs/m/mcb_data_view.php?type=mcb&ep=ep993587793575e55ff04653&gp=all&item=md7521927669a7ea24b6b98",
+"rank": 0,
+"lr": 2,
+"tried": "2026-12-29",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20260918210741_81b35e46.jpg",
+"r": 2,
+"till": "2026-12-31",
+"said": 1,
+"last": "2027-02-28",
+"told": 1,
+"pz": {
+"s": 2000.0,
+"m": 2000.0,
+"b": [
+"대상",
+2000.0,
+false
+]
+}
+},
+"pg": {},
+"page": "",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": []
 }
 ]
