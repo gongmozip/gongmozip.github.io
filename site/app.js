@@ -10,7 +10,7 @@ const ck=(c,k)=>(c.ck||'').includes(k),dated=c=>({...c,day:ck(c,'s')||ck(c,'b')?
 // at은 밤 12시보다 일찍 닫는 공고의 마감 시각('18:00'). 그 시각이 지나면 '마감됨'
 const now=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date()),over=c=>c.day===today&&!!c.at&&c.at<=now;
 const hr=c=>{if(!c.at)return '';const [h,m]=c.at.split(':').map(Number);return h===12&&!m?' 낮 12시':` ${h<12?'오전':'오후'} ${h%12||12}시${m?` ${m}분`:''}`};
-const far=d=>left(d)>200,dl=c=>ck(c,'s')?'상시 모집':!c.day?'마감일 안 적힘':far(c.end)?'상시':left(c.end)?'D-'+left(c.end):over(c)?'마감됨':'오늘 마감';
+const far=d=>left(d)>200,dl=c=>ck(c,'s')?'상시 모집':!c.day?'마감일 안 적힘':left(c.end)?'D-'+left(c.end):over(c)?'마감됨':'오늘 마감';
 const dot=d=>d.slice(5).replace('-','.');
 const kday=d=>{const [,m,a]=d.split('-').map(Number);return `${m}월 ${a}일`};
 const shift=(s,n)=>{const [y,m]=s.split('-').map(Number),t=new Date(Date.UTC(y,m-1+n,1));return t.getUTCFullYear()+'-'+pad(t.getUTCMonth()+1)};
@@ -61,7 +61,7 @@ const ran=([a,b])=>{   // 활동 기간. 꼭 1년이면 '1월 ~ 1월'이 되므�
   return '활동 '+(n<0?mon(a)+'부터':!n?mon(a):n===12?mon(a)+'부터 1년':mon(a)+' ~ '+(n>12?b.slice(0,4)+'년 ':'')+mon(b));
 };
 // 날짜 줄. 마감일이 없는 것은 첫 줄에 이미 적혀 있으므로 활동 기간과 장소만 적는다
-const per=(c,when)=>[c.memo&&esc(c.memo),c.day&&(far(c.end)?c.end.replaceAll('-','.')+hr(c)+'까지':c.start?dot(c.start)+' ~ '+dot(c.end)+hr(c):dot(c.end)+hr(c)+'까지')+(ck(c,'f')?' 선착순':''),c.run&&ran(c.run),c.where&&esc(c.where),when&&c.born&&posted(c.born)].filter(Boolean).join(' · ');
+const per=(c,when)=>[c.memo&&esc(c.memo),c.day&&(far(c.end)?(c.start>today?c.start.replaceAll('-','.')+' ~ ':'')+c.end.replaceAll('-','.')+hr(c)+(c.start>today?'':'까지'):c.start?dot(c.start)+' ~ '+dot(c.end)+hr(c):dot(c.end)+hr(c)+'까지')+(ck(c,'f')?' 선착순':''),c.run&&ran(c.run),c.where&&esc(c.where),when&&c.born&&posted(c.born)].filter(Boolean).join(' · ');
 // 금액으로 시작하는 말에만 '상금'을 붙인다. '대상 상금 300만 원', '문화상품권 총 100만 원', '12명에게 원고료 30만 원씩'에는 붙이지 않는다
 const cash=s=>/^((총|최대|약) )*[\d,]+(억|천만|만|천)?( [\d,]+(만|천)?)? ?((대만|홍콩|호주|캐나다) ?)?(원|달러|엔|유로)/.test(s)?'상금 ':'';
 const row=(c,when)=>{
