@@ -272,7 +272,7 @@ def main():
     live = K.looked('대외활동', tidy(K.known(items, seen, full), bad)[0], full, KEEP, seen, fix)
     K.park('대외활동', [c for c in held if c['id'] not in {x['id'] for x in live}])
     K.park('가려진 대외활동', [{**c, 'hold': K.hidden(c)} for c in live if K.hidden(c)], '사이트에는 그대로 두고 공식 화면을 볼 것')
-    K.astray('대외활동', seen, fix, live, True)
+    K.astray('대외활동', seen, fix, live, True, old.values())
     K.park('혜택', [{**c, 'hold': '더 확인: ' + ', '.join(c['gask'])} for c in full if c['gask'] and c['id'] in seen], '사이트에는 실었지만 혜택이나 지원 조건을 더 확인할 것')
     names = {c['id'] for c in live}
     for f in POSTERS.glob('*.webp'):

@@ -275,7 +275,10 @@ def vanished(old, listed, kind):
             d = next_data(get(f'{LK}/activity/{i}')).get('Activity:' + i) or {}
         except Exception as e:                       # 못 열었으면 있던 그대로 둔다
             print('목록에서 사라진 공고를 못 엶', i, type(e).__name__)
-            back[i] = a
+            if c.get('off', 'PENDING') != 'PENDING':  # 닫혔거나 반려된 것을 이미 봤으면 그것도 그대로. 안 그러면 내려간 공고가 사이트에 다시 실린다
+                shut.append(c)
+            else:
+                back[i] = a
             continue
         say = d.get('status') or '지워짐'
         if say in ('OPEN', 'PENDING') and d.get('activityTypeID') == kind and d.get('recruitCloseAt'):
@@ -1064,12 +1067,17 @@ def trusted(live):
             c['weak'], c['hold'], c['ck'] = c['hold'], '', c['sure'][1]
 
 
-def astray(name, seen, fix, live, act):
-    """읽고 실었던 공고가 마감 전인데 사이트에도, 어느 목록에도 없으면 '빠진 …'에 적는다. 늘 0이어야 한다. 까닭 없이 사라지는 것을 놓치지 않으려는 것이다"""
+def astray(name, seen, fix, live, act, old=()):
+    """읽고 실었던 공고가 마감 전인데 사이트에도, 어느 목록에도 없으면 '빠진 …'에 적는다. 늘 0이어야 한다. 까닭 없이 사라지는 것을 놓치지 않으려는 것이다.
+    올린 쪽이 마감을 앞당겨 이미 끝난 것은 다음 날 자료에서 지워지므로, 지난 자료 old 에서 보고 '끝난 …'에 적어 가른다(12월 28일에 두 개가 그랬다).
+    같은 곳이 새로 올리면서 지운 옛 글은 새 글의 ids 에 들어 있다"""
     all_ = json.loads(HOLD.read_text('utf8')) if HOLD.exists() else {}
-    have = {i for c in live for i in (c['id'], *c.get('ids', []))} | {c['id'] for k in ('', '새 ', '바뀐 ', '고친 ') for c in all_.get(k + name, [])}
-    park('빠진 ' + name, [dict(id=i, end=s['end'], hold='읽고 실었던 공고가 까닭 없이 빠짐', title=s.get('title', ''), url=s.get('url', '')) for i, s in seen.items() if isinstance(s, dict) and s.get('end', '') >= TODAY
-                        and ('kind' in s) == act and i not in have and not {'drop', 'same'} & fix.get(i, {}).keys()], '있으면 안 되는 것. 까닭을 찾을 것')
+    have = {i for c in live for i in (c['id'], *c.get('ids', []))} | {i for k in ('', '새 ', '바뀐 ', '고친 ') for c in all_.get(k + name, []) for i in (c['id'], *c.get('ids', []))}
+    left = {i: s for i, s in seen.items() if isinstance(s, dict) and s.get('end', '') >= TODAY and ('kind' in s) == act and i not in have and not {'drop', 'same'} & fix.get(i, {}).keys()}
+    over = {c['id'] for c in old if c['end'] < TODAY} | {c['id'] for c in all_.get('끝난 ' + name, [])}
+    rows = lambda say, done: [dict(id=i, end=s['end'], hold=say, title=s.get('title', ''), url=s.get('url', '')) for i, s in left.items() if (i in over) == done]
+    park('끝난 ' + name, rows('올린 쪽이 마감을 앞당겨 이미 끝남', True), '읽은 뒤에 마감이 앞당겨져 내린 것')
+    park('빠진 ' + name, rows('읽고 실었던 공고가 까닭 없이 빠짐', False), '있으면 안 되는 것. 까닭을 찾을 것')
 
 
 def sound(c):
@@ -1164,7 +1172,7 @@ def main():
     live = looked('공모전', tidy(known(items, seen, full), bad)[0], full, KEEP, seen, fix)
     park('공모전', [c for c in held if c['id'] not in {x['id'] for x in live}])
     park('가려진 공모전', [{**c, 'hold': hidden(c)} for c in live if hidden(c)], '사이트에는 그대로 두고 공식 화면을 볼 것')
-    astray('공모전', seen, fix, live, False)
+    astray('공모전', seen, fix, live, False, old.values())
     park('상금', [{**c, 'hold': '더 확인: ' + ', '.join(c['pask'])} for c in full if c['pask'] and c['id'] in seen], '사이트에는 실었지만 상금이나 참가비를 더 확인할 것')
     park('조건', [{**c, 'hold': '더 확인: ' + ', '.join(c['uask'])} for c in full if c['uask'] and c['id'] in seen], '사이트에는 실었지만 지원 조건을 더 확인할 것')
     live.sort(key=lambda c: (c['end'], -c['pop']))
