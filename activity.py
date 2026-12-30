@@ -142,7 +142,7 @@ def wevity(old):
 def twins(a, b):
     """같은 곳에서 같은 활동을 다시 올린 것. 제목이 거의 같아도 기수나 시간이 다르면 다른 활동이다"""
     nums = lambda t: re.findall(r'\d+:\d\d', t) + re.findall(r'\d+', re.sub(r'\([^)]*\)|20\d\d|\d+:\d\d', '', t))
-    return (K.same_host(a['host'], b['host']) and nums(a['title']) == nums(b['title'])
+    return (not (a.get('solo') or b.get('solo')) and K.same_host(a['host'], b['host']) and nums(a['title']) == nums(b['title'])
             and SequenceMatcher(None, K.key(a['title']), K.key(b['title'])).ratio() > .92)
 
 
@@ -288,7 +288,7 @@ def main():
     ids = {c['id'] for c in items} | {i for i, f in fix.items() if f.get('drop')}
     items = [c for c in items if fix.get(c['id'], {}).get('same') not in ids]
     seen = json.loads(K.SEEN.read_text('utf8'))
-    items = K.mates(items, seen)
+    items = K.mates(items, seen, fix)
     full, held, bad = tidy(copy.deepcopy(items))
     live = K.looked('대외활동', tidy(K.known(items, seen, full), bad)[0], full, KEEP, seen, fix)
     K.park('대외활동', [c for c in held if c['id'] not in {x['id'] for x in live}])

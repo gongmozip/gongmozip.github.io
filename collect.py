@@ -784,6 +784,8 @@ def same_host(a, b):
 
 
 def same(a, b):
+    if a.get('solo') or b.get('solo'):
+        return False
     x, y = key(a['title']), key(b['title'])
     if min(len(x), len(y)) < 4:
         return x == y
@@ -799,7 +801,7 @@ def days(a, b):
 
 def relisted(a, b):
     """마감일이 다르게 적힌 채 두 번 올라온 같은 공모전. 주최가 같고, 제목이 똑같거나 접수 시작일까지 같을 때만"""
-    if not same_host(a['host'], b['host']):
+    if a.get('solo') or b.get('solo') or not same_host(a['host'], b['host']):
         return False
     x, y, gap = key(a['title']), key(b['title']), abs(days(a['end'], b['end']))
     return (len(x) > 7 and x == y and gap <= 60
@@ -977,7 +979,7 @@ def merge_posters(live):
     for c in live:
         m = shape(c) if c['img'] else []
         # 거의 빈 그림(40칸 미만)은 서로 닮아 보이므로 견주지 않는다
-        twin = next((o for o in kept if sum(m) > 40 and o['end'] == c['end'] and marks[o['id']] and akin(o, c)
+        twin = next((o for o in kept if sum(m) > 40 and o['end'] == c['end'] and marks[o['id']] and not (o.get('solo') or c.get('solo')) and akin(o, c)
                      and sum(x != y for x, y in zip(m, marks[o['id']])) <= 12), None)
         if twin:
             for f in ('prize', 'man', 'who', 'start'):
@@ -1090,7 +1092,8 @@ def by_hand(c, f):
     memo = f.get('memo', f"다음 접수는 {int(left[1][5:7])}월 {int(left[1][8:])}일까지" if len(left) > 1 else '')
     if hold == '접수 양식이 닫힘' or hold.startswith(OFF) and '내려감' not in f.get('seen', ''):
         return c['end'], '', hold, ''
-    return (left or [f.get('end', c['end'])])[0], f.get('ck', re.sub('[bs]', '', ck) if not hold else 'f' * ('f' in (c.get('roll') or ''))), '', memo
+    # 마감도 표시(ck)도 따로 안 적었으면 글에서 확인된 날을 쓴다. 칸에는 석 달 뒤가 저절로 들어가 있을 때가 있다(12월 31일 창동 애플 봉사단: 글 1월 31일, 칸 3월 27일)
+    return (left or [f.get('end', c['end'] if hold or 'ck' in f else end)])[0], f.get('ck', re.sub('[bs]', '', ck) if not hold else 'f' * ('f' in (c.get('roll') or ''))), '', memo
 
 
 def checked(c, f):
@@ -1179,11 +1182,12 @@ def just(s):
     return s is not None and (not isinstance(s, dict) or bool(s.get('again')))
 
 
-def mates(items, seen):
+def mates(items, seen, fix={}):
     """읽을 때 하나로 합쳐져 있던 짝에 대표 번호를 적어 둔다. 짝은 늘 대표 뒤에 온다.
-    받은 순서가 바뀌거나 포스터를 못 받아서 짝이 갈라지면, 읽은 공고가 '새 공고'로 바뀌어 사이트에서 빠졌다(12월 28일에 흉내 내 보고 찾음)"""
+    받은 순서가 바뀌거나 포스터를 못 받아서 짝이 갈라지면, 읽은 공고가 '새 공고'로 바뀌어 사이트에서 빠졌다(12월 28일에 흉내 내 보고 찾음).
+    fix.json 에 same 0 이라고 적은 공고(solo)는 읽어 보고 다른 모집으로 정한 것이라 저절로 합치지 않는다(모두다양성센터 수요일반과 토요일반)"""
     own = {i: r for r, s in seen.items() if isinstance(s, dict) for i in s.get('with', []) if i != r and i not in seen}
-    return [{**c, 'mate': own[c['id']]} if c['id'] in own else c for c in items]
+    return [{**c, 'mate': own[c['id']]} if c['id'] in own else {**c, 'solo': 1} if fix.get(c['id'], {}).get('same') == 0 else c for c in items]
 
 
 WEAK = r'글을 아직 못 읽음|포스터를 아직 못 읽음|마감일이 (공고 칸에만 있음|어디에도 없음)'          # 다른 말이 적힌 것이 아니라, 볼 것이 지금 없는 것
@@ -1306,7 +1310,7 @@ def main():
     ids = {c['id'] for c in items if c['end'] >= TODAY} | {i for i, f in fix.items() if f.get('drop')}
     items = [c for c in items if fix.get(c['id'], {}).get('same') not in ids]
     seen = json.loads(SEEN.read_text('utf8'))      # 없으면 여기서 멈추고 사이트는 지난 모습 그대로 남는다
-    items = mates(items, seen)
+    items = mates(items, seen, fix)
     full, held, bad = tidy(copy.deepcopy(items))
     live = looked('공모전', tidy(known(items, seen, full), bad)[0], full, KEEP, seen, fix)
     park('공모전', [c for c in held if c['id'] not in {x['id'] for x in live}])
