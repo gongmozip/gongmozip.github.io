@@ -118,6 +118,13 @@
    "why": "더 확인: 참가비나 사야 할 것이 있는지 볼 것",
    "title": "키로(KYRO) 러닝 릴스 크리에이터 상시 모집",
    "url": "https://linkareer.com/activity/371711"
+  },
+  {
+   "id": "lk374471",
+   "end": "2027-03-30",
+   "why": "더 확인: 공식 화면에 참가비가 적혀 있음",
+   "title": "모두다양성센터 자원활동 교사 모집(수요일 한글·학습 지도)",
+   "url": "https://www.epurun.org/xe/page_geLA20"
   }
  ],
  "상금": [],
@@ -161,7 +168,81 @@
    ]
   }
  ],
- "새 공모전": [],
+ "새 공모전": [
+  {
+   "id": "wv113140",
+   "end": "2027-01-08",
+   "why": "새 공고",
+   "title": "부여군 청년정책 아이디어 공모전",
+   "url": "https://blog.naver.com/buyeoblog/224517465447",
+   "v": {
+    "title": "부여군 청년정책 아이디어 공모전",
+    "host": "부여군",
+    "url": "https://blog.naver.com/buyeoblog/224517465447",
+    "lim": "만 18~39세",
+    "man": 30,
+    "start": "2026-12-15",
+    "end": "2027-01-08",
+    "at": "18:00",
+    "born": "2026-12-31",
+    "field": [
+     "기획·마케팅"
+    ]
+   },
+   "ask": [
+    "상금"
+   ]
+  },
+  {
+   "id": "wv113136",
+   "end": "2027-04-16",
+   "why": "새 공고",
+   "title": "[DJI·스카이픽셀] 제12회 스카이픽셀 사진·영상 공모전",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113136",
+   "v": {
+    "title": "[DJI·스카이픽셀] 제12회 스카이픽셀 사진·영상 공모전",
+    "host": "DJI·스카이픽셀",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113136",
+    "who": [
+     "누구나"
+    ],
+    "end": "2027-04-16",
+    "born": "2026-12-31",
+    "field": [
+     "영상·사진"
+    ]
+   },
+   "ask": [
+    "대상이 글에 안 적혀 있음. 공식 화면을 볼 것"
+   ]
+  },
+  {
+   "id": "wv113137",
+   "end": "2027-09-30",
+   "why": "새 공고",
+   "title": "2027년 대덕구 사진 공모전",
+   "url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040204_cmmBoardView.do?boardId=DPT_000087&pageIndex=1&ntatcSeq=1110313617",
+   "v": {
+    "title": "2027년 대덕구 사진 공모전",
+    "host": "대덕구",
+    "url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040204_cmmBoardView.do?boardId=DPT_000087&pageIndex=1&ntatcSeq=1110313617",
+    "who": [
+     "누구나"
+    ],
+    "man": 100,
+    "start": "2027-09-01",
+    "end": "2027-09-30",
+    "at": "18:00",
+    "born": "2026-12-31",
+    "field": [
+     "영상·사진"
+    ]
+   },
+   "ask": [
+    "상금"
+   ]
+  }
+ ],
  "바뀐 공모전": [
   {
    "id": "lk368182",
@@ -190,6 +271,22 @@
    },
    "ids": [
     "tc113349"
+   ]
+  },
+  {
+   "id": "lk366375",
+   "end": "2026-12-31",
+   "why": "읽어 본 뒤에 바뀜: url",
+   "title": "2026 청년 전세사기 피해예방, 예방 아이디어 수기 공모전 「전세사기 ZERO 챌린지」 (~12/31)",
+   "url": "http://www.sapiens.or.kr/zero",
+   "v": {
+    "url": [
+     "http://www.sapiens.or.kr/zero/",
+     "http://www.sapiens.or.kr/zero"
+    ]
+   },
+   "ids": [
+    "tc113180"
    ]
   },
   {
@@ -239,6 +336,38 @@
    ]
   },
   {
+   "id": "lk372893",
+   "end": "2027-01-29",
+   "why": "읽어 본 뒤에 바뀜: url",
+   "title": "제13회 아트인더글라스 공모",
+   "url": "http://www.winell.co.kr/event/view/222",
+   "v": {
+    "url": [
+     "https://arthub.co.kr/sub04/board01_view.htm?No=27429&sType1=1&sType2=2&sType3=3",
+     "http://www.winell.co.kr/event/view/222"
+    ]
+   },
+   "ids": [
+    "tc113812"
+   ]
+  },
+  {
+   "id": "lk371585",
+   "end": "2027-01-31",
+   "why": "읽어 본 뒤에 바뀜: url",
+   "title": "[대한중환자의학회] 제10회 중환자실 수기공모전",
+   "url": "https://general.ksccm.org/html/?pmode=BBBS0041600107",
+   "v": {
+    "url": [
+     "https://general.ksccm.org/html/?pmode=public",
+     "https://general.ksccm.org/html/?pmode=BBBS0041600107"
+    ]
+   },
+   "ids": [
+    "tc113626"
+   ]
+  },
+  {
    "id": "lk373400",
    "end": "2027-02-23",
    "why": "읽어 본 뒤에 바뀜: url",
@@ -269,7 +398,84 @@
    ]
   }
  ],
- "새 대외활동": [],
+ "새 대외활동": [
+  {
+   "id": "lk374366",
+   "end": "2027-01-11",
+   "why": "새 공고",
+   "title": "현대차그룹 대학생 교육봉사단, 현대점프스쿨 14기 장학샘 모집(~01/11)",
+   "url": "https://www.hyundaijumpschoolrecruit.kr/",
+   "v": {
+    "title": "현대차그룹 대학생 교육봉사단, 현대점프스쿨 14기 장학샘 모집(~01/11)",
+    "host": "사단법인 점프",
+    "url": "https://www.hyundaijumpschoolrecruit.kr/",
+    "can": "u",
+    "kind": [
+     "봉사단",
+     "멘토링"
+    ],
+    "where": "서울·부산·대구 등",
+    "start": "2026-12-31",
+    "end": "2027-01-11",
+    "at": "09:00",
+    "born": "2026-12-29"
+   }
+  },
+  {
+   "id": "wv113139",
+   "end": "2027-01-18",
+   "why": "새 공고",
+   "title": "2027년 영천시 SNS 기자단 모집",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113139",
+   "v": {
+    "title": "2027년 영천시 SNS 기자단 모집",
+    "host": "영천시",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113139",
+    "can": "uga",
+    "age": "만 18세 이상",
+    "kind": [
+     "기자단"
+    ],
+    "run": [
+     "2027-02",
+     "2027-12"
+    ],
+    "start": "2026-12-28",
+    "end": "2027-01-18",
+    "born": "2026-12-31"
+   },
+   "ask": [
+    "활동비"
+   ]
+  },
+  {
+   "id": "wv113133",
+   "end": "2027-01-22",
+   "why": "새 공고",
+   "title": "2027년 제6기 포천시 청년정책 서포터즈 모집",
+   "url": "https://www.pocheon.go.kr/newsvision/selectBbsNttView.do?key=47602&bbsNo=1990&nttNo=807819",
+   "v": {
+    "title": "2027년 제6기 포천시 청년정책 서포터즈 모집",
+    "host": "포천시",
+    "url": "https://www.pocheon.go.kr/newsvision/selectBbsNttView.do?key=47602&bbsNo=1990&nttNo=807819",
+    "can": "uga",
+    "age": "만 19~49세",
+    "kind": [
+     "서포터즈"
+    ],
+    "gain": [
+     "활동비"
+    ],
+    "start": "2026-12-28",
+    "end": "2027-01-22",
+    "at": "18:00",
+    "born": "2026-12-30"
+   },
+   "ask": [
+    "지역·학년·전공·경력·팀 조건"
+   ]
+  }
+ ],
  "바뀐 대외활동": [
   {
    "id": "lk361109",
@@ -294,6 +500,19 @@
     "title": [
      "YCA 청년컨설팅협회 18기 협회원 모집",
      "YCA 청년컨설팅협회 18기 멤버 모집"
+    ]
+   }
+  },
+  {
+   "id": "lk374073",
+   "end": "2027-01-08",
+   "why": "읽어 본 뒤에 바뀜: url",
+   "title": "2027년 병무청 제19기 청춘예찬기자단 모집",
+   "url": "https://www.mma.go.kr/board/boardView.do?mc=usr0000379&gesipan_id=2&gsgeul_no=1523745",
+   "v": {
+    "url": [
+     "https://linkareer.com/activity/374073",
+     "https://www.mma.go.kr/board/boardView.do?mc=usr0000379&gesipan_id=2&gsgeul_no=1523745"
     ]
    }
   },
@@ -413,6 +632,14 @@
   }
  ],
  "끝난 공모전": [],
- "비슷한 공모전": [],
+ "비슷한 공모전": [
+  {
+   "id": "wv113135",
+   "end": "2027-02-14",
+   "why": "lk374679 2027 DBEW Award (제2회 DBEW Award) | 국민대학교 | 2027-02-14 와 같은 것으로 봄",
+   "title": "제2회 국제 디자인 공모전 (DBEW Award 2027) | 국민대학교 · ADI Design Museum",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113135"
+  }
+ ],
  "비슷한 대외활동": []
 }
