@@ -1,5 +1,13 @@
 {
- "공모전": [],
+ "공모전": [
+  {
+   "id": "lk372944",
+   "end": "2027-01-03",
+   "why": "원래 공고가 내려감: 지워짐",
+   "title": "[참가자 모집] CAU AI 창업 해커톤",
+   "url": "https://linkareer.com/activity/372944"
+  }
+ ],
  "대외활동": [
   {
    "id": "lk373706",
@@ -7,6 +15,13 @@
    "why": "원래 공고가 내려감: REJECTED",
    "title": "지역아동센터 '노래로 배우는 영어교실' 봉사자(나누미) 모집",
    "url": "https://linkareer.com/activity/373706"
+  },
+  {
+   "id": "lk354546",
+   "end": "2027-01-02",
+   "why": "마감이 서로 다름: 공식 화면 12/31",
+   "title": "[미디어유스] “포트폴리오가 되는 진짜 기자 경험, 당신의 목소리를 세상에 울려보세요!” 미디어유스 2026년 4분기 기자단 모집(~12/31)",
+   "url": "https://linkareer.com/activity/354546"
   },
   {
    "id": "lk371936",
@@ -21,13 +36,6 @@
    "why": "원래 공고가 내려감: REJECTED",
    "title": "지역아동센터 '게임으로 배우는 영어교실' 나누미(봉사자) 모집 (서울, 대구, 광주)",
    "url": "https://linkareer.com/activity/371933"
-  },
-  {
-   "id": "lk371930",
-   "end": "2027-01-13",
-   "why": "원래 공고가 내려감: REJECTED",
-   "title": "지역아동센터 금융교육 나누미(봉사자) 모집 (수도권, 광주)",
-   "url": "https://linkareer.com/activity/371930"
   },
   {
    "id": "lk371927",
@@ -251,7 +259,58 @@
    ]
   }
  ],
- "새 대외활동": [],
+ "새 대외활동": [
+  {
+   "id": "wv113015",
+   "end": "2027-01-10",
+   "why": "새 공고",
+   "title": "키움증권 대학생 앰버서더 1기 모집",
+   "url": "https://www.instagram.com/kiwoom.official/p/DhMCI6gEiTy",
+   "v": {
+    "title": "키움증권 대학생 앰버서더 1기 모집",
+    "host": "키움증권",
+    "url": "https://www.instagram.com/kiwoom.official/p/DhMCI6gEiTy",
+    "can": "u",
+    "kind": [
+     "기타"
+    ],
+    "start": "2026-12-21",
+    "end": "2027-01-10",
+    "born": "2026-12-21"
+   },
+   "ask": [
+    "활동비",
+    "글 속 그림",
+    "종류: 지금 기타 / 제목에는 서포터즈"
+   ]
+  },
+  {
+   "id": "lk374425",
+   "end": "2027-02-10",
+   "why": "새 공고",
+   "title": "2027년 상반기 청소년 진로·정서멘토링 씨드스쿨 대학생 교육봉사자(T) 모집 (~2/10)",
+   "url": "https://linkareer.com/activity/374425",
+   "v": {
+    "title": "2027년 상반기 청소년 진로·정서멘토링 씨드스쿨 대학생 교육봉사자(T) 모집 (~2/10)",
+    "host": "(사)대한민국교육봉사단",
+    "url": "https://linkareer.com/activity/374425",
+    "can": "u",
+    "age": "만 20~35세",
+    "kind": [
+     "봉사단",
+     "멘토링"
+    ],
+    "gain": [
+     "수료증",
+     "봉사시간"
+    ],
+    "where": "관악구·고양시·안양시",
+    "start": "2026-12-21",
+    "end": "2027-02-10",
+    "born": "2026-12-30"
+   }
+  }
+ ],
  "바뀐 대외활동": [
   {
    "id": "lk361109",
@@ -369,11 +428,25 @@
    "url": "https://careersandbox.kr/classes/324304"
   },
   {
+   "id": "lk372164",
+   "end": "2027-01-10",
+   "why": "읽어 본 뒤에 올린 쪽이 고침: 글",
+   "title": "[키움증권] 대학생 앰버서더 1기 모집",
+   "url": "https://linkareer.com/activity/372164"
+  },
+  {
    "id": "lk370047",
    "end": "2027-01-10",
    "why": "읽어 본 뒤에 올린 쪽이 고침: 포스터",
    "title": "서울YMCA 대학생 자원지도자 15기 모집",
    "url": "https://youth.ymca.or.kr/apply/?vid=6"
+  },
+  {
+   "id": "lk371930",
+   "end": "2027-01-13",
+   "why": "읽어 본 뒤에 올린 쪽이 고침: 글",
+   "title": "지역아동센터 금융교육 나누미(봉사자) 모집 (수도권, 광주)",
+   "url": "https://linkareer.com/activity/371930"
   }
  ],
  "가려진 대외활동": [
@@ -404,6 +477,20 @@
    "why": "원래 사이트에서 가려짐: PENDING",
    "title": "국제청년센터 본부 단원 모집 (~1/9)",
    "url": "https://linkareer.com/activity/373708"
+  },
+  {
+   "id": "lk372164",
+   "end": "2027-01-10",
+   "why": "원래 사이트에서 가려짐: PENDING",
+   "title": "[키움증권] 대학생 앰버서더 1기 모집",
+   "url": "https://linkareer.com/activity/372164"
+  },
+  {
+   "id": "lk371930",
+   "end": "2027-01-13",
+   "why": "원래 사이트에서 가려짐: PENDING",
+   "title": "지역아동센터 금융교육 나누미(봉사자) 모집 (수도권, 광주)",
+   "url": "https://linkareer.com/activity/371930"
   },
   {
    "id": "lk370518",
