@@ -854,7 +854,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 10,
+"pop": 9,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1016600",
 "born": "2026-12-17",
@@ -2495,7 +2495,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 3,
+"pop": 4,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1004685",
 "born": "2026-12-04",
@@ -4453,7 +4453,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 118,
+"pop": 117,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/995222",
 "born": "2026-11-23",
@@ -4572,7 +4572,7 @@ false
 "기획·마케팅",
 "IT·과학"
 ],
-"pop": 100,
+"pop": 99,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1005861",
 "born": "2026-11-23",
@@ -5263,7 +5263,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 104,
+"pop": 105,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/990735",
 "born": "2026-11-17",
@@ -6538,7 +6538,7 @@ true
 "기획·마케팅",
 "IT·과학"
 ],
-"pop": 232,
+"pop": 231,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1008720",
 "born": "2026-12-09",
@@ -6631,7 +6631,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 53,
+"pop": 54,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1005275",
 "born": "2026-12-04",
@@ -6782,7 +6782,7 @@ false
 "디자인",
 "기획·마케팅"
 ],
-"pop": 4,
+"pop": 3,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1031237",
 "born": "2026-12-29",
@@ -8124,7 +8124,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 71,
+"pop": 70,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/998370",
 "born": "2026-11-26",
@@ -9127,7 +9127,7 @@ false
 "글·논문",
 "IT·과학"
 ],
-"pop": 139,
+"pop": 140,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1013972",
 "born": "2026-12-15",
@@ -9358,7 +9358,7 @@ false
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 108,
+"pop": 107,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/995501",
 "born": "2026-11-23",
@@ -9739,7 +9739,7 @@ false
 "기획·마케팅",
 "글·논문"
 ],
-"pop": 89,
+"pop": 90,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1018106",
 "born": "2026-12-18",
@@ -9928,7 +9928,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 112,
+"pop": 113,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/993885",
 "born": "2026-11-20",
@@ -10458,7 +10458,7 @@ false
 "기획·마케팅",
 "IT·과학"
 ],
-"pop": 42,
+"pop": 43,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022415",
 "born": "2026-12-24",
@@ -11786,7 +11786,7 @@ false
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 49,
+"pop": 48,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/989041",
 "born": "2026-11-16",
@@ -12395,7 +12395,7 @@ false
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 110,
+"pop": 109,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1014459",
 "born": "2026-12-14",
@@ -13011,7 +13011,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 52,
+"pop": 53,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1024158",
 "born": "2026-12-28",
@@ -13340,7 +13340,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 0,
+"pop": 1,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020270",
 "born": "2026-12-22",
@@ -14384,7 +14384,7 @@ true
 "field": [
 "글·논문"
 ],
-"pop": 48,
+"pop": 49,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1010644",
 "born": "2026-12-11",
@@ -14623,7 +14623,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 119,
+"pop": 120,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/933129",
 "born": "2026-09-07",
@@ -17315,7 +17315,7 @@ false
 "영상·사진",
 "디자인"
 ],
-"pop": 331,
+"pop": 332,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/984573",
 "born": "2026-11-10",
@@ -17411,7 +17411,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 2,
+"pop": 3,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1017443",
 "born": "2026-12-18",
@@ -17576,7 +17576,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 38,
+"pop": 39,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1031232",
 "born": "2026-12-29",
@@ -18362,7 +18362,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 3,
+"pop": 4,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1032575",
 "born": "2026-12-30",
@@ -18504,7 +18504,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 0,
+"pop": 1,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022135",
 "born": "2026-12-23",
@@ -19417,7 +19417,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 168,
+"pop": 169,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1004778",
 "born": "2026-12-04",
@@ -20220,7 +20220,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 102,
+"pop": 101,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1017786",
 "born": "2026-12-18",
@@ -22145,7 +22145,7 @@ false
 "디자인",
 "글·논문"
 ],
-"pop": 29,
+"pop": 30,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1021573",
 "born": "2026-12-23",
@@ -22481,7 +22481,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 846,
+"pop": 848,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1004841",
 "born": "2026-12-04",
@@ -22639,7 +22639,7 @@ false
 "디자인",
 "기획·마케팅"
 ],
-"pop": 38,
+"pop": 39,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020275",
 "born": "2026-12-22",
@@ -22936,7 +22936,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 0,
+"pop": 1,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1032549",
 "born": "2026-12-30",
@@ -23712,7 +23712,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 3,
+"pop": 4,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1032618",
 "born": "2026-12-30",
@@ -23795,7 +23795,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 13,
+"pop": 14,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1025530",
 "born": "2026-12-29",
@@ -24206,7 +24206,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 14,
+"pop": 15,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/959679",
 "born": "2026-10-13",
@@ -24635,7 +24635,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 31,
+"pop": 33,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1011890",
 "born": "2026-12-11",
@@ -24932,7 +24932,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 0,
+"pop": 1,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022450",
 "born": "2026-12-24",
@@ -25380,7 +25380,7 @@ false
 "기획·마케팅",
 "IT·과학"
 ],
-"pop": 75,
+"pop": 76,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019124",
 "born": "2026-12-08",
@@ -25887,7 +25887,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 308,
+"pop": 309,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/959666",
 "born": "2026-10-13",
@@ -26385,7 +26385,7 @@ false
 "기획·마케팅",
 "글·논문"
 ],
-"pop": 832,
+"pop": 833,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1001079",
 "born": "2026-12-01",
@@ -27814,7 +27814,7 @@ false
 "디자인",
 "기획·마케팅"
 ],
-"pop": 7,
+"pop": 9,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1032632",
 "born": "2026-12-30",
@@ -28205,7 +28205,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 173,
+"pop": 174,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/953499",
 "born": "2026-10-02",
@@ -28739,7 +28739,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 0,
+"pop": 1,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022140",
 "born": "2026-12-23",
@@ -28876,7 +28876,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 37,
+"pop": 38,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/981765",
 "born": "2026-11-06",
@@ -29025,7 +29025,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 44,
+"pop": 45,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/980625",
 "born": "2026-11-04",
@@ -29579,7 +29579,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 0,
+"pop": 1,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1024951",
 "born": "2026-12-29",
@@ -30266,7 +30266,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 27,
+"pop": 28,
 "sig": "공상",
 "born": "2026-12-11",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=afe3759428fe422bac3cbfcadea6c1f5.jpg&filegubun=poster",
@@ -30445,7 +30445,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 46,
+"pop": 47,
 "sig": "상",
 "born": "2026-10-20",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=9b912044f0154bf0a5cb0a8fca7a515a.jpg&filegubun=poster",
@@ -30543,9 +30543,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {},
 "page": "",
 "moved": "",
@@ -30709,7 +30706,7 @@ false
 "디자인",
 "기획·마케팅"
 ],
-"pop": 28,
+"pop": 29,
 "sig": "상",
 "born": "2026-12-23",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=df1ebb912b8f4624903533b7fb631774.jpg&filegubun=poster",
@@ -30896,9 +30893,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -30959,9 +30953,6 @@ false
 "spans": []
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -31154,7 +31145,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 28,
+"pop": 29,
 "sig": "",
 "born": "2026-12-08",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=445f0d5f0bf0468384ec8349efb1fd56.png&filegubun=poster",
@@ -31296,7 +31287,7 @@ false
 "디자인",
 "기획·마케팅"
 ],
-"pop": 4,
+"pop": 7,
 "sig": "상",
 "born": "2026-12-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=9a32c21de68e4317b0ebfc3636fb40e6.jpg&filegubun=poster",
@@ -31606,9 +31597,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -31759,7 +31747,7 @@ false
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 31,
+"pop": 32,
 "sig": "상",
 "born": "2026-12-24",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=06a4adb8fd2e49558105eaab34291a23.png&filegubun=poster",
@@ -31862,7 +31850,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 5,
+"pop": 6,
 "sig": "상",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=96baf8b8ca7b455e8817668a3e7c94eb.jpg&filegubun=poster",
@@ -31889,9 +31877,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -32047,7 +32032,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 2,
+"pop": 3,
 "sig": "상",
 "born": "2026-12-29",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=b74b8c1c2b97402f805c1a8262a6a45b.jpg&filegubun=poster",
@@ -32294,7 +32279,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 9,
+"pop": 10,
 "sig": "상",
 "born": "2026-12-29",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=5246b2953e484f25b08aa3107373f951.png&filegubun=poster",
@@ -32318,9 +32303,6 @@ false
 "wide": 1
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {},
 "page": "2027-02-28",
 "moved": "",
@@ -32449,9 +32431,6 @@ false
 ]
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {},
 "page": "",
 "moved": "",
@@ -32507,7 +32486,7 @@ false
 "field": [
 "IT·과학"
 ],
-"pop": 64,
+"pop": 65,
 "sig": "상",
 "born": "2026-12-01",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=5f3e0a0794434a4394d15c6e79626f37.png&filegubun=poster",
@@ -32595,7 +32574,7 @@ false
 "기획·마케팅",
 "글·논문"
 ],
-"pop": 33,
+"pop": 34,
 "sig": "상",
 "born": "2026-12-01",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=f8db9f865aa74b359c095eebdd2dccf5.jpg&filegubun=poster",
@@ -32615,9 +32594,6 @@ false
 "spans": []
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -32767,7 +32743,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 32,
+"pop": 33,
 "sig": "상",
 "born": "2026-12-24",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=404eab74b77f4e29871f56d444b91faa.jpg&filegubun=poster",
@@ -32801,9 +32777,6 @@ false
 ]
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -33116,7 +33089,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 37,
+"pop": 38,
 "sig": "상",
 "born": "2026-10-12",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=2fe54604e25d497f9383cea0bca51805.png&filegubun=poster",
@@ -33146,9 +33119,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -33314,9 +33284,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -33389,9 +33356,6 @@ false
 "told": 1
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -33500,7 +33464,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 54,
+"pop": 55,
 "sig": "상",
 "born": "2026-12-13",
 "poster_src": null,
@@ -33511,9 +33475,6 @@ false
 "https://naver.me/5GcR1laL"
 ],
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -33745,9 +33706,6 @@ false
 ]
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -33799,7 +33757,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 3,
+"pop": 6,
 "sig": "상",
 "born": "2026-12-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=7f9a7337a72f4ad7878ab0a9733eec0d.jpg&filegubun=poster",
@@ -33881,7 +33839,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 2,
+"pop": 5,
 "sig": "상",
 "born": "2026-12-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=ecb9d9114b3c41948398ec8b9f373a74.jpg&filegubun=poster",
@@ -33912,9 +33870,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -33974,7 +33929,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 2,
+"pop": 4,
 "sig": "상",
 "born": "2026-12-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=5ffb760373e54d468c0ef465f98b6e60.png&filegubun=poster",
@@ -34144,7 +34099,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 6,
+"pop": 7,
 "sig": "공상",
 "born": "2026-12-29",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=046d7c01d5d84b22a79119f5605320ea.png&filegubun=poster",
@@ -34180,10 +34135,7 @@ false
 ]
 ]
 },
-"tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2
+"tried": "2026-12-31"
 },
 {
 "id": "tc113896",
@@ -34263,10 +34215,7 @@ false
 ],
 "told": 1
 },
-"tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2
+"tried": "2026-12-31"
 },
 {
 "id": "tc113723",
@@ -34375,7 +34324,7 @@ false
 "field": [
 "IT·과학"
 ],
-"pop": 22,
+"pop": 23,
 "sig": "",
 "born": "2026-12-03",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=5c81599092234317b520ef537b592313.jpg&filegubun=poster",
@@ -34406,9 +34355,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -34548,7 +34494,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 1,
+"pop": 3,
 "sig": "상",
 "born": "2026-12-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=26c1d38815c3429e9aa9766e20c08019.jpg&filegubun=poster",
@@ -34564,9 +34510,6 @@ false
 "last": "2027-03-24"
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -34610,7 +34553,7 @@ false
 "디자인",
 "기획·마케팅"
 ],
-"pop": 63,
+"pop": 64,
 "sig": "상",
 "born": "2026-12-15",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=9ae56cd677844f24a72d732010c8ee5e.jpg&filegubun=poster",
@@ -34632,9 +34575,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -34758,7 +34698,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 44,
+"pop": 45,
 "sig": "상",
 "born": "2026-12-07",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=f29baa89945c4825abb17e0970d46ed1.jpg&filegubun=poster",
@@ -34850,7 +34790,7 @@ false
 "영상·사진",
 "디자인"
 ],
-"pop": 57,
+"pop": 58,
 "sig": "상",
 "born": "2026-12-05",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=b4b7d051192845e3aa4a3c4ce09835d1.jpg&filegubun=poster",
@@ -35019,7 +34959,7 @@ false
 "기획·마케팅",
 "글·논문"
 ],
-"pop": 33,
+"pop": 34,
 "sig": "상",
 "born": "2026-12-23",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=b31edd21805d436ebe57e9d34c7f2a6c.jpg&filegubun=poster",
@@ -35039,9 +34979,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -35175,7 +35112,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 31,
+"pop": 32,
 "sig": "상",
 "born": "2026-12-14",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=4870ee51996745d8ba955fe341c1c4a3.jpg&filegubun=poster",
@@ -35412,7 +35349,7 @@ false
 "영상·사진",
 "글·논문"
 ],
-"pop": 24,
+"pop": 25,
 "sig": "상",
 "born": "2026-12-22",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=e5bb2069a5a440a2bca0012675827839.jpg&filegubun=poster",
@@ -35524,9 +35461,6 @@ false
 ]
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -35577,7 +35511,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 25,
+"pop": 26,
 "sig": "상",
 "born": "2026-12-21",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=aea8e22e7f3440d59c6be0b6f6ac1ebc.png&filegubun=poster",
@@ -35717,7 +35651,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 36,
+"pop": 37,
 "sig": "상",
 "born": "2026-12-18",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=39152de9305e4919b31ceedb8fc7d24f.jpg&filegubun=poster",
@@ -35797,7 +35731,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 57,
+"pop": 58,
 "sig": "상",
 "born": "2026-12-18",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=307389b59037416592d40caf862c4da3.jpg&filegubun=poster",
@@ -35824,9 +35758,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -35872,7 +35803,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 43,
+"pop": 44,
 "sig": "상",
 "born": "2026-12-15",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=b6a79c1b67cf4649892dc86c3a161748.jpg&filegubun=poster",
@@ -35965,7 +35896,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 97,
+"pop": 98,
 "sig": "상",
 "born": "2026-12-15",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=faf49f69a73f4dec847936775d3701ef.jpg&filegubun=poster",
@@ -36049,7 +35980,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 22,
+"pop": 23,
 "sig": "상",
 "born": "2026-12-01",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=05d3e19e6ae049e9ae18e22f4ca9d449.jpg&filegubun=poster",
@@ -36067,9 +35998,6 @@ false
 "spans": []
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -36113,7 +36041,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 205,
+"pop": 206,
 "sig": "상",
 "born": "2026-12-01",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=9b00e3dfcc8043d3840a5d93cc17936a.jpg&filegubun=poster",
@@ -36192,7 +36120,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 1097,
+"pop": 1098,
 "sig": "상",
 "born": "2026-12-01",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=e943152a11b74019b0799b661cf9ebff.jpg&filegubun=poster",
@@ -36220,10 +36148,7 @@ false
 "u": "https://naver.me/GprML2S8",
 "open": true
 },
-"tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2
+"tried": "2026-12-31"
 },
 {
 "id": "tc113297",
@@ -36281,7 +36206,7 @@ false
 "디자인",
 "기획·마케팅"
 ],
-"pop": 39,
+"pop": 40,
 "sig": "상",
 "born": "2026-11-27",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=fd1bc266132e4ab5a65ba17538e95411.jpg&filegubun=poster",
@@ -36304,9 +36229,6 @@ false
 ]
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -36412,10 +36334,7 @@ false
 ]
 ]
 },
-"tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2
+"tried": "2026-12-31"
 },
 {
 "id": "tc112402",
@@ -36696,7 +36615,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 45,
+"pop": 46,
 "sig": "상",
 "born": "2026-08-10",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=e6000522ad2c4dcbb1656fa9fe97ea7d.jpg&filegubun=poster",
@@ -36874,9 +36793,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -37066,9 +36982,6 @@ false
 ]
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -37116,7 +37029,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 20,
+"pop": 21,
 "sig": "상",
 "born": "2026-12-23",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=880754bd12ce47459ff7874308c8afba.jpg&filegubun=poster",
@@ -37288,7 +37201,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 41,
+"pop": 42,
 "sig": "상",
 "born": "2026-12-14",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=716c9f401c0e436eb0dbe0c80eb3d34f.jpg&filegubun=poster",
@@ -37454,7 +37367,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 71,
+"pop": 72,
 "sig": "상",
 "born": "2026-11-24",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=b11d87bb4b2343b893b3b10e99a40ed1.jpg&filegubun=poster",
@@ -37565,14 +37478,6 @@ false
 "c": 1
 }
 },
-"link": "",
-"rank": 9,
-"lr": 2,
-"page": "2027-01-27",
-"moved": "",
-"pfee": false,
-"inner": [],
-"phr": [],
 "tried": "2026-12-31",
 "pg": {}
 },
@@ -37606,7 +37511,7 @@ false
 "pz": {
 "s": 11.0,
 "m": 3.0,
-"g": "모바일상품권"
+"g": "상품권"
 },
 "till": "",
 "said": 0,
@@ -37621,7 +37526,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 3,
+"pop": 5,
 "sig": "",
 "born": "2026-12-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=2f5439a1019349efb5142622e916eb9f.png&filegubun=poster",
@@ -37699,7 +37604,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 3,
+"pop": 6,
 "sig": "상",
 "born": "2026-12-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=44c906b6ca1d44118abfbee225f259fc.jpg&filegubun=poster",
@@ -37715,9 +37620,6 @@ false
 "last": "2027-05-07"
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -37772,7 +37674,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 10,
+"pop": 11,
 "sig": "상",
 "born": "2026-12-29",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=0fd6e40ce26245f1910ec8ec8a3f3dcc.png&filegubun=poster",
@@ -37949,7 +37851,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 12,
+"pop": 13,
 "sig": "상",
 "born": "2026-12-29",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=076859918de34db792b3f7063dc2fd5f.jpg&filegubun=poster",
@@ -38048,7 +37950,7 @@ false
 "기획·마케팅",
 "글·논문"
 ],
-"pop": 5,
+"pop": 7,
 "sig": "공상",
 "born": "2026-12-29",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=eee719f894f74bb783d3ada62f9b8755.png&filegubun=poster",
@@ -38214,7 +38116,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 8,
+"pop": 9,
 "sig": "상",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=d89deed9acbb49868d0db6528ba06f4b.jpg&filegubun=poster",
@@ -38235,9 +38137,6 @@ false
 ]
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -38370,7 +38269,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 21,
+"pop": 22,
 "sig": "상",
 "born": "2026-12-24",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=1de71690990f4ae2a9fe4ffe131b28ac.jpg&filegubun=poster",
@@ -38463,7 +38362,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 49,
+"pop": 50,
 "sig": "상",
 "born": "2026-12-21",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=0b647467f8fb47128cd07ef2acb92b10.jpg&filegubun=poster",
@@ -38512,10 +38411,7 @@ false
 ]
 }
 },
-"tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2
+"tried": "2026-12-31"
 },
 {
 "id": "tc113335",
@@ -38590,9 +38486,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -38634,7 +38527,7 @@ false
 "디자인",
 "글·논문"
 ],
-"pop": 10,
+"pop": 11,
 "sig": "",
 "born": "2026-12-29",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=6b1a707afc2b4f8ca1d2b35379c7466c.png&filegubun=poster",
@@ -38971,7 +38864,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 2,
+"pop": 4,
 "sig": "상",
 "born": "2026-12-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=78204a1bdf7d41c78cf71393df7d3cbf.jpg&filegubun=poster",
@@ -39067,7 +38960,7 @@ true
 "field": [
 "글·논문"
 ],
-"pop": 74,
+"pop": 76,
 "sig": "상",
 "born": "2026-12-22",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=514b29b95ad1438bb381afde07842f1e.png&filegubun=poster",
@@ -39325,9 +39218,6 @@ false
 "spans": []
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -39552,9 +39442,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -39705,7 +39592,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 98,
+"pop": 99,
 "sig": "상",
 "born": "2026-10-23",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=4d0be55c47b049aba7bb6426e2e06b89.jpg&filegubun=poster",
@@ -39822,9 +39709,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -39888,7 +39772,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 47,
+"pop": 48,
 "sig": "상",
 "born": "2026-12-22",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=3d538318a8b441d1aebe0bd25ddda358.png&filegubun=poster",
@@ -39984,7 +39868,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 68,
+"pop": 69,
 "sig": "상",
 "born": "2026-12-14",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=64429a7239a2474cb2080d0717ac71d8.jpg&filegubun=poster",
@@ -40016,9 +39900,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -40088,9 +39969,6 @@ false
 "spans": []
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -40147,9 +40025,6 @@ false
 "r": 2
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -40300,9 +40175,6 @@ true
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -40345,7 +40217,7 @@ true
 "field": [
 "글·논문"
 ],
-"pop": 60,
+"pop": 61,
 "sig": "상",
 "born": "2026-12-16",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=347709332bf948c89b53a7324add1a8b.jpg&filegubun=poster",
@@ -40409,7 +40281,7 @@ true
 "field": [
 "영상·사진"
 ],
-"pop": 25,
+"pop": 26,
 "sig": "",
 "born": "2026-12-16",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=0018287cabe0488d94b2d1fd620f3555.jpg&filegubun=poster",
@@ -40512,9 +40384,6 @@ true
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -40834,9 +40703,6 @@ true
 "wide": 1
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -40976,10 +40842,7 @@ false
 ]
 }
 },
-"tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2
+"tried": "2026-12-31"
 },
 {
 "id": "tc113408",
@@ -41029,7 +40892,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 40,
+"pop": 41,
 "sig": "공상",
 "born": "2026-12-03",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=303d242a85e846a1bd8ffd4354184efa.png&filegubun=poster",
@@ -41206,7 +41069,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 12,
+"pop": 13,
 "sig": "상",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=c9b06f087a0841408e143a17507c2b3b.jpg&filegubun=poster",
@@ -41410,9 +41273,6 @@ false
 "spans": []
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -41461,7 +41321,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 2,
+"pop": 4,
 "sig": "상",
 "born": "2026-12-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=bfcabb825dd24147917b8fd14b438236.jpg&filegubun=poster",
@@ -41500,10 +41360,7 @@ false
 ]
 }
 },
-"tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2
+"tried": "2026-12-31"
 },
 {
 "id": "tc113768",
@@ -41553,7 +41410,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 42,
+"pop": 43,
 "sig": "상",
 "born": "2026-12-21",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=29a169e6b395482b9d095225fe234f91.png&filegubun=poster",
@@ -41631,7 +41488,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 3,
+"pop": 7,
 "sig": "상",
 "born": "2026-12-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=ab7adedeb8f640348b5bd50a5ee77764.jpg&filegubun=poster",
@@ -41718,7 +41575,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 25,
+"pop": 26,
 "sig": "상",
 "born": "2026-12-21",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=1d4cc046d27c44b3a5fdc0eda9b1886b.png&filegubun=poster",
@@ -41739,9 +41596,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -41828,9 +41682,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -41877,7 +41728,7 @@ false
 "영상·사진",
 "디자인"
 ],
-"pop": 27,
+"pop": 28,
 "sig": "상",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=911c621c184b4fe590a9abf5fd3b06fc.jpg&filegubun=poster",
@@ -41968,7 +41819,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 12,
+"pop": 13,
 "sig": "상",
 "born": "2026-12-28",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=b2e0daad4c344d7d995474c0e8c0cb83.jpg&filegubun=poster",
@@ -42212,7 +42063,7 @@ false
 "기획·마케팅",
 "글·논문"
 ],
-"pop": 89,
+"pop": 90,
 "sig": "상",
 "born": "2026-12-18",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=312835a8cfeb4bb3ae293b311459b4b1.jpg&filegubun=poster",
@@ -42383,7 +42234,7 @@ false
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 53,
+"pop": 54,
 "sig": "상",
 "born": "2026-12-15",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=f3928b0b1e4142c586ead538e1f986ba.png&filegubun=poster",
@@ -42471,7 +42322,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 24,
+"pop": 25,
 "sig": "공상",
 "born": "2026-12-12",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=178b5629f5004a86a2ffe311506bf082.jpg&filegubun=poster",
@@ -42581,7 +42432,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 62,
+"pop": 63,
 "sig": "상",
 "born": "2026-12-07",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=8b7bfc83c36f4f919e069a9bb8430b4a.png&filegubun=poster",
@@ -42602,9 +42453,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -42751,7 +42599,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 35,
+"pop": 36,
 "sig": "",
 "born": "2026-11-23",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=134b2d81a7444469b0259c7bde6e0510.jpg&filegubun=poster",
@@ -42828,7 +42676,7 @@ false
 "기획·마케팅",
 "글·논문"
 ],
-"pop": 324,
+"pop": 326,
 "sig": "상",
 "born": "2026-11-13",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=a5f2f86199204717abb4a695a98708e8.png&filegubun=poster",
@@ -42936,9 +42784,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -43148,7 +42993,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 7,
+"pop": 8,
 "sig": "상",
 "born": "2026-12-29",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=9785904839644136b478393c42209390.jpg&filegubun=poster",
@@ -43225,7 +43070,7 @@ true
 "field": [
 "글·논문"
 ],
-"pop": 32,
+"pop": 33,
 "sig": "상",
 "born": "2026-12-23",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=b15d70f094ba41cfadb5f79381c538d3.jpg&filegubun=poster",
@@ -43428,7 +43273,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 42,
+"pop": 43,
 "sig": "상",
 "born": "2026-09-22",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=70d196aefba84e21848fda9efca071fa.jpg&filegubun=poster",
@@ -43535,7 +43380,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 7,
+"pop": 8,
 "sig": "상",
 "born": "2026-12-29",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=811abfb0a76542838b42f0fcf91e1cf3.png&filegubun=poster",
@@ -43639,7 +43484,7 @@ false
 "글·논문",
 "IT·과학"
 ],
-"pop": 53,
+"pop": 54,
 "sig": "공상",
 "born": "2026-12-15",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=f3844be876cc47e49ff2a520255d887e.jpg&filegubun=poster",
@@ -43809,7 +43654,7 @@ false
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 114,
+"pop": 115,
 "sig": "상",
 "born": "2026-11-23",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=00d2cd84facb4806b26b8081c69371c2.jpg&filegubun=poster",
@@ -43896,7 +43741,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 2,
+"pop": 3,
 "sig": "상",
 "born": "2026-12-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=604957c5ae4843f4816605835a813bbf.png&filegubun=poster",
@@ -43987,7 +43832,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 7,
+"pop": 11,
 "sig": "상",
 "born": "2026-12-29",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=b35940af9f3e4df694b6c20cc061ff05.png&filegubun=poster",
@@ -44097,7 +43942,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 24,
+"pop": 25,
 "sig": "상",
 "born": "2026-12-18",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=f634ac1c5f6e45fa8813e4e4e0525cbb.png&filegubun=poster",
@@ -44244,7 +44089,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 37,
+"pop": 38,
 "sig": "상",
 "born": "2026-12-17",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=5b5c00c3862e4c6fb749ca4abcfdbbc4.jpg&filegubun=poster",
@@ -44332,7 +44177,7 @@ false
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 66,
+"pop": 67,
 "sig": "상",
 "born": "2026-11-26",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=7630ae2d7d9f408cbf7c92c20d53c46e.png&filegubun=poster",
@@ -44513,7 +44358,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 62,
+"pop": 63,
 "sig": "상",
 "born": "2026-11-23",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=97c55850c572459bb2a00a49399c2986.jpg&filegubun=poster",
@@ -44542,9 +44387,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -44621,14 +44463,6 @@ false
 "s": 1000.0
 }
 },
-"link": "",
-"rank": 9,
-"lr": 2,
-"page": "2027-01-05",
-"moved": "",
-"pfee": false,
-"inner": [],
-"phr": [],
 "tried": "2026-12-31",
 "pg": {}
 },
@@ -44748,10 +44582,7 @@ false
 ]
 }
 },
-"tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2
+"tried": "2026-12-31"
 },
 {
 "id": "tc113394",
@@ -44896,7 +44727,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 4,
+"pop": 7,
 "sig": "공상",
 "born": "2026-12-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=3e66a1ac877449b8802a7e4d61588622.png&filegubun=poster",
@@ -44925,10 +44756,7 @@ false
 "told": 1,
 "nar": 1
 },
-"tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2
+"tried": "2026-12-31"
 },
 {
 "id": "tc113806",
@@ -44979,7 +44807,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 80,
+"pop": 82,
 "sig": "상",
 "born": "2026-12-23",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=1682767edce14c2b9412b5c61e1baa2a.png&filegubun=poster",
@@ -45058,7 +44886,7 @@ false
 "pz": {
 "s": 450.0,
 "m": 200.0,
-"g": "백화점상품권"
+"g": "상품권"
 },
 "till": "2027-01-03",
 "said": 1,
@@ -45073,7 +44901,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 29,
+"pop": 30,
 "sig": "상",
 "born": "2026-12-17",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=6f30449b46d845d48b62e7c16602d2dc.jpg&filegubun=poster",
@@ -45173,7 +45001,7 @@ true
 "field": [
 "기획·마케팅"
 ],
-"pop": 137,
+"pop": 138,
 "sig": "공상",
 "born": "2026-12-09",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=1530f267a8f24d2da10bf88b653b31e5.jpg&filegubun=poster",
@@ -45211,9 +45039,6 @@ true
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -45267,7 +45092,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 86,
+"pop": 87,
 "sig": "상",
 "born": "2026-12-04",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=e10bd812f0b749a38b03dc6fe4c92f09.png&filegubun=poster",
@@ -45293,9 +45118,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -45338,7 +45160,7 @@ false
 "field": [
 "기타"
 ],
-"pop": 29,
+"pop": 30,
 "sig": "상",
 "born": "2026-08-04",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=237c8990d643423a924ff71da1e0490a.png&filegubun=poster",
@@ -45485,7 +45307,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 37,
+"pop": 38,
 "sig": "상",
 "born": "2026-12-22",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=6498d2d841e44b7d9c2bb5526026d075.jpg&filegubun=poster",
@@ -45505,10 +45327,7 @@ false
 "u": "https://docs.google.com/forms/d/e/1FAIpQLSeVn7uOu7APG34RLRxoHn0-kLVkyhM72yoTiIjQo42DAAcMKg/viewform",
 "open": true
 },
-"tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2
+"tried": "2026-12-31"
 },
 {
 "id": "tc113774",
@@ -45617,7 +45436,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 40,
+"pop": 41,
 "sig": "상",
 "born": "2026-12-17",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=2eff502a0545483bb6bb82a21261a27b.jpg&filegubun=poster",
@@ -45710,7 +45529,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 64,
+"pop": 65,
 "sig": "상",
 "born": "2026-12-17",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=870a15252f924cf4aff7782332b4e863.png&filegubun=poster",
@@ -45724,9 +45543,6 @@ false
 "spans": []
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -45781,7 +45597,7 @@ false
 "기획·마케팅",
 "글·논문"
 ],
-"pop": 38,
+"pop": 39,
 "sig": "상",
 "born": "2026-12-16",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=02705819d1e24077aaa351fef38c1077.png&filegubun=poster",
@@ -46156,7 +45972,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 82,
+"pop": 83,
 "sig": "상",
 "born": "2026-12-15",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=6331f4cd53ff4b67b8d403c5e6e29047.png&filegubun=poster",
@@ -46183,9 +45999,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -46248,7 +46061,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 255,
+"pop": 257,
 "sig": "상",
 "born": "2026-12-11",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=15a5f3854c16458f809896b4bec5c41a.jpg&filegubun=poster",
@@ -46340,7 +46153,7 @@ false
 "디자인",
 "기획·마케팅"
 ],
-"pop": 241,
+"pop": 242,
 "sig": "상",
 "born": "2026-12-10",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=deaad04ab4e84f40bc972f9bd3c56adb.png&filegubun=poster",
@@ -46551,9 +46364,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -46623,9 +46433,6 @@ false
 ]
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -46709,9 +46516,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -46805,9 +46609,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -46892,9 +46693,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -46963,9 +46761,6 @@ false
 "spans": []
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -47024,7 +46819,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 114,
+"pop": 115,
 "sig": "공상",
 "born": "2026-12-01",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=cc1ed4c1643b455fa9b42043bbfa170f.png&filegubun=poster",
@@ -47110,7 +46905,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 53,
+"pop": 54,
 "sig": "상",
 "born": "2026-12-01",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=1a6777916b9449c8aae7b793d73c4d6a.png&filegubun=poster",
@@ -47131,9 +46926,6 @@ false
 ]
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -47199,9 +46991,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -47257,7 +47046,7 @@ false
 "field": [
 "기획·마케팅"
 ],
-"pop": 504,
+"pop": 506,
 "sig": "상",
 "born": "2026-11-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=3baadc71dc7f43b5b6fa2b74bf788546.png&filegubun=poster",
@@ -47283,9 +47072,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -47339,7 +47125,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 120,
+"pop": 121,
 "sig": "상",
 "born": "2026-11-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=d1e681d0b9854f67973346fa1a5e37f5.jpg&filegubun=poster",
@@ -47366,9 +47152,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -47416,7 +47199,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 48,
+"pop": 49,
 "sig": "상",
 "born": "2026-11-30",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=fce7436135e2402a85a4119c6f528e4a.png&filegubun=poster",
@@ -47438,9 +47221,6 @@ false
 ]
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -47492,7 +47272,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 60,
+"pop": 61,
 "sig": "상",
 "born": "2026-11-25",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=2baece101aff4f9885ac63cfc310b655.jpg&filegubun=poster",
@@ -47565,7 +47345,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 112,
+"pop": 113,
 "sig": "",
 "born": "2026-11-23",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=080d6eb0ff59491d819d6bc36f971073.png&filegubun=poster",
@@ -47969,9 +47749,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -48107,7 +47884,7 @@ false
 "field": [
 "디자인"
 ],
-"pop": 84,
+"pop": 85,
 "sig": "상",
 "born": "2026-10-27",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=386ddeaae8a6421bb9fea23c2483154f.jpg&filegubun=poster",
@@ -48123,9 +47900,6 @@ false
 "spans": []
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -48177,7 +47951,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 33,
+"pop": 34,
 "sig": "상",
 "born": "2026-10-26",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=0a0a85d047504c49a543c97aadc703bc.jpg&filegubun=poster",
@@ -48206,9 +47980,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -48346,7 +48117,7 @@ false
 "field": [
 "영상·사진"
 ],
-"pop": 280,
+"pop": 282,
 "sig": "상",
 "born": "2026-10-02",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=6aa30e5b987d4a9fb47eab619c267fca.jpg&filegubun=poster",
@@ -48552,7 +48323,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 55,
+"pop": 56,
 "sig": "상",
 "born": "2026-09-11",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=f96e93275c944b67b9d60ed6ada7f61f.jpg&filegubun=poster",
@@ -48704,7 +48475,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 228,
+"pop": 229,
 "sig": "상",
 "born": "2026-08-03",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=c3d2c1f64da5462aa5b0b9de8d397d54.jpg&filegubun=poster",
@@ -48728,9 +48499,6 @@ false
 ]
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -48882,9 +48650,6 @@ false
 ]
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -48996,7 +48761,7 @@ false
 "field": [
 "글·논문"
 ],
-"pop": 68,
+"pop": 69,
 "sig": "상",
 "born": "2026-02-20",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=3f15e921f68b406ba9e38db7065effef.jpg&filegubun=poster",
@@ -49076,7 +48841,7 @@ false
 "영상·사진",
 "디자인"
 ],
-"pop": 57,
+"pop": 58,
 "sig": "상",
 "born": "2026-02-13",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=00dd73e33ffd4636b579025424b0425b.jpg&filegubun=poster",
@@ -49139,7 +48904,7 @@ false
 "영상·사진",
 "기획·마케팅"
 ],
-"pop": 24,
+"pop": 25,
 "sig": "상",
 "born": "2026-02-05",
 "poster_src": "https://www.thinkcontest.com/thinkgood/common/display.do?filepath=contest_poster/image/&filename=fe1020c7686e4e0fba77a0b55fc00559.jpg&filegubun=poster",
@@ -49157,9 +48922,6 @@ false
 }
 },
 "tried": "2026-12-31",
-"link": "",
-"rank": 9,
-"lr": 2,
 "pg": {}
 },
 {
@@ -49470,6 +49232,73 @@ false
 "23:59"
 ]
 ]
+},
+{
+"title": "2027 ACT STAGE 젊은 클래식 연주자를 위한 무대 공모",
+"host": "재단법인 액트(ACT)",
+"who": [
+"일반인",
+"대학생",
+"청소년"
+],
+"grad": 2,
+"stu": "",
+"only": "",
+"told": 1,
+"nar": 0,
+"wide": 0,
+"buy": 0,
+"lim": "",
+"rule": 2,
+"read": "2026-12-31",
+"fp": "2ca7b17df0",
+"spans": [
+[
+"2026-12-24",
+"2027-01-24"
+]
+],
+"pz": {
+"s": 3.0,
+"m": 3.0
+},
+"till": "2027-01-24",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "",
+"hrs": [],
+"man": 0,
+"prize": "",
+"start": "2026-12-24",
+"end": "2027-01-24",
+"field": [
+"기타"
+],
+"pop": 1,
+"sig": "",
+"born": "2026-12-31",
+"poster_src": "https://www.wevity.com/upload/contest/20261231050353_5f7bbf7f.jpeg",
+"links": [
+"https://www.instagram.com/act.korea/"
+],
+"more": [
+"https://forms.gle/7rYL3moEHmLJSPrG7"
+],
+"id": "wv113178",
+"src": "위비티",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113178",
+"lt": "2027 ACT STAGE 젊은 클래식 연주자를 위한 무대 공모",
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2026-12-31",
+"pt": {
+"u": "https://www.wevity.com/upload/contest/20261231050353_5f7bbf7f.jpeg",
+"r": 2,
+"last": "2027-01-24"
+},
+"pg": {}
 },
 {
 "title": "2027 메탈하우스 갤러리 신진작가 공모전 (New Artist Awards) (참가비 있음)",

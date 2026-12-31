@@ -1,96 +1,111 @@
 [
 {
-"id": "lk374366",
+"id": "lk374428",
 "src": "링커리어",
-"url": "https://linkareer.com/activity/374366",
-"title": "현대차그룹 대학생 교육봉사단, 현대점프스쿨 14기 장학샘 모집(~01/11)",
-"host": "사단법인 점프",
-"can": "u",
+"url": "https://linkareer.com/activity/374428",
+"title": "[(주)코스알엑스] COSRX 가나디 팝업 체험단 모집",
+"host": "(주)코스알엑스",
+"can": "uga",
 "kind": [
-"봉사단",
-"멘토링"
+"체험단"
 ],
 "gain": [
-"멘토링",
-"수료증"
+"사은품"
 ],
 "start": "2026-12-31",
-"end": "2027-01-11",
-"pop": 187,
+"end": "2027-01-08",
+"pop": 0,
 "rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1031434",
+"poster_src": "https://api.linkareer.com/attachments/1031726",
 "kw": [
-"봉사단",
-"멘토링",
-"강연",
-"해외탐방"
+"체험단",
+"마케터"
 ],
-"gs": {},
+"gs": {
+"f": 1
+},
 "bw": [],
 "pic": 0,
 "nar": 0,
 "fee": 0,
 "buy": 0,
-"where": "서울·부산·대구 등",
-"born": "2026-12-29",
+"born": "2026-12-30",
 "rule": 2,
 "read": "2026-12-31",
-"fp": "ab46856908",
-"told": 0,
-"till": "2027-01-11",
+"fp": "a1af03cda8",
+"told": 1,
+"till": "2027-01-08",
 "said": 1,
-"last": "2027-02-24",
+"last": "2027-01-31",
 "held": 0,
 "roll": "",
-"hrs": [
-[
-"2027-01-11",
-"09:00"
-]
-],
+"hrs": [],
 "spans": [
 [
 "2026-12-31",
-"2027-01-11"
+"2027-01-08"
 ]
 ],
 "fld": [
-"2027-03",
-"2027-12"
+"2027-01",
+"2027-01"
 ],
-"run": null,
+"run": [
+"2027-01",
+"2027-01"
+],
 "links": [
-"https://www.hyundaijumpschoolrecruit.kr/"
+"https://docs.google.com/forms/d/1sdRXOHDIVKZ5aLoxtUdLzTOkupGSnrrFsXufJyTzLdM/viewform?edit_requested=true",
+"https://career.cosrx.com/"
 ],
 "more": [],
-"link": "https://www.hyundaijumpschoolrecruit.kr/",
+"link": "https://career.cosrx.com/",
 "rank": 1,
 "lr": 2,
 "tried": "2026-12-31",
 "pt": {
-"u": "https://api.linkareer.com/attachments/1031434",
+"u": "https://api.linkareer.com/attachments/1031726",
 "r": 2,
+"till": "2027-01-08",
 "said": 1,
-"last": "2027-01-11",
+"last": "2027-01-31",
 "spans": [
 [
 "2026-12-31",
-"2027-01-11"
+"2027-01-08"
 ]
 ],
-"can": "u"
+"run": [
+"2027-01",
+"2027-01"
+]
 },
-"pg": {},
-"page": "2027-01-11",
+"pg": {
+"u": "https://docs.google.com/forms/d/1sdRXOHDIVKZ5aLoxtUdLzTOkupGSnrrFsXufJyTzLdM/viewform?edit_requested=true",
+"open": true,
+"till": "2027-01-08",
+"said": 1,
+"last": "2027-01-31",
+"spans": [
+[
+"2026-12-31",
+"2027-01-08"
+]
+],
+"nar": 1,
+"run": [
+"2027-01",
+"2027-01"
+]
+},
+"page": "",
 "moved": "",
 "pfee": false,
-"inner": [],
-"phr": [
-[
-"2027-01-11",
-"09:00"
-]
-]
+"inner": [
+"https://naver.me/GzgxQMId"
+],
+"phr": [],
+"pi": {}
 },
 {
 "id": "lk374327",
@@ -256,7 +271,7 @@
 ],
 "start": "2026-12-19",
 "end": "2026-12-31",
-"pop": 135,
+"pop": 136,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1021676",
 "kw": [
@@ -907,7 +922,7 @@
 ],
 "start": "2026-12-21",
 "end": "2026-12-31",
-"pop": 150,
+"pop": 151,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019796",
 "kw": [
@@ -1626,7 +1641,7 @@
 ],
 "start": "2026-12-16",
 "end": "2026-12-31",
-"pop": 33,
+"pop": 34,
 "poster_src": "https://api.linkareer.com/attachments/1015296",
 "born": "2026-12-16",
 "rule": 2,
@@ -1686,7 +1701,7 @@
 ],
 "start": "2026-12-16",
 "end": "2026-12-31",
-"pop": 187,
+"pop": 188,
 "poster_src": "https://api.linkareer.com/attachments/1015277",
 "where": "해외",
 "born": "2026-12-16",
@@ -2308,7 +2323,7 @@
 ],
 "start": "2026-12-01",
 "end": "2026-12-31",
-"pop": 47,
+"pop": 48,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012930",
 "kw": [
@@ -2668,7 +2683,7 @@
 ],
 "start": "2026-12-09",
 "end": "2026-12-31",
-"pop": 602,
+"pop": 604,
 "poster_src": "https://api.linkareer.com/attachments/1009783",
 "born": "2026-12-10",
 "rule": 2,
@@ -2916,7 +2931,7 @@
 ],
 "start": "2026-12-07",
 "end": "2026-12-31",
-"pop": 42,
+"pop": 43,
 "poster_src": "https://api.linkareer.com/attachments/1006263",
 "born": "2026-12-07",
 "rule": 2,
@@ -3264,7 +3279,7 @@
 ],
 "start": "2026-12-03",
 "end": "2026-12-31",
-"pop": 66,
+"pop": 67,
 "poster_src": "https://api.linkareer.com/attachments/1003605",
 "born": "2026-12-03",
 "rule": 2,
@@ -4032,7 +4047,7 @@
 "gs": {
 "f": 1
 },
-"miss": 9
+"miss": 10
 },
 "gs": {
 "f": 1
@@ -4452,7 +4467,7 @@
 ],
 "start": "2026-08-12",
 "end": "2026-12-31",
-"pop": 81,
+"pop": 82,
 "poster_src": "https://api.linkareer.com/attachments/910712",
 "born": "2026-08-12",
 "rule": 2,
@@ -4995,7 +5010,7 @@
 ],
 "start": "2026-12-18",
 "end": "2027-01-01",
-"pop": 103,
+"pop": 102,
 "poster_src": "https://api.linkareer.com/attachments/1016097",
 "born": "2026-12-17",
 "rule": 2,
@@ -5545,7 +5560,7 @@
 ],
 "start": "2026-12-12",
 "end": "2027-01-03",
-"pop": 5,
+"pop": 6,
 "poster_src": "https://api.linkareer.com/attachments/1011762",
 "born": "2026-12-13",
 "rule": 2,
@@ -5616,7 +5631,7 @@
 ],
 "start": "2026-12-12",
 "end": "2027-01-03",
-"pop": 9,
+"pop": 10,
 "poster_src": "https://api.linkareer.com/attachments/1011758",
 "born": "2026-12-13",
 "rule": 2,
@@ -5682,7 +5697,7 @@
 ],
 "start": "2026-12-22",
 "end": "2027-01-03",
-"pop": 15,
+"pop": 16,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1031305",
 "age": "만 19세 이상",
@@ -5772,7 +5787,7 @@
 ],
 "start": "2026-12-28",
 "end": "2027-01-03",
-"pop": 9,
+"pop": 11,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1025630",
 "kw": [
@@ -6303,7 +6318,7 @@
 ],
 "start": "2026-12-23",
 "end": "2027-01-03",
-"pop": 1203,
+"pop": 1206,
 "poster_src": "https://api.linkareer.com/attachments/1020202",
 "no": 1,
 "born": "2026-12-22",
@@ -6394,7 +6409,7 @@
 ],
 "start": "2026-12-15",
 "end": "2027-01-03",
-"pop": 114,
+"pop": 115,
 "poster_src": "https://api.linkareer.com/attachments/1020034",
 "where": "서울",
 "born": "2026-12-22",
@@ -6894,7 +6909,7 @@
 ],
 "start": "2026-12-18",
 "end": "2027-01-03",
-"pop": 52,
+"pop": 53,
 "poster_src": "https://api.linkareer.com/attachments/1018000",
 "born": "2026-12-18",
 "rule": 2,
@@ -7219,7 +7234,7 @@
 ],
 "start": "2026-12-17",
 "end": "2027-01-03",
-"pop": 105,
+"pop": 106,
 "poster_src": "https://api.linkareer.com/attachments/1015814",
 "born": "2026-12-17",
 "rule": 2,
@@ -7304,7 +7319,7 @@
 ],
 "start": "2026-12-15",
 "end": "2027-01-03",
-"pop": 221,
+"pop": 222,
 "poster_src": "https://api.linkareer.com/attachments/1014776",
 "age": "만 19~34세",
 "born": "2026-12-16",
@@ -8304,7 +8319,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-04",
-"pop": 116,
+"pop": 118,
 "poster_src": "https://api.linkareer.com/attachments/1022567",
 "age": "만 19~39세",
 "born": "2026-12-24",
@@ -8400,7 +8415,7 @@
 ],
 "start": "2026-12-24",
 "end": "2027-01-04",
-"pop": 14,
+"pop": 15,
 "poster_src": "https://api.linkareer.com/attachments/1022371",
 "born": "2026-12-24",
 "rule": 2,
@@ -8462,7 +8477,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-04",
-"pop": 596,
+"pop": 599,
 "poster_src": "https://api.linkareer.com/attachments/1019400",
 "born": "2026-12-21",
 "rule": 2,
@@ -10056,7 +10071,7 @@
 ],
 "start": "2026-12-23",
 "end": "2027-01-06",
-"pop": 34,
+"pop": 35,
 "poster_src": "https://api.linkareer.com/attachments/1022445",
 "where": "서울",
 "born": "2026-12-24",
@@ -10952,7 +10967,7 @@
 ],
 "start": "2026-12-28",
 "end": "2027-01-07",
-"pop": 55,
+"pop": 56,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1024028",
 "kw": [
@@ -11348,7 +11363,7 @@
 ],
 "start": "2026-12-28",
 "end": "2027-01-07",
-"pop": 461,
+"pop": 464,
 "poster_src": "https://api.linkareer.com/attachments/1021987",
 "born": "2026-12-23",
 "rule": 2,
@@ -11596,7 +11611,7 @@
 ],
 "start": "2026-12-24",
 "end": "2027-01-07",
-"pop": 471,
+"pop": 478,
 "poster_src": "https://api.linkareer.com/attachments/1022002",
 "born": "2026-12-22",
 "rule": 2,
@@ -12491,7 +12506,7 @@
 ],
 "start": "2026-12-24",
 "end": "2027-01-08",
-"pop": 158,
+"pop": 159,
 "poster_src": "https://api.linkareer.com/attachments/1022712",
 "born": "2026-12-24",
 "rule": 2,
@@ -12774,7 +12789,7 @@
 ],
 "start": "2026-12-23",
 "end": "2027-01-08",
-"pop": 23,
+"pop": 24,
 "poster_src": "https://api.linkareer.com/attachments/1021021",
 "born": "2026-12-23",
 "rule": 2,
@@ -13286,7 +13301,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-08",
-"pop": 1615,
+"pop": 1618,
 "poster_src": "https://api.linkareer.com/attachments/1015942",
 "age": "만 34세 이하",
 "born": "2026-12-17",
@@ -13384,7 +13399,7 @@
 ],
 "start": "2026-12-16",
 "end": "2027-01-08",
-"pop": 57,
+"pop": 58,
 "poster_src": "https://api.linkareer.com/attachments/1015271",
 "born": "2026-12-16",
 "rule": 2,
@@ -14180,7 +14195,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-08",
-"pop": 28,
+"pop": 29,
 "poster_src": "https://api.linkareer.com/attachments/1012002",
 "born": "2026-12-13",
 "rule": 2,
@@ -14891,7 +14906,7 @@
 ],
 "start": "2026-12-30",
 "end": "2027-01-10",
-"pop": 16,
+"pop": 17,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1032334",
 "kw": [
@@ -15149,7 +15164,7 @@
 ],
 "start": "2026-12-30",
 "end": "2027-01-10",
-"pop": 42,
+"pop": 45,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1031763",
 "age": "20~30대",
@@ -15244,7 +15259,7 @@
 ],
 "start": "2026-12-29",
 "end": "2027-01-10",
-"pop": 3,
+"pop": 4,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1031485",
 "kw": [
@@ -15312,7 +15327,7 @@
 ],
 "start": "2026-12-29",
 "end": "2027-01-10",
-"pop": 14,
+"pop": 15,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1031328",
 "gs": {},
@@ -15649,7 +15664,7 @@
 ],
 "start": "2026-12-28",
 "end": "2027-01-10",
-"pop": 201,
+"pop": 203,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1024298",
 "age": "20대",
@@ -15721,7 +15736,7 @@
 ],
 "start": "2026-12-28",
 "end": "2027-01-10",
-"pop": 155,
+"pop": 158,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1024090",
 "kw": [
@@ -15958,7 +15973,7 @@
 ],
 "start": "2026-12-24",
 "end": "2027-01-10",
-"pop": 327,
+"pop": 329,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1022510",
 "gs": {
@@ -16158,7 +16173,7 @@
 ],
 "start": "2026-12-22",
 "end": "2027-01-10",
-"pop": 1126,
+"pop": 1136,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020631",
 "gs": {
@@ -16320,7 +16335,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-10",
-"pop": 1564,
+"pop": 1572,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1017719",
 "kw": [
@@ -16709,7 +16724,7 @@
 ],
 "start": "2026-12-01",
 "end": "2027-01-10",
-"pop": 101,
+"pop": 102,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1001587",
 "gs": {},
@@ -17285,6 +17300,99 @@
 "lr": 2
 },
 {
+"id": "lk374366",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374366",
+"title": "현대차그룹 대학생 교육봉사단, 현대점프스쿨 14기 장학샘 모집(~01/11)",
+"host": "사단법인 점프",
+"can": "u",
+"kind": [
+"봉사단",
+"멘토링"
+],
+"gain": [
+"멘토링",
+"수료증"
+],
+"start": "2026-12-31",
+"end": "2027-01-11",
+"pop": 211,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1031434",
+"kw": [
+"봉사단",
+"멘토링",
+"강연",
+"해외탐방"
+],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "서울·부산·대구 등",
+"born": "2026-12-29",
+"rule": 2,
+"read": "2026-12-31",
+"fp": "ab46856908",
+"told": 0,
+"till": "2027-01-11",
+"said": 1,
+"last": "2027-02-24",
+"held": 0,
+"roll": "",
+"hrs": [
+[
+"2027-01-11",
+"09:00"
+]
+],
+"spans": [
+[
+"2026-12-31",
+"2027-01-11"
+]
+],
+"fld": [
+"2027-03",
+"2027-12"
+],
+"run": null,
+"links": [
+"https://www.hyundaijumpschoolrecruit.kr/"
+],
+"more": [],
+"link": "https://www.hyundaijumpschoolrecruit.kr/",
+"rank": 1,
+"lr": 2,
+"tried": "2026-12-31",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1031434",
+"r": 2,
+"said": 1,
+"last": "2027-01-11",
+"spans": [
+[
+"2026-12-31",
+"2027-01-11"
+]
+],
+"can": "u"
+},
+"pg": {},
+"page": "2027-01-11",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-11",
+"09:00"
+]
+]
+},
+{
 "id": "lk374244",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/374244",
@@ -17301,7 +17409,7 @@
 ],
 "start": "2026-12-29",
 "end": "2027-01-11",
-"pop": 82,
+"pop": 83,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1025473",
 "kw": [
@@ -18128,7 +18236,7 @@
 ],
 "start": "2026-12-22",
 "end": "2027-01-11",
-"pop": 227,
+"pop": 228,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019931",
 "gs": {
@@ -18457,7 +18565,7 @@
 ],
 "start": "2026-12-29",
 "end": "2027-01-12",
-"pop": 20,
+"pop": 21,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1031260",
 "kw": [
@@ -19150,7 +19258,7 @@
 ],
 "start": "2026-12-30",
 "end": "2027-01-13",
-"pop": 47,
+"pop": 49,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1031854",
 "age": "20대",
@@ -19316,7 +19424,7 @@
 ],
 "start": "2026-12-30",
 "end": "2027-01-13",
-"pop": 25,
+"pop": 26,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1025427",
 "age": "20~30대",
@@ -19727,7 +19835,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-13",
-"pop": 476,
+"pop": 479,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012274",
 "gs": {},
@@ -19968,7 +20076,7 @@
 "pg": {
 "u": "https://buly.kr/3CNU4x1",
 "open": true,
-"miss": 9
+"miss": 10
 },
 "fld": null,
 "run": [
@@ -20387,7 +20495,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-14",
-"pop": 1114,
+"pop": 1117,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012448",
 "gs": {
@@ -20585,7 +20693,7 @@
 ],
 "start": "2026-12-30",
 "end": "2027-01-15",
-"pop": 41,
+"pop": 44,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1032080",
 "kw": [
@@ -21291,7 +21399,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-17",
-"pop": 3,
+"pop": 4,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1031994",
 "age": "만 19세 이상",
@@ -22748,7 +22856,7 @@
 ],
 "start": "2026-12-19",
 "end": "2027-01-19",
-"pop": 56,
+"pop": 58,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1023573",
 "kw": [
@@ -23325,7 +23433,7 @@
 ],
 "start": "2026-12-30",
 "end": "2027-01-20",
-"pop": 9,
+"pop": 10,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1025499",
 "kw": [
@@ -23409,7 +23517,7 @@
 ],
 "start": "2026-12-29",
 "end": "2027-01-20",
-"pop": 37,
+"pop": 38,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1025347",
 "age": "만 19세 이상",
@@ -24155,7 +24263,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-21",
-"pop": 71,
+"pop": 72,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019501",
 "gs": {},
@@ -24295,7 +24403,7 @@
 ],
 "start": "2026-10-23",
 "end": "2027-01-21",
-"pop": 271,
+"pop": 272,
 "rt": "ALWAYS",
 "poster_src": "https://api.linkareer.com/attachments/970132",
 "gs": {
@@ -24362,7 +24470,7 @@
 ],
 "start": "2026-12-30",
 "end": "2027-01-22",
-"pop": 9,
+"pop": 11,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1032570",
 "kw": [
@@ -25443,7 +25551,7 @@
 ],
 "start": "2027-01-01",
 "end": "2027-01-24",
-"pop": 18,
+"pop": 20,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1032061",
 "age": "만 18세 이상",
@@ -25716,7 +25824,7 @@
 ],
 "start": "2026-12-17",
 "end": "2027-01-24",
-"pop": 11,
+"pop": 12,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1016768",
 "gs": {},
@@ -26140,7 +26248,7 @@
 ],
 "start": "2026-12-28",
 "end": "2027-01-25",
-"pop": 4,
+"pop": 5,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1032307",
 "kw": [
@@ -27188,7 +27296,7 @@
 ],
 "start": "2026-12-29",
 "end": "2027-01-28",
-"pop": 13,
+"pop": 14,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1032273",
 "kw": [
@@ -27585,7 +27693,7 @@
 ],
 "start": "2026-12-17",
 "end": "2027-01-30",
-"pop": 59,
+"pop": 61,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1016369",
 "gs": {
@@ -27842,7 +27950,7 @@
 ],
 "start": "2026-12-29",
 "end": "2027-01-31",
-"pop": 50,
+"pop": 51,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1025449",
 "kw": [
@@ -28372,7 +28480,7 @@
 ],
 "start": "2026-12-18",
 "end": "2027-01-31",
-"pop": 20,
+"pop": 21,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1023439",
 "kw": [
@@ -28682,7 +28790,7 @@
 ],
 "start": "2026-12-16",
 "end": "2027-02-01",
-"pop": 132,
+"pop": 133,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019218",
 "gs": {},
@@ -31615,7 +31723,7 @@
 ],
 "start": "2026-11-16",
 "end": "2027-02-28",
-"pop": 1936,
+"pop": 1937,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/997351",
 "gs": {
@@ -33671,7 +33779,7 @@
 ],
 "start": "2026-12-17",
 "end": "2027-03-17",
-"pop": 24,
+"pop": 25,
 "rt": "ALWAYS",
 "poster_src": "https://api.linkareer.com/attachments/1016898",
 "gs": {
@@ -35755,7 +35863,7 @@
 ],
 "start": "2027-01-01",
 "end": "2027-04-01",
-"pop": 2786,
+"pop": 2790,
 "rt": "ALWAYS",
 "poster_src": "https://api.linkareer.com/attachments/1012733",
 "gs": {},
@@ -35947,7 +36055,7 @@
 ],
 "start": "2026-01-05",
 "end": "2027-06-30",
-"pop": 916,
+"pop": 917,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/597773",
 "gs": {
@@ -36647,7 +36755,7 @@
 "pg": {
 "u": "https://buly.kr/3CNU4x1",
 "open": true,
-"miss": 9
+"miss": 10
 },
 "tried": "2026-12-31",
 "off": "REJECTED",
@@ -36904,7 +37012,7 @@
 "pg": {
 "u": "https://buly.kr/3CNU4x1",
 "open": true,
-"miss": 9
+"miss": 10
 },
 "fld": [
 "2027-02",
@@ -36975,7 +37083,7 @@
 "pg": {
 "u": "https://buly.kr/3CNU4x1",
 "open": true,
-"miss": 9
+"miss": 10
 },
 "fld": [
 "2027-02",
@@ -37046,7 +37154,7 @@
 "pg": {
 "u": "https://buly.kr/3CNU4x1",
 "open": true,
-"miss": 9
+"miss": 10
 },
 "fld": null,
 "run": [
