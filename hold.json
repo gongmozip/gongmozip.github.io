@@ -6,6 +6,30 @@
    "why": "원래 공고가 내려감: 지워짐",
    "title": "[참가자 모집] CAU AI 창업 해커톤",
    "url": "https://linkareer.com/activity/372944"
+  },
+  {
+   "id": "lk374853",
+   "end": "2027-01-06",
+   "why": "마감일이 공고 칸에만 있음",
+   "title": "[LG유플러스] 5G SA 네트워크 슬라이싱 무료 체험단 모집",
+   "url": "https://linkareer.com/activity/374853"
+  },
+  {
+   "id": "lk368364",
+   "end": "2027-01-31",
+   "why": "접수 양식이 닫힘",
+   "title": "우리가 쓰는 국민추천제 첫 문장! - 국민추천제 홍보 문구 공모",
+   "url": "https://linkareer.com/activity/368364",
+   "ids": [
+    "tc113373"
+   ]
+  },
+  {
+   "id": "wv113183",
+   "end": "2027-02-28",
+   "why": "마감일이 공고 칸에만 있음",
+   "title": "제1회 PICK 쇼츠 어워즈",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113183"
   }
  ],
  "대외활동": [
@@ -15,6 +39,13 @@
    "why": "마감일이 공고 칸에만 있음",
    "title": "6주만에 책쓰기 프로젝트 60기 모집 (2027 신년 작가 모집)",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113089"
+  },
+  {
+   "id": "lk374772",
+   "end": "2027-01-10",
+   "why": "대상 확인: 포스터에는 20~30대",
+   "title": "[~1.10] 로컬네컷 여행 스탭 양성교육 참가자 모집",
+   "url": "https://linkareer.com/activity/374772"
   },
   {
    "id": "lk371936",
@@ -36,6 +67,13 @@
    "why": "원래 공고가 내려감: REJECTED",
    "title": "지역아동센터 '기후액션스쿨' 나누미(봉사자) 모집 (서울, 광주, 대구)",
    "url": "https://linkareer.com/activity/371927"
+  },
+  {
+   "id": "lk362622",
+   "end": "2027-02-04",
+   "why": "원래 공고가 내려감: 지워짐",
+   "title": "[서울YWCA봉천종합사회복지관] 대학생 서포터즈 욕심단 4기 모집",
+   "url": "https://linkareer.com/activity/362622"
   },
   {
    "id": "lk367187",
@@ -67,6 +105,13 @@
     "lk366995",
     "lk359688"
    ]
+  },
+  {
+   "id": "lk197916",
+   "end": "2027-09-30",
+   "why": "마감일이 공고 칸에만 있음",
+   "title": "[2027년] 호주/캐나다 Retreat/Yoga/Meditation 해외봉사활동",
+   "url": "https://linkareer.com/activity/197916"
   }
  ],
  "혜택": [
@@ -123,24 +168,6 @@
  "상금": [],
  "조건": [
   {
-   "id": "lk366215",
-   "end": "2026-12-31",
-   "why": "더 확인: 분야: 제목은 디자인 / 고른 칸은 기획·마케팅",
-   "title": "제3.5회 올해의 미술 수업 공모전",
-   "url": "https://www.hnedu-contest.co.kr/about/about.php",
-   "ids": [
-    "lk366084",
-    "tc113160"
-   ]
-  },
-  {
-   "id": "wv113146",
-   "end": "2027-01-12",
-   "why": "더 확인: 대상이 글에 안 적혀 있음. 공식 화면을 볼 것",
-   "title": "누수몬스터 누수 이야기 공모전",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113146"
-  },
-  {
    "id": "lk372177",
    "end": "2027-01-15",
    "why": "더 확인: 지역·학년·전공·경력·팀 조건",
@@ -161,53 +188,326 @@
    ]
   }
  ],
- "새 공모전": [],
- "바뀐 공모전": [
+ "새 공모전": [
   {
-   "id": "lk368182",
-   "end": "2026-12-31",
-   "why": "읽어 본 뒤에 바뀜: url",
-   "title": "어구는 돌아오는거야! 영상·사진 공모전",
-   "url": "http://www.renet-contest.com",
+   "id": "tc113967",
+   "end": "2027-01-12",
+   "why": "새 공고",
+   "title": "누수몬스터 누수 이야기 공모전",
+   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113967",
    "v": {
-    "url": [
-     "https://www.renet-contest.com/",
-     "http://www.renet-contest.com"
+    "title": "누수몬스터 누수 이야기 공모전",
+    "host": "누수몬스터",
+    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113967",
+    "who": [
+     "누구나"
+    ],
+    "man": 30,
+    "prize": "총 100만 원",
+    "end": "2027-01-12",
+    "born": "2026-12-30",
+    "field": [
+     "영상·사진"
+    ]
+   },
+   "ids": [
+    "wv113146"
+   ]
+  },
+  {
+   "id": "lk374834",
+   "end": "2027-01-17",
+   "why": "새 공고",
+   "title": "2027 메탈하우스 갤러리 신진작가 공모전 (New Artist Awards) (참가비 있음)",
+   "url": "https://www.metalhousegallery.co.kr/71",
+   "v": {
+    "title": "2027 메탈하우스 갤러리 신진작가 공모전 (New Artist Awards) (참가비 있음)",
+    "host": "메탈하우스 갤러리",
+    "url": "https://www.metalhousegallery.co.kr/71",
+    "who": [
+     "누구나"
+    ],
+    "lim": "만 19세 이상, 개인전 2회 이하, 2024년 이후 완성작 8점 이상, 전속 갤러리가 없는 작가면",
+    "prize": "7명(팀) 3주 개인전 지원, 뽑히면 참가비 10만 원",
+    "start": "2027-01-01",
+    "end": "2027-01-17",
+    "born": "2026-12-30",
+    "field": [
+     "영상·사진"
+    ]
+   },
+   "ids": [
+    "wv113177"
+   ]
+  },
+  {
+   "id": "lk374897",
+   "end": "2027-01-24",
+   "why": "새 공고",
+   "title": "2027 ACT STAGE - 젊은 클래식 연주자를 위한 무대 공모",
+   "url": "https://linkareer.com/activity/374897",
+   "v": {
+    "title": "2027 ACT STAGE - 젊은 클래식 연주자를 위한 무대 공모",
+    "host": "재단법인 액트(ACT)",
+    "url": "https://linkareer.com/activity/374897",
+    "who": [
+     "대학원생"
+    ],
+    "lim": "클래식 음악을 공부하는 청소년~대학원생",
+    "prize": "단독 연주회(공연장 5시간 대관·영상 촬영 지원), 티켓 수익 70%",
+    "start": "2026-12-24",
+    "end": "2027-01-24",
+    "born": "2026-12-31",
+    "field": [
+     "기타"
+    ]
+   },
+   "ids": [
+    "wv113178"
+   ]
+  },
+  {
+   "id": "lk374874",
+   "end": "2027-01-24",
+   "why": "새 공고",
+   "title": "[MSI 코리아] 4개 팀 대항전으로 돌아온 'MSI 익스피리언스 데이' 첫 참가자 모집",
+   "url": "https://linkareer.com/activity/374874",
+   "v": {
+    "title": "[MSI 코리아] 4개 팀 대항전으로 돌아온 'MSI 익스피리언스 데이' 첫 참가자 모집",
+    "host": "MSI 코리아",
+    "url": "https://linkareer.com/activity/374874",
+    "who": [
+     "누구나"
+    ],
+    "start": "2027-01-01",
+    "end": "2027-01-24",
+    "born": "2026-12-31",
+    "field": [
+     "기타"
+    ],
+    "etc": 1
+   }
+  },
+  {
+   "id": "tc113963",
+   "end": "2027-01-28",
+   "why": "새 공고",
+   "title": "2027 아이테르 미술전시 공모 (AITHER Artist Open Call 2027)",
+   "url": "https://aither.kr/Home/?bmode=view&idx=177430666&t=board",
+   "v": {
+    "title": "2027 아이테르 미술전시 공모 (AITHER Artist Open Call 2027)",
+    "host": "아이테르 (AITHER)",
+    "url": "https://aither.kr/Home/?bmode=view&idx=177430666&t=board",
+    "who": [
+     "누구나"
+    ],
+    "lim": "국내에서 활동하는 작가면",
+    "prize": "2주 개인전과 전시 기획 지원",
+    "start": "2026-12-28",
+    "end": "2027-01-28",
+    "born": "2026-12-29",
+    "field": [
+     "디자인"
+    ],
+    "etc": 1
+   },
+   "ask": [
+    "참가비나 사야 할 것이 있는지 볼 것"
+   ],
+   "ids": [
+    "wv113143"
+   ]
+  },
+  {
+   "id": "wv113142",
+   "end": "2027-01-29",
+   "why": "새 공고",
+   "title": "한국NGO신문 창사 25주년 기념, 2027년 제11회 신춘문예 시(詩) 공모",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=247571",
+   "v": {
+    "title": "한국NGO신문 창사 25주년 기념, 2027년 제11회 신춘문예 시(詩) 공모",
+    "host": "한국NGO신문",
+    "url": "https://www.ngonews.kr/news/articleView.html?idxno=247571",
+    "who": [
+     "누구나"
+    ],
+    "man": 200,
+    "prize": "200만 원",
+    "start": "2027-01-04",
+    "end": "2027-01-29",
+    "born": "2026-12-31",
+    "field": [
+     "글·논문"
+    ]
+   },
+   "ask": [
+    "대상이 글에 안 적혀 있음. 공식 화면을 볼 것"
+   ]
+  },
+  {
+   "id": "lk374790",
+   "end": "2027-01-31",
+   "why": "새 공고",
+   "title": "[피자먹다] 생성형 AI 영상 공모전 1인 피자 과거시험",
+   "url": "https://blog.naver.com/eatpizza1000/224529413452",
+   "v": {
+    "title": "[피자먹다] 생성형 AI 영상 공모전 1인 피자 과거시험",
+    "host": "㈜피자이노베이션",
+    "url": "https://blog.naver.com/eatpizza1000/224529413452",
+    "who": [
+     "누구나"
+    ],
+    "man": 130,
+    "prize": "기프티콘 총 130만 원",
+    "start": "2026-12-28",
+    "end": "2027-01-31",
+    "born": "2026-12-31",
+    "field": [
+     "영상·사진",
+     "기획·마케팅"
+    ]
+   },
+   "ask": [
+    "지역·학년·전공·경력·팀 조건",
+    "분야: 제목은 영상·사진 / 고른 칸은 영상·사진, 기획·마케팅"
+   ]
+  },
+  {
+   "id": "lk374836",
+   "end": "2027-02-05",
+   "why": "새 공고",
+   "title": "국밥도 명징하게 직조될 수 있다 - 잇업 음식평 공모전",
+   "url": "https://eatup.kr/contest",
+   "v": {
+    "title": "국밥도 명징하게 직조될 수 있다 - 잇업 음식평 공모전",
+    "host": "잇업",
+    "url": "https://eatup.kr/contest",
+    "who": [
+     "누구나"
+    ],
+    "lim": "잇업 앱에 식당 리뷰를 3개 이상 쓰면",
+    "man": 90,
+    "prize": "총 90만 원(대상 50만 원)",
+    "start": "2027-01-01",
+    "end": "2027-02-05",
+    "born": "2026-12-30",
+    "field": [
+     "글·논문"
+    ]
+   },
+   "ids": [
+    "wv113174"
+   ]
+  },
+  {
+   "id": "lk374890",
+   "end": "2027-02-10",
+   "why": "새 공고",
+   "title": "[광주 신세계안과] 제48회 빛창공모전 봄편 공모(~2/10)",
+   "url": "https://best-lasik.co.kr/ko/community/bitchang/217",
+   "v": {
+    "title": "[광주 신세계안과] 제48회 빛창공모전 봄편 공모(~2/10)",
+    "host": "신세계안과",
+    "url": "https://best-lasik.co.kr/ko/community/bitchang/217",
+    "who": [
+     "누구나"
+    ],
+    "man": 118,
+    "prize": "백화점상품권 총 118만 원",
+    "start": "2027-01-01",
+    "end": "2027-02-10",
+    "born": "2026-12-31",
+    "field": [
+     "글·논문"
     ]
    }
   },
   {
-   "id": "lk368093",
-   "end": "2026-12-31",
-   "why": "읽어 본 뒤에 바뀜: url",
-   "title": "2026 여성정책 숏폼 공모전",
-   "url": "http://www.2026여성정책숏폼공모전.com",
+   "id": "tc113968",
+   "end": "2027-02-19",
+   "why": "새 공고",
+   "title": "2027년 제3회 나의 브라보! 순간 수기 공모전",
+   "url": "https://bravo.etoday.co.kr/view/atc_view/20831",
    "v": {
-    "url": [
-     "http://www.xn--2026-eh4ps17dtok0ubj3pjnfifu80cvny.com",
-     "http://www.2026여성정책숏폼공모전.com"
+    "title": "2027년 제3회 나의 브라보! 순간 수기 공모전",
+    "host": "이투데이피엔씨",
+    "url": "https://bravo.etoday.co.kr/view/atc_view/20831",
+    "who": [
+     "1977년 12월 31일까지 태어난 사람(50세 이상)"
+    ],
+    "few": 1,
+    "lim": "지난 1·2회 수상자는 심사 제외, 생성형 AI 활용 여부 밝히기",
+    "man": 300,
+    "prize": "총 1,000만 원(브라보상 300만 원), 수상자 모두 1년 정기 구독권",
+    "start": "2027-01-04",
+    "end": "2027-02-19",
+    "born": "2026-12-28",
+    "field": [
+     "글·논문"
     ]
    },
    "ids": [
-    "tc113349"
+    "wv113067"
    ]
   },
   {
-   "id": "lk366375",
-   "end": "2026-12-31",
-   "why": "읽어 본 뒤에 바뀜: url",
-   "title": "2026 청년 전세사기 피해예방, 예방 아이디어 수기 공모전 「전세사기 ZERO 챌린지」 (~12/31)",
-   "url": "http://www.sapiens.or.kr/zero",
+   "id": "tc113972",
+   "end": "2027-02-21",
+   "why": "새 공고",
+   "title": "<제15회 무주산골영화제> 한국장편영화경쟁부문 ‘창窓’ 섹션 출품 공모",
+   "url": "https://www.mjff.or.kr/kor/artyboard/mboard.asp?Action=view&intPage=1&intSeq=10510&strBoardID=H63U_QQUO",
    "v": {
-    "url": [
-     "http://www.sapiens.or.kr/zero/",
-     "http://www.sapiens.or.kr/zero"
+    "title": "<제15회 무주산골영화제> 한국장편영화경쟁부문 ‘창窓’ 섹션 출품 공모",
+    "host": "무주산골영화제",
+    "url": "https://www.mjff.or.kr/kor/artyboard/mboard.asp?Action=view&intPage=1&intSeq=10510&strBoardID=H63U_QQUO",
+    "who": [
+     "대학생",
+     "대학원생",
+     "일반인"
+    ],
+    "start": "2026-12-16",
+    "end": "2027-02-21",
+    "born": "2026-12-31",
+    "field": [
+     "영상·사진"
+    ]
+   },
+   "ask": [
+    "지역·학년·전공·경력·팀 조건",
+    "대상이 글에 안 적혀 있음. 공식 화면을 볼 것"
+   ]
+  },
+  {
+   "id": "lk374888",
+   "end": "2027-09-30",
+   "why": "새 공고",
+   "title": "[대덕구] 2027년 대덕구 사진 공모전 「사계(四季), 대덕을 담다」",
+   "url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040204_cmmBoardView.do?boardId=DPT_000087&pageIndex=1&ntatcSeq=1110313617",
+   "v": {
+    "title": "[대덕구] 2027년 대덕구 사진 공모전 「사계(四季), 대덕을 담다」",
+    "host": "대덕구",
+    "url": "https://www.daedeok.go.kr/dpt/dpt04/DPT040204_cmmBoardView.do?boardId=DPT_000087&pageIndex=1&ntatcSeq=1110313617",
+    "who": [
+     "누구나"
+    ],
+    "lim": "팀 접수 안 됨",
+    "man": 700,
+    "prize": "총 700만 원",
+    "start": "2027-09-01",
+    "end": "2027-09-30",
+    "at": "18:00",
+    "born": "2026-12-31",
+    "field": [
+     "영상·사진"
     ]
    },
    "ids": [
-    "tc113180"
+    "tc113969",
+    "wv113137"
    ]
-  },
+  }
+ ],
+ "바뀐 공모전": [
   {
    "id": "tc113806",
    "end": "2027-01-03",
@@ -220,22 +520,6 @@
      "http://www.handuricontest.com"
     ]
    }
-  },
-  {
-   "id": "lk369449",
-   "end": "2027-01-10",
-   "why": "읽어 본 뒤에 바뀜: url",
-   "title": "제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전",
-   "url": "https://45000.co.kr/",
-   "v": {
-    "url": [
-     "https://event.45000.co.kr",
-     "https://45000.co.kr/"
-    ]
-   },
-   "ids": [
-    "tc113479"
-   ]
   },
   {
    "id": "lk364773",
@@ -317,21 +601,478 @@
    ]
   }
  ],
- "새 대외활동": [],
- "바뀐 대외활동": [
+ "새 대외활동": [
   {
-   "id": "lk361109",
-   "end": "2026-12-31",
-   "why": "읽어 본 뒤에 바뀜: url",
-   "title": "[입에온] 영어 단어·숙어 앱 체험단 모집 (7일 써 보고 설문 답하면 3개월 이용권 / 온라인)",
-   "url": "http://www.ibeon.kr",
+   "id": "lk374757",
+   "end": "2027-01-07",
+   "why": "새 공고",
+   "title": "[~1/7] RESAT 콘텐츠 마케팅 챌린지 1기",
+   "url": "https://linkareer.com/activity/374757",
    "v": {
-    "url": [
-     "https://linkareer.com/activity/361109",
-     "http://www.ibeon.kr"
-    ]
+    "title": "[~1/7] RESAT 콘텐츠 마케팅 챌린지 1기",
+    "host": "오픈놀",
+    "url": "https://linkareer.com/activity/374757",
+    "can": "uga",
+    "kind": [
+     "멘토링",
+     "기타"
+    ],
+    "gain": [
+     "인증서"
+    ],
+    "pay": 1,
+    "run": [
+     "2027-01",
+     "2027-01"
+    ],
+    "start": "2026-12-23",
+    "end": "2027-01-07",
+    "born": "2026-12-31"
+   },
+   "ask": [
+    "참가비",
+    "종류: 지금 멘토링, 기타 / 제목에는 마케터 / 글에 없는 것 기타"
+   ]
+  },
+  {
+   "id": "lk374762",
+   "end": "2027-01-09",
+   "why": "새 공고",
+   "title": "[충북청주FC] 대학생 서포터즈 블루드리머즈 5기 모집",
+   "url": "https://www.chfc.kr/bd/bd_v.php?no_seq=926&buid=ne&s_field=title&s_value=&page=1",
+   "v": {
+    "title": "[충북청주FC] 대학생 서포터즈 블루드리머즈 5기 모집",
+    "host": "충북청주FC",
+    "url": "https://www.chfc.kr/bd/bd_v.php?no_seq=926&buid=ne&s_field=title&s_value=&page=1",
+    "can": "uga",
+    "kind": [
+     "마케터",
+     "서포터즈"
+    ],
+    "where": "청주시",
+    "run": [
+     "2027-02",
+     ""
+    ],
+    "start": "2026-12-30",
+    "end": "2027-01-09",
+    "at": "18:00",
+    "born": "2026-12-31"
    }
   },
+  {
+   "id": "lk374660",
+   "end": "2027-01-09",
+   "why": "새 공고",
+   "title": "뷰티 마케팅 스펙업 실무 프로젝트 1기",
+   "url": "https://www.rookieview.com/r/de4b851115d64f16bc0cf71865a9ed53",
+   "v": {
+    "title": "뷰티 마케팅 스펙업 실무 프로젝트 1기",
+    "host": "루키뷰",
+    "url": "https://www.rookieview.com/r/de4b851115d64f16bc0cf71865a9ed53",
+    "can": "uj",
+    "ck": "f",
+    "kind": [
+     "마케터",
+     "멘토링"
+    ],
+    "gain": [
+     "참여 확인서"
+    ],
+    "pay": 1,
+    "run": [
+     "2027-01",
+     "2027-01"
+    ],
+    "start": "2026-12-29",
+    "end": "2027-01-09",
+    "born": "2026-12-30"
+   },
+   "ask": [
+    "사은품",
+    "참가비"
+   ]
+  },
+  {
+   "id": "lk374844",
+   "end": "2027-01-15",
+   "why": "새 공고",
+   "title": "다글로 대학생 서포터즈 2기 모집",
+   "url": "https://www.instagram.com/p/DhhmU5Rk7_w/",
+   "v": {
+    "title": "다글로 대학생 서포터즈 2기 모집",
+    "host": "다글로",
+    "url": "https://www.instagram.com/p/DhhmU5Rk7_w/",
+    "can": "ug",
+    "kind": [
+     "서포터즈"
+    ],
+    "gain": [
+     "사은품"
+    ],
+    "run": [
+     "2027-02",
+     "2027-04"
+    ],
+    "end": "2027-01-15",
+    "born": "2026-12-31"
+   },
+   "ask": [
+    "지역·학년·전공·경력·팀 조건"
+   ]
+  },
+  {
+   "id": "lk374885",
+   "end": "2027-01-17",
+   "why": "새 공고",
+   "title": "2027년 BC Navigator 고객패널 모집안내",
+   "url": "https://linkareer.com/activity/374885",
+   "v": {
+    "title": "2027년 BC Navigator 고객패널 모집안내",
+    "host": "비씨카드",
+    "url": "https://linkareer.com/activity/374885",
+    "can": "uga",
+    "kind": [
+     "체험단"
+    ],
+    "run": [
+     "2027-02",
+     "2027-11"
+    ],
+    "start": "2027-01-04",
+    "end": "2027-01-17",
+    "born": "2026-12-31"
+   },
+   "ask": [
+    "활동비",
+    "종류: 지금 체험단 / 글에 없는 것 체험단"
+   ]
+  },
+  {
+   "id": "lk373485",
+   "end": "2027-01-18",
+   "why": "새 공고",
+   "title": "독립출판 서포터즈 75기 모집공고",
+   "url": "https://linkareer.com/activity/373485",
+   "v": {
+    "title": "독립출판 서포터즈 75기 모집공고",
+    "host": "인디펍 주식회사",
+    "url": "https://linkareer.com/activity/373485",
+    "can": "uga",
+    "kind": [
+     "서포터즈"
+    ],
+    "gain": [
+     "활동 증명서"
+    ],
+    "run": [
+     "2027-02",
+     "2027-02"
+    ],
+    "start": "2027-01-01",
+    "end": "2027-01-18",
+    "born": "2026-12-24"
+   },
+   "ask": [
+    "사은품",
+    "참가비나 사야 할 것이 있는지 볼 것"
+   ]
+  },
+  {
+   "id": "lk374856",
+   "end": "2027-01-20",
+   "why": "새 공고",
+   "title": "[금천구청장 명의 위촉장] 2027년 제12대 금천구 청소년의회 대학생 보좌관 모집",
+   "url": "https://보좌관지원.enn.kr",
+   "v": {
+    "title": "[금천구청장 명의 위촉장] 2027년 제12대 금천구 청소년의회 대학생 보좌관 모집",
+    "host": "시립금천청소년센터",
+    "url": "https://보좌관지원.enn.kr",
+    "can": "u",
+    "kind": [
+     "서포터즈",
+     "멘토링"
+    ],
+    "gain": [
+     "사은품",
+     "교통비",
+     "봉사시간"
+    ],
+    "where": "금천구",
+    "run": [
+     "2027-02",
+     "2027-12"
+    ],
+    "start": "2026-12-31",
+    "end": "2027-01-20",
+    "born": "2026-12-31"
+   }
+  },
+  {
+   "id": "lk373723",
+   "end": "2027-01-20",
+   "why": "새 공고",
+   "title": "[전라] 한국학생리서치센터 27-2기 학생평가위원 모집",
+   "url": "https://linkareer.com/activity/373723",
+   "v": {
+    "title": "[전라] 한국학생리서치센터 27-2기 학생평가위원 모집",
+    "host": "한국학생리서치센터",
+    "url": "https://linkareer.com/activity/373723",
+    "can": "u",
+    "no": 1,
+    "ck": "f",
+    "kind": [
+     "서포터즈",
+     "기타"
+    ],
+    "gain": [
+     "사은품",
+     "수료증"
+    ],
+    "run": [
+     "2027-02",
+     "2027-04"
+    ],
+    "start": "2027-01-01",
+    "end": "2027-01-20",
+    "born": "2026-12-27"
+   },
+   "ask": [
+    "종류: 지금 서포터즈, 기타 / 글에 없는 것 기타"
+   ],
+   "ids": [
+    "lk373721",
+    "lk373724",
+    "lk373722",
+    "lk373720",
+    "lk373719",
+    "lk373717",
+    "lk373716"
+   ]
+  },
+  {
+   "id": "lk374838",
+   "end": "2027-01-22",
+   "why": "새 공고",
+   "title": "[세이브더칠드런] 전남광주 대학생 아동권리서포터즈 영세이버 18기 모집",
+   "url": "https://linkareer.com/activity/374838",
+   "v": {
+    "title": "[세이브더칠드런] 전남광주 대학생 아동권리서포터즈 영세이버 18기 모집",
+    "host": "세이브더칠드런 서부지역본부",
+    "url": "https://linkareer.com/activity/374838",
+    "can": "ug",
+    "kind": [
+     "서포터즈"
+    ],
+    "gain": [
+     "수료증",
+     "봉사시간"
+    ],
+    "where": "강진군·고창군·고흥군",
+    "run": [
+     "2027-02",
+     "2027-12"
+    ],
+    "start": "2027-01-04",
+    "end": "2027-01-22",
+    "born": "2026-12-31"
+   },
+   "ask": [
+    "사은품",
+    "지역·학년·전공·경력·팀 조건"
+   ]
+  },
+  {
+   "id": "lk374764",
+   "end": "2027-01-22",
+   "why": "새 공고",
+   "title": "[포천시청] 2027년 제6기 포천시 청년정책 서포터즈 모집",
+   "url": "https://www.pocheon.go.kr/newsvision/selectBbsNttView.do?key=47602&bbsNo=1990&nttNo=807819",
+   "v": {
+    "title": "[포천시청] 2027년 제6기 포천시 청년정책 서포터즈 모집",
+    "host": "포천시청",
+    "url": "https://www.pocheon.go.kr/newsvision/selectBbsNttView.do?key=47602&bbsNo=1990&nttNo=807819",
+    "can": "uga",
+    "age": "만 19~49세",
+    "kind": [
+     "서포터즈"
+    ],
+    "gain": [
+     "활동비"
+    ],
+    "where": "포천시",
+    "run": [
+     "2027-02",
+     "2027-12"
+    ],
+    "start": "2026-12-28",
+    "end": "2027-01-22",
+    "at": "18:00",
+    "born": "2026-12-30"
+   },
+   "ask": [
+    "지역·학년·전공·경력·팀 조건"
+   ],
+   "ids": [
+    "wv113133"
+   ]
+  },
+  {
+   "id": "lk374896",
+   "end": "2027-01-24",
+   "why": "새 공고",
+   "title": "2027 서울드럼페스티벌 시민기획단 모집",
+   "url": "https://seouldrumfestival.com/notice/%eb%93%9c%eb%9f%bc%ed%8c%ac-2027-%ec%84%9c%ec%9a%b8%eb%93%9c%eb%9f%bc%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c-%ec%8b%9c%eb%af%bc%ea%b8%b0%ed%9a%8d%eb%8b%a8-%eb%aa%a8%ec%a7%91/",
+   "v": {
+    "title": "2027 서울드럼페스티벌 시민기획단 모집",
+    "host": "서울특별시 / 크리에이티브그룹 168",
+    "url": "https://seouldrumfestival.com/notice/%eb%93%9c%eb%9f%bc%ed%8c%ac-2027-%ec%84%9c%ec%9a%b8%eb%93%9c%eb%9f%bc%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c-%ec%8b%9c%eb%af%bc%ea%b8%b0%ed%9a%8d%eb%8b%a8-%eb%aa%a8%ec%a7%91/",
+    "can": "uga",
+    "age": "만 18세 이상",
+    "kind": [
+     "서포터즈"
+    ],
+    "where": "서울",
+    "start": "2027-01-01",
+    "end": "2027-01-24",
+    "born": "2026-12-31"
+   },
+   "ask": [
+    "글 속 그림"
+   ]
+  },
+  {
+   "id": "lk374841",
+   "end": "2027-01-24",
+   "why": "새 공고",
+   "title": "[한국생명존중희망재단] 힐링톡톡 대학생 서포터즈 9기 모집",
+   "url": "http://www.healingtalktalk.com",
+   "v": {
+    "title": "[한국생명존중희망재단] 힐링톡톡 대학생 서포터즈 9기 모집",
+    "host": "한국생명존중희망재단",
+    "url": "http://www.healingtalktalk.com",
+    "can": "u",
+    "kind": [
+     "서포터즈"
+    ],
+    "gain": [
+     "활동비"
+    ],
+    "run": [
+     "2027-02",
+     "2027-08"
+    ],
+    "start": "2026-12-30",
+    "end": "2027-01-24",
+    "born": "2026-12-31"
+   }
+  },
+  {
+   "id": "lk374801",
+   "end": "2027-01-31",
+   "why": "새 공고",
+   "title": "CPR메신저스 13기 모집합니다.",
+   "url": "https://blog.naver.com/mind_manual/224533945728",
+   "v": {
+    "title": "CPR메신저스 13기 모집합니다.",
+    "host": "마인드앤매뉴얼",
+    "url": "https://blog.naver.com/mind_manual/224533945728",
+    "can": "uj",
+    "kind": [
+     "멘토링"
+    ],
+    "gain": [
+     "수료증"
+    ],
+    "pay": 1,
+    "start": "2027-01-01",
+    "end": "2027-01-31",
+    "born": "2026-12-31"
+   },
+   "ask": [
+    "참가비"
+   ]
+  },
+  {
+   "id": "lk374873",
+   "end": "2027-02-28",
+   "why": "새 공고",
+   "title": "대구광역시청소년수련원 청소년봉사단 '또바기 10기' 신규단원 모집",
+   "url": "https://www.dgyouth.net/main/Content.do?cid=apply303",
+   "v": {
+    "title": "대구광역시청소년수련원 청소년봉사단 '또바기 10기' 신규단원 모집",
+    "host": "대구광역시청소년수련원",
+    "url": "https://www.dgyouth.net/main/Content.do?cid=apply303",
+    "can": "uga",
+    "age": "만 24세 이하",
+    "kind": [
+     "봉사단"
+    ],
+    "gain": [
+     "봉사시간"
+    ],
+    "run": [
+     "2027-03",
+     "2027-12"
+    ],
+    "end": "2027-02-28",
+    "at": "18:00",
+    "born": "2026-12-31"
+   }
+  },
+  {
+   "id": "lk374847",
+   "end": "2027-03-31",
+   "why": "새 공고",
+   "title": "모디피아(Modipia) 10페이지 동화 초기작가 모집",
+   "url": "https://linkareer.com/activity/374847",
+   "v": {
+    "title": "모디피아(Modipia) 10페이지 동화 초기작가 모집",
+    "host": "가온랩 (모디피아)",
+    "url": "https://linkareer.com/activity/374847",
+    "can": "u",
+    "kind": [
+     "기타"
+    ],
+    "start": "2026-12-30",
+    "end": "2027-03-31",
+    "born": "2026-12-31"
+   }
+  },
+  {
+   "id": "lk374871",
+   "end": "2027-04-04",
+   "why": "새 공고",
+   "title": "2027년 후기청소년 보드게임 자치조직 [PLAYER] 신규 단원 모집",
+   "url": "https://linkareer.com/activity/374871",
+   "v": {
+    "title": "2027년 후기청소년 보드게임 자치조직 [PLAYER] 신규 단원 모집",
+    "host": "궁동청소년문화의집",
+    "url": "https://linkareer.com/activity/374871",
+    "can": "uga",
+    "ck": "bf",
+    "age": "만 20~24세",
+    "kind": [
+     "서포터즈"
+    ],
+    "gain": [
+     "봉사시간"
+    ],
+    "where": "구로구",
+    "run": [
+     "2027-03",
+     "2027-12"
+    ],
+    "start": "2027-01-04",
+    "end": "2027-04-04",
+    "born": "2026-12-31"
+   },
+   "ask": [
+    "지역·학년·전공·경력·팀 조건"
+   ]
+  }
+ ],
+ "바뀐 대외활동": [
   {
    "id": "lk372718",
    "end": "2027-01-06",
@@ -393,6 +1134,19 @@
    }
   },
   {
+   "id": "lk360076",
+   "end": "2027-01-10",
+   "why": "읽어 본 뒤에 바뀜: url",
+   "title": "나를 브랜딩 하라! 팀 화이트 32기 모집",
+   "url": "https://ateamwhite.kcforum.co.kr/",
+   "v": {
+    "url": [
+     "https://kcforum.co.kr/customerscouncil/whiteconsumer/cst_apply_n.php",
+     "https://ateamwhite.kcforum.co.kr/"
+    ]
+   }
+  },
+  {
    "id": "lk373752",
    "end": "2027-01-31",
    "why": "읽어 본 뒤에 바뀜: title, run",
@@ -409,6 +1163,26 @@
       "2027-02",
       "2028-01"
      ]
+    ]
+   }
+  },
+  {
+   "id": "lk369007",
+   "end": "2027-01-31",
+   "why": "읽어 본 뒤에 바뀜: title, run",
+   "title": "[육각형] 심사를 통과한 분끼리 소개하는 승인제 소개팅 앱 베타 테스터 모집 (무료, 서울·경기·인천)",
+   "url": "https://linkareer.com/activity/369007",
+   "v": {
+    "title": [
+     "[육각형] 1월 1일부터 매일 한 분 소개, 승인제 소개팅 앱 베타 테스터 모집 (무료, 서울·경기·인천)",
+     "[육각형] 심사를 통과한 분끼리 소개하는 승인제 소개팅 앱 베타 테스터 모집 (무료, 서울·경기·인천)"
+    ],
+    "run": [
+     [
+      "2027-01",
+      ""
+     ],
+     null
     ]
    }
   }
@@ -436,22 +1210,29 @@
    "why": "읽어 본 뒤에 올린 쪽이 고침: 포스터",
    "title": "서울YMCA 대학생 자원지도자 15기 모집",
    "url": "https://youth.ymca.or.kr/apply/?vid=6"
+  },
+  {
+   "id": "lk369007",
+   "end": "2027-01-31",
+   "why": "읽어 본 뒤에 올린 쪽이 고침: 글, 포스터",
+   "title": "[육각형] 심사를 통과한 분끼리 소개하는 승인제 소개팅 앱 베타 테스터 모집 (무료, 서울·경기·인천)",
+   "url": "https://linkareer.com/activity/369007"
   }
  ],
  "가려진 대외활동": [
-  {
-   "id": "lk371114",
-   "end": "2026-12-31",
-   "why": "확인할 때 본 근거가 지금 안 열림: 마감일이 공고 칸에만 있음",
-   "title": "[피카클립] 영상 자동화 미리 체험해보기! AI 영상 크리에이터 서포터즈 1기 모집",
-   "url": "https://linkareer.com/activity/371114"
-  },
   {
    "id": "lk370518",
    "end": "2027-01-13",
    "why": "접수 양식이 사흘째 안 열림: https://buly.kr/3CNU4x1",
    "title": "지역아동센터 교육 프로그램 나누미(봉사자) 모집(수도권, 대구, 광주)",
    "url": "https://linkareer.com/activity/370518"
+  },
+  {
+   "id": "lk369007",
+   "end": "2027-01-31",
+   "why": "원래 사이트에서 가려짐: PENDING",
+   "title": "[육각형] 1월 1일부터 매일 한 분 소개, 승인제 소개팅 앱 베타 테스터 모집 (무료, 서울·경기·인천)",
+   "url": "https://linkareer.com/activity/369007"
   }
  ],
  "인증서 끝난 누리집": [],
@@ -459,28 +1240,29 @@
  "빠진 대외활동": [],
  "끝난 대외활동": [
   {
-   "id": "lk367606",
-   "end": "2026-12-31",
+   "id": "lk354546",
+   "end": "2027-01-02",
    "why": "올린 쪽이 마감을 앞당겨 이미 끝남",
-   "title": "[수료증 발급·전액 무료] 클라우드 컨설팅 직무 부트캠프 1기 | 3일 온라인",
-   "url": "https://linkareer.com/activity/367606"
-  },
-  {
-   "id": "lk372240",
-   "end": "2026-12-31",
-   "why": "올린 쪽이 마감을 앞당겨 이미 끝남",
-   "title": "[겨울방학 1달 완성] 휴학 없이 만드는 해외 문제 해결 프로젝트-글로벌 인텐시브 2기 모집",
-   "url": "https://hmm.da-sh.io/real-spec/programs/e07b342a-5dcf-410b-9c97-c154419bc4c2"
+   "title": "[미디어유스] “포트폴리오가 되는 진짜 기자 경험, 당신의 목소리를 세상에 울려보세요!” 미디어유스 2026년 4분기 기자단 모집(~12/31)",
+   "url": "https://blog.naver.com/youthassembly/224428315037"
   }
  ],
- "끝난 공모전": [],
+ "끝난 공모전": [
+  {
+   "id": "lk358190",
+   "end": "2027-12-31",
+   "why": "올린 쪽이 마감을 앞당겨 이미 끝남",
+   "title": "문익환 목사 창작희곡 공모전",
+   "url": "https://linkareer.com/activity/358190"
+  }
+ ],
  "비슷한 공모전": [
   {
-   "id": "wv113135",
-   "end": "2027-02-14",
-   "why": "lk374679 2027 DBEW Award (제2회 DBEW Award) | 국민대학교 | 2027-02-14 와 같은 것으로 봄",
-   "title": "제2회 국제 디자인 공모전 (DBEW Award 2027) | 국민대학교 · ADI Design Museum",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113135"
+   "id": "wv113187",
+   "end": "2027-02-10",
+   "why": "lk374890 [광주 신세계안과] 제48회 빛창공모전 봄편 공모(~2/10) | 신세계안과 | 2027-02-10 와 같은 것으로 봄",
+   "title": "[광주 신세계안과] 제48회 빛창공모전 봄편 공모 | 신세계안과",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113187"
   }
  ],
  "비슷한 대외활동": []
