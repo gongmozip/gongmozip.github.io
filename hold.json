@@ -167,7 +167,127 @@
    ]
   }
  ],
- "새 공모전": [],
+ "새 공모전": [
+  {
+   "id": "lk374975",
+   "end": "2027-01-10",
+   "why": "새 공고",
+   "title": "목업 말고 실제 이체까지! 금융 AI 해커톤 참가자 모집 [Bank in Terminal]",
+   "url": "https://bank-in-terminal.swyp.im",
+   "v": {
+    "title": "목업 말고 실제 이체까지! 금융 AI 해커톤 참가자 모집 [Bank in Terminal]",
+    "host": "(주)스위그",
+    "url": "https://bank-in-terminal.swyp.im",
+    "who": [
+     "대학생",
+     "직장인/일반인"
+    ],
+    "man": 65,
+    "prize": "총 65만 원, 참가비 있음",
+    "end": "2027-01-10",
+    "born": "2027-01-02",
+    "field": [
+     "기획·마케팅",
+     "IT·과학"
+    ]
+   },
+   "ask": [
+    "대상이 글에 안 적혀 있음. 공식 화면을 볼 것",
+    "분야: 제목은 IT·과학 / 고른 칸은 기획·마케팅, IT·과학",
+    "참가비"
+   ]
+  },
+  {
+   "id": "wv113164",
+   "end": "2027-01-11",
+   "why": "새 공고",
+   "title": "2027년 군포시청소년수련관 자치기구 청소년 모집",
+   "url": "https://www.gunpo.go.kr/www/selectBbsNttView.do?key=3890&bbsNo=675&nttNo=333901",
+   "v": {
+    "title": "2027년 군포시청소년수련관 자치기구 청소년 모집",
+    "host": "군포시청소년수련관",
+    "url": "https://www.gunpo.go.kr/www/selectBbsNttView.do?key=3890&bbsNo=675&nttNo=333901",
+    "start": "2026-12-10",
+    "end": "2027-01-11",
+    "born": "2027-01-01",
+    "field": [
+     "기타"
+    ],
+    "etc": 1
+   }
+  },
+  {
+   "id": "wv113162",
+   "end": "2027-01-17",
+   "why": "새 공고",
+   "title": "전남광주통합특별시 도시브랜드 콘텐츠 공모전",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113162",
+   "v": {
+    "title": "전남광주통합특별시 도시브랜드 콘텐츠 공모전",
+    "host": "전남대학교 전남광주인문사회연구원 로컬리티상생연구소",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113162",
+    "man": 100,
+    "start": "2026-12-14",
+    "end": "2027-01-17",
+    "born": "2027-01-01",
+    "field": [
+     "기타"
+    ]
+   },
+   "ask": [
+    "상금"
+   ]
+  },
+  {
+   "id": "wv113155",
+   "end": "2027-01-17",
+   "why": "새 공고",
+   "title": "PKNU 미디어월 영상 공모전",
+   "url": "https://www.pknu.ac.kr/main/163?action=view&no=727291",
+   "v": {
+    "title": "PKNU 미디어월 영상 공모전",
+    "host": "국립부경대학교",
+    "url": "https://www.pknu.ac.kr/main/163?action=view&no=727291",
+    "man": 50,
+    "start": "2026-12-14",
+    "end": "2027-01-17",
+    "born": "2027-01-01",
+    "field": [
+     "영상·사진"
+    ]
+   },
+   "ask": [
+    "상금"
+   ]
+  },
+  {
+   "id": "wv113191",
+   "end": "2027-02-28",
+   "why": "새 공고",
+   "title": "제1회 AI 아트시티 경연 - AI 음악, 그림, 영상, 실사 이미지 공모",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113191",
+   "v": {
+    "title": "제1회 AI 아트시티 경연 - AI 음악, 그림, 영상, 실사 이미지 공모",
+    "host": "AI 아트시티 (개인 운영)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113191",
+    "who": [
+     "일반인",
+     "대학생",
+     "청소년"
+    ],
+    "lim": "만 14세 이상",
+    "start": "2027-01-01",
+    "end": "2027-02-28",
+    "born": "2027-01-01",
+    "field": [
+     "기타"
+    ]
+   },
+   "ask": [
+    "분야: 제목은 영상·사진, 디자인 / 고른 칸은 기타"
+   ]
+  }
+ ],
  "바뀐 공모전": [
   {
    "id": "lk364773",
@@ -249,7 +369,211 @@
    ]
   }
  ],
- "새 대외활동": [],
+ "새 대외활동": [
+  {
+   "id": "wv113175",
+   "end": "2027-01-05",
+   "why": "새 공고",
+   "title": "[국무조정실] 청년영향평가 협의체 청년위원 공개모집",
+   "url": "https://www.2030db.go.kr/user/ntt/BBS_0000000000000005/NTT_0000000000000833/selectNttDetail.do",
+   "v": {
+    "title": "[국무조정실] 청년영향평가 협의체 청년위원 공개모집",
+    "host": "국무조정실",
+    "url": "https://www.2030db.go.kr/user/ntt/BBS_0000000000000005/NTT_0000000000000833/selectNttDetail.do",
+    "can": "uga",
+    "age": "만 19~34세",
+    "kind": [
+     "기타"
+    ],
+    "start": "2026-12-29",
+    "end": "2027-01-05",
+    "at": "18:00",
+    "born": "2027-01-02"
+   },
+   "ask": [
+    "지역·학년·전공·경력·팀 조건"
+   ]
+  },
+  {
+   "id": "wv113172",
+   "end": "2027-01-05",
+   "why": "새 공고",
+   "title": "[국무조정실] 청년정책 체감도 평가 협의체 청년위원 공개모집",
+   "url": "https://www.2030db.go.kr/user/ntt/BBS_0000000000000005/NTT_0000000000000832/selectNttDetail.do",
+   "v": {
+    "title": "[국무조정실] 청년정책 체감도 평가 협의체 청년위원 공개모집",
+    "host": "국무조정실",
+    "url": "https://www.2030db.go.kr/user/ntt/BBS_0000000000000005/NTT_0000000000000832/selectNttDetail.do",
+    "can": "uga",
+    "age": "만 19~34세",
+    "kind": [
+     "기타"
+    ],
+    "start": "2026-12-29",
+    "end": "2027-01-05",
+    "at": "18:00",
+    "born": "2027-01-02"
+   },
+   "ask": [
+    "지역·학년·전공·경력·팀 조건"
+   ]
+  },
+  {
+   "id": "wv113167",
+   "end": "2027-01-05",
+   "why": "새 공고",
+   "title": "2027년 국립부산국악원 공연평가 모니터링단 모집",
+   "url": "https://busan.gugak.go.kr/BG/contents/BG0402010000.do?schM=view&id=20261222141552444771&schBcid=notice",
+   "v": {
+    "title": "2027년 국립부산국악원 공연평가 모니터링단 모집",
+    "host": "국립부산국악원",
+    "url": "https://busan.gugak.go.kr/BG/contents/BG0402010000.do?schM=view&id=20261222141552444771&schBcid=notice",
+    "can": "uga",
+    "age": "만 15세 이상",
+    "kind": [
+     "기타"
+    ],
+    "start": "2026-12-22",
+    "end": "2027-01-05",
+    "born": "2027-01-02"
+   },
+   "ask": [
+    "사은품"
+   ]
+  },
+  {
+   "id": "wv113168",
+   "end": "2027-01-07",
+   "why": "새 공고",
+   "title": "[전남광주통합특별시 북구청] 북구 SNS 서포터즈 8기 모집",
+   "url": "https://blog.naver.com/gjbukgu/224525023192",
+   "v": {
+    "title": "[전남광주통합특별시 북구청] 북구 SNS 서포터즈 8기 모집",
+    "host": "전남광주통합특별시 북구청",
+    "url": "https://blog.naver.com/gjbukgu/224525023192",
+    "can": "uga",
+    "age": "만 14세 이상",
+    "kind": [
+     "서포터즈"
+    ],
+    "gain": [
+     "활동비"
+    ],
+    "run": [
+     "2027-01",
+     "2027-12"
+    ],
+    "start": "2026-12-21",
+    "end": "2027-01-07",
+    "born": "2027-01-02"
+   },
+   "ask": [
+    "지역·학년·전공·경력·팀 조건"
+   ]
+  },
+  {
+   "id": "wv113171",
+   "end": "2027-01-08",
+   "why": "새 공고",
+   "title": "제3기 문화체육관광부 2030청년자문단 모집",
+   "url": "https://www.2030db.go.kr/user/ntt/BBS_0000000000000005/NTT_0000000000000830/selectNttDetail.do",
+   "v": {
+    "title": "제3기 문화체육관광부 2030청년자문단 모집",
+    "host": "문화체육관광부",
+    "url": "https://www.2030db.go.kr/user/ntt/BBS_0000000000000005/NTT_0000000000000830/selectNttDetail.do",
+    "can": "uga",
+    "age": "만 19~39세",
+    "kind": [
+     "기타"
+    ],
+    "start": "2026-12-29",
+    "end": "2027-01-08",
+    "at": "18:00",
+    "born": "2027-01-02"
+   },
+   "ask": [
+    "글 속 그림",
+    "지역·학년·전공·경력·팀 조건"
+   ]
+  },
+  {
+   "id": "wv113163",
+   "end": "2027-01-08",
+   "why": "새 공고",
+   "title": "2027 구미관광크리에이터 모집",
+   "url": "https://www.gumi.go.kr/well/bbs/view.do?key=2505131356765&bbsSn=2264",
+   "v": {
+    "title": "2027 구미관광크리에이터 모집",
+    "host": "구미시",
+    "url": "https://www.gumi.go.kr/well/bbs/view.do?key=2505131356765&bbsSn=2264",
+    "can": "uga",
+    "age": "만 18세 이상",
+    "kind": [
+     "기타"
+    ],
+    "start": "2026-12-24",
+    "end": "2027-01-08",
+    "born": "2027-01-01"
+   },
+   "ask": [
+    "글 속 그림",
+    "지역·학년·전공·경력·팀 조건"
+   ]
+  },
+  {
+   "id": "wv113179",
+   "end": "2027-01-12",
+   "why": "새 공고",
+   "title": "제2기 중랑 동행 서포터즈 모집",
+   "url": "https://www.jungnang.go.kr/health/bbs/view/B0000117/169241?menuNo=400493",
+   "v": {
+    "title": "제2기 중랑 동행 서포터즈 모집",
+    "host": "서울특별시 중랑구",
+    "url": "https://www.jungnang.go.kr/health/bbs/view/B0000117/169241?menuNo=400493",
+    "can": "u",
+    "kind": [
+     "서포터즈"
+    ],
+    "gain": [
+     "활동비"
+    ],
+    "start": "2027-01-06",
+    "end": "2027-01-12",
+    "at": "18:00",
+    "born": "2027-01-02"
+   },
+   "ask": [
+    "지역·학년·전공·경력·팀 조건"
+   ]
+  },
+  {
+   "id": "wv113176",
+   "end": "2027-01-15",
+   "why": "새 공고",
+   "title": "2027 과천시 SNS시민기자단 공개모집",
+   "url": "https://blog.naver.com/gccity_blog/224535054298",
+   "v": {
+    "title": "2027 과천시 SNS시민기자단 공개모집",
+    "host": "과천시",
+    "url": "https://blog.naver.com/gccity_blog/224535054298",
+    "can": "uga",
+    "kind": [
+     "기자단"
+    ],
+    "run": [
+     "2027-02",
+     "2027-12"
+    ],
+    "start": "2027-01-04",
+    "end": "2027-01-15",
+    "born": "2027-01-02"
+   },
+   "ask": [
+    "활동비",
+    "지역·학년·전공·경력·팀 조건"
+   ]
+  }
+ ],
  "바뀐 대외활동": [
   {
    "id": "lk372718",
@@ -312,28 +636,15 @@
    }
   },
   {
-   "id": "lk360076",
-   "end": "2027-01-10",
-   "why": "읽어 본 뒤에 바뀜: url",
-   "title": "나를 브랜딩 하라! 팀 화이트 32기 모집",
-   "url": "https://ateamwhite.kcforum.co.kr/",
-   "v": {
-    "url": [
-     "https://kcforum.co.kr/customerscouncil/whiteconsumer/cst_apply_n.php",
-     "https://ateamwhite.kcforum.co.kr/"
-    ]
-   }
-  },
-  {
    "id": "lk373752",
    "end": "2027-01-31",
    "why": "읽어 본 뒤에 바뀜: title, run",
-   "title": "2027 FLATTER 중앙본부 서포터즈 간부 모집",
+   "title": "2027 FLATTER 중앙본부 청년 간부 모집",
    "url": "https://www.npr.or.kr/board/flatter.html",
    "v": {
     "title": [
      "2027 FLATTER 중앙본부 운영진 모집",
-     "2027 FLATTER 중앙본부 서포터즈 간부 모집"
+     "2027 FLATTER 중앙본부 청년 간부 모집"
     ],
     "run": [
      null,
@@ -426,14 +737,6 @@
   }
  ],
  "끝난 공모전": [],
- "비슷한 공모전": [
-  {
-   "id": "wv113187",
-   "end": "2027-02-10",
-   "why": "lk374890 [광주 신세계안과] 제48회 빛창공모전 봄편 공모(~2/10) | 신세계안과 | 2027-02-10 와 같은 것으로 봄",
-   "title": "[광주 신세계안과] 제48회 빛창공모전 봄편 공모 | 신세계안과",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113187"
-  }
- ],
+ "비슷한 공모전": [],
  "비슷한 대외활동": []
 }
