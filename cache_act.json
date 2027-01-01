@@ -1,2244 +1,5 @@
 [
 {
-"id": "lk374757",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/374757",
-"title": "[~1/7] RESAT 콘텐츠 마케팅 챌린지 1기",
-"host": "오픈놀",
-"can": "uga",
-"kind": [
-"멘토링",
-"기타"
-],
-"gain": [
-"멘토링",
-"수료증"
-],
-"start": "2026-12-23",
-"end": "2027-01-07",
-"pop": 14,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1032916",
-"kw": [
-"멘토링",
-"마케터"
-],
-"gs": {},
-"bw": [
-"인증서"
-],
-"pic": 0,
-"nar": 0,
-"fee": 2,
-"buy": 0,
-"born": "2026-12-31",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "f0340242f5",
-"told": 0,
-"till": "2027-01-07",
-"said": 1,
-"last": "2027-01-22",
-"held": 0,
-"roll": "",
-"hrs": [
-[
-"2027-01-07",
-"23:59"
-]
-],
-"spans": [
-[
-"2026-12-23",
-"2027-01-07"
-]
-],
-"fld": [
-"2027-01",
-"2027-01"
-],
-"run": [
-"2027-01",
-"2027-01"
-],
-"links": [
-"https://tinyurl.com/5yn8zrcb"
-],
-"more": [],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1032916",
-"r": 2,
-"till": "2027-01-07",
-"said": 1,
-"last": "2027-01-22",
-"spans": [
-[
-"2026-12-22",
-"2027-01-07"
-]
-],
-"bw": [
-"인증서"
-],
-"fee": 2,
-"run": [
-"2027-01",
-"2027-01"
-]
-},
-"pg": {}
-},
-{
-"id": "lk374762",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/374762",
-"title": "[충북청주FC] 대학생 서포터즈 블루드리머즈 5기 모집",
-"host": "충북청주FC",
-"can": "uga",
-"kind": [
-"마케터",
-"서포터즈"
-],
-"gain": [
-"입사 우대"
-],
-"start": "2026-12-30",
-"end": "2027-01-09",
-"pop": 9,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1032953",
-"kw": [
-"기자단",
-"강연",
-"마케터",
-"서포터즈"
-],
-"gs": {},
-"bw": [],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"where": "청주시",
-"born": "2026-12-31",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "0f8268a59b",
-"told": 1,
-"till": "2027-01-09",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "",
-"hrs": [
-[
-"2027-01-09",
-"18:00"
-]
-],
-"spans": [
-[
-"2026-12-30",
-"2027-01-09"
-]
-],
-"fld": [
-"2027-02",
-"2027-06"
-],
-"run": [
-"2027-02",
-""
-],
-"links": [
-"https://www.chfc.kr"
-],
-"more": [],
-"link": "https://www.chfc.kr/bd/bd_v.php?no_seq=926&buid=ne&s_field=title&s_value=&page=1",
-"rank": 0,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1032953",
-"r": 2,
-"last": "2027-02-28",
-"run": [
-"2027-02",
-""
-]
-},
-"pg": {},
-"page": "2027-01-09",
-"moved": "",
-"pfee": false,
-"inner": [],
-"phr": [
-[
-"2027-01-09",
-"18:00"
-]
-]
-},
-{
-"id": "lk374660",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/374660",
-"title": "뷰티 마케팅 스펙업 실무 프로젝트 1기",
-"host": "루키뷰",
-"can": "uj",
-"kind": [
-"마케터",
-"멘토링"
-],
-"gain": [
-"실무 교육",
-"수료증"
-],
-"start": "2026-12-29",
-"end": "2027-01-09",
-"pop": 3,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1032537",
-"kw": [
-"멘토링",
-"강연",
-"체험단",
-"마케터",
-"서포터즈"
-],
-"gs": {
-"f": 1
-},
-"bw": [
-"인턴 기회",
-"참여 확인서"
-],
-"pic": 0,
-"nar": 0,
-"fee": 2,
-"buy": 1,
-"born": "2026-12-30",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "50321f07de",
-"told": 1,
-"till": "2027-01-09",
-"said": 1,
-"last": "2027-02-03",
-"held": 0,
-"roll": "f",
-"hrs": [],
-"spans": [
-[
-"2026-12-29",
-"2027-01-09"
-]
-],
-"fld": [
-"2027-01",
-"2027-01"
-],
-"run": [
-"2027-01",
-"2027-01"
-],
-"links": [
-"https://www.rookieview.com/r/de4b851115d64f16bc0cf71865a9ed53",
-"https://www.rookieview.com"
-],
-"more": [
-"http://www.rookieview.com"
-],
-"link": "https://www.rookieview.com/r/de4b851115d64f16bc0cf71865a9ed53",
-"rank": 0,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1032537",
-"r": 2,
-"said": 1,
-"last": "2027-01-09"
-},
-"pg": {},
-"page": "",
-"moved": "",
-"pfee": true,
-"inner": [],
-"phr": [
-[
-"2027-01-09",
-"23:59"
-]
-]
-},
-{
-"id": "lk374772",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/374772",
-"title": "[~1.10] 로컬네컷 여행 스탭 양성교육 참가자 모집",
-"host": "(주)로컬로",
-"can": "uga",
-"kind": [
-"기타",
-"서포터즈"
-],
-"gain": [
-"활동비",
-"수료증"
-],
-"start": "2026-12-31",
-"end": "2027-01-10",
-"pop": 11,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1033045",
-"age": "만 20~39세",
-"kw": [
-"멘토링",
-"강연"
-],
-"gs": {
-"p": 1
-},
-"bw": [
-"경력 증명서",
-"교육",
-"수료증"
-],
-"pic": 0,
-"nar": 0,
-"fee": 2,
-"buy": 1,
-"born": "2026-12-31",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "69d19556b9",
-"told": 1,
-"till": "2027-01-10",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "",
-"hrs": [
-[
-"2027-01-10",
-"24:00"
-]
-],
-"spans": [
-[
-"2027-01-23",
-"2027-01-24"
-],
-[
-"2027-01-18",
-""
-],
-[
-"2027-02-02",
-""
-],
-[
-"2027-01-25",
-"2027-01-31"
-]
-],
-"fld": [
-"2027-01",
-"2027-03"
-],
-"run": [
-"2027-02",
-"2027-03"
-],
-"links": [
-"https://localo.co.kr/"
-],
-"more": [
-"https://docs.google.com/forms/d/e/1FAIpQLSciMAFdTgCb0405DkNCqUTIEAaGCxXqHkVWLP0_Qusy6QUV7g/formResponse"
-],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1033045",
-"r": 2,
-"till": "2027-01-10",
-"said": 1,
-"last": "2027-01-10",
-"hrs": [
-[
-"2027-01-10",
-"24:00"
-]
-],
-"can": "uga",
-"age": "20~30대",
-"gs": {
-"p": 1
-},
-"bw": [
-"경력 증명서"
-],
-"told": 1
-},
-"pg": {}
-},
-{
-"id": "lk374844",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/374844",
-"title": "다글로 대학생 서포터즈 2기 모집",
-"host": "다글로",
-"can": "ug",
-"kind": [
-"서포터즈"
-],
-"gain": [
-"활동비",
-"사은품"
-],
-"start": "2026-12-31",
-"end": "2027-01-15",
-"pop": 82,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1033251",
-"kw": [
-"마케터",
-"서포터즈"
-],
-"gs": {
-"f": 1,
-"p": -1
-},
-"bw": [
-"수료증"
-],
-"pic": 0,
-"nar": 1,
-"fee": 0,
-"buy": 0,
-"born": "2026-12-31",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "146df79eaa",
-"told": 1,
-"till": "2027-01-15",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "",
-"hrs": [],
-"spans": [],
-"fld": [
-"2027-02",
-"2027-04"
-],
-"run": [
-"2027-02",
-"2027-04"
-],
-"links": [
-"https://www.instagram.com/p/DhhmU5Rk7_w/",
-"https://daglo.ai"
-],
-"more": [],
-"link": "https://www.instagram.com/p/DhhmU5Rk7_w/",
-"rank": 0,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1033251",
-"r": 2,
-"till": "2027-01-15",
-"said": 1,
-"last": "2027-01-15",
-"can": "ug"
-},
-"pg": {},
-"page": "2027-01-15",
-"moved": "",
-"pfee": false,
-"inner": [],
-"phr": []
-},
-{
-"id": "lk374885",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/374885",
-"title": "2027년 BC Navigator 고객패널 모집안내",
-"host": "비씨카드",
-"can": "uga",
-"kind": [
-"체험단"
-],
-"gain": [
-"활동비"
-],
-"start": "2027-01-04",
-"end": "2027-01-17",
-"pop": 27,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1033432",
-"kw": [],
-"gs": {},
-"bw": [],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"born": "2026-12-31",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "847499ae88",
-"told": 0,
-"till": "2027-01-17",
-"said": 1,
-"last": "2027-11-28",
-"held": 0,
-"roll": "",
-"hrs": [],
-"spans": [
-[
-"2027-01-04",
-"2027-01-17"
-]
-],
-"fld": [
-"2027-02",
-"2027-11"
-],
-"run": [
-"2027-02",
-"2027-11"
-],
-"links": [
-"https://web.paybooc.co.kr/web/evnt/evnt-dts?pybcUnifEvntNo=2026120010&evntMrktTypCd=&ordering=RECENT&ingPositionTop=500"
-],
-"more": [],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1033432",
-"r": 2,
-"till": "2027-01-17",
-"said": 1,
-"last": "2027-11-28",
-"spans": [
-[
-"2027-01-04",
-"2027-01-17"
-]
-],
-"run": [
-"2027-02",
-"2027-11"
-]
-},
-"pg": {}
-},
-{
-"id": "lk373485",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/373485",
-"title": "독립출판 서포터즈 75기 모집공고",
-"host": "인디펍 주식회사",
-"can": "uga",
-"kind": [
-"서포터즈"
-],
-"gain": [
-"수료증"
-],
-"start": "2027-01-01",
-"end": "2027-01-18",
-"pop": 15,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1022707",
-"kw": [
-"체험단",
-"마케터",
-"서포터즈"
-],
-"gs": {
-"f": 1
-},
-"bw": [
-"활동 증명서"
-],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 1,
-"born": "2026-12-24",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "9bd924fc47",
-"told": 0,
-"till": "2027-01-18",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "",
-"hrs": [],
-"spans": [
-[
-"2027-01-01",
-"2027-01-18"
-]
-],
-"fld": [
-"2027-02",
-"2027-02"
-],
-"run": [
-"2027-02",
-"2027-02"
-],
-"links": [
-"https://indiepub.net/lounge/supporters/apply",
-"https://indiepub.net"
-],
-"more": [],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1022707",
-"r": 2
-},
-"pg": {}
-},
-{
-"id": "lk374856",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/374856",
-"title": "[금천구청장 명의 위촉장] 2027년 제12대 금천구 청소년의회 대학생 보좌관 모집",
-"host": "시립금천청소년센터",
-"can": "u",
-"kind": [
-"서포터즈",
-"멘토링"
-],
-"gain": [
-"교통비",
-"봉사시간"
-],
-"start": "2026-12-31",
-"end": "2027-01-20",
-"pop": 4,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1033285",
-"kw": [
-"봉사단",
-"멘토링",
-"강연",
-"서포터즈"
-],
-"gs": {
-"f": 1
-},
-"bw": [
-"교육",
-"교통비",
-"봉사시간",
-"위촉장",
-"활동 증명서"
-],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"where": "금천구",
-"born": "2026-12-31",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "0ae43acd0d",
-"told": 1,
-"till": "2027-01-20",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "",
-"hrs": [
-[
-"2027-01-20",
-"23:59"
-]
-],
-"spans": [],
-"run": [
-"2027-02",
-"2027-12"
-],
-"links": [
-"https://보좌관지원.enn.kr"
-],
-"more": [
-"https://활동보기.enn.kr",
-"https://질문창구.enn.kr"
-],
-"link": "https://보좌관지원.enn.kr",
-"rank": 1,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1033285",
-"r": 2,
-"till": "2027-01-20",
-"said": 1,
-"last": "2027-02-28",
-"hrs": [
-[
-"2027-01-20",
-"23:59"
-]
-],
-"spans": [
-[
-"2026-12-31",
-"2027-01-20"
-]
-],
-"can": "u",
-"gs": {
-"f": 1
-},
-"bw": [
-"교통비",
-"멘토링",
-"봉사시간",
-"위촉장"
-],
-"told": 1,
-"run": [
-"2027-02",
-"2027-12"
-]
-},
-"pg": {},
-"page": "",
-"moved": "",
-"pfee": false,
-"inner": [],
-"phr": []
-},
-{
-"id": "lk373723",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/373723",
-"title": "[전라] 한국학생리서치센터 27-2기 학생평가위원 모집",
-"host": "한국학생리서치센터",
-"can": "u",
-"kind": [
-"서포터즈",
-"기타"
-],
-"gain": [
-"사은품",
-"수료증"
-],
-"start": "2027-01-01",
-"end": "2027-01-20",
-"pop": 1,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1023566",
-"no": 1,
-"kw": [
-"체험단",
-"마케터",
-"서포터즈"
-],
-"gs": {
-"f": 1
-},
-"bw": [
-"수료증",
-"활동 증명서"
-],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"born": "2026-12-27",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "cb7c1a37a7",
-"told": 1,
-"till": "2027-01-20",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "f",
-"hrs": [],
-"spans": [
-[
-"2027-01-01",
-"2027-01-20"
-]
-],
-"fld": [
-"2027-02",
-"2027-04"
-],
-"run": [
-"2027-02",
-"2027-04"
-],
-"links": [
-"https://pf.kakao.com/_uSyvX/friend",
-"https://koreastudentresearch.com"
-],
-"more": [],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1023566",
-"r": 2
-},
-"pg": {}
-},
-{
-"id": "lk373721",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/373721",
-"title": "[충청] 한국학생리서치센터 27-2기 학생평가위원 모집",
-"host": "한국학생리서치센터",
-"can": "u",
-"kind": [
-"서포터즈",
-"기타"
-],
-"gain": [
-"사은품",
-"수료증"
-],
-"start": "2027-01-01",
-"end": "2027-01-20",
-"pop": 0,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1023564",
-"no": 1,
-"kw": [
-"체험단",
-"마케터",
-"서포터즈"
-],
-"gs": {
-"f": 1
-},
-"bw": [
-"수료증",
-"활동 증명서"
-],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"where": "세종시",
-"born": "2026-12-27",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "2ed0a26004",
-"told": 1,
-"till": "2027-01-20",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "f",
-"hrs": [],
-"spans": [
-[
-"2027-01-01",
-"2027-01-20"
-]
-],
-"fld": [
-"2027-02",
-"2027-04"
-],
-"run": [
-"2027-02",
-"2027-04"
-],
-"links": [
-"https://pf.kakao.com/_uSyvX/friend",
-"https://koreastudentresearch.com"
-],
-"more": [],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1023564",
-"r": 2
-},
-"pg": {}
-},
-{
-"id": "lk373724",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/373724",
-"title": "[제주] 한국학생리서치센터 27-2기 학생평가위원 모집",
-"host": "한국학생리서치센터",
-"can": "u",
-"kind": [
-"서포터즈",
-"기타"
-],
-"gain": [
-"사은품",
-"수료증"
-],
-"start": "2027-01-01",
-"end": "2027-01-20",
-"pop": 0,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1023567",
-"no": 1,
-"kw": [
-"체험단",
-"마케터",
-"서포터즈"
-],
-"gs": {
-"f": 1
-},
-"bw": [
-"수료증",
-"활동 증명서"
-],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"born": "2026-12-27",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "eeeebafce9",
-"told": 1,
-"till": "2027-01-20",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "f",
-"hrs": [],
-"spans": [
-[
-"2027-01-01",
-"2027-01-20"
-]
-],
-"fld": [
-"2027-02",
-"2027-04"
-],
-"run": [
-"2027-02",
-"2027-04"
-],
-"links": [
-"https://pf.kakao.com/_uSyvX/friend",
-"https://koreastudentresearch.com"
-],
-"more": [],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1023567",
-"r": 2
-},
-"pg": {}
-},
-{
-"id": "lk373722",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/373722",
-"title": "[경상] 한국학생리서치센터 27-2기 학생평가위원 모집",
-"host": "한국학생리서치센터",
-"can": "u",
-"kind": [
-"서포터즈",
-"기타"
-],
-"gain": [
-"사은품",
-"수료증"
-],
-"start": "2027-01-01",
-"end": "2027-01-20",
-"pop": 1,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1023565",
-"no": 1,
-"kw": [
-"체험단",
-"마케터",
-"서포터즈"
-],
-"gs": {
-"f": 1
-},
-"bw": [
-"수료증",
-"활동 증명서"
-],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"born": "2026-12-27",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "0e2dd63d2e",
-"told": 1,
-"till": "2027-01-20",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "f",
-"hrs": [],
-"spans": [
-[
-"2027-01-01",
-"2027-01-20"
-]
-],
-"fld": [
-"2027-02",
-"2027-04"
-],
-"run": [
-"2027-02",
-"2027-04"
-],
-"links": [
-"https://pf.kakao.com/_uSyvX/friend",
-"https://koreastudentresearch.com"
-],
-"more": [],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1023565",
-"r": 2
-},
-"pg": {}
-},
-{
-"id": "lk373720",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/373720",
-"title": "[경기·인천] 한국학생리서치센터 27-2기 학생평가위원 모집",
-"host": "한국학생리서치센터",
-"can": "u",
-"kind": [
-"서포터즈",
-"기타"
-],
-"gain": [
-"사은품",
-"수료증"
-],
-"start": "2027-01-01",
-"end": "2027-01-20",
-"pop": 3,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1023556",
-"no": 1,
-"kw": [
-"체험단",
-"마케터",
-"서포터즈"
-],
-"gs": {
-"f": 1
-},
-"bw": [
-"수료증",
-"활동 증명서"
-],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"born": "2026-12-27",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "69bea4a6c1",
-"told": 1,
-"till": "2027-01-20",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "f",
-"hrs": [],
-"spans": [
-[
-"2027-01-01",
-"2027-01-20"
-]
-],
-"fld": [
-"2027-02",
-"2027-04"
-],
-"run": [
-"2027-02",
-"2027-04"
-],
-"links": [
-"https://pf.kakao.com/_uSyvX/friend",
-"https://koreastudentresearch.com"
-],
-"more": [],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1023556",
-"r": 2
-},
-"pg": {}
-},
-{
-"id": "lk373719",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/373719",
-"title": "[강원] 한국학생리서치센터 27-2기 학생평가위원 모집",
-"host": "한국학생리서치센터",
-"can": "u",
-"kind": [
-"서포터즈",
-"기타"
-],
-"gain": [
-"사은품",
-"수료증"
-],
-"start": "2027-01-01",
-"end": "2027-01-20",
-"pop": 1,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1023561",
-"no": 1,
-"kw": [
-"체험단",
-"마케터",
-"서포터즈"
-],
-"gs": {
-"f": 1
-},
-"bw": [
-"수료증",
-"활동 증명서"
-],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"born": "2026-12-27",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "b7044aa133",
-"told": 1,
-"till": "2027-01-20",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "f",
-"hrs": [],
-"spans": [
-[
-"2027-01-01",
-"2027-01-20"
-]
-],
-"fld": [
-"2027-02",
-"2027-04"
-],
-"run": [
-"2027-02",
-"2027-04"
-],
-"links": [
-"https://pf.kakao.com/_uSyvX/friend",
-"https://koreastudentresearch.com"
-],
-"more": [],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1023561",
-"r": 2
-},
-"pg": {}
-},
-{
-"id": "lk373717",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/373717",
-"title": "[서울] 한국학생리서치센터 27-2기 학생평가위원 모집",
-"host": "한국학생리서치센터",
-"can": "u",
-"kind": [
-"서포터즈",
-"기타"
-],
-"gain": [
-"사은품",
-"수료증"
-],
-"start": "2027-01-01",
-"end": "2027-01-20",
-"pop": 1,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1023554",
-"no": 1,
-"kw": [
-"체험단",
-"마케터",
-"서포터즈"
-],
-"gs": {
-"f": 1
-},
-"bw": [
-"수료증",
-"활동 증명서"
-],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"born": "2026-12-27",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "305ec52f9b",
-"told": 1,
-"till": "2027-01-20",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "f",
-"hrs": [],
-"spans": [
-[
-"2027-01-01",
-"2027-01-20"
-]
-],
-"fld": [
-"2027-02",
-"2027-04"
-],
-"run": [
-"2027-02",
-"2027-04"
-],
-"links": [
-"https://pf.kakao.com/_uSyvX/friend",
-"https://koreastudentresearch.com"
-],
-"more": [],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1023554",
-"r": 2
-},
-"pg": {}
-},
-{
-"id": "lk373716",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/373716",
-"title": "[전국] 한국학생리서치센터 27-2기 학생평가위원 모집",
-"host": "한국학생리서치센터",
-"can": "u",
-"kind": [
-"서포터즈",
-"기타"
-],
-"gain": [
-"사은품",
-"수료증"
-],
-"start": "2027-01-01",
-"end": "2027-01-20",
-"pop": 1,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1023552",
-"no": 1,
-"kw": [
-"체험단",
-"마케터",
-"서포터즈"
-],
-"gs": {
-"f": 1
-},
-"bw": [
-"수료증",
-"활동 증명서"
-],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"born": "2026-12-27",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "ba1afc610d",
-"told": 1,
-"till": "2027-01-20",
-"said": 1,
-"last": "2027-02-28",
-"held": 0,
-"roll": "f",
-"hrs": [],
-"spans": [
-[
-"2027-01-01",
-"2027-01-20"
-]
-],
-"fld": [
-"2027-02",
-"2027-04"
-],
-"run": [
-"2027-02",
-"2027-04"
-],
-"links": [
-"https://pf.kakao.com/_uSyvX/friend",
-"https://koreastudentresearch.com"
-],
-"more": [],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1023552",
-"r": 2
-},
-"pg": {}
-},
-{
-"id": "lk374838",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/374838",
-"title": "[세이브더칠드런] 전남광주 대학생 아동권리서포터즈 영세이버 18기 모집",
-"host": "세이브더칠드런 서부지역본부",
-"can": "ug",
-"kind": [
-"서포터즈"
-],
-"gain": [
-"수료증",
-"봉사시간"
-],
-"start": "2027-01-04",
-"end": "2027-01-22",
-"pop": 7,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1033245",
-"kw": [
-"봉사단",
-"서포터즈"
-],
-"gs": {
-"f": 1
-},
-"bw": [
-"봉사시간",
-"수료증",
-"위촉장"
-],
-"pic": 0,
-"nar": 1,
-"fee": 0,
-"buy": 0,
-"where": "강진군·고창군·고흥군",
-"born": "2026-12-31",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "0ac8894cb3",
-"told": 1,
-"till": "2027-01-22",
-"said": 1,
-"last": "2027-12-28",
-"held": 0,
-"roll": "",
-"hrs": [],
-"spans": [
-[
-"2027-01-04",
-"2027-01-22"
-]
-],
-"fld": [
-"2027-02",
-"2027-12"
-],
-"run": [
-"2027-02",
-"2027-12"
-],
-"links": [
-"https://forms.gle/sVBirr8r59WiMdjd6"
-],
-"more": [
-"https://forms.gle/PGS9WF2n9AsijkyFA",
-"https://www.instagram.com/young_saver/",
-"https://www.sc.or.kr/",
-"https://youngsaver.sc.or.kr/main/main.php"
-],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1033245",
-"r": 2,
-"till": "2027-01-22",
-"said": 1,
-"last": "2027-02-28",
-"spans": [
-[
-"2027-01-04",
-"2027-01-22"
-]
-],
-"can": "ug",
-"bw": [
-"봉사시간",
-"수료증",
-"위촉장"
-],
-"nar": 1,
-"told": 1,
-"run": [
-"2027-02",
-"2027-12"
-]
-},
-"pg": {}
-},
-{
-"id": "lk374764",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/374764",
-"title": "[포천시청] 2027년 제6기 포천시 청년정책 서포터즈 모집",
-"host": "포천시청",
-"can": "uga",
-"kind": [
-"서포터즈"
-],
-"gain": [
-"활동비",
-"수료증"
-],
-"start": "2026-12-28",
-"end": "2027-01-22",
-"pop": 4,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1032959",
-"age": "만 19~49세",
-"kw": [
-"마케터",
-"서포터즈"
-],
-"gs": {
-"p": 1
-},
-"bw": [],
-"pic": 0,
-"nar": 1,
-"fee": 0,
-"buy": 0,
-"where": "포천시",
-"born": "2026-12-31",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "0349bb3398",
-"told": 1,
-"till": "2027-01-22",
-"said": 1,
-"last": "2027-12-28",
-"held": 0,
-"roll": "",
-"hrs": [
-[
-"2027-01-22",
-"18:00"
-]
-],
-"spans": [
-[
-"2026-12-28",
-"2027-01-22"
-]
-],
-"fld": [
-"2027-02",
-"2027-12"
-],
-"run": [
-"2027-02",
-"2027-12"
-],
-"links": [
-"https://www.pocheon.go.kr"
-],
-"more": [],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1032959",
-"r": 2,
-"last": "2027-01-22",
-"can": "uga",
-"age": "만 19~49세"
-},
-"pg": {}
-},
-{
-"id": "lk374896",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/374896",
-"title": "2027 서울드럼페스티벌 시민기획단 모집",
-"host": "서울특별시 / 크리에이티브그룹 168",
-"can": "uga",
-"kind": [
-"서포터즈"
-],
-"gain": [
-"행사 참여"
-],
-"start": "2027-01-01",
-"end": "2027-01-24",
-"pop": 22,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1033447",
-"age": "만 18세 이상",
-"kw": [
-"강연",
-"마케터",
-"서포터즈"
-],
-"gs": {},
-"bw": [],
-"pic": 1,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"where": "서울",
-"born": "2026-12-31",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "b1a9e960f0",
-"told": 1,
-"till": "2027-01-24",
-"said": 1,
-"last": "2027-01-24",
-"held": 0,
-"roll": "",
-"hrs": [
-[
-"2027-01-24",
-"23:59"
-]
-],
-"spans": [
-[
-"2027-01-01",
-"2027-01-24"
-]
-],
-"run": null,
-"links": [
-"https://seouldrumfestival.com/notice/%eb%93%9c%eb%9f%bc%ed%8c%ac-2027-%ec%84%9c%ec%9a%b8%eb%93%9c%eb%9f%bc%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c-%ec%8b%9c%eb%af%bc%ea%b8%b0%ed%9a%8d%eb%8b%a8-%eb%aa%a8%ec%a7%91/"
-],
-"more": [],
-"link": "https://seouldrumfestival.com/notice/%eb%93%9c%eb%9f%bc%ed%8c%ac-2027-%ec%84%9c%ec%9a%b8%eb%93%9c%eb%9f%bc%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c-%ec%8b%9c%eb%af%bc%ea%b8%b0%ed%9a%8d%eb%8b%a8-%eb%aa%a8%ec%a7%91/",
-"rank": 0,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1033447",
-"r": 2
-},
-"pg": {},
-"page": "2027-01-24",
-"moved": "",
-"pfee": false,
-"inner": [],
-"phr": [
-[
-"2027-01-24",
-"23:59"
-]
-]
-},
-{
-"id": "lk374841",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/374841",
-"title": "[한국생명존중희망재단] 힐링톡톡 대학생 서포터즈 9기 모집",
-"host": "한국생명존중희망재단",
-"can": "u",
-"kind": [
-"서포터즈"
-],
-"gain": [
-"활동비"
-],
-"start": "2026-12-30",
-"end": "2027-01-24",
-"pop": 35,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1033248",
-"kw": [
-"봉사단",
-"멘토링",
-"서포터즈"
-],
-"gs": {
-"p": 1
-},
-"bw": [
-"멘토링",
-"봉사시간",
-"수료증"
-],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"born": "2026-12-31",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "ab476da621",
-"told": 1,
-"till": "2027-01-28",
-"said": 1,
-"last": "2027-08-27",
-"held": 0,
-"roll": "",
-"hrs": [],
-"spans": [
-[
-"2026-12-30",
-"2027-01-24"
-]
-],
-"fld": [
-"2027-02",
-"2027-08"
-],
-"run": [
-"2027-02",
-"2027-08"
-],
-"links": [
-"https://www.healingtalktalk.com"
-],
-"more": [
-"http://www.healingtalktalk.com"
-],
-"link": "http://www.healingtalktalk.com",
-"rank": 1,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1033248",
-"r": 2,
-"said": 1,
-"last": "2027-02-26",
-"spans": [
-[
-"2026-12-30",
-"2027-01-24"
-]
-],
-"can": "u",
-"gs": {
-"p": 1
-},
-"bw": [
-"봉사시간",
-"수료증"
-],
-"told": 1
-},
-"pg": {},
-"page": "2027-01-24",
-"moved": "",
-"pfee": false,
-"inner": [],
-"phr": [
-[
-"2027-01-24",
-"23:59"
-]
-]
-},
-{
-"id": "lk374801",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/374801",
-"title": "CPR메신저스 13기 모집합니다.",
-"host": "마인드앤매뉴얼",
-"can": "uj",
-"kind": [
-"멘토링"
-],
-"gain": [
-"수료증"
-],
-"start": "2026-12-31",
-"end": "2027-01-31",
-"pop": 6,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1033109",
-"kw": [
-"봉사단",
-"멘토링",
-"강연"
-],
-"gs": {},
-"bw": [
-"수료증"
-],
-"pic": 0,
-"nar": 0,
-"fee": 2,
-"buy": 0,
-"born": "2026-12-31",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "f52ed50faa",
-"told": 1,
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-01-31",
-"held": 0,
-"roll": "",
-"hrs": [],
-"spans": [
-[
-"2027-01-01",
-"2027-01-31"
-]
-],
-"fld": [
-"2027-01",
-"2028-01"
-],
-"run": null,
-"links": [
-"https://naver.me/5p0Az78u",
-"https://www.mindnmanual.com/"
-],
-"more": [
-"https://blog.naver.com/mind_manual/224533945728"
-],
-"link": "https://blog.naver.com/mind_manual/224533945728",
-"rank": 0,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1033109",
-"r": 2,
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-01-31",
-"spans": [
-[
-"2027-01-01",
-"2027-01-31"
-]
-],
-"can": "uj",
-"bw": [
-"수료증"
-],
-"told": 1
-},
-"pg": {
-"u": "https://naver.me/5p0Az78u",
-"open": true,
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-01-31",
-"spans": [
-[
-"2027-01-01",
-"2027-01-31"
-]
-],
-"can": "uj",
-"bw": [
-"수료증"
-],
-"told": 1,
-"fee": 2
-},
-"page": "",
-"moved": "",
-"pfee": true,
-"inner": [],
-"phr": []
-},
-{
-"id": "lk369007",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/369007",
-"title": "[육각형] 심사를 통과한 분끼리 소개하는 승인제 소개팅 앱 베타 테스터 모집 (무료, 서울·경기·인천)",
-"host": "육각형(제이와이엠)",
-"can": "uga",
-"kind": [
-"기타"
-],
-"gain": [
-"사은품"
-],
-"start": "2026-12-04",
-"end": "2027-01-31",
-"pop": 3,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1033703",
-"age": "만 19~45세",
-"kw": [
-"체험단"
-],
-"gs": {},
-"bw": [],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"where": "성남시",
-"born": "2026-12-04",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "9d90723a10",
-"told": 1,
-"till": "",
-"said": 1,
-"last": "2027-01-31",
-"held": 0,
-"roll": "",
-"hrs": [],
-"spans": [],
-"run": null,
-"links": [
-"https://forms.gle/KZizoqvTDMkGbwHG7",
-"https://6gak.co.kr"
-],
-"more": [],
-"pg": {
-"u": "https://forms.gle/KZizoqvTDMkGbwHG7",
-"open": true,
-"said": 1,
-"last": "2027-02-28",
-"nar": 1
-},
-"tried": "2027-01-01",
-"off": "PENDING",
-"link": "",
-"rank": 9,
-"lr": 2,
-"pt": {
-"u": "https://api.linkareer.com/attachments/1033703",
-"r": 2,
-"till": "2027-01-31",
-"said": 1,
-"last": "2027-01-31",
-"can": "uga",
-"age": "만 19~45세"
-}
-},
-{
-"id": "lk374873",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/374873",
-"title": "대구광역시청소년수련원 청소년봉사단 '또바기 10기' 신규단원 모집",
-"host": "대구광역시청소년수련원",
-"can": "uga",
-"kind": [
-"봉사단"
-],
-"gain": [
-"봉사시간"
-],
-"start": "2027-01-01",
-"end": "2027-02-28",
-"pop": 2,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1033393",
-"age": "만 24세 이하",
-"kw": [
-"봉사단",
-"서포터즈"
-],
-"gs": {},
-"bw": [
-"봉사시간"
-],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"born": "2026-12-31",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "1d7293b7c5",
-"told": 1,
-"till": "2027-02-28",
-"said": 1,
-"last": "2027-12-28",
-"held": 0,
-"roll": "",
-"hrs": [
-[
-"2027-02-28",
-"18:00"
-]
-],
-"spans": [],
-"fld": [
-"2027-03",
-"2027-12"
-],
-"run": [
-"2027-03",
-"2027-12"
-],
-"links": [
-"https://form.naver.com/response/JVEFiBq6tN6",
-"https://www.dgyouth.net/main/Content.do?cid=apply303"
-],
-"more": [],
-"link": "https://www.dgyouth.net/main/Content.do?cid=apply303",
-"rank": 0,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1033393",
-"r": 2,
-"last": "2027-02-28",
-"can": "uga",
-"bw": [
-"봉사시간"
-],
-"told": 1
-},
-"pg": {
-"u": "https://form.naver.com/response/JVEFiBq6tN6",
-"open": true,
-"till": "2027-02-28",
-"said": 1,
-"last": "2027-12-28",
-"hrs": [
-[
-"2027-02-28",
-"18:00"
-]
-],
-"bw": [
-"봉사시간"
-],
-"run": [
-"2027-03",
-"2027-12"
-]
-},
-"page": "",
-"moved": "",
-"pfee": false,
-"inner": [],
-"phr": []
-},
-{
-"id": "lk374847",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/374847",
-"title": "모디피아(Modipia) 10페이지 동화 초기작가 모집",
-"host": "가온랩 (모디피아)",
-"can": "u",
-"kind": [
-"기타"
-],
-"gain": [
-"행사 참여"
-],
-"start": "2026-12-30",
-"end": "2027-03-31",
-"pop": 2,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/1033283",
-"kw": [],
-"gs": {},
-"bw": [],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"born": "2026-12-31",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "9d262e8272",
-"told": 1,
-"till": "2027-03-31",
-"said": 1,
-"last": "2027-03-31",
-"held": 0,
-"roll": "",
-"hrs": [],
-"spans": [
-[
-"2026-12-30",
-"2027-03-31"
-]
-],
-"fld": [
-"2027-04",
-"2027-06"
-],
-"run": null,
-"links": [
-"https://modipia.com/#writer"
-],
-"more": [],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1033283",
-"r": 2
-},
-"pg": {}
-},
-{
-"id": "lk374871",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/374871",
-"title": "2027년 후기청소년 보드게임 자치조직 [PLAYER] 신규 단원 모집",
-"host": "궁동청소년문화의집",
-"can": "uga",
-"kind": [
-"서포터즈"
-],
-"gain": [
-"수료증",
-"봉사시간"
-],
-"start": "2027-01-04",
-"end": "2027-04-04",
-"pop": 2,
-"rt": "ALWAYS",
-"poster_src": "https://api.linkareer.com/attachments/1033373",
-"age": "만 20~24세",
-"kw": [
-"멘토링",
-"체험단",
-"서포터즈"
-],
-"gs": {},
-"bw": [],
-"pic": 0,
-"nar": 0,
-"fee": 0,
-"buy": 0,
-"where": "구로구",
-"born": "2026-12-31",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "e229522709",
-"told": 1,
-"till": "",
-"said": 0,
-"last": "2027-03-28",
-"held": 0,
-"roll": "f",
-"hrs": [],
-"spans": [
-[
-"2027-01-04",
-""
-]
-],
-"fld": [
-"2027-03",
-"2027-12"
-],
-"run": [
-"2027-03",
-"2027-12"
-],
-"links": [
-"https://naver.me/GntwpODX"
-],
-"more": [],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/1033373",
-"r": 2,
-"last": "2027-03-28",
-"roll": "f",
-"spans": [
-[
-"2027-01-04",
-""
-]
-],
-"can": "uga",
-"age": "만 20~24세",
-"told": 1,
-"run": [
-"2027-03",
-"2027-12"
-]
-},
-"pg": {
-"u": "https://naver.me/GntwpODX",
-"open": true,
-"last": "2027-03-28",
-"roll": "f",
-"spans": [
-[
-"2027-01-04",
-""
-]
-],
-"can": "uga",
-"age": "만 20~24세",
-"bw": [
-"봉사시간"
-],
-"nar": 1,
-"told": 1,
-"run": [
-"2027-03",
-"2027-12"
-]
-}
-},
-{
-"id": "lk197916",
-"src": "링커리어",
-"url": "https://linkareer.com/activity/197916",
-"title": "[2027년] 호주/캐나다 Retreat/Yoga/Meditation 해외봉사활동",
-"host": "문화체험본부",
-"can": "uga",
-"kind": [
-"해외탐방",
-"봉사단"
-],
-"gain": [
-"활동비",
-"수료증"
-],
-"start": "2026-02-02",
-"end": "2027-09-30",
-"pop": 888,
-"rt": "NORMAL",
-"poster_src": "https://api.linkareer.com/attachments/424113",
-"kw": [
-"봉사단",
-"멘토링",
-"강연",
-"해외탐방",
-"체험단"
-],
-"gs": {},
-"bw": [],
-"pic": 0,
-"nar": 1,
-"fee": 0,
-"buy": 0,
-"born": "2024-08-27",
-"rule": 2,
-"read": "2027-01-01",
-"fp": "a0179005ef",
-"told": 0,
-"till": "",
-"said": 0,
-"last": "2027-02-28",
-"held": 0,
-"roll": "",
-"hrs": [],
-"spans": [
-[
-"2024-06-30",
-"2024-08-30"
-],
-[
-"2024-08-30",
-"2024-09-15"
-],
-[
-"2024-09-15",
-"2025-01-15"
-],
-[
-"2024-07-30",
-"2024-08-30"
-]
-],
-"run": null,
-"links": [
-"https://cafe.naver.com/whvisa/51789",
-"https://cafe.naver.com/whvisa"
-],
-"more": [
-"https://cafe.naver.com/whvisa/88162",
-"https://cafe.naver.com/whvisa/72222",
-"https://cafe.naver.com/whvisa/51889",
-"https://cafe.naver.com/whvisa/75290"
-],
-"link": "",
-"rank": 9,
-"lr": 2,
-"tried": "2027-01-01",
-"pt": {
-"u": "https://api.linkareer.com/attachments/424113",
-"r": 2
-},
-"pg": {}
-},
-{
 "id": "lk373484",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/373484",
@@ -3436,7 +1197,7 @@
 ],
 "start": "2026-12-28",
 "end": "2027-01-03",
-"pop": 116,
+"pop": 117,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1021721",
 "kw": [
@@ -3625,7 +1386,7 @@
 ],
 "start": "2026-12-23",
 "end": "2027-01-03",
-"pop": 1310,
+"pop": 1312,
 "poster_src": "https://api.linkareer.com/attachments/1020202",
 "no": 1,
 "born": "2026-12-22",
@@ -3875,7 +1636,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-03",
-"pop": 271,
+"pop": 272,
 "poster_src": "https://api.linkareer.com/attachments/1019088",
 "born": "2026-12-21",
 "rule": 2,
@@ -4282,7 +2043,7 @@
 ],
 "start": "2026-12-18",
 "end": "2027-01-03",
-"pop": 184,
+"pop": 185,
 "poster_src": "https://api.linkareer.com/attachments/1017973",
 "age": "20~30대",
 "born": "2026-12-18",
@@ -5127,7 +2888,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-03",
-"pop": 175,
+"pop": 176,
 "poster_src": "https://api.linkareer.com/attachments/1012300",
 "where": "서울·경기",
 "born": "2026-12-14",
@@ -5784,7 +3545,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-04",
-"pop": 646,
+"pop": 647,
 "poster_src": "https://api.linkareer.com/attachments/1019400",
 "born": "2026-12-21",
 "rule": 2,
@@ -7998,6 +5759,99 @@
 "bw": []
 },
 {
+"id": "lk374757",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374757",
+"title": "[~1/7] RESAT 콘텐츠 마케팅 챌린지 1기",
+"host": "오픈놀",
+"can": "uga",
+"kind": [
+"멘토링",
+"기타"
+],
+"gain": [
+"멘토링",
+"수료증"
+],
+"start": "2026-12-23",
+"end": "2027-01-07",
+"pop": 14,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1032916",
+"kw": [
+"멘토링",
+"마케터"
+],
+"gs": {},
+"bw": [
+"인증서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 2,
+"buy": 0,
+"born": "2026-12-31",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "f0340242f5",
+"told": 0,
+"till": "2027-01-07",
+"said": 1,
+"last": "2027-01-22",
+"held": 0,
+"roll": "",
+"hrs": [
+[
+"2027-01-07",
+"23:59"
+]
+],
+"spans": [
+[
+"2026-12-23",
+"2027-01-07"
+]
+],
+"fld": [
+"2027-01",
+"2027-01"
+],
+"run": [
+"2027-01",
+"2027-01"
+],
+"links": [
+"https://tinyurl.com/5yn8zrcb"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1032916",
+"r": 2,
+"till": "2027-01-07",
+"said": 1,
+"last": "2027-01-22",
+"spans": [
+[
+"2026-12-22",
+"2027-01-07"
+]
+],
+"bw": [
+"인증서"
+],
+"fee": 2,
+"run": [
+"2027-01",
+"2027-01"
+]
+},
+"pg": {}
+},
+{
 "id": "lk374461",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/374461",
@@ -8670,7 +6524,7 @@
 ],
 "start": "2026-12-28",
 "end": "2027-01-07",
-"pop": 548,
+"pop": 552,
 "poster_src": "https://api.linkareer.com/attachments/1021987",
 "born": "2026-12-23",
 "rule": 2,
@@ -8918,7 +6772,7 @@
 ],
 "start": "2026-12-24",
 "end": "2027-01-07",
-"pop": 556,
+"pop": 557,
 "poster_src": "https://api.linkareer.com/attachments/1022002",
 "born": "2026-12-22",
 "rule": 2,
@@ -9086,7 +6940,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-07",
-"pop": 358,
+"pop": 360,
 "poster_src": "https://api.linkareer.com/attachments/1012545",
 "no": 1,
 "born": "2026-12-14",
@@ -9508,7 +7362,7 @@
 ],
 "start": "2026-12-29",
 "end": "2027-01-08",
-"pop": 101,
+"pop": 102,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1025552",
 "kw": [
@@ -9613,7 +7467,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-08",
-"pop": 4,
+"pop": 5,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1025328",
 "age": "만 19세 이상",
@@ -10716,7 +8570,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-08",
-"pop": 1657,
+"pop": 1660,
 "poster_src": "https://api.linkareer.com/attachments/1015942",
 "age": "만 34세 이하",
 "born": "2026-12-17",
@@ -11952,7 +9806,7 @@
 ],
 "start": "2026-12-01",
 "end": "2027-01-08",
-"pop": 96,
+"pop": 97,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1004166",
 "gs": {},
@@ -12029,6 +9883,189 @@
 "link": "",
 "rank": 9,
 "lr": 2
+},
+{
+"id": "lk374762",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374762",
+"title": "[충북청주FC] 대학생 서포터즈 블루드리머즈 5기 모집",
+"host": "충북청주FC",
+"can": "uga",
+"kind": [
+"마케터",
+"서포터즈"
+],
+"gain": [
+"입사 우대"
+],
+"start": "2026-12-30",
+"end": "2027-01-09",
+"pop": 9,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1032953",
+"kw": [
+"기자단",
+"강연",
+"마케터",
+"서포터즈"
+],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "청주시",
+"born": "2026-12-31",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "0f8268a59b",
+"told": 1,
+"till": "2027-01-09",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "",
+"hrs": [
+[
+"2027-01-09",
+"18:00"
+]
+],
+"spans": [
+[
+"2026-12-30",
+"2027-01-09"
+]
+],
+"fld": [
+"2027-02",
+"2027-06"
+],
+"run": [
+"2027-02",
+""
+],
+"links": [
+"https://www.chfc.kr"
+],
+"more": [],
+"link": "https://www.chfc.kr/bd/bd_v.php?no_seq=926&buid=ne&s_field=title&s_value=&page=1",
+"rank": 0,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1032953",
+"r": 2,
+"last": "2027-02-28",
+"run": [
+"2027-02",
+""
+]
+},
+"pg": {},
+"page": "2027-01-09",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-09",
+"18:00"
+]
+]
+},
+{
+"id": "lk374660",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374660",
+"title": "뷰티 마케팅 스펙업 실무 프로젝트 1기",
+"host": "루키뷰",
+"can": "uj",
+"kind": [
+"마케터",
+"멘토링"
+],
+"gain": [
+"실무 교육",
+"수료증"
+],
+"start": "2026-12-29",
+"end": "2027-01-09",
+"pop": 4,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1032537",
+"kw": [
+"멘토링",
+"강연",
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"인턴 기회",
+"참여 확인서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 2,
+"buy": 1,
+"born": "2026-12-30",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "50321f07de",
+"told": 1,
+"till": "2027-01-09",
+"said": 1,
+"last": "2027-02-03",
+"held": 0,
+"roll": "f",
+"hrs": [],
+"spans": [
+[
+"2026-12-29",
+"2027-01-09"
+]
+],
+"fld": [
+"2027-01",
+"2027-01"
+],
+"run": [
+"2027-01",
+"2027-01"
+],
+"links": [
+"https://www.rookieview.com/r/de4b851115d64f16bc0cf71865a9ed53",
+"https://www.rookieview.com"
+],
+"more": [
+"http://www.rookieview.com"
+],
+"link": "https://www.rookieview.com/r/de4b851115d64f16bc0cf71865a9ed53",
+"rank": 0,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1032537",
+"r": 2,
+"said": 1,
+"last": "2027-01-09"
+},
+"pg": {},
+"page": "",
+"moved": "",
+"pfee": true,
+"inner": [],
+"phr": [
+[
+"2027-01-09",
+"23:59"
+]
+]
 },
 {
 "id": "lk373708",
@@ -12305,6 +10342,119 @@
 "bw": []
 },
 {
+"id": "lk374772",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374772",
+"title": "[~1.10] 로컬네컷 여행 스탭 양성교육 참가자 모집",
+"host": "(주)로컬로",
+"can": "uga",
+"kind": [
+"기타",
+"서포터즈"
+],
+"gain": [
+"활동비",
+"수료증"
+],
+"start": "2026-12-31",
+"end": "2027-01-10",
+"pop": 11,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1033045",
+"age": "만 20~39세",
+"kw": [
+"멘토링",
+"강연"
+],
+"gs": {
+"p": 1
+},
+"bw": [
+"경력 증명서",
+"교육",
+"수료증"
+],
+"pic": 0,
+"nar": 0,
+"fee": 2,
+"buy": 1,
+"born": "2026-12-31",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "69d19556b9",
+"told": 1,
+"till": "2027-01-10",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "",
+"hrs": [
+[
+"2027-01-10",
+"24:00"
+]
+],
+"spans": [
+[
+"2027-01-23",
+"2027-01-24"
+],
+[
+"2027-01-18",
+""
+],
+[
+"2027-02-02",
+""
+],
+[
+"2027-01-25",
+"2027-01-31"
+]
+],
+"fld": [
+"2027-01",
+"2027-03"
+],
+"run": [
+"2027-02",
+"2027-03"
+],
+"links": [
+"https://localo.co.kr/"
+],
+"more": [
+"https://docs.google.com/forms/d/e/1FAIpQLSciMAFdTgCb0405DkNCqUTIEAaGCxXqHkVWLP0_Qusy6QUV7g/formResponse"
+],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1033045",
+"r": 2,
+"till": "2027-01-10",
+"said": 1,
+"last": "2027-01-10",
+"hrs": [
+[
+"2027-01-10",
+"24:00"
+]
+],
+"can": "uga",
+"age": "20~30대",
+"gs": {
+"p": 1
+},
+"bw": [
+"경력 증명서"
+],
+"told": 1
+},
+"pg": {}
+},
+{
 "id": "lk374622",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/374622",
@@ -12579,7 +10729,7 @@
 ],
 "start": "2026-12-30",
 "end": "2027-01-10",
-"pop": 73,
+"pop": 74,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1031763",
 "age": "20~30대",
@@ -13151,7 +11301,7 @@
 ],
 "start": "2026-12-28",
 "end": "2027-01-10",
-"pop": 170,
+"pop": 171,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1024090",
 "kw": [
@@ -13588,7 +11738,7 @@
 ],
 "start": "2026-12-22",
 "end": "2027-01-10",
-"pop": 1219,
+"pop": 1221,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020631",
 "gs": {
@@ -13750,7 +11900,7 @@
 ],
 "start": "2026-12-21",
 "end": "2027-01-10",
-"pop": 1672,
+"pop": 1675,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1017719",
 "kw": [
@@ -14731,7 +12881,7 @@
 ],
 "start": "2026-12-31",
 "end": "2027-01-11",
-"pop": 594,
+"pop": 606,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1031434",
 "kw": [
@@ -14898,7 +13048,7 @@
 ],
 "start": "2026-12-28",
 "end": "2027-01-11",
-"pop": 63,
+"pop": 64,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1024894",
 "age": "만 19~34세",
@@ -15649,7 +13799,7 @@
 ],
 "start": "2026-12-22",
 "end": "2027-01-11",
-"pop": 241,
+"pop": 242,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1019931",
 "gs": {
@@ -16343,7 +14493,7 @@
 ],
 "start": "2026-12-15",
 "end": "2027-01-12",
-"pop": 181,
+"pop": 182,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1014648",
 "gs": {},
@@ -17248,7 +15398,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-13",
-"pop": 524,
+"pop": 525,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012274",
 "gs": {},
@@ -17489,7 +15639,7 @@
 "pg": {
 "u": "https://buly.kr/3CNU4x1",
 "open": true,
-"miss": 11
+"miss": 12
 },
 "fld": null,
 "run": [
@@ -17908,7 +16058,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-14",
-"pop": 1177,
+"pop": 1178,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012448",
 "gs": {
@@ -17987,6 +16137,84 @@
 ],
 "phr": [],
 "pi": {}
+},
+{
+"id": "lk374844",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374844",
+"title": "다글로 대학생 서포터즈 2기 모집",
+"host": "다글로",
+"can": "ug",
+"kind": [
+"서포터즈"
+],
+"gain": [
+"활동비",
+"사은품"
+],
+"start": "2026-12-31",
+"end": "2027-01-15",
+"pop": 84,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1033251",
+"kw": [
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1,
+"p": -1
+},
+"bw": [
+"수료증"
+],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
+"born": "2026-12-31",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "146df79eaa",
+"told": 1,
+"till": "2027-01-15",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "",
+"hrs": [],
+"spans": [],
+"fld": [
+"2027-02",
+"2027-04"
+],
+"run": [
+"2027-02",
+"2027-04"
+],
+"links": [
+"https://www.instagram.com/p/DhhmU5Rk7_w/",
+"https://daglo.ai"
+],
+"more": [],
+"link": "https://www.instagram.com/p/DhhmU5Rk7_w/",
+"rank": 0,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1033251",
+"r": 2,
+"till": "2027-01-15",
+"said": 1,
+"last": "2027-01-15",
+"can": "ug"
+},
+"pg": {},
+"page": "2027-01-15",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": []
 },
 {
 "id": "lk374667",
@@ -18106,7 +16334,7 @@
 ],
 "start": "2026-12-30",
 "end": "2027-01-15",
-"pop": 74,
+"pop": 75,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1032080",
 "kw": [
@@ -18796,6 +17024,83 @@
 "lr": 2
 },
 {
+"id": "lk374885",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374885",
+"title": "2027년 BC Navigator 고객패널 모집안내",
+"host": "비씨카드",
+"can": "uga",
+"kind": [
+"체험단"
+],
+"gain": [
+"활동비"
+],
+"start": "2027-01-04",
+"end": "2027-01-17",
+"pop": 30,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1033432",
+"kw": [],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"born": "2026-12-31",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "847499ae88",
+"told": 0,
+"till": "2027-01-17",
+"said": 1,
+"last": "2027-11-28",
+"held": 0,
+"roll": "",
+"hrs": [],
+"spans": [
+[
+"2027-01-04",
+"2027-01-17"
+]
+],
+"fld": [
+"2027-02",
+"2027-11"
+],
+"run": [
+"2027-02",
+"2027-11"
+],
+"links": [
+"https://web.paybooc.co.kr/web/evnt/evnt-dts?pybcUnifEvntNo=2026120010&evntMrktTypCd=&ordering=RECENT&ingPositionTop=500"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1033432",
+"r": 2,
+"till": "2027-01-17",
+"said": 1,
+"last": "2027-11-28",
+"spans": [
+[
+"2027-01-04",
+"2027-01-17"
+]
+],
+"run": [
+"2027-02",
+"2027-11"
+]
+},
+"pg": {}
+},
+{
 "id": "lk374531",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/374531",
@@ -19217,7 +17522,7 @@
 ],
 "start": "2026-12-22",
 "end": "2027-01-17",
-"pop": 50,
+"pop": 51,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1020617",
 "gs": {},
@@ -19797,6 +18102,79 @@
 "link": "",
 "rank": 9,
 "lr": 2
+},
+{
+"id": "lk373485",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/373485",
+"title": "독립출판 서포터즈 75기 모집공고",
+"host": "인디펍 주식회사",
+"can": "uga",
+"kind": [
+"서포터즈"
+],
+"gain": [
+"수료증"
+],
+"start": "2027-01-01",
+"end": "2027-01-18",
+"pop": 16,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1022707",
+"kw": [
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"활동 증명서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 1,
+"born": "2026-12-24",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "9bd924fc47",
+"told": 0,
+"till": "2027-01-18",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "",
+"hrs": [],
+"spans": [
+[
+"2027-01-01",
+"2027-01-18"
+]
+],
+"fld": [
+"2027-02",
+"2027-02"
+],
+"run": [
+"2027-02",
+"2027-02"
+],
+"links": [
+"https://indiepub.net/lounge/supporters/apply",
+"https://indiepub.net"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1022707",
+"r": 2
+},
+"pg": {}
 },
 {
 "id": "lk373233",
@@ -20640,6 +19018,120 @@
 "phr": []
 },
 {
+"id": "lk374856",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374856",
+"title": "[금천구청장 명의 위촉장] 2027년 제12대 금천구 청소년의회 대학생 보좌관 모집",
+"host": "시립금천청소년센터",
+"can": "u",
+"kind": [
+"서포터즈",
+"멘토링"
+],
+"gain": [
+"교통비",
+"봉사시간"
+],
+"start": "2026-12-31",
+"end": "2027-01-20",
+"pop": 4,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1033285",
+"kw": [
+"봉사단",
+"멘토링",
+"강연",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"교육",
+"교통비",
+"봉사시간",
+"위촉장",
+"활동 증명서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "금천구",
+"born": "2026-12-31",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "0ae43acd0d",
+"told": 1,
+"till": "2027-01-20",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "",
+"hrs": [
+[
+"2027-01-20",
+"23:59"
+]
+],
+"spans": [],
+"run": [
+"2027-02",
+"2027-12"
+],
+"links": [
+"https://보좌관지원.enn.kr"
+],
+"more": [
+"https://활동보기.enn.kr",
+"https://질문창구.enn.kr"
+],
+"link": "https://보좌관지원.enn.kr",
+"rank": 1,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1033285",
+"r": 2,
+"till": "2027-01-20",
+"said": 1,
+"last": "2027-02-28",
+"hrs": [
+[
+"2027-01-20",
+"23:59"
+]
+],
+"spans": [
+[
+"2026-12-31",
+"2027-01-20"
+]
+],
+"can": "u",
+"gs": {
+"f": 1
+},
+"bw": [
+"교통비",
+"멘토링",
+"봉사시간",
+"위촉장"
+],
+"told": 1,
+"run": [
+"2027-02",
+"2027-12"
+]
+},
+"pg": {},
+"page": "",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": []
+},
+{
 "id": "lk374675",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/374675",
@@ -21131,6 +19623,623 @@
 ""
 ]
 }
+},
+{
+"id": "lk373723",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/373723",
+"title": "[전라] 한국학생리서치센터 27-2기 학생평가위원 모집",
+"host": "한국학생리서치센터",
+"can": "u",
+"kind": [
+"서포터즈",
+"기타"
+],
+"gain": [
+"사은품",
+"수료증"
+],
+"start": "2027-01-01",
+"end": "2027-01-20",
+"pop": 1,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1023566",
+"no": 1,
+"kw": [
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"수료증",
+"활동 증명서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"born": "2026-12-27",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "cb7c1a37a7",
+"told": 1,
+"till": "2027-01-20",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "f",
+"hrs": [],
+"spans": [
+[
+"2027-01-01",
+"2027-01-20"
+]
+],
+"fld": [
+"2027-02",
+"2027-04"
+],
+"run": [
+"2027-02",
+"2027-04"
+],
+"links": [
+"https://pf.kakao.com/_uSyvX/friend",
+"https://koreastudentresearch.com"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1023566",
+"r": 2
+},
+"pg": {}
+},
+{
+"id": "lk373721",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/373721",
+"title": "[충청] 한국학생리서치센터 27-2기 학생평가위원 모집",
+"host": "한국학생리서치센터",
+"can": "u",
+"kind": [
+"서포터즈",
+"기타"
+],
+"gain": [
+"사은품",
+"수료증"
+],
+"start": "2027-01-01",
+"end": "2027-01-20",
+"pop": 0,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1023564",
+"no": 1,
+"kw": [
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"수료증",
+"활동 증명서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "세종시",
+"born": "2026-12-27",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "2ed0a26004",
+"told": 1,
+"till": "2027-01-20",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "f",
+"hrs": [],
+"spans": [
+[
+"2027-01-01",
+"2027-01-20"
+]
+],
+"fld": [
+"2027-02",
+"2027-04"
+],
+"run": [
+"2027-02",
+"2027-04"
+],
+"links": [
+"https://pf.kakao.com/_uSyvX/friend",
+"https://koreastudentresearch.com"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1023564",
+"r": 2
+},
+"pg": {}
+},
+{
+"id": "lk373722",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/373722",
+"title": "[경상] 한국학생리서치센터 27-2기 학생평가위원 모집",
+"host": "한국학생리서치센터",
+"can": "u",
+"kind": [
+"서포터즈",
+"기타"
+],
+"gain": [
+"사은품",
+"수료증"
+],
+"start": "2027-01-01",
+"end": "2027-01-20",
+"pop": 1,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1023565",
+"no": 1,
+"kw": [
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"수료증",
+"활동 증명서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"born": "2026-12-27",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "0e2dd63d2e",
+"told": 1,
+"till": "2027-01-20",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "f",
+"hrs": [],
+"spans": [
+[
+"2027-01-01",
+"2027-01-20"
+]
+],
+"fld": [
+"2027-02",
+"2027-04"
+],
+"run": [
+"2027-02",
+"2027-04"
+],
+"links": [
+"https://pf.kakao.com/_uSyvX/friend",
+"https://koreastudentresearch.com"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1023565",
+"r": 2
+},
+"pg": {}
+},
+{
+"id": "lk373724",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/373724",
+"title": "[제주] 한국학생리서치센터 27-2기 학생평가위원 모집",
+"host": "한국학생리서치센터",
+"can": "u",
+"kind": [
+"서포터즈",
+"기타"
+],
+"gain": [
+"사은품",
+"수료증"
+],
+"start": "2027-01-01",
+"end": "2027-01-20",
+"pop": 0,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1023567",
+"no": 1,
+"kw": [
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"수료증",
+"활동 증명서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"born": "2026-12-27",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "eeeebafce9",
+"told": 1,
+"till": "2027-01-20",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "f",
+"hrs": [],
+"spans": [
+[
+"2027-01-01",
+"2027-01-20"
+]
+],
+"fld": [
+"2027-02",
+"2027-04"
+],
+"run": [
+"2027-02",
+"2027-04"
+],
+"links": [
+"https://pf.kakao.com/_uSyvX/friend",
+"https://koreastudentresearch.com"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1023567",
+"r": 2
+},
+"pg": {}
+},
+{
+"id": "lk373720",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/373720",
+"title": "[경기·인천] 한국학생리서치센터 27-2기 학생평가위원 모집",
+"host": "한국학생리서치센터",
+"can": "u",
+"kind": [
+"서포터즈",
+"기타"
+],
+"gain": [
+"사은품",
+"수료증"
+],
+"start": "2027-01-01",
+"end": "2027-01-20",
+"pop": 3,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1023556",
+"no": 1,
+"kw": [
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"수료증",
+"활동 증명서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"born": "2026-12-27",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "69bea4a6c1",
+"told": 1,
+"till": "2027-01-20",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "f",
+"hrs": [],
+"spans": [
+[
+"2027-01-01",
+"2027-01-20"
+]
+],
+"fld": [
+"2027-02",
+"2027-04"
+],
+"run": [
+"2027-02",
+"2027-04"
+],
+"links": [
+"https://pf.kakao.com/_uSyvX/friend",
+"https://koreastudentresearch.com"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1023556",
+"r": 2
+},
+"pg": {}
+},
+{
+"id": "lk373719",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/373719",
+"title": "[강원] 한국학생리서치센터 27-2기 학생평가위원 모집",
+"host": "한국학생리서치센터",
+"can": "u",
+"kind": [
+"서포터즈",
+"기타"
+],
+"gain": [
+"사은품",
+"수료증"
+],
+"start": "2027-01-01",
+"end": "2027-01-20",
+"pop": 1,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1023561",
+"no": 1,
+"kw": [
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"수료증",
+"활동 증명서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"born": "2026-12-27",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "b7044aa133",
+"told": 1,
+"till": "2027-01-20",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "f",
+"hrs": [],
+"spans": [
+[
+"2027-01-01",
+"2027-01-20"
+]
+],
+"fld": [
+"2027-02",
+"2027-04"
+],
+"run": [
+"2027-02",
+"2027-04"
+],
+"links": [
+"https://pf.kakao.com/_uSyvX/friend",
+"https://koreastudentresearch.com"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1023561",
+"r": 2
+},
+"pg": {}
+},
+{
+"id": "lk373717",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/373717",
+"title": "[서울] 한국학생리서치센터 27-2기 학생평가위원 모집",
+"host": "한국학생리서치센터",
+"can": "u",
+"kind": [
+"서포터즈",
+"기타"
+],
+"gain": [
+"사은품",
+"수료증"
+],
+"start": "2027-01-01",
+"end": "2027-01-20",
+"pop": 1,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1023554",
+"no": 1,
+"kw": [
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"수료증",
+"활동 증명서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"born": "2026-12-27",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "305ec52f9b",
+"told": 1,
+"till": "2027-01-20",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "f",
+"hrs": [],
+"spans": [
+[
+"2027-01-01",
+"2027-01-20"
+]
+],
+"fld": [
+"2027-02",
+"2027-04"
+],
+"run": [
+"2027-02",
+"2027-04"
+],
+"links": [
+"https://pf.kakao.com/_uSyvX/friend",
+"https://koreastudentresearch.com"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1023554",
+"r": 2
+},
+"pg": {}
+},
+{
+"id": "lk373716",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/373716",
+"title": "[전국] 한국학생리서치센터 27-2기 학생평가위원 모집",
+"host": "한국학생리서치센터",
+"can": "u",
+"kind": [
+"서포터즈",
+"기타"
+],
+"gain": [
+"사은품",
+"수료증"
+],
+"start": "2027-01-01",
+"end": "2027-01-20",
+"pop": 1,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1023552",
+"no": 1,
+"kw": [
+"체험단",
+"마케터",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"수료증",
+"활동 증명서"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"born": "2026-12-27",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "ba1afc610d",
+"told": 1,
+"till": "2027-01-20",
+"said": 1,
+"last": "2027-02-28",
+"held": 0,
+"roll": "f",
+"hrs": [],
+"spans": [
+[
+"2027-01-01",
+"2027-01-20"
+]
+],
+"fld": [
+"2027-02",
+"2027-04"
+],
+"run": [
+"2027-02",
+"2027-04"
+],
+"links": [
+"https://pf.kakao.com/_uSyvX/friend",
+"https://koreastudentresearch.com"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1023552",
+"r": 2
+},
+"pg": {}
 },
 {
 "id": "lk373557",
@@ -21870,6 +20979,187 @@
 "lr": 2
 },
 {
+"id": "lk374838",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374838",
+"title": "[세이브더칠드런] 전남광주 대학생 아동권리서포터즈 영세이버 18기 모집",
+"host": "세이브더칠드런 서부지역본부",
+"can": "ug",
+"kind": [
+"서포터즈"
+],
+"gain": [
+"수료증",
+"봉사시간"
+],
+"start": "2027-01-04",
+"end": "2027-01-22",
+"pop": 7,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1033245",
+"kw": [
+"봉사단",
+"서포터즈"
+],
+"gs": {
+"f": 1
+},
+"bw": [
+"봉사시간",
+"수료증",
+"위촉장"
+],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
+"where": "강진군·고창군·고흥군",
+"born": "2026-12-31",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "0ac8894cb3",
+"told": 1,
+"till": "2027-01-22",
+"said": 1,
+"last": "2027-12-28",
+"held": 0,
+"roll": "",
+"hrs": [],
+"spans": [
+[
+"2027-01-04",
+"2027-01-22"
+]
+],
+"fld": [
+"2027-02",
+"2027-12"
+],
+"run": [
+"2027-02",
+"2027-12"
+],
+"links": [
+"https://forms.gle/sVBirr8r59WiMdjd6"
+],
+"more": [
+"https://forms.gle/PGS9WF2n9AsijkyFA",
+"https://www.instagram.com/young_saver/",
+"https://www.sc.or.kr/",
+"https://youngsaver.sc.or.kr/main/main.php"
+],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1033245",
+"r": 2,
+"till": "2027-01-22",
+"said": 1,
+"last": "2027-02-28",
+"spans": [
+[
+"2027-01-04",
+"2027-01-22"
+]
+],
+"can": "ug",
+"bw": [
+"봉사시간",
+"수료증",
+"위촉장"
+],
+"nar": 1,
+"told": 1,
+"run": [
+"2027-02",
+"2027-12"
+]
+},
+"pg": {}
+},
+{
+"id": "lk374764",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374764",
+"title": "[포천시청] 2027년 제6기 포천시 청년정책 서포터즈 모집",
+"host": "포천시청",
+"can": "uga",
+"kind": [
+"서포터즈"
+],
+"gain": [
+"활동비",
+"수료증"
+],
+"start": "2026-12-28",
+"end": "2027-01-22",
+"pop": 5,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1032959",
+"age": "만 19~49세",
+"kw": [
+"마케터",
+"서포터즈"
+],
+"gs": {
+"p": 1
+},
+"bw": [],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
+"where": "포천시",
+"born": "2026-12-31",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "0349bb3398",
+"told": 1,
+"till": "2027-01-22",
+"said": 1,
+"last": "2027-12-28",
+"held": 0,
+"roll": "",
+"hrs": [
+[
+"2027-01-22",
+"18:00"
+]
+],
+"spans": [
+[
+"2026-12-28",
+"2027-01-22"
+]
+],
+"fld": [
+"2027-02",
+"2027-12"
+],
+"run": [
+"2027-02",
+"2027-12"
+],
+"links": [
+"https://www.pocheon.go.kr"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1032959",
+"r": 2,
+"last": "2027-01-22",
+"can": "uga",
+"age": "만 19~49세"
+},
+"pg": {}
+},
+{
 "id": "lk374669",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/374669",
@@ -22099,7 +21389,7 @@
 ],
 "start": "2026-11-02",
 "end": "2027-01-22",
-"pop": 18,
+"pop": 19,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/977795",
 "age": "만 19~49세",
@@ -22560,7 +21850,7 @@
 ],
 "start": "2026-12-14",
 "end": "2027-01-23",
-"pop": 43,
+"pop": 44,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1012260",
 "gs": {},
@@ -22866,6 +22156,187 @@
 "link": "",
 "rank": 9,
 "lr": 2
+},
+{
+"id": "lk374896",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374896",
+"title": "2027 서울드럼페스티벌 시민기획단 모집",
+"host": "서울특별시 / 크리에이티브그룹 168",
+"can": "uga",
+"kind": [
+"서포터즈"
+],
+"gain": [
+"행사 참여"
+],
+"start": "2027-01-01",
+"end": "2027-01-24",
+"pop": 22,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1033447",
+"age": "만 18세 이상",
+"kw": [
+"강연",
+"마케터",
+"서포터즈"
+],
+"gs": {},
+"bw": [],
+"pic": 1,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "서울",
+"born": "2026-12-31",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "b1a9e960f0",
+"told": 1,
+"till": "2027-01-24",
+"said": 1,
+"last": "2027-01-24",
+"held": 0,
+"roll": "",
+"hrs": [
+[
+"2027-01-24",
+"23:59"
+]
+],
+"spans": [
+[
+"2027-01-01",
+"2027-01-24"
+]
+],
+"run": null,
+"links": [
+"https://seouldrumfestival.com/notice/%eb%93%9c%eb%9f%bc%ed%8c%ac-2027-%ec%84%9c%ec%9a%b8%eb%93%9c%eb%9f%bc%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c-%ec%8b%9c%eb%af%bc%ea%b8%b0%ed%9a%8d%eb%8b%a8-%eb%aa%a8%ec%a7%91/"
+],
+"more": [],
+"link": "https://seouldrumfestival.com/notice/%eb%93%9c%eb%9f%bc%ed%8c%ac-2027-%ec%84%9c%ec%9a%b8%eb%93%9c%eb%9f%bc%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c-%ec%8b%9c%eb%af%bc%ea%b8%b0%ed%9a%8d%eb%8b%a8-%eb%aa%a8%ec%a7%91/",
+"rank": 0,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1033447",
+"r": 2
+},
+"pg": {},
+"page": "2027-01-24",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-24",
+"23:59"
+]
+]
+},
+{
+"id": "lk374841",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374841",
+"title": "[한국생명존중희망재단] 힐링톡톡 대학생 서포터즈 9기 모집",
+"host": "한국생명존중희망재단",
+"can": "u",
+"kind": [
+"서포터즈"
+],
+"gain": [
+"활동비"
+],
+"start": "2026-12-30",
+"end": "2027-01-24",
+"pop": 41,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1033248",
+"kw": [
+"봉사단",
+"멘토링",
+"서포터즈"
+],
+"gs": {
+"p": 1
+},
+"bw": [
+"멘토링",
+"봉사시간",
+"수료증"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"born": "2026-12-31",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "ab476da621",
+"told": 1,
+"till": "2027-01-28",
+"said": 1,
+"last": "2027-08-27",
+"held": 0,
+"roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-30",
+"2027-01-24"
+]
+],
+"fld": [
+"2027-02",
+"2027-08"
+],
+"run": [
+"2027-02",
+"2027-08"
+],
+"links": [
+"https://www.healingtalktalk.com"
+],
+"more": [
+"http://www.healingtalktalk.com"
+],
+"link": "http://www.healingtalktalk.com",
+"rank": 1,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1033248",
+"r": 2,
+"said": 1,
+"last": "2027-02-26",
+"spans": [
+[
+"2026-12-30",
+"2027-01-24"
+]
+],
+"can": "u",
+"gs": {
+"p": 1
+},
+"bw": [
+"봉사시간",
+"수료증"
+],
+"told": 1
+},
+"pg": {},
+"page": "2027-01-24",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": [
+[
+"2027-01-24",
+"23:59"
+]
+]
 },
 {
 "id": "lk374676",
@@ -23748,7 +23219,7 @@
 ],
 "start": "2026-12-30",
 "end": "2027-01-25",
-"pop": 22,
+"pop": 23,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1031810",
 "kw": [
@@ -24280,7 +23751,7 @@
 ],
 "start": "2026-12-28",
 "end": "2027-01-25",
-"pop": 23,
+"pop": 22,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/1024442",
 "kw": [
@@ -25349,6 +24820,113 @@
 "lr": 2
 },
 {
+"id": "lk374801",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374801",
+"title": "CPR메신저스 13기 모집합니다.",
+"host": "마인드앤매뉴얼",
+"can": "uj",
+"kind": [
+"멘토링"
+],
+"gain": [
+"수료증"
+],
+"start": "2026-12-31",
+"end": "2027-01-31",
+"pop": 7,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1033109",
+"kw": [
+"봉사단",
+"멘토링",
+"강연"
+],
+"gs": {},
+"bw": [
+"수료증"
+],
+"pic": 0,
+"nar": 0,
+"fee": 2,
+"buy": 0,
+"born": "2026-12-31",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "f52ed50faa",
+"told": 1,
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-01-31",
+"held": 0,
+"roll": "",
+"hrs": [],
+"spans": [
+[
+"2027-01-01",
+"2027-01-31"
+]
+],
+"fld": [
+"2027-01",
+"2028-01"
+],
+"run": null,
+"links": [
+"https://naver.me/5p0Az78u",
+"https://www.mindnmanual.com/"
+],
+"more": [
+"https://blog.naver.com/mind_manual/224533945728"
+],
+"link": "https://blog.naver.com/mind_manual/224533945728",
+"rank": 0,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1033109",
+"r": 2,
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-01-31",
+"spans": [
+[
+"2027-01-01",
+"2027-01-31"
+]
+],
+"can": "uj",
+"bw": [
+"수료증"
+],
+"told": 1
+},
+"pg": {
+"u": "https://naver.me/5p0Az78u",
+"open": true,
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-01-31",
+"spans": [
+[
+"2027-01-01",
+"2027-01-31"
+]
+],
+"can": "uj",
+"bw": [
+"수료증"
+],
+"told": 1,
+"fee": 2
+},
+"page": "",
+"moved": "",
+"pfee": true,
+"inner": [],
+"phr": []
+},
+{
 "id": "lk374227",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/374227",
@@ -26101,6 +25679,72 @@
 "pfee": true,
 "inner": [],
 "phr": []
+},
+{
+"id": "lk369007",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/369007",
+"title": "[육각형] 심사를 통과한 분끼리 소개하는 승인제 소개팅 앱 베타 테스터 모집 (무료, 서울·경기·인천)",
+"host": "육각형(제이와이엠)",
+"can": "uga",
+"kind": [
+"기타"
+],
+"gain": [
+"사은품"
+],
+"start": "2026-12-04",
+"end": "2027-01-31",
+"pop": 3,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1033703",
+"age": "만 19~45세",
+"kw": [
+"체험단"
+],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "성남시",
+"born": "2026-12-04",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "9d90723a10",
+"told": 1,
+"till": "",
+"said": 1,
+"last": "2027-01-31",
+"held": 0,
+"roll": "",
+"hrs": [],
+"spans": [],
+"run": null,
+"links": [
+"https://forms.gle/KZizoqvTDMkGbwHG7",
+"https://6gak.co.kr"
+],
+"more": [],
+"pt": {
+"u": "https://api.linkareer.com/attachments/1033703",
+"r": 2,
+"till": "2027-01-31",
+"said": 1,
+"last": "2027-01-31",
+"can": "uga",
+"age": "만 19~45세"
+},
+"pg": {
+"u": "https://forms.gle/KZizoqvTDMkGbwHG7",
+"open": true,
+"said": 1,
+"last": "2027-02-28",
+"nar": 1
+},
+"tried": "2027-01-01",
+"off": "PENDING"
 },
 {
 "id": "lk372548",
@@ -28702,6 +28346,107 @@
 "lr": 2
 },
 {
+"id": "lk374873",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374873",
+"title": "대구광역시청소년수련원 청소년봉사단 '또바기 10기' 신규단원 모집",
+"host": "대구광역시청소년수련원",
+"can": "uga",
+"kind": [
+"봉사단"
+],
+"gain": [
+"봉사시간"
+],
+"start": "2027-01-01",
+"end": "2027-02-28",
+"pop": 3,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1033393",
+"age": "만 24세 이하",
+"kw": [
+"봉사단",
+"서포터즈"
+],
+"gs": {},
+"bw": [
+"봉사시간"
+],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"born": "2026-12-31",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "1d7293b7c5",
+"told": 1,
+"till": "2027-02-28",
+"said": 1,
+"last": "2027-12-28",
+"held": 0,
+"roll": "",
+"hrs": [
+[
+"2027-02-28",
+"18:00"
+]
+],
+"spans": [],
+"fld": [
+"2027-03",
+"2027-12"
+],
+"run": [
+"2027-03",
+"2027-12"
+],
+"links": [
+"https://form.naver.com/response/JVEFiBq6tN6",
+"https://www.dgyouth.net/main/Content.do?cid=apply303"
+],
+"more": [],
+"link": "https://www.dgyouth.net/main/Content.do?cid=apply303",
+"rank": 0,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1033393",
+"r": 2,
+"last": "2027-02-28",
+"can": "uga",
+"bw": [
+"봉사시간"
+],
+"told": 1
+},
+"pg": {
+"u": "https://form.naver.com/response/JVEFiBq6tN6",
+"open": true,
+"till": "2027-02-28",
+"said": 1,
+"last": "2027-12-28",
+"hrs": [
+[
+"2027-02-28",
+"18:00"
+]
+],
+"bw": [
+"봉사시간"
+],
+"run": [
+"2027-03",
+"2027-12"
+]
+},
+"page": "",
+"moved": "",
+"pfee": false,
+"inner": [],
+"phr": []
+},
+{
 "id": "lk373773",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/373773",
@@ -28973,7 +28718,7 @@
 ],
 "start": "2026-11-16",
 "end": "2027-02-28",
-"pop": 1981,
+"pop": 1982,
 "rt": "NORMAL",
 "poster_src": "https://api.linkareer.com/attachments/997351",
 "gs": {
@@ -32732,7 +32477,7 @@
 ],
 "start": "2026-12-30",
 "end": "2027-03-30",
-"pop": 7,
+"pop": 8,
 "rt": "ASAP",
 "poster_src": "https://api.linkareer.com/attachments/1032255",
 "kw": [
@@ -32798,7 +32543,7 @@
 ],
 "start": "2026-12-30",
 "end": "2027-03-30",
-"pop": 22,
+"pop": 23,
 "rt": "ASAP",
 "poster_src": "https://api.linkareer.com/attachments/1031792",
 "gs": {},
@@ -32905,6 +32650,67 @@
 "link": "",
 "rank": 9,
 "lr": 2
+},
+{
+"id": "lk374847",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374847",
+"title": "모디피아(Modipia) 10페이지 동화 초기작가 모집",
+"host": "가온랩 (모디피아)",
+"can": "u",
+"kind": [
+"기타"
+],
+"gain": [
+"행사 참여"
+],
+"start": "2026-12-30",
+"end": "2027-03-31",
+"pop": 2,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/1033283",
+"kw": [],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"born": "2026-12-31",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "9d262e8272",
+"told": 1,
+"till": "2027-03-31",
+"said": 1,
+"last": "2027-03-31",
+"held": 0,
+"roll": "",
+"hrs": [],
+"spans": [
+[
+"2026-12-30",
+"2027-03-31"
+]
+],
+"fld": [
+"2027-04",
+"2027-06"
+],
+"run": null,
+"links": [
+"https://modipia.com/#writer"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1033283",
+"r": 2
+},
+"pg": {}
 },
 {
 "id": "lk349992",
@@ -33113,7 +32919,7 @@
 ],
 "start": "2027-01-01",
 "end": "2027-04-01",
-"pop": 2866,
+"pop": 2869,
 "rt": "ALWAYS",
 "poster_src": "https://api.linkareer.com/attachments/1012733",
 "gs": {},
@@ -33158,6 +32964,114 @@
 "inner": [],
 "phr": [],
 "bw": []
+},
+{
+"id": "lk374871",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/374871",
+"title": "2027년 후기청소년 보드게임 자치조직 [PLAYER] 신규 단원 모집",
+"host": "궁동청소년문화의집",
+"can": "uga",
+"kind": [
+"서포터즈"
+],
+"gain": [
+"수료증",
+"봉사시간"
+],
+"start": "2027-01-04",
+"end": "2027-04-04",
+"pop": 2,
+"rt": "ALWAYS",
+"poster_src": "https://api.linkareer.com/attachments/1033373",
+"age": "만 20~24세",
+"kw": [
+"멘토링",
+"체험단",
+"서포터즈"
+],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 0,
+"fee": 0,
+"buy": 0,
+"where": "구로구",
+"born": "2026-12-31",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "e229522709",
+"told": 1,
+"till": "",
+"said": 0,
+"last": "2027-03-28",
+"held": 0,
+"roll": "f",
+"hrs": [],
+"spans": [
+[
+"2027-01-04",
+""
+]
+],
+"fld": [
+"2027-03",
+"2027-12"
+],
+"run": [
+"2027-03",
+"2027-12"
+],
+"links": [
+"https://naver.me/GntwpODX"
+],
+"more": [],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/1033373",
+"r": 2,
+"last": "2027-03-28",
+"roll": "f",
+"spans": [
+[
+"2027-01-04",
+""
+]
+],
+"can": "uga",
+"age": "만 20~24세",
+"told": 1,
+"run": [
+"2027-03",
+"2027-12"
+]
+},
+"pg": {
+"u": "https://naver.me/GntwpODX",
+"open": true,
+"last": "2027-03-28",
+"roll": "f",
+"spans": [
+[
+"2027-01-04",
+""
+]
+],
+"can": "uga",
+"age": "만 20~24세",
+"bw": [
+"봉사시간"
+],
+"nar": 1,
+"told": 1,
+"run": [
+"2027-03",
+"2027-12"
+]
+}
 },
 {
 "id": "lk323831",
@@ -33732,6 +33646,89 @@
 "lr": 2
 },
 {
+"id": "lk197916",
+"src": "링커리어",
+"url": "https://linkareer.com/activity/197916",
+"title": "[2027년] 호주/캐나다 Retreat/Yoga/Meditation 해외봉사활동",
+"host": "문화체험본부",
+"can": "uga",
+"kind": [
+"해외탐방",
+"봉사단"
+],
+"gain": [
+"활동비",
+"수료증"
+],
+"start": "2026-02-02",
+"end": "2027-09-30",
+"pop": 888,
+"rt": "NORMAL",
+"poster_src": "https://api.linkareer.com/attachments/424113",
+"kw": [
+"봉사단",
+"멘토링",
+"강연",
+"해외탐방",
+"체험단"
+],
+"gs": {},
+"bw": [],
+"pic": 0,
+"nar": 1,
+"fee": 0,
+"buy": 0,
+"born": "2024-08-27",
+"rule": 2,
+"read": "2027-01-01",
+"fp": "a0179005ef",
+"told": 0,
+"till": "",
+"said": 0,
+"last": "2027-02-28",
+"held": 0,
+"roll": "",
+"hrs": [],
+"spans": [
+[
+"2024-06-30",
+"2024-08-30"
+],
+[
+"2024-08-30",
+"2024-09-15"
+],
+[
+"2024-09-15",
+"2025-01-15"
+],
+[
+"2024-07-30",
+"2024-08-30"
+]
+],
+"run": null,
+"links": [
+"https://cafe.naver.com/whvisa/51789",
+"https://cafe.naver.com/whvisa"
+],
+"more": [
+"https://cafe.naver.com/whvisa/88162",
+"https://cafe.naver.com/whvisa/72222",
+"https://cafe.naver.com/whvisa/51889",
+"https://cafe.naver.com/whvisa/75290"
+],
+"link": "",
+"rank": 9,
+"lr": 2,
+"tried": "2027-01-01",
+"pt": {
+"u": "https://api.linkareer.com/attachments/424113",
+"r": 2
+},
+"pg": {}
+},
+{
 "id": "lk369267",
 "src": "링커리어",
 "url": "https://linkareer.com/activity/369267",
@@ -34084,7 +34081,7 @@
 "pg": {
 "u": "https://buly.kr/3CNU4x1",
 "open": true,
-"miss": 11
+"miss": 12
 },
 "tried": "2027-01-01",
 "off": "REJECTED",
@@ -34341,7 +34338,7 @@
 "pg": {
 "u": "https://buly.kr/3CNU4x1",
 "open": true,
-"miss": 11
+"miss": 12
 },
 "fld": [
 "2027-02",
@@ -34412,7 +34409,7 @@
 "pg": {
 "u": "https://buly.kr/3CNU4x1",
 "open": true,
-"miss": 11
+"miss": 12
 },
 "fld": [
 "2027-02",
@@ -34483,7 +34480,7 @@
 "pg": {
 "u": "https://buly.kr/3CNU4x1",
 "open": true,
-"miss": 11
+"miss": 12
 },
 "fld": null,
 "run": [
