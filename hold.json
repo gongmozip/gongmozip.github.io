@@ -48,6 +48,13 @@
    "url": "https://linkareer.com/activity/371927"
   },
   {
+   "id": "lk373512",
+   "end": "2027-01-21",
+   "why": "마감이 서로 다름: 공식 화면 1/28",
+   "title": "[잠실청소년센터] 청소년문화공간 운영 지원 봉사자 모집 (평일 10:00~17:00)",
+   "url": "https://linkareer.com/activity/373512"
+  },
+  {
    "id": "lk362622",
    "end": "2027-02-04",
    "why": "원래 공고가 내려감: 지워짐",
@@ -83,6 +90,30 @@
    "ids": [
     "lk366995",
     "lk359688"
+   ]
+  },
+  {
+   "id": "lk373752",
+   "end": "2027-03-28",
+   "why": "원래 공고가 내려감: 지워짐",
+   "title": "2027 FLATTER 중앙본부 청년 간부 모집",
+   "url": "https://linkareer.com/activity/373752"
+  },
+  {
+   "id": "lk375005",
+   "end": "2027-04-02",
+   "why": "마감일이 어디에도 없음",
+   "title": "2027 부울경 대학 청년봉사단 FLATTER 중앙본부 간부 모집",
+   "url": "https://linkareer.com/activity/375005"
+  },
+  {
+   "id": "lk375007",
+   "end": "2027-04-03",
+   "why": "마감일이 어디에도 없음",
+   "title": "6기 27 동계 제주 봉사캠프",
+   "url": "https://linkareer.com/activity/375007",
+   "ids": [
+    "lk373647"
    ]
   }
  ],
@@ -181,7 +212,61 @@
    ]
   }
  ],
- "새 공모전": [],
+ "새 공모전": [
+  {
+   "id": "wv113195",
+   "end": "2027-01-31",
+   "why": "새 공고",
+   "title": "야옹이심 일본 태국 중국 미국 여행 eSIM 네이버 블로거 모집",
+   "url": "https://www.yaongesim.com/influencer",
+   "v": {
+    "title": "야옹이심 일본 태국 중국 미국 여행 eSIM 네이버 블로거 모집",
+    "host": "야옹이심",
+    "url": "https://www.yaongesim.com/influencer",
+    "who": [
+     "일반인",
+     "대학생"
+    ],
+    "start": "2027-01-02",
+    "end": "2027-01-31",
+    "born": "2027-01-02",
+    "field": [
+     "기타"
+    ],
+    "etc": 1
+   },
+   "ask": [
+    "지역·학년·전공·경력·팀 조건"
+   ]
+  },
+  {
+   "id": "lk375009",
+   "end": "2027-02-28",
+   "why": "새 공고",
+   "title": "제48회 《문명 그 화려한 역설》 69개의 표지비밀 풀기 프로젝트 공모 (1억고료 문학상 수상작)",
+   "url": "https://blog.naver.com/geulyeoul/224540265768",
+   "v": {
+    "title": "제48회 《문명 그 화려한 역설》 69개의 표지비밀 풀기 프로젝트 공모 (1억고료 문학상 수상작)",
+    "host": "도서출판 글여울",
+    "url": "https://blog.naver.com/geulyeoul/224540265768",
+    "who": [
+     "누구나"
+    ],
+    "lim": "만 19세 이상",
+    "man": 5000,
+    "prize": "5,000만 원",
+    "start": "2027-01-01",
+    "end": "2027-02-28",
+    "born": "2027-01-03",
+    "field": [
+     "글·논문"
+    ]
+   },
+   "ask": [
+    "참가비나 사야 할 것이 있는지 볼 것"
+   ]
+  }
+ ],
  "바뀐 공모전": [
   {
    "id": "lk364773",
@@ -269,11 +354,11 @@
    "end": "2027-01-05",
    "why": "새 공고",
    "title": "2027년 한샘 공식 앰버서더 한샘홈크루 Lite 대모집",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113185",
+   "url": "https://www.instagram.com/p/Dhg2RA8mJm3/?img_index=1",
    "v": {
     "title": "2027년 한샘 공식 앰버서더 한샘홈크루 Lite 대모집",
     "host": "한샘",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113185",
+    "url": "https://www.instagram.com/p/Dhg2RA8mJm3/?img_index=1",
     "can": "u",
     "kind": [
      "기타"
@@ -334,19 +419,6 @@
    }
   },
   {
-   "id": "lk374073",
-   "end": "2027-01-08",
-   "why": "읽어 본 뒤에 바뀜: url",
-   "title": "2027년 병무청 제19기 청춘예찬기자단 모집",
-   "url": "https://www.mma.go.kr/board/boardView.do?mc=usr0000379&gesipan_id=2&gsgeul_no=1523745",
-   "v": {
-    "url": [
-     "https://linkareer.com/activity/374073",
-     "https://www.mma.go.kr/board/boardView.do?mc=usr0000379&gesipan_id=2&gsgeul_no=1523745"
-    ]
-   }
-  },
-  {
    "id": "lk373708",
    "end": "2027-01-09",
    "why": "읽어 본 뒤에 바뀜: kind, where",
@@ -381,22 +453,15 @@
    }
   },
   {
-   "id": "lk373752",
-   "end": "2027-01-31",
-   "why": "읽어 본 뒤에 바뀜: title, run",
-   "title": "2027 FLATTER 중앙본부 청년 간부 모집",
-   "url": "https://www.npr.or.kr/board/flatter.html",
+   "id": "lk373948",
+   "end": "2027-01-25",
+   "why": "읽어 본 뒤에 바뀜: url",
+   "title": "2027년 마포구청소년상담복지센터 멘토링프로그램 '함성17기' 멘토 모집",
+   "url": "http://www.mapo1388.or.kr/board/notice?viewMode=view&ca=&idx=345",
    "v": {
-    "title": [
-     "2027 FLATTER 중앙본부 운영진 모집",
-     "2027 FLATTER 중앙본부 청년 간부 모집"
-    ],
-    "run": [
-     null,
-     [
-      "2027-02",
-      "2028-01"
-     ]
+    "url": [
+     "https://linkareer.com/activity/373948",
+     "http://www.mapo1388.or.kr/board/notice?viewMode=view&ca=&idx=345"
     ]
    }
   },
@@ -472,16 +537,16 @@
  "인증서 끝난 누리집": [],
  "빠진 공모전": [],
  "빠진 대외활동": [],
- "끝난 대외활동": [
+ "끝난 대외활동": [],
+ "끝난 공모전": [
   {
-   "id": "lk354546",
-   "end": "2027-01-02",
+   "id": "tc109066",
+   "end": "2027-01-16",
    "why": "올린 쪽이 마감을 앞당겨 이미 끝남",
-   "title": "[미디어유스] “포트폴리오가 되는 진짜 기자 경험, 당신의 목소리를 세상에 울려보세요!” 미디어유스 2026년 4분기 기자단 모집(~12/31)",
-   "url": "https://blog.naver.com/youthassembly/224428315037"
+   "title": "게임 'Speed Runner GO' BGM 음원 공모전 레모네이션",
+   "url": "https://www.lemonsound.co/lemonation/phimir-new-game-project-0u4yf11c"
   }
  ],
- "끝난 공모전": [],
  "비슷한 공모전": [],
  "비슷한 대외활동": []
 }
